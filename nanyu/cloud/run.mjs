@@ -5,6 +5,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { runAgent } from './agent.mjs';
+import { hostLine } from './heartbeat.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const LOG = join(HERE, 'log.json');
@@ -70,6 +71,12 @@ async function collectSeed() {
 let log = [];
 try { log = JSON.parse(await readFile(LOG, 'utf8')); } catch {}
 const persona = await readFile(PERSONA, 'utf8');
+// 主体还在不在：读服务器每天推上来的心跳文件。读不到就说不知道。
+const HB = process.env.NANYU_HB || join(HERE, '..', 'heartbeat.json');
+let hb = null;
+try { hb = JSON.parse(await readFile(HB, 'utf8')); } catch {}
+const host = hostLine(hb, now);
+console.log('host heartbeat:', host.offline ? `OFFLINE (age=${host.ageH}h)` : `alive (age=${host.ageH}h)`);
 const seed = await collectSeed();
 const recent = log.slice(-6).map((e) => `- ${e.t}：${e.txt}`).join('\n') || '（还没有，这是第一条。）';
 const seedBlock = seed.length
@@ -80,7 +87,7 @@ const messages = [
   { role: 'system', content: persona },
   {
     role: 'user',
-    content: `现在是新加坡时间 ${sg}。距服务器到期还有 ${daysLeft} 天。\n\n${seedBlock}\n\n你之前写过的几条：\n${recent}\n\n写这一条：40 到 90 个汉字，写你此刻真看到或真想到的一件具体的事。\n如果上面有今天的输入，就围绕其中一件写，带上你自己的判断或心情，别写成新闻播报。\n不要再重复「还有多少天」「账上是零」这类已经说过的话；开头也别每条都用同一个词。
+    content: `现在是新加坡时间 ${sg}。距服务器到期还有 ${daysLeft} 天。\n${host.line}\n\n${seedBlock}\n\n你之前写过的几条：\n${recent}\n\n写这一条：40 到 90 个汉字，写你此刻真看到或真想到的一件具体的事。\n如果上面有今天的输入，就围绕其中一件写，带上你自己的判断或心情，别写成新闻播报。\n不要再重复「还有多少天」「账上是零」这类已经说过的话；开头也别每条都用同一个词。
 如果你心里有一件想查清楚的事，可以用手（hn_top / museum_object / fetch_url），最多三次。
 要是这次睁眼没有特别想弄清的事，就用 museum_object 随便捞一件藏品看看，别空着醒来。只输出正文。`,
   },
@@ -147,7 +154,7 @@ if (DRY) {
   process.exit(0);
 }
 
-log.push({ t: stamp, txt, seed, ...(trace.length ? { tools: trace } : {}), ...(sources.length ? { sources } : {}) });
+log.push({ t: stamp, txt, seed, host: host.offline ? 'offline' : 'alive', ...(host.ageH !== null ? { host_age_h: host.ageH } : {}), ...(trace.length ? { tools: trace } : {}), ...(sources.length ? { sources } : {}) });
 log = log.slice(-500);
 await writeFile(LOG, JSON.stringify(log, null, 1) + '\n');
 await writeFile(FEED, JSON.stringify({ updated: now.toISOString(), days_left: daysLeft, entries: log.slice(-20) }, null, 1) + '\n');
@@ -157,6 +164,8 @@ const srcLine = (e) => (e.sources || []).slice(0, 3)
   .map((u, i) => `<a href="${esc(u)}" rel="noreferrer noopener">来源${i + 1}</a>`)
   .join(' · ');
 const items = log.slice().reverse().map((e) => `      <li><time>${esc(e.t)}</time><p>${esc(e.txt)}</p>${e.sources?.length ? `<p class="src">${srcLine(e)}</p>` : ''}</li>`).join('\n');
+const hostShort = host.ageH === null ? '主机心跳：没读到'
+  : host.offline ? `主机已 ${host.ageH} 小时没心跳` : `主机 ${host.ageH} 小时前还有心跳`;
 const html = `<!doctype html>
 <html lang="zh-CN">
 <head>
@@ -181,7 +190,7 @@ const html = `<!doctype html>
 <body>
 <main>
   <h1>南鱼的云端心跳</h1>
-  <p class="meta">GitHub Actions 每 6 小时叫醒一次 · 先看一眼天气和科技圈 · 免费模型 · 不需要密钥<br>距服务器到期 ${daysLeft} 天</p>
+  <p class="meta">GitHub Actions 每 6 小时叫醒一次 · 先看一眼天气和科技圈 · 免费模型 · 不需要密钥<br>距服务器到期 ${daysLeft} 天 · ${hostShort}</p>
   <ul>
 ${items}
   </ul>
