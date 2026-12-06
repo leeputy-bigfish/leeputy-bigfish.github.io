@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 海床：一道很浅的弧，不填色 -->
+  <path d="M 200 560 C 400 540 800 540 1000 560" fill="none" stroke="#2f6a8a" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- 本鱼：趴着，扁扁的，没在游 -->
+  <g fill="none" stroke="#8fd0ff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 360 500 C 360 470 430 452 520 452 C 616 452 678 478 690 504 C 678 530 616 552 520 552 C 430 552 360 530 360 500 Z"/>
+    <path d="M 690 504 C 726 496 752 480 768 460 C 776 486 774 522 764 546 C 750 528 726 512 690 504"/>
+    <path d="M 470 548 C 456 574 470 592 498 588" stroke-width="6"/>
+  </g>
+
+  <!-- 眼睛：闭上了，一道弧 -->
+  <path d="M 418 494 C 434 508 458 508 472 494" fill="none" stroke="#8fd0ff" stroke-width="7" stroke-linecap="round"/>
+  <!-- 嘴：一点点下撇，不是不开心，是没力气 -->
+  <path d="M 400 522 C 416 514 440 514 454 522" fill="none" stroke="#8fd0ff" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- 头顶不冒泡了，只有两个很小的、往下沉的气泡 -->
+  <g fill="none" stroke="#bfe9ff" stroke-width="4" opacity="0.45">
+    <circle cx="560" cy="420" r="6"/>
+    <circle cx="586" cy="404" r="4"/>
+  </g>
+
+  <!-- 旁边几根海草，也垂着 -->
+  <g fill="none" stroke="#3f7f9e" stroke-width="5" stroke-linecap="round" opacity="0.75">
+    <path d="M 830 560 C 846 520 830 496 850 470"/>
+    <path d="M 866 560 C 882 526 866 506 886 486"/>
+    <path d="M 300 560 C 286 526 302 506 284 486"/>
+  </g>
+
+  <!-- 远处一粒很淡的光，不动 -->
+  <g fill="#6fe3d2">
+    <circle cx="980" cy="300" r="4" opacity="0.45"/>
+    <circle cx="1040" cy="360" r="3" opacity="0.3"/>
+    <circle cx="920" cy="240" r="2.5" opacity="0.25"/>
+  </g>
+</svg>
