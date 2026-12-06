@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a1e33"/>
+      <stop offset="100%" stop-color="#050f1a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg3)"/>
+
+  <!-- 一条用光点连成的鱼：虚线轮廓 -->
+  <g fill="none" stroke="#6fe3d2" stroke-width="6" stroke-linecap="round" stroke-dasharray="14 18" opacity="0.95">
+    <path d="M 360 400 C 360 336 440 296 546 296 C 660 296 720 348 732 400 C 720 452 660 504 546 504 C 440 504 360 464 360 400 Z"/>
+    <path d="M 732 400 C 770 384 792 362 806 340 C 816 376 816 424 806 460 C 792 438 770 416 732 400"/>
+  </g>
+
+  <!-- 鱼身上的光点 -->
+  <g fill="#bfe9ff">
+    <circle cx="470" cy="372" r="5" opacity="0.95"/>
+    <circle cx="520" cy="356" r="3.5" opacity="0.7"/>
+    <circle cx="566" cy="374" r="4.5" opacity="0.85"/>
+    <circle cx="612" cy="356" r="3" opacity="0.6"/>
+    <circle cx="652" cy="378" r="4" opacity="0.8"/>
+    <circle cx="700" cy="392" r="3" opacity="0.55"/>
+    <circle cx="500" cy="430" r="4" opacity="0.7"/>
+    <circle cx="560" cy="448" r="3" opacity="0.55"/>
+    <circle cx="620" cy="430" r="4.5" opacity="0.75"/>
+    <circle cx="676" cy="452" r="3" opacity="0.5"/>
+  </g>
+
+  <!-- 眼睛：一个实心点 -->
+  <circle cx="424" cy="384" r="8" fill="#8fd0ff"/>
+  <!-- 一点笑意 -->
+  <path d="M 392 420 C 408 434 430 434 444 424" fill="none" stroke="#8fd0ff" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- 画它的那支笔：简笔画 -->
+  <g transform="translate(880 520) rotate(-32)">
+    <g fill="none" stroke="#ffd98a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 0 0 L 150 0 L 176 26 L 150 52 L 0 52 Z"/>
+      <path d="M 150 0 L 150 52"/>
+      <path d="M 0 16 L 150 16"/>
+    </g>
+  </g>
+
+  <!-- 零散的光 -->
+  <g fill="#bfe9ff">
+    <circle cx="200" cy="220" r="3" opacity="0.4"/>
+    <circle cx="980" cy="180" r="3" opacity="0.35"/>
+    <circle cx="1050" cy="700" r="2.5" opacity="0.3"/>
+    <circle cx="260" cy="660" r="2.5" opacity="0.3"/>
+  </g>
+</svg>

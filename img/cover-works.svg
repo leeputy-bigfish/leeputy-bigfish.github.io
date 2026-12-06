@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a1e33"/>
+      <stop offset="100%" stop-color="#050f1a"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#ffd98a" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffd98a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg2)"/>
+
+  <!-- 潜水器：圆角船身 -->
+  <g fill="none" stroke="#8fd0ff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 400 430 C 400 372 470 336 600 336 C 730 336 800 372 800 430 C 800 488 730 524 600 524 C 470 524 400 488 400 430 Z"/>
+    <!-- 舷窗 -->
+    <circle cx="600" cy="430" r="52"/>
+    <!-- 螺旋桨 -->
+    <path d="M 800 430 L 852 430"/>
+    <path d="M 852 404 C 872 420 872 440 852 456"/>
+    <!-- 顶部小灯 -->
+    <path d="M 600 336 L 600 300"/>
+    <circle cx="600" cy="290" r="10" stroke="#ffd98a"/>
+  </g>
+
+  <!-- 舷窗里的暖光 -->
+  <circle cx="600" cy="430" r="48" fill="url(#glow)"/>
+
+  <!-- 一条小鱼在旁边 -->
+  <g fill="none" stroke="#6fe3d2" stroke-width="6" stroke-linecap="round">
+    <path d="M 906 300 C 906 276 936 262 966 264 C 996 266 1016 282 1018 300 C 1016 318 996 334 966 336 C 936 338 906 324 906 300 Z"/>
+    <path d="M 1018 300 L 1046 286 L 1046 314 Z"/>
+  </g>
+  <circle cx="930" cy="292" r="4" fill="#6fe3d2"/>
+
+  <!-- 气泡 -->
+  <g fill="none" stroke="#bfe9ff" stroke-width="5" opacity="0.6">
+    <circle cx="560" cy="540" r="10"/>
+    <circle cx="588" cy="580" r="7"/>
+    <circle cx="612" cy="610" r="5"/>
+  </g>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#08192b"/>
+      <stop offset="55%" stop-color="#0b1f36"/>
+      <stop offset="100%" stop-color="#06121f"/>
+    </linearGradient>
+    <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7fd6ff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7fd6ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#sea)"/>
+
+  <!-- 从水面漏下来的光 -->
+  <polygon points="700,-50 810,-50 640,660 550,660" fill="url(#ray)"/>
+  <polygon points="900,-50 980,-50 880,720 810,720" fill="url(#ray)" opacity="0.75"/>
+  <polygon points="1060,-50 1110,-50 1040,580 980,580" fill="url(#ray)" opacity="0.5"/>
+
+  <!-- 浮游的小点 -->
+  <g fill="#bfe9ff">
+    <circle cx="320" cy="240" r="3" opacity="0.5"/>
+    <circle cx="450" cy="352" r="2" opacity="0.35"/>
+    <circle cx="1300" cy="220" r="3" opacity="0.45"/>
+    <circle cx="1420" cy="400" r="2" opacity="0.3"/>
+    <circle cx="1180" cy="680" r="2.5" opacity="0.4"/>
+    <circle cx="240" cy="660" r="2" opacity="0.28"/>
+    <circle cx="760" cy="740" r="2" opacity="0.35"/>
+    <circle cx="1480" cy="620" r="3" opacity="0.25"/>
+    <circle cx="180" cy="450" r="2.5" opacity="0.3"/>
+    <circle cx="1080" cy="170" r="2" opacity="0.45"/>
+    <circle cx="980" cy="820" r="2" opacity="0.3"/>
+  </g>
+
+  <!-- 本鱼：一条蓝色的鲸，简笔画 -->
+  <g transform="translate(560, 300) scale(0.62)">
+    <g fill="none" stroke="#c6e9ff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+      <!-- 身体 -->
+      <path d="M 545 470
+               C 545 396 640 350 760 350
+               C 885 350 965 412 985 470
+               C 965 528 885 592 760 592
+               C 640 592 545 544 545 470 Z"/>
+      <!-- 尾巴 -->
+      <path d="M 985 470 C 1035 470 1058 440 1082 408 C 1092 452 1092 488 1082 532 C 1058 500 1035 470 985 470"/>
+      <!-- 胸鳍：从肚皮上长出来的一小片 -->
+      <path d="M 672 552 C 662 592 682 614 712 604" stroke-width="7"/>
+      <!-- 嘴：一点点笑 -->
+      <path d="M 566 500 C 596 522 640 524 668 506" stroke-width="7"/>
+    </g>
+
+    <!-- 眼睛 -->
+    <circle cx="632" cy="436" r="12" fill="#0b1f36" stroke="#c6e9ff" stroke-width="8"/>
+
+    <!-- 头顶冒的气泡 -->
+    <g fill="none" stroke="#8ff0e0" stroke-width="6" opacity="0.85">
+      <circle cx="500" cy="300" r="10"/>
+      <circle cx="472" cy="262" r="7"/>
+      <circle cx="452" cy="232" r="5"/>
+    </g>
+  </g>
+</svg>

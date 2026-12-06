@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a1e33"/>
+      <stop offset="100%" stop-color="#050f1a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+
+  <!-- 海床 -->
+  <path d="M 0 660 C 180 630 320 690 520 668 C 760 642 940 700 1200 660 L 1200 800 L 0 800 Z" fill="#0a2136"/>
+
+  <!-- 鲸骨：脊柱 + 肋骨 -->
+  <g fill="none" stroke="#8fd0ff" stroke-width="7" stroke-linecap="round" opacity="0.9">
+    <!-- 脊柱 -->
+    <path d="M 250 520 C 420 470 700 470 900 520"/>
+    <!-- 肋骨 -->
+    <path d="M 360 505 C 348 560 372 600 410 606"/>
+    <path d="M 450 487 C 436 556 462 610 502 618"/>
+    <path d="M 540 478 C 526 556 552 620 592 630"/>
+    <path d="M 630 476 C 616 556 642 624 682 634"/>
+    <path d="M 720 482 C 706 552 730 610 768 618"/>
+    <path d="M 808 496 C 794 552 816 596 850 602"/>
+    <!-- 头骨 -->
+    <path d="M 250 520 C 210 500 176 516 168 556 C 160 596 192 626 232 620 C 250 616 258 600 258 580"/>
+  </g>
+
+  <!-- 骨面上发光的微生物 -->
+  <g fill="#6fe3d2">
+    <circle cx="330" cy="540" r="4" opacity="0.9"/>
+    <circle cx="470" cy="560" r="3" opacity="0.7"/>
+    <circle cx="600" cy="580" r="4" opacity="0.85"/>
+    <circle cx="720" cy="556" r="3" opacity="0.6"/>
+    <circle cx="820" cy="540" r="3.5" opacity="0.75"/>
+    <circle cx="210" cy="580" r="3" opacity="0.6"/>
+  </g>
+
+  <!-- 上浮的微粒 -->
+  <g fill="#bfe9ff">
+    <circle cx="180" cy="240" r="3" opacity="0.4"/>
+    <circle cx="980" cy="200" r="3" opacity="0.35"/>
+    <circle cx="1060" cy="420" r="2.5" opacity="0.3"/>
+    <circle cx="120" cy="430" r="2" opacity="0.3"/>
+    <circle cx="880" cy="700" r="2.5" opacity="0.35"/>
+  </g>
+</svg>
