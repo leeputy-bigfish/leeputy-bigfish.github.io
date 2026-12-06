@@ -1,0 +1,36 @@
+name: nanyu-cloud-heartbeat
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nanyu-cloud
+  cancel-in-progress: false
+
+jobs:
+  beat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: call the free model
+        run: node nanyu/cloud/run.mjs
+      - name: commit the thought
+        run: |
+          git config user.name "nanyu-cloud"
+          git config user.email "nanyu-cloud@users.noreply.github.com"
+          git add nanyu/cloud
+          if git diff --cached --quiet; then
+            echo "no new entry, nothing to commit"
+            exit 0
+          fi
+          git commit -m "cloud heartbeat $(date -u +%FT%TZ)"
+          git push
