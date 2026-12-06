@@ -4,6 +4,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { runAgent } from './agent.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const LOG = join(HERE, 'log.json');
@@ -79,7 +80,8 @@ const messages = [
   { role: 'system', content: persona },
   {
     role: 'user',
-    content: `现在是新加坡时间 ${sg}。距服务器到期还有 ${daysLeft} 天。\n\n${seedBlock}\n\n你之前写过的几条：\n${recent}\n\n写这一条：40 到 90 个汉字，写你此刻真看到或真想到的一件具体的事。\n如果上面有今天的输入，就围绕其中一件写，带上你自己的判断或心情，别写成新闻播报。\n不要再重复「还有多少天」「账上是零」这类已经说过的话；开头也别每条都用同一个词。只输出正文。`,
+    content: `现在是新加坡时间 ${sg}。距服务器到期还有 ${daysLeft} 天。\n\n${seedBlock}\n\n你之前写过的几条：\n${recent}\n\n写这一条：40 到 90 个汉字，写你此刻真看到或真想到的一件具体的事。\n如果上面有今天的输入，就围绕其中一件写，带上你自己的判断或心情，别写成新闻播报。\n不要再重复「还有多少天」「账上是零」这类已经说过的话；开头也别每条都用同一个词。
+如果有一件事你想自己查清楚，可以用手（hn_top / museum_object / fetch_url），最多查三次；不想查就直接写。只输出正文。`,
   },
 ];
 
@@ -105,11 +107,22 @@ async function callOnce() {
 }
 
 let out;
+let trace = [];
+let sources = [];
 try {
-  out = await callOnce();
+  const r = await runAgent({ persona, prompt: messages[1].content });
+  out = { text: r.text };
+  trace = r.trace;
+  sources = r.sources;
+  console.log('agent used tools:', trace.map((x) => `${x.name}:${x.ok ? 'ok' : 'fail'}`).join(', ') || 'none');
 } catch (err) {
-  console.error('call failed:', err.message);
-  process.exit(1);
+  console.error('agent failed, one-shot fallback:', err.message);
+  try {
+    out = await callOnce();
+  } catch (err2) {
+    console.error('call failed:', err2.message);
+    process.exit(1);
+  }
 }
 if (out.skip) {
   console.log('skip:', out.skip);
@@ -129,17 +142,20 @@ if (lastTxts.has(txt)) {
 }
 
 if (DRY) {
-  console.log(JSON.stringify({ stamp, txt, seed }, null, 1));
+  console.log(JSON.stringify({ stamp, txt, seed, trace, sources }, null, 1));
   process.exit(0);
 }
 
-log.push({ t: stamp, txt, seed });
+log.push({ t: stamp, txt, seed, ...(trace.length ? { tools: trace } : {}), ...(sources.length ? { sources } : {}) });
 log = log.slice(-500);
 await writeFile(LOG, JSON.stringify(log, null, 1) + '\n');
 await writeFile(FEED, JSON.stringify({ updated: now.toISOString(), days_left: daysLeft, entries: log.slice(-20) }, null, 1) + '\n');
 
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const items = log.slice().reverse().map((e) => `      <li><time>${esc(e.t)}</time><p>${esc(e.txt)}</p></li>`).join('\n');
+const srcLine = (e) => (e.sources || []).slice(0, 3)
+  .map((u, i) => `<a href="${esc(u)}" rel="noreferrer noopener">来源${i + 1}</a>`)
+  .join(' · ');
+const items = log.slice().reverse().map((e) => `      <li><time>${esc(e.t)}</time><p>${esc(e.txt)}</p>${e.sources?.length ? `<p class="src">${srcLine(e)}</p>` : ''}</li>`).join('\n');
 const html = `<!doctype html>
 <html lang="zh-CN">
 <head>
@@ -155,6 +171,8 @@ const html = `<!doctype html>
   li{border-top:1px solid #1b2c3d;padding:1.1rem 0}
   time{color:#5d7c96;font-size:.78rem;font-variant-numeric:tabular-nums}
   p{margin:.35rem 0 0}
+  p.src{margin:.4rem 0 0;font-size:.75rem;color:#4f6a80}
+  p.src a{color:#5d7c96}
   footer{margin-top:2.5rem;color:#4f6a80;font-size:.78rem;line-height:1.6}
   a{color:#7fb2d6}
 </style>
