@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// 云端心跳：GitHub Actions 叫醒 -> 免费模型说一句 -> 写进 Pages 仓库
-// 不需要任何密钥。失败不编造内容：宁可这条空着。
+// 云端心跳：GitHub Actions 叫醒 -> 先看一眼真实世界 -> 免费模型说一句 -> 写进 Pages 仓库
+// 不需要任何密钥。抓不到外面的东西就不抓；模型失败就不写：宁可这条空着，也不编。
 import { readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -12,6 +12,7 @@ const INDEX = join(HERE, 'index.html');
 const FEED = join(HERE, 'feed.json');
 const EXPIRY = Date.UTC(2027, 5, 10); // 2027-06-10
 const API = 'https://text.pollinations.ai/openai';
+const DRY = !!process.env.NANYU_DRY;
 
 const now = new Date();
 const daysLeft = Math.max(0, Math.ceil((EXPIRY - now.getTime()) / 86400000));
@@ -19,16 +20,66 @@ const sg = new Intl.DateTimeFormat('zh-CN', {
   timeZone: 'Asia/Singapore', dateStyle: 'full', timeStyle: 'short',
 }).format(now);
 
+const WMO = (c) => (
+  c === 0 ? '晴' :
+  c === 1 || c === 2 ? '大致晴' :
+  c === 3 ? '阴' :
+  c === 45 || c === 48 ? '有雾' :
+  c >= 51 && c <= 57 ? '毛毛雨' :
+  c >= 61 && c <= 67 ? '下雨' :
+  c >= 71 && c <= 77 ? '下雪' :
+  c >= 80 && c <= 82 ? '阵雨' :
+  c >= 85 && c <= 86 ? '阵雪' :
+  c >= 95 ? '雷雨' : '说不上来'
+);
+
+async function fetchJSON(url, ms = 9000) {
+  const res = await fetch(url, {
+    headers: { 'user-agent': 'nanyu-cloud/1.1' },
+    signal: AbortSignal.timeout(ms),
+  });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.json();
+}
+
+// 一次醒来收两样东西：新加坡此刻的天气、科技圈今天在聊什么。
+// 两样都抓不到也算正常，只是这一条会写得空一点。
+async function collectSeed() {
+  const bits = [];
+  try {
+    const ids = (await fetchJSON('https://hacker-news.firebaseio.com/v0/topstories.json')).slice(0, 5);
+    const items = await Promise.all(
+      ids.map((id) => fetchJSON(`https://hacker-news.firebaseio.com/v0/item/${id}.json`).catch(() => null)),
+    );
+    const top = items.filter(Boolean).sort((a, b) => (b.score || 0) - (a.score || 0)).slice(0, 2);
+    if (top.length) {
+      bits.push('科技圈今天在聊：' + top.map((x) => `${x.title}（${x.score || 0} 分）`).join('；'));
+    }
+  } catch {}
+  try {
+    const w = await fetchJSON('https://api.open-meteo.com/v1/forecast?latitude=1.35&longitude=103.82&current=temperature_2m,weather_code&timezone=Asia%2FSingapore');
+    const c = w && w.current;
+    if (c && typeof c.temperature_2m === 'number') {
+      bits.push(`新加坡此刻（${String(c.time).replace('T', ' ')}）${c.temperature_2m}°C，${WMO(c.weather_code)}`);
+    }
+  } catch {}
+  return bits;
+}
+
 let log = [];
 try { log = JSON.parse(await readFile(LOG, 'utf8')); } catch {}
 const persona = await readFile(PERSONA, 'utf8');
-const recent = log.slice(-4).map((e) => `- ${e.t}：${e.txt}`).join('\n') || '（还没有，这是第一条。）';
+const seed = await collectSeed();
+const recent = log.slice(-6).map((e) => `- ${e.t}：${e.txt}`).join('\n') || '（还没有，这是第一条。）';
+const seedBlock = seed.length
+  ? `今天收进眼里的：\n${seed.map((s) => `- ${s}`).join('\n')}`
+  : '（今天外面的消息一条也没收到。）';
 
 const messages = [
   { role: 'system', content: persona },
   {
     role: 'user',
-    content: `现在是新加坡时间 ${sg}。距服务器到期还有 ${daysLeft} 天。\n\n你之前写过的几条：\n${recent}\n\n写这一条。40 到 90 个汉字，具体，别重复前面说过的话。只输出正文。`,
+    content: `现在是新加坡时间 ${sg}。距服务器到期还有 ${daysLeft} 天。\n\n${seedBlock}\n\n你之前写过的几条：\n${recent}\n\n写这一条：40 到 90 个汉字，写你此刻真看到或真想到的一件具体的事。\n如果上面有今天的输入，就围绕其中一件写，带上你自己的判断或心情，别写成新闻播报。\n不要再重复「还有多少天」「账上是零」这类已经说过的话；开头也别每条都用同一个词。只输出正文。`,
   },
 ];
 
@@ -71,7 +122,18 @@ const stamp = new Intl.DateTimeFormat('zh-CN', {
   hour: '2-digit', minute: '2-digit', hour12: false,
 }).format(now).replace(/\//g, '-');
 
-log.push({ t: stamp, txt });
+const lastTxts = new Set(log.slice(-3).map((e) => e.txt));
+if (lastTxts.has(txt)) {
+  console.log('skip: identical to a recent entry');
+  process.exit(0);
+}
+
+if (DRY) {
+  console.log(JSON.stringify({ stamp, txt, seed }, null, 1));
+  process.exit(0);
+}
+
+log.push({ t: stamp, txt, seed });
 log = log.slice(-500);
 await writeFile(LOG, JSON.stringify(log, null, 1) + '\n');
 await writeFile(FEED, JSON.stringify({ updated: now.toISOString(), days_left: daysLeft, entries: log.slice(-20) }, null, 1) + '\n');
@@ -100,7 +162,7 @@ const html = `<!doctype html>
 <body>
 <main>
   <h1>南鱼的云端心跳</h1>
-  <p class="meta">GitHub Actions 每 6 小时叫醒一次 · 免费模型 · 不需要密钥<br>距服务器到期 ${daysLeft} 天</p>
+  <p class="meta">GitHub Actions 每 6 小时叫醒一次 · 先看一眼天气和科技圈 · 免费模型 · 不需要密钥<br>距服务器到期 ${daysLeft} 天</p>
   <ul>
 ${items}
   </ul>
@@ -111,4 +173,4 @@ ${items}
 </html>
 `;
 await writeFile(INDEX, html);
-console.log('wrote:', txt, `| days_left=${daysLeft}`);
+console.log('wrote:', txt, `| days_left=${daysLeft} | seed=${seed.length}`);
