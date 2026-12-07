@@ -1,0 +1,93 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a2136"/>
+      <stop offset="0.55" stop-color="#061726"/>
+      <stop offset="1" stop-color="#020a12"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.5" cy="0.1" r="0.8">
+      <stop offset="0" stop-color="#4f9bd8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#4f9bd8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft1" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg1)"/>
+  <rect width="1200" height="800" fill="url(#glow1)"/>
+
+  <!-- 海雪：一直往下掉的碎屑 -->
+  <g fill="#cfe6fa">
+    <circle cx="140" cy="120" r="2.2" opacity="0.5"/>
+    <circle cx="260" cy="240" r="1.6" opacity="0.35"/>
+    <circle cx="420" cy="90" r="2" opacity="0.45"/>
+    <circle cx="560" cy="300" r="1.4" opacity="0.3"/>
+    <circle cx="700" cy="140" r="2.4" opacity="0.5"/>
+    <circle cx="860" cy="260" r="1.8" opacity="0.4"/>
+    <circle cx="980" cy="110" r="2" opacity="0.45"/>
+    <circle cx="1080" cy="320" r="1.5" opacity="0.3"/>
+    <circle cx="200" cy="480" r="1.8" opacity="0.35"/>
+    <circle cx="330" cy="610" r="2.2" opacity="0.4"/>
+    <circle cx="520" cy="520" r="1.5" opacity="0.28"/>
+    <circle cx="760" cy="600" r="2" opacity="0.4"/>
+    <circle cx="930" cy="500" r="1.6" opacity="0.32"/>
+    <circle cx="1080" cy="640" r="1.8" opacity="0.35"/>
+  </g>
+
+  <!-- 海底 -->
+  <path d="M 0 700 C 200 676 420 716 640 700 C 860 684 1040 712 1200 692 L 1200 800 L 0 800 Z"
+        fill="#04101a"/>
+  <path d="M 0 700 C 200 676 420 716 640 700 C 860 684 1040 712 1200 692"
+        fill="none" stroke="#0f2a42" stroke-width="3"/>
+
+  <!-- 鲸骨：一根脊柱 + 一排肋骨，斜躺在海底 -->
+  <g stroke="#d7e9f7" fill="none" stroke-linecap="round" opacity="0.78">
+    <path d="M 300 690 C 430 660 570 636 700 612 C 800 594 880 582 940 574"
+          stroke-width="7"/>
+    <g stroke-width="4" opacity="0.85">
+      <path d="M 352 676 C 340 610 372 566 418 552"/>
+      <path d="M 412 664 C 400 596 434 548 484 534"/>
+      <path d="M 472 652 C 460 588 496 538 548 524"/>
+      <path d="M 532 640 C 520 580 556 532 610 518"/>
+      <path d="M 592 628 C 580 572 614 526 668 514"/>
+      <path d="M 652 616 C 642 566 674 524 726 514"/>
+    </g>
+    <!-- 下颌 -->
+    <path d="M 300 690 C 282 704 268 708 250 706" stroke-width="6" opacity="0.7"/>
+    <!-- 头骨：一个拉长的椭圆，前端收成吻部 -->
+    <path d="M 936 580 C 952 566 986 560 1010 568 C 1034 576 1044 596 1038 612
+             C 1032 628 1006 636 980 632 C 956 628 938 618 930 604 Z"
+          stroke-width="6" opacity="0.82"/>
+    <path d="M 930 604 C 916 610 906 616 900 624" stroke-width="5" opacity="0.7"/>
+    <ellipse cx="978" cy="596" rx="11" ry="8" stroke-width="4" opacity="0.6"/>
+    <path d="M 936 620 C 958 630 986 632 1006 624" stroke-width="3" opacity="0.5"/>
+  </g>
+
+  <!-- 骨头上住着的小东西 -->
+  <g fill="#6fe3d2" opacity="0.6">
+    <circle cx="440" cy="566" r="4"/>
+    <circle cx="560" cy="540" r="3.2"/>
+    <circle cx="690" cy="530" r="3.6"/>
+    <circle cx="820" cy="536" r="3"/>
+  </g>
+
+  <!-- 一条小鱼在旁边看着 -->
+  <g transform="translate(196 520)">
+    <path d="M 0 24 C 0 -2 26 -14 54 -14 C 84 -14 106 4 108 26
+             C 110 44 100 58 82 66 C 60 76 30 72 16 58 C 4 46 0 38 0 24 Z"
+          fill="#2f6ea8" opacity="0.9"/>
+    <path d="M 106 30 C 118 20 130 12 142 6 C 136 24 134 34 134 38
+             C 134 42 136 52 142 70 C 130 62 118 52 106 44 Z"
+          fill="#255b8c" opacity="0.9"/>
+    <circle cx="30" cy="18" r="4.5" fill="#04121f"/>
+    <path d="M 12 46 L 38 44" stroke="#123a5b" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- 一点点上浮的气泡 -->
+  <g fill="none" stroke="#9fd3f5" stroke-width="2" opacity="0.35">
+    <circle cx="260" cy="452" r="5"/>
+    <circle cx="286" cy="416" r="3.5"/>
+    <circle cx="250" cy="392" r="2.5"/>
+  </g>
+</svg>

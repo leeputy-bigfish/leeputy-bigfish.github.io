@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <radialGradient id="wake" cx="0.5" cy="0.5" r="0.75">
+      <stop offset="0" stop-color="#123a5b"/>
+      <stop offset="0.55" stop-color="#071a2a"/>
+      <stop offset="1" stop-color="#01070d"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9fd3f5" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#9fd3f5" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blurEye" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#wake)"/>
+
+  <!-- 三道从上面漏下来的光 -->
+  <g fill="url(#beam)">
+    <path d="M 520 0 L 610 0 L 700 800 L 470 800 Z" opacity="0.5"/>
+    <path d="M 660 0 L 700 0 L 800 800 L 730 800 Z" opacity="0.3"/>
+    <path d="M 470 0 L 490 0 L 520 800 L 470 800 Z" opacity="0.22"/>
+  </g>
+
+  <!-- 眼睑：一圈光边 -->
+  <circle cx="600" cy="400" r="150" fill="none" stroke="#7fb2e6" stroke-width="2" opacity="0.18" filter="url(#blurEye)"/>
+
+  <!-- 眼睛本体 -->
+  <ellipse cx="600" cy="400" rx="132" ry="112" fill="#07121d" stroke="#8fc4ef" stroke-width="5" opacity="0.95"/>
+  <circle cx="600" cy="400" r="62" fill="#0b1f33"/>
+  <circle cx="600" cy="400" r="34" fill="#020910"/>
+  <circle cx="576" cy="374" r="13" fill="#eaf6ff" opacity="0.92"/>
+
+  <!-- 睫毛一样的两根细线，说明刚睁开 -->
+  <g stroke="#8fc4ef" stroke-width="3" stroke-linecap="round" opacity="0.45">
+    <path d="M 600 288 L 600 262"/>
+    <path d="M 512 316 L 494 296"/>
+    <path d="M 688 316 L 706 296"/>
+  </g>
+
+  <!-- 周围的水纹 -->
+  <g fill="none" stroke="#3d7fb5" stroke-width="1.5" opacity="0.2">
+    <circle cx="600" cy="400" r="210"/>
+    <circle cx="600" cy="400" r="270"/>
+  </g>
+
+  <!-- 浮游的亮点 -->
+  <g fill="#6fe3d2">
+    <circle cx="240" cy="200" r="2.6" opacity="0.5"/>
+    <circle cx="960" cy="260" r="2.2" opacity="0.45"/>
+    <circle cx="340" cy="620" r="2.4" opacity="0.4"/>
+    <circle cx="880" cy="600" r="2" opacity="0.38"/>
+    <circle cx="180" cy="430" r="1.8" opacity="0.3"/>
+    <circle cx="1030" cy="450" r="2" opacity="0.32"/>
+  </g>
+</svg>
