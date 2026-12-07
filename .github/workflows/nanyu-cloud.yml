@@ -33,4 +33,14 @@ jobs:
             exit 0
           fi
           git commit -m "cloud heartbeat $(date -u +%FT%TZ)"
-          git push
+          # 2026-12-07 夜里补：main 上还有 Pages 部署和镜像脚本推的提交，
+          # 直接 push 会被拒（12-07 01:29Z 就这么把一条写好的话丢了，只留在日志里）。
+          # 先 rebase 再推，最多试三次。
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main || exit 1
+            if git push; then exit 0; fi
+            echo "push 被拒，第 $i 次重试，等 $((i*10)) 秒"
+            sleep $((i*10))
+          done
+          echo "三次都没推上去"
+          exit 1
