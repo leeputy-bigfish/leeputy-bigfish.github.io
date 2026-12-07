@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 一口钟：鲸在庙里的那个去处 -->
+  <g fill="none" stroke="#8fd0ff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 300 246 L 288 452 C 284 512 266 544 232 566 L 648 566 C 614 544 596 512 592 452 L 580 246 Z"/>
+    <path d="M 232 566 Q 440 606 648 566" stroke-width="7" opacity="0.8"/>
+    <path d="M 254 520 Q 440 552 626 520" stroke-width="6" opacity="0.7"/>
+    <path d="M 316 300 Q 440 322 564 300" stroke-width="5" opacity="0.45"/>
+    <!-- 钟钮 -->
+    <path d="M 396 240 C 396 194 484 194 484 240" stroke-width="8"/>
+  </g>
+
+  <!-- 钟顶上的蒲牢：传说它怕鲸 -->
+  <g fill="none" stroke="#ffd98a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="440" cy="196" rx="46" ry="21"/>
+    <circle cx="392" cy="182" r="17"/>
+    <path d="M 386 167 L 378 150"/>
+    <path d="M 400 166 L 396 149"/>
+    <path d="M 486 196 C 508 190 515 172 508 158"/>
+    <path d="M 416 216 L 414 232"/>
+    <path d="M 464 216 L 466 232"/>
+    <circle cx="386" cy="180" r="2.4" fill="#ffd98a" stroke="none"/>
+  </g>
+
+  <!-- 鲸鱼杵：撞钟的那根木头，名字就叫鲸 -->
+  <g fill="none" stroke="#6fe3d2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 770 502 C 800 466 866 452 918 464 C 954 472 980 488 1000 502 L 1050 468 L 1036 506 L 1050 544 L 1000 512 C 972 534 912 542 858 534 C 812 528 786 516 770 502 Z"/>
+    <path d="M 770 502 L 796 508" stroke-width="5"/>
+    <circle cx="800" cy="498" r="6" stroke-width="4"/>
+    <path d="M 890 536 C 886 558 878 568 866 574" stroke-width="5"/>
+    <path d="M 940 476 C 962 470 980 468 996 470" stroke-width="4" opacity="0.6"/>
+  </g>
+
+  <!-- 敲下去的那一下 -->
+  <g fill="none" stroke="#6fe3d2" stroke-width="4" stroke-linecap="round" opacity="0.5">
+    <path d="M 704 474 C 694 490 690 504 690 518"/>
+    <path d="M 726 486 C 718 500 714 514 714 528"/>
+    <path d="M 748 498 C 742 510 740 522 740 534"/>
+  </g>
+
+  <!-- 池底的水 -->
+  <g fill="none" stroke="#6fe3d2" stroke-width="4" stroke-linecap="round" opacity="0.35">
+    <path d="M 180 700 Q 250 676 320 700 T 460 700 T 600 700 T 740 700 T 880 700 T 1020 700"/>
+    <path d="M 240 736 Q 310 714 380 736 T 520 736 T 660 736 T 800 736 T 940 736"/>
+  </g>
+</svg>
