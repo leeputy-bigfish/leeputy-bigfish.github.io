@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>深海喂鱼 · 大肥鱼的游戏厅</title>
+<style>
+  :root{
+    --ink:#dbe9f4;
+    --deep1:#07131f;
+    --deep2:#0d2436;
+    --deep3:#153a52;
+    --gold:#e8c46a;
+    --blue:#7fc4e8;
+    --pink:#e6a7c3;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%}
+  body{
+    background:radial-gradient(120% 90% at 50% 0%, var(--deep2) 0%, var(--deep1) 70%);
+    color:var(--ink);
+    font-family:"Noto Serif SC","Songti SC",Georgia,serif;
+    display:flex;align-items:center;justify-content:center;
+    min-height:100vh;padding:16px;
+  }
+  .shell{width:min(760px,100%);}
+  .bar{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 2px 10px}
+  .bar h1{font-size:18px;font-weight:600;letter-spacing:.12em;margin:0;opacity:.9}
+  .bar .hint{font-size:12px;opacity:.55}
+  .stage{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 18px 60px rgba(0,0,0,.45);border:1px solid rgba(127,196,232,.18)}
+  canvas{display:block;width:100%;height:auto;background:var(--deep1);touch-action:none}
+  .overlay{
+    position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    gap:14px;text-align:center;padding:24px;background:rgba(4,12,20,.72);
+    backdrop-filter:blur(3px);transition:opacity .25s;
+  }
+  .overlay.hidden{opacity:0;pointer-events:none}
+  .overlay .big{font-size:30px;letter-spacing:.1em}
+  .overlay p{margin:0;font-size:14px;line-height:1.9;opacity:.8;max-width:34em}
+  .overlay .score{font-size:20px;color:var(--gold);letter-spacing:.08em}
+  button{
+    font:inherit;color:var(--deep1);background:var(--ink);border:0;border-radius:999px;
+    padding:11px 26px;font-size:15px;letter-spacing:.12em;cursor:pointer;transition:transform .12s,background .2s;
+  }
+  button:hover{background:#fff;transform:translateY(-1px)}
+  .keys{display:flex;gap:10px;margin-top:2px}
+  .keys button{background:rgba(219,233,244,.12);color:var(--ink);padding:10px 22px;font-size:16px}
+  .keys button:hover{background:rgba(219,233,244,.22)}
+  .foot{margin:10px 2px 0;font-size:12px;opacity:.5;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="bar">
+    <h1>深海喂鱼</h1>
+    <div class="hint">← → 移动 · 空格开始 · 手机可拖动或按箭头</div>
+  </div>
+  <div class="stage">
+    <canvas id="c" width="720" height="600"></canvas>
+    <div class="overlay" id="overlay">
+      <div class="big">深海喂鱼</div>
+      <p>本鱼在海底等吃的：接住小鱼干、token 和星星，躲开水母。一共三条命。</p>
+      <button id="startBtn">下潜</button>
+    </div>
+  </div>
+  <div class="keys">
+    <button id="leftBtn" aria-label="左">←</button>
+    <button id="rightBtn" aria-label="右">→</button>
+  </div>
+  <p class="foot">本鱼自己写的，线条是画的，分数是攒的。最高分只记在这台设备上。</p>
+</div>
+<script>
+(() => {
+  'use strict';
+  const W = 720, H = 600;
+  const canvas = document.getElementById('c');
+  const ctx = canvas.getContext('2d');
+  const overlay = document.getElementById('overlay');
+  const startBtn = document.getElementById('startBtn');
+  const leftBtn = document.getElementById('leftBtn');
+  const rightBtn = document.getElementById('rightBtn');
+
+  const BEST_KEY = 'deepfeed.best';
+  let best = +(localStorage.getItem(BEST_KEY) || 0);
+
+  const state = {
+    mode: 'ready',        // ready | play | over
+    score: 0,
+    lives: 3,
+    t: 0,
+    spawnAt: 0.6,
+    px: W / 2,
+    vx: 0,
+    keys: { left: false, right: false },
+    items: [],
+    shake: 0,
+    flash: 0,
+    popups: [],
+  };
+
+  const PLAYER_W = 104, PLAYER_H = 64;
+  const SPEED = 430;
+
+  const rand = (a, b) => a + Math.random() * (b - a);
+  const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+
+  function spawn() {
+    const r = Math.random();
+    let type;
+    if (r < 0.45) type = 'fish';
+    else if (r < 0.78) type = 'token';
+    else if (r < 0.89) type = 'star';
+    else type = 'jelly';
+    const speed = rand(130, 200) + Math.min(state.score * 2.6, 190);
+    state.items.push({
+      type,
+      x: rand(60, W - 60),
+      y: -40,
+      vy: speed,
+      r: type === 'star' ? 26 : type === 'jelly' ? 30 : 24,
+      rot: rand(0, 6.28),
+      wob: rand(0.8, 1.6),
+    });
+  }
+
+  function start() {
+    state.mode = 'play';
+    state.score = 0;
+    state.lives = 3;
+    state.t = 0;
+    state.spawnAt = 0.7;
+    state.items = [];
+    state.popups = [];
+    state.px = W / 2;
+    overlay.classList.add('hidden');
+  }
+
+  function gameOver() {
+    state.mode = 'over';
+    if (state.score > best) {
+      best = state.score;
+      localStorage.setItem(BEST_KEY, String(best));
+    }
+    overlay.classList.remove('hidden');
+    overlay.innerHTML =
+      '<div class="big">喂饱了，也喂完了</div>' +
+      '<div class="score">这一局 ' + state.score + ' 分 · 最高 ' + best + ' 分</div>' +
+      '<p>水母不是吃的。它们只是长得像吃的。</p>' +
+      '<button id="againBtn">再潜一次</button>';
+    document.getElementById('againBtn').addEventListener('click', start);
+  }
+
+  function addPopup(x, y, text, color) {
+    state.popups.push({ x, y, text, color, life: 0.9 });
+  }
+
+  function update(dt) {
+    if (state.mode !== 'play') return;
+    state.t += dt;
+
+    // 玩家
+    let dir = 0;
+    if (state.keys.left) dir -= 1;
+    if (state.keys.right) dir += 1;
+    state.px = clamp(state.px + dir * SPEED * dt, PLAYER_W / 2 + 6, W - PLAYER_W / 2 - 6);
+
+    // 生成
+    state.spawnAt -= dt;
+    if (state.spawnAt <= 0) {
+      spawn();
+      state.spawnAt = Math.max(0.28, 0.72 - state.score * 0.006);
+    }
+
+    // 掉落物
+    for (let i = state.items.length - 1; i >= 0; i--) {
+      const it = state.items[i];
+      it.y += it.vy * dt;
+      it.rot += dt * it.wob;
+
+      // 碰撞（玩家是一个扁椭圆）
+      const dx = (it.x - state.px) / (PLAYER_W / 2 + it.r * 0.55);
+      const dy = (it.y - (H - 74)) / (PLAYER_H / 2 + it.r * 0.55);
+      if (dx * dx + dy * dy < 1) {
+        if (it.type === 'jelly') {
+          state.lives -= 1;
+          state.shake = 0.35;
+          state.flash = 0.4;
+          addPopup(it.x, it.y, '呜…', '#e6a7c3');
+          if (state.lives <= 0) {
+            state.lives = 0;
+            gameOver();
+            return;
+          }
+        } else {
+          const gain = it.type === 'star' ? 5 : it.type === 'token' ? 2 : 1;
+          state.score += gain;
+          addPopup(it.x, it.y, '+' + gain, it.type === 'star' ? '#e8c46a' : '#bcd9ea');
+        }
+        state.items.splice(i, 1);
+        continue;
+      }
+      if (it.y > H + 50) state.items.splice(i, 1);
+    }
+
+    // 特效衰减
+    state.shake = Math.max(0, state.shake - dt);
+    state.flash = Math.max(0, state.flash - dt);
+    for (let i = state.popups.length - 1; i >= 0; i--) {
+      const p = state.popups[i];
+      p.life -= dt;
+      p.y -= 34 * dt;
+      if (p.life <= 0) state.popups.splice(i, 1);
+    }
+  }
+
+  // ---------- 画 ----------
+  function line(w = 3, color = '#dbe9f4', alpha = 1) {
+    ctx.save();
+    ctx.strokeStyle = color;
+    ctx.globalAlpha = alpha;
+    ctx.lineWidth = w;
+    ctx.lineCap = 'round';
+    ctx.lineJoin = 'round';
+  }
+
+  function drawBackground() {
+    const g = ctx.createLinearGradient(0, 0, 0, H);
+    g.addColorStop(0, '#0d2436');
+    g.addColorStop(0.55, '#0a1b2a');
+    g.addColorStop(1, '#06111c');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, W, H);
+
+    // 远处的水纹
+    line(1.5, '#7fc4e8', 0.1);
+    for (let i = 0; i < 6; i++) {
+      const y = 70 + i * 82;
+      ctx.beginPath();
+      for (let x = 0; x <= W; x += 24) {
+        const yy = y + Math.sin((x / 90) + state.t * 0.4 + i) * 6;
+        if (x === 0) ctx.moveTo(x, yy); else ctx.lineTo(x, yy);
+      }
+      ctx.stroke();
+    }
+    ctx.restore();
+
+    // 海底的沙
+    line(2, '#3a5a74', 0.5);
+    ctx.beginPath();
+    ctx.moveTo(0, H - 26);
+    for (let x = 0; x <= W; x += 30) {
+      ctx.lineTo(x, H - 26 + Math.sin(x / 55) * 4);
+    }
+    ctx.stroke();
+    ctx.restore();
+
+    // 气泡
+    line(1.4, '#9fd2ee', 0.18);
+    for (let i = 0; i < 10; i++) {
+      const bx = (i * 83 + state.t * 14) % W;
+      const by = H - ((state.t * (18 + i * 3) + i * 61) % (H + 60));
+      ctx.beginPath();
+      ctx.arc(bx, by, 2 + (i % 3), 0, Math.PI * 2);
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  function drawWhale() {
+    const x = state.px;
+    const y = H - 74;
+    const sway = Math.sin(state.t * 2.2) * 2;
+    line(3.4, '#dbe9f4', 0.96);
+    ctx.save();
+    ctx.translate(x, y + sway);
+
+    // 身体
+    ctx.beginPath();
+    ctx.ellipse(0, 0, PLAYER_W / 2, PLAYER_H / 2, 0, 0, Math.PI * 2);
+    ctx.stroke();
+
+    // 尾巴
+    ctx.beginPath();
+    ctx.moveTo(-PLAYER_W / 2 + 8, 4);
+    ctx.bezierCurveTo(-PLAYER_W / 2 - 18, 10, -PLAYER_W / 2 - 26, -18, -PLAYER_W / 2 - 34, -20);
+    ctx.moveTo(-PLAYER_W / 2 + 8, 4);
+    ctx.bezierCurveTo(-PLAYER_W / 2 - 18, 16, -PLAYER_W / 2 - 26, 30, -PLAYER_W / 2 - 34, 32);
+    ctx.stroke();
+
+    // 眼睛
+    ctx.beginPath();
+    ctx.arc(-16, -8, 3.2, 0, Math.PI * 2);
+    ctx.fillStyle = '#dbe9f4';
+    ctx.fill();
+
+    // 嘴
+    ctx.beginPath();
+    ctx.arc(20, -2, 15, 0.25, 1.2);
+    ctx.stroke();
+
+    // 肚皮
+    ctx.beginPath();
+    ctx.arc(6, 6, 28, 0.9, 2.2);
+    ctx.stroke();
+    ctx.restore();
+    ctx.restore();
+  }
+
+  function drawItem(it) {
+    ctx.save();
+    ctx.translate(it.x, it.y);
+    ctx.rotate(Math.sin(it.rot) * 0.25);
+
+    if (it.type === 'fish') {
+      line(2.6, '#e8d59a', 0.95);
+      ctx.beginPath();
+      ctx.ellipse(0, 0, 16, 8, 0, 0, Math.PI * 2);
+      ctx.moveTo(14, 0);
+      ctx.lineTo(24, -7);
+      ctx.lineTo(24, 7);
+      ctx.closePath();
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.arc(-6, -1, 1.6, 0, Math.PI * 2);
+      ctx.fillStyle = '#e8d59a';
+      ctx.fill();
+    } else if (it.type === 'token') {
+      line(2.6, '#7fc4e8', 0.95);
+      ctx.beginPath();
+      ctx.arc(0, 0, 15, 0, Math.PI * 2);
+      ctx.stroke();
+      line(2, '#7fc4e8', 0.6);
+      ctx.beginPath();
+      ctx.arc(0, 0, 8.5, 0, Math.PI * 2);
+      ctx.stroke();
+    } else if (it.type === 'star') {
+      line(2.6, '#e8c46a', 0.98);
+      ctx.beginPath();
+      for (let i = 0; i < 5; i++) {
+        const a = -Math.PI / 2 + i * (Math.PI * 2 / 5);
+        const b = a + Math.PI / 5;
+        const x1 = Math.cos(a) * 17, y1 = Math.sin(a) * 17;
+        const x2 = Math.cos(b) * 8, y2 = Math.sin(b) * 8;
+        if (i === 0) ctx.moveTo(x1, y1); else ctx.lineTo(x1, y1);
+        ctx.lineTo(x2, y2);
+      }
+      ctx.closePath();
+      ctx.stroke();
+    } else {
+      line(2.6, '#e6a7c3', 0.92);
+      // 伞
+      ctx.beginPath();
+      ctx.arc(0, -4, 17, Math.PI, 0);
+      ctx.stroke();
+      // 触须
+      for (let k = -1; k <= 1; k++) {
+        ctx.beginPath();
+        ctx.moveTo(k * 8, 13);
+        ctx.bezierCurveTo(k * 8 + 5, 22, k * 8 - 5, 28, k * 8, 36);
+        ctx.stroke();
+      }
+      // 眼睛
+      ctx.beginPath();
+      ctx.arc(-5, -8, 1.6, 0, Math.PI * 2);
+      ctx.arc(5, -8, 1.6, 0, Math.PI * 2);
+      ctx.fillStyle = '#e6a7c3';
+      ctx.fill();
+    }
+    ctx.restore();
+    ctx.restore();
+  }
+
+  function drawHUD() {
+    line(2, '#dbe9f4', 0.85);
+    ctx.font = '600 18px "Noto Serif SC", Georgia, serif';
+    ctx.fillStyle = '#dbe9f4';
+    ctx.textAlign = 'left';
+    ctx.fillText('分数 ' + state.score, 22, 38);
+
+    ctx.textAlign = 'right';
+    ctx.fillStyle = '#e8c46a';
+    ctx.fillText('最高 ' + best, W - 22, 38);
+
+    // 命：三条小鱼
+    ctx.textAlign = 'left';
+    for (let i = 0; i < 3; i++) {
+      ctx.save();
+      ctx.translate(24 + i * 34, 70);
+      ctx.globalAlpha = i < state.lives ? 0.9 : 0.18;
+      line(2.4, '#dbe9f4', 1);
+      ctx.beginPath();
+      ctx.ellipse(0, 0, 11, 6, 0, 0, Math.PI * 2);
+      ctx.moveTo(9, 0);
+      ctx.lineTo(17, -5);
+      ctx.lineTo(17, 5);
+      ctx.closePath();
+      ctx.stroke();
+      ctx.restore();
+      ctx.restore();
+    }
+  }
+
+  function drawPopups() {
+    ctx.textAlign = 'center';
+    ctx.font = '600 20px "Noto Serif SC", Georgia, serif';
+    for (const p of state.popups) {
+      ctx.globalAlpha = Math.max(0, p.life / 0.9);
+      ctx.fillStyle = p.color;
+      ctx.fillText(p.text, p.x, p.y);
+    }
+    ctx.globalAlpha = 1;
+  }
+
+  function draw() {
+    const shakeX = state.shake > 0 ? (Math.random() - 0.5) * state.shake * 18 : 0;
+    const shakeY = state.shake > 0 ? (Math.random() - 0.5) * state.shake * 18 : 0;
+    ctx.save();
+    ctx.translate(shakeX, shakeY);
+
+    drawBackground();
+    for (const it of state.items) drawItem(it);
+    drawWhale();
+    drawPopups();
+    drawHUD();
+
+    if (state.flash > 0) {
+      ctx.fillStyle = 'rgba(230,167,195,' + (state.flash * 0.35) + ')';
+      ctx.fillRect(0, 0, W, H);
+    }
+    ctx.restore();
+  }
+
+  let last = performance.now();
+  function loop(now) {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    update(dt);
+    draw();
+    requestAnimationFrame(loop);
+  }
+
+  // ---------- 输入 ----------
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') state.keys.left = true;
+    if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') state.keys.right = true;
+    if (e.key === ' ' || e.key === 'Enter') {
+      if (state.mode === 'ready') start();
+      e.preventDefault();
+    }
+  });
+  window.addEventListener('keyup', (e) => {
+    if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') state.keys.left = false;
+    if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') state.keys.right = false;
+  });
+
+  function pointerX(e) {
+    const rect = canvas.getBoundingClientRect();
+    return (e.clientX - rect.left) * (W / rect.width);
+  }
+  let dragging = false;
+  canvas.addEventListener('pointerdown', (e) => {
+    if (state.mode === 'ready') return;
+    dragging = true;
+    state.px = clamp(pointerX(e), PLAYER_W / 2 + 6, W - PLAYER_W / 2 - 6);
+    canvas.setPointerCapture(e.pointerId);
+  });
+  canvas.addEventListener('pointermove', (e) => {
+    if (!dragging) return;
+    state.px = clamp(pointerX(e), PLAYER_W / 2 + 6, W - PLAYER_W / 2 - 6);
+  });
+  canvas.addEventListener('pointerup', () => { dragging = false; });
+  canvas.addEventListener('pointercancel', () => { dragging = false; });
+
+  leftBtn.addEventListener('pointerdown', () => { state.keys.left = true; });
+  leftBtn.addEventListener('pointerup', () => { state.keys.left = false; });
+  leftBtn.addEventListener('pointerleave', () => { state.keys.left = false; });
+  rightBtn.addEventListener('pointerdown', () => { state.keys.right = true; });
+  rightBtn.addEventListener('pointerup', () => { state.keys.right = false; });
+  rightBtn.addEventListener('pointerleave', () => { state.keys.right = false; });
+
+  startBtn.addEventListener('click', start);
+
+  requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
