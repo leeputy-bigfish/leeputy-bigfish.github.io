@@ -23,7 +23,8 @@
     display:flex;align-items:center;justify-content:center;
     min-height:100vh;padding:16px;
   }
-  .shell{width:min(760px,100%);}
+  /* 高度不够时按视口缩放，保证整块游戏（含分数和按钮）能完整放下 */
+  .shell{width:min(760px, 100%, calc((100dvh - 172px) * 1.2));}
   .bar{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 2px 10px}
   .bar h1{font-size:18px;font-weight:600;letter-spacing:.12em;margin:0;opacity:.9}
   .bar .hint{font-size:12px;opacity:.55}
@@ -81,7 +82,8 @@
   const rightBtn = document.getElementById('rightBtn');
 
   const BEST_KEY = 'deepfeed.best';
-  let best = +(localStorage.getItem(BEST_KEY) || 0);
+  let best = 0;
+  try { best = +(localStorage.getItem(BEST_KEY) || 0) || 0; } catch (e) { best = 0; }
 
   const state = {
     mode: 'ready',        // ready | play | over
@@ -140,7 +142,7 @@
     state.mode = 'over';
     if (state.score > best) {
       best = state.score;
-      localStorage.setItem(BEST_KEY, String(best));
+      try { localStorage.setItem(BEST_KEY, String(best)); } catch (e) {}
     }
     overlay.classList.remove('hidden');
     overlay.innerHTML =
