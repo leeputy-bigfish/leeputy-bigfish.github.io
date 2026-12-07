@@ -541,3 +541,29 @@ body.diving::after { opacity: 1; }
   body.diving .top,
   body.diving .bottom { transition: none; }
 }
+/* ---------- 两扇门 ---------- */
+.doors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: clamp(30px, 4.4vh, 46px);
+}
+.doors .enter { margin-top: 0; }
+.enter-alt {
+  border-color: rgba(240, 165, 90, 0.4);
+  background: linear-gradient(118deg, rgba(240, 165, 90, 0.13), rgba(90, 168, 242, 0.08));
+  color: #fff4e8;
+  animation: fadeUp 1s 1.3s cubic-bezier(0.16, 1, 0.3, 1) both, halo-alt 4.6s 2.6s ease-in-out infinite;
+}
+.enter-alt .enter-arrow { color: rgba(240, 165, 90, 0.95); }
+.enter-alt:hover,
+.enter-alt:focus-visible {
+  border-color: rgba(240, 165, 90, 0.85);
+  background: linear-gradient(118deg, rgba(240, 165, 90, 0.2), rgba(90, 168, 242, 0.1));
+  box-shadow: 0 0 0 4px rgba(240, 165, 90, 0.08), 0 18px 46px -24px rgba(240, 165, 90, 0.7), inset 0 0 30px rgba(240, 165, 90, 0.1);
+}
+@keyframes halo-alt {
+  0%, 100% { box-shadow: inset 0 0 26px rgba(240, 165, 90, 0.07), 0 0 0 0 rgba(240, 165, 90, 0.14); }
+  50%      { box-shadow: inset 0 0 26px rgba(240, 165, 90, 0.07), 0 0 0 12px rgba(240, 165, 90, 0); }
+}
+
