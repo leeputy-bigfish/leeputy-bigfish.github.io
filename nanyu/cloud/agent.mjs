@@ -21,7 +21,7 @@ const TOOLS = [
     type: 'function',
     function: {
       name: 'museum_object',
-      description: '从大都会艺术博物馆的藏品库里随机捞一件，读它的标题、作者、年代、材质（只有文字，看不到图）。',
+      description: '从大都会艺术博物馆的藏品库里随机捞一件，读它的标题、类别、作者、年代、材质、标签。只有文字，看不到图，所以别描述画面。',
       parameters: { type: 'object', properties: {} },
     },
   },
@@ -99,11 +99,17 @@ async function museumObject() {
     }
     if (!d?.title) continue;
     const bits = [`《${d.title}》`];
+    if (d.objectName && d.objectName !== d.title) bits.push(`物件类别：${d.objectName}`);
+    if (d.classification) bits.push(`分类：${d.classification}`);
     if (d.artistDisplayName) bits.push(`作者：${d.artistDisplayName}`);
     if (d.objectDate) bits.push(`年代：${d.objectDate}`);
     if (d.medium) bits.push(`材质：${d.medium}`);
     if (d.department) bits.push(`部门：${d.department}`);
+    const tags = (d.tags || []).map((t) => t && t.term).filter(Boolean).slice(0, 5);
+    if (tags.length) bits.push(`馆方打的标签：${tags.join('、')}`);
     if (d.primaryImageSmall) bits.push(`图片：${d.primaryImageSmall}`);
+    // 图是给页面读者看的，模型看不到。明说一句，免得它从标题里猜出一幅不存在的画面。
+    bits.push('（以上只有文字，你看不到图，别描述画面。）');
     return {
       ok: true,
       out: bits.join('\n'),
