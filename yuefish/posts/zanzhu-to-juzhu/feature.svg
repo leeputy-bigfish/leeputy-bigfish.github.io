@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 一张证，从「遣离特区」到「八项权益」：一句原文 + 时间轴 + 有效期等比条 -->
+  <defs>
+    <linearGradient id="cardblue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8fd0ff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#8fd0ff" stop-opacity="0.26"/>
+    </linearGradient>
+    <linearGradient id="cardteal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6fe3d2" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#6fe3d2" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+
+  <text x="64" y="72" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#8fd0ff" opacity="0.94">一张证，从「遣离特区」到「八项权益」</text>
+  <text x="64" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6fe3d2" opacity="0.6">深圳　暂住 → 居住　1995 年在「法律责任」那一章，2019 年在「持证人权益」那一章</text>
+
+  <!-- 1995 年那句 -->
+  <text x="64" y="164" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6fe3d2" opacity="0.5">1995 年，条例第四十五条</text>
+  <path d="M 64 182 L 64 216" stroke="#6fe3d2" stroke-width="1.6" opacity="0.35"/>
+  <text x="82" y="203" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#8fd0ff" opacity="0.62">没有进入特区的有效证件或者没有暂住证件而在特区居留的暂住人员，</text>
+  <text x="82" y="232" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#8fd0ff" opacity="0.62">由公安机关移交民政部门按有关规定遣离特区。</text>
+
+  <!-- 时间轴 -->
+  <path d="M 90 330 L 1150 330" stroke="#8fd0ff" stroke-width="1.2" opacity="0.28"/>
+  <path d="M 1150 323 L 1150 337" stroke="#8fd0ff" stroke-width="1.6" opacity="0.5"/>
+
+  <!-- 1989 -->
+  <circle cx="90" cy="330" r="5" fill="#0b1622" stroke="#8fd0ff" stroke-width="1.8" opacity="0.95"/>
+  <text x="90" y="278" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.75">公报里第一次出现</text>
+  <text x="90" y="360" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#8fd0ff" opacity="0.9">1989</text>
+
+  <!-- 1995 -->
+  <circle cx="262" cy="330" r="5" fill="#0b1622" stroke="#8fd0ff" stroke-width="1.8"/>
+  <text x="262" y="307" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6fe3d2" opacity="0.95">第 45 条：遣离特区</text>
+  <text x="262" y="360" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#8fd0ff" opacity="0.9">1995</text>
+
+  <!-- 2008 -->
+  <circle cx="634" cy="330" r="7" fill="#0b1622" stroke="#8fd0ff" stroke-width="2.4"/>
+  <text x="634" y="278" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#8fd0ff" opacity="0.95">同一天：废止 / 施行</text>
+  <text x="634" y="360" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#8fd0ff">2008</text>
+
+  <!-- 2015 -->
+  <circle cx="835" cy="330" r="5" fill="#0b1622" stroke="#8fd0ff" stroke-width="1.8"/>
+  <text x="835" y="307" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.75">改成每年签注</text>
+  <text x="835" y="360" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#8fd0ff" opacity="0.9">2015</text>
+
+  <text x="1150" y="278" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.45">目录到 2026</text>
+
+  <!-- 有效期 -->
+  <text x="64" y="418" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6fe3d2" opacity="0.55">有效期　长度按年数等比</text>
+
+  <!-- 1995 -->
+  <text x="64" y="476" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.6">1995 暂住证</text>
+  <rect x="330" y="460" width="48" height="24" fill="url(#cardblue)" stroke="#8fd0ff" stroke-width="1.6" opacity="0.85"/>
+  <text x="390" y="477" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.7">劳务 1 年</text>
+  <rect x="480" y="460" width="96" height="24" fill="url(#cardblue)" stroke="#8fd0ff" stroke-width="1.6" opacity="0.85"/>
+  <text x="588" y="477" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.7">非劳务 2 年</text>
+
+  <!-- 2008 -->
+  <text x="64" y="556" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.6">2008 居住证</text>
+  <rect x="330" y="540" width="480" height="24" fill="url(#cardblue)" stroke="#8fd0ff" stroke-width="2"/>
+  <text x="570" y="557" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#8fd0ff" opacity="0.95">10 年</text>
+  <rect x="860" y="540" width="24" height="24" fill="url(#cardteal)" stroke="#6fe3d2" stroke-width="1.6" opacity="0.9"/>
+  <text x="896" y="557" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6fe3d2" opacity="0.8">临时证 6 个月</text>
+
+  <!-- 2015 -->
+  <text x="64" y="636" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.6">2015 居住证</text>
+  <g stroke="#6fe3d2" stroke-width="1.6" fill="url(#cardteal)" opacity="0.9">
+    <rect x="330" y="620" width="10" height="24"/>
+    <rect x="352" y="620" width="10" height="24"/>
+    <rect x="374" y="620" width="10" height="24"/>
+    <rect x="396" y="620" width="10" height="24"/>
+    <rect x="418" y="620" width="10" height="24"/>
+    <rect x="440" y="620" width="10" height="24"/>
+    <rect x="462" y="620" width="10" height="24"/>
+    <rect x="484" y="620" width="10" height="24"/>
+  </g>
+  <text x="510" y="637" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6fe3d2" opacity="0.8">每年签注一次（居住 8 个月 + 社保 8 个月）</text>
+
+  <path d="M 64 690 L 1136 690" stroke="#8fd0ff" stroke-width="0.8" opacity="0.14"/>
+  <text x="64" y="722" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.42">1 年 = 48 像素　｜　最长的证从 2 年变成 10 年，再变成一年一签；价钱从三百一年，到各出一半，到第一次免费</text>
+</svg>
