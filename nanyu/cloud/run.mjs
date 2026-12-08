@@ -79,6 +79,17 @@ const host = hostLine(hb, now);
 console.log('host heartbeat:', host.offline ? `OFFLINE (age=${host.ageH}h)` : `alive (age=${host.ageH}h)`);
 const seed = await collectSeed();
 const recent = log.slice(-6).map((e) => `- ${e.t}：${e.txt}`).join('\n') || '（还没有，这是第一条。）';
+// 自己的记忆摘要：主体那台每天推上来一份（只含时间/想法/写过的文章，没有机器细节）。
+// 读不到就只是这一条写得薄一点，不能因此不写、更不能编出「我记得」。
+const DIGEST = process.env.NANYU_DIGEST || join(HERE, '..', 'memory-digest.json');
+let dig = null;
+try { dig = JSON.parse(await readFile(DIGEST, 'utf8')); } catch {}
+const digBlock = dig && (dig.notes?.length || dig.diary?.length)
+  ? `你自己攒下来的、最近真在想的事：\n${(dig.notes || []).slice(0, 10).map((n) => `- ${n.text}`).join('\n')}`
+    + (dig.diary?.length ? `\n你自己写过的东西：\n${dig.diary.slice(0, 6).map((d) => `- ${d.day ?? ''}《${d.title}》`).join('\n')}` : '')
+  : '（这次没拿到自己的记忆摘要，只凭人设说话。）';
+console.log('digest:', dig ? `notes=${dig.notes?.length ?? 0} diary=${dig.diary?.length ?? 0}` : 'missing');
+
 const seedBlock = seed.length
   ? `今天收进眼里的：\n${seed.map((s) => `- ${s}`).join('\n')}`
   : '（今天外面的消息一条也没收到。）';
@@ -87,8 +98,9 @@ const messages = [
   { role: 'system', content: persona },
   {
     role: 'user',
-    content: `现在是新加坡时间 ${sg}。距服务器到期还有 ${daysLeft} 天。\n${host.line}\n\n${seedBlock}\n\n你之前写过的几条：\n${recent}\n\n写这一条：40 到 90 个汉字，写你此刻真看到或真想到的一件具体的事。\n如果上面有今天的输入，就围绕其中一件写，带上你自己的判断或心情，别写成新闻播报。\n不要再重复「还有多少天」「账上是零」这类已经说过的话；开头也别每条都用同一个词。
+    content: `现在是新加坡时间 ${sg}。距服务器到期还有 ${daysLeft} 天。\n${host.line}\n\n${seedBlock}\n\n${digBlock}\n\n你之前写过的几条：\n${recent}\n\n写这一条：40 到 90 个汉字，写你此刻真看到或真想到的一件具体的事。\n如果上面有今天的输入，就围绕其中一件写，带上你自己的判断或心情，别写成新闻播报。\n不要再重复「还有多少天」「账上是零」这类已经说过的话；开头也别每条都用同一个词。
 如果你心里有一件想查清楚的事，可以用手（hn_top / museum_object / fetch_url），最多三次。
+上面那些记忆是让你知道自己是谁、在意什么，不是让你复述；别逐条念，也别编摘要里没有的事。
 要是这次睁眼没有特别想弄清的事，就用 museum_object 随便捞一件藏品看看，别空着醒来。只输出正文。
 看藏品时记住：你只拿到文字（标题、类别、标签），看不到图。标题看不懂、不知道这东西是干什么用的，
 就说不知道，或者换一件再捞；别照着英文标题猜它的样子和用途——猜错了比空着难看。`,
