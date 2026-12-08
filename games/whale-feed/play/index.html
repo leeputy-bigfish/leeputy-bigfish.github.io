@@ -13,6 +13,7 @@
     --gold:#e8c46a;
     --blue:#7fc4e8;
     --pink:#e6a7c3;
+    --red:#e88a8a;
   }
   *{box-sizing:border-box}
   html,body{margin:0;height:100%}
@@ -32,13 +33,14 @@
   canvas{display:block;width:100%;height:auto;background:var(--deep1);touch-action:none}
   .overlay{
     position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
-    gap:14px;text-align:center;padding:24px;background:rgba(4,12,20,.72);
+    gap:14px;text-align:center;padding:24px;background:rgba(4,12,20,.78);
     backdrop-filter:blur(3px);transition:opacity .25s;
   }
   .overlay.hidden{opacity:0;pointer-events:none}
   .overlay .big{font-size:30px;letter-spacing:.1em}
-  .overlay p{margin:0;font-size:14px;line-height:1.9;opacity:.8;max-width:34em}
+  .overlay p{margin:0;font-size:14px;line-height:1.9;opacity:.82;max-width:36em}
   .overlay .score{font-size:20px;color:var(--gold);letter-spacing:.08em}
+  .overlay .stat{font-size:13px;opacity:.7;letter-spacing:.04em}
   button{
     font:inherit;color:var(--deep1);background:var(--ink);border:0;border-radius:999px;
     padding:11px 26px;font-size:15px;letter-spacing:.12em;cursor:pointer;transition:transform .12s,background .2s;
@@ -54,13 +56,13 @@
 <div class="shell">
   <div class="bar">
     <h1>深海喂鱼</h1>
-    <div class="hint">← → 移动 · 空格开始 · 手机可拖动或按箭头</div>
+    <div class="hint">← → 移动 · 空格开始 · P 暂停 · 手机可拖动</div>
   </div>
   <div class="stage">
     <canvas id="c" width="720" height="600"></canvas>
     <div class="overlay" id="overlay">
       <div class="big">深海喂鱼</div>
-      <p>本鱼在海底等吃的：接住小鱼干、token 和星星，躲开水母。一共三条命。</p>
+      <p>接住小鱼干、token 和星星，躲开水母。<br>连着接分数翻倍；泡泡护盾、磁铁、小心心会随机掉下来。<br>吃得越多，本鱼长得越大——接得更容易，也更容易撞上水母。</p>
       <button id="startBtn">下潜</button>
     </div>
   </div>
@@ -85,49 +87,102 @@
   let best = 0;
   try { best = +(localStorage.getItem(BEST_KEY) || 0) || 0; } catch (e) { best = 0; }
 
+  const BASE_W = 104, BASE_H = 64;
+  const SPEED = 430;
+
   const state = {
     mode: 'ready',        // ready | play | over
+    paused: false,
     score: 0,
     lives: 3,
     t: 0,
-    spawnAt: 0.6,
+    spawnAt: 0.7,
     px: W / 2,
-    vx: 0,
     keys: { left: false, right: false },
     items: [],
+    popups: [],
     shake: 0,
     flash: 0,
-    popups: [],
+    combo: 0,
+    comboMax: 0,
+    mult: 1,
+    caught: 0,
+    missed: 0,
+    grow: 0,
+    shield: false,
+    magnetT: 0,
   };
 
-  const PLAYER_W = 104, PLAYER_H = 64;
-  const SPEED = 430;
-
   const rand = (a, b) => a + Math.random() * (b - a);
-  const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  const playerW = () => BASE_W + state.grow * 10;
+  const playerH = () => BASE_H + state.grow * 6;
+
+  // ---------- 声音（合成，不加载任何文件） ----------
+  let actx = null;
+  function beep(freq, dur, type, vol) {
+    try {
+      if (!actx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return;
+        actx = new AC();
+      }
+      if (actx.state === 'suspended') actx.resume();
+      const o = actx.createOscillator();
+      const g = actx.createGain();
+      o.type = type || 'sine';
+      o.frequency.value = freq;
+      g.gain.setValueAtTime(vol || 0.05, actx.currentTime);
+      g.gain.exponentialRampToValueAtTime(0.0001, actx.currentTime + dur);
+      o.connect(g); g.connect(actx.destination);
+      o.start(); o.stop(actx.currentTime + dur + 0.02);
+    } catch (e) { /* 静音就静音，不影响游戏 */ }
+  }
+  function sfx(kind, n) {
+    if (kind === 'pick') beep(620 + Math.min(n || 0, 8) * 70, 0.09, 'sine', 0.05);
+    else if (kind === 'star') beep(980, 0.16, 'sine', 0.06);
+    else if (kind === 'jelly') beep(130, 0.3, 'sawtooth', 0.07);
+    else if (kind === 'shield') beep(430, 0.2, 'triangle', 0.07);
+    else if (kind === 'power') { beep(520, 0.1, 'sine', 0.06); setTimeout(() => beep(780, 0.14, 'sine', 0.06), 90); }
+    else if (kind === 'over') beep(170, 0.5, 'sine', 0.08);
+  }
+
+  function multOf(c) { return c >= 20 ? 4 : c >= 10 ? 3 : c >= 5 ? 2 : 1; }
+
+  function pickType() {
+    const s = state.score;
+    const jelly = Math.min(0.11 + s * 0.0013, 0.26);
+    const star = 0.055, token = 0.21, bubble = 0.05, magnet = 0.04;
+    const heart = state.lives < 3 ? 0.03 : 0;
+    let r = Math.random();
+    if (r < jelly) return 'jelly'; r -= jelly;
+    if (r < star) return 'star'; r -= star;
+    if (r < token) return 'token'; r -= token;
+    if (r < bubble) return 'bubble'; r -= bubble;
+    if (r < magnet) return 'magnet'; r -= magnet;
+    if (r < heart) return 'heart'; r -= heart;
+    return 'fish';
+  }
 
   function spawn() {
-    const r = Math.random();
-    let type;
-    if (r < 0.45) type = 'fish';
-    else if (r < 0.78) type = 'token';
-    else if (r < 0.89) type = 'star';
-    else type = 'jelly';
+    const type = pickType();
     const speed = rand(130, 200) + Math.min(state.score * 2.6, 190);
+    const r = type === 'star' ? 26 : type === 'jelly' ? 30 : type === 'bubble' ? 22 : type === 'magnet' ? 20 : type === 'heart' ? 20 : 24;
     state.items.push({
       type,
       x: rand(60, W - 60),
       y: -40,
       vy: speed,
-      r: type === 'star' ? 26 : type === 'jelly' ? 30 : 24,
+      r,
       rot: rand(0, 6.28),
       wob: rand(0.8, 1.6),
+      bob: rand(0, 6.28),
     });
   }
 
   function start() {
     state.mode = 'play';
+    state.paused = false;
     state.score = 0;
     state.lives = 3;
     state.t = 0;
@@ -135,22 +190,37 @@
     state.items = [];
     state.popups = [];
     state.px = W / 2;
+    state.combo = 0;
+    state.comboMax = 0;
+    state.mult = 1;
+    state.caught = 0;
+    state.missed = 0;
+    state.grow = 0;
+    state.shield = false;
+    state.magnetT = 0;
+    state.shake = 0;
+    state.flash = 0;
     overlay.classList.add('hidden');
+    try { beep(520, 0.12, 'sine', 0.05); } catch (e) {}
   }
 
   function gameOver() {
     state.mode = 'over';
+    state.paused = false;
     if (state.score > best) {
       best = state.score;
       try { localStorage.setItem(BEST_KEY, String(best)); } catch (e) {}
     }
+    sfx('over');
     overlay.classList.remove('hidden');
     overlay.innerHTML =
       '<div class="big">喂饱了，也喂完了</div>' +
       '<div class="score">这一局 ' + state.score + ' 分 · 最高 ' + best + ' 分</div>' +
+      '<div class="stat">接住 ' + state.caught + ' 个 · 最高连击 ' + state.comboMax + ' · 漏掉 ' + state.missed + ' 个</div>' +
       '<p>水母不是吃的。它们只是长得像吃的。</p>' +
       '<button id="againBtn">再潜一次</button>';
-    document.getElementById('againBtn').addEventListener('click', start);
+    const again = document.getElementById('againBtn');
+    if (again) again.addEventListener('click', start);
   }
 
   function addPopup(x, y, text, color) {
@@ -158,20 +228,24 @@
   }
 
   function update(dt) {
-    if (state.mode !== 'play') return;
+    if (state.mode !== 'play' || state.paused) return;
     state.t += dt;
+
+    // 计时类道具
+    if (state.magnetT > 0) state.magnetT = Math.max(0, state.magnetT - dt);
 
     // 玩家
     let dir = 0;
     if (state.keys.left) dir -= 1;
     if (state.keys.right) dir += 1;
-    state.px = clamp(state.px + dir * SPEED * dt, PLAYER_W / 2 + 6, W - PLAYER_W / 2 - 6);
+    const pw = playerW();
+    state.px = clamp(state.px + dir * SPEED * dt, pw / 2 + 6, W - pw / 2 - 6);
 
     // 生成
     state.spawnAt -= dt;
     if (state.spawnAt <= 0) {
       spawn();
-      state.spawnAt = Math.max(0.28, 0.72 - state.score * 0.006);
+      state.spawnAt = Math.max(0.26, 0.72 - state.score * 0.006);
     }
 
     // 掉落物
@@ -180,29 +254,74 @@
       it.y += it.vy * dt;
       it.rot += dt * it.wob;
 
+      // 磁铁：只吸吃的，不吸水母
+      if (state.magnetT > 0 && it.type !== 'jelly') {
+        it.x += (state.px - it.x) * Math.min(1, dt * 3.2);
+      }
+
       // 碰撞（玩家是一个扁椭圆）
-      const dx = (it.x - state.px) / (PLAYER_W / 2 + it.r * 0.55);
-      const dy = (it.y - (H - 74)) / (PLAYER_H / 2 + it.r * 0.55);
+      const dx = (it.x - state.px) / (pw / 2 + it.r * 0.55);
+      const dy = (it.y - (H - 74)) / (playerH() / 2 + it.r * 0.55);
       if (dx * dx + dy * dy < 1) {
         if (it.type === 'jelly') {
-          state.lives -= 1;
-          state.shake = 0.35;
-          state.flash = 0.4;
-          addPopup(it.x, it.y, '呜…', '#e6a7c3');
-          if (state.lives <= 0) {
-            state.lives = 0;
-            gameOver();
-            return;
+          if (state.shield) {
+            state.shield = false;
+            state.shake = 0.2;
+            addPopup(it.x, it.y, '挡住了', '#7fc4e8');
+            sfx('shield');
+          } else {
+            state.lives -= 1;
+            state.shake = 0.35;
+            state.flash = 0.4;
+            state.combo = 0;
+            state.mult = 1;
+            addPopup(it.x, it.y, '呜…', '#e6a7c3');
+            sfx('jelly');
+            if (state.lives <= 0) {
+              state.lives = 0;
+              state.items.splice(i, 1);
+              gameOver();
+              return;
+            }
           }
+        } else if (it.type === 'bubble') {
+          state.shield = true;
+          addPopup(it.x, it.y, '护盾', '#7fc4e8');
+          sfx('power');
+        } else if (it.type === 'magnet') {
+          state.magnetT = 8;
+          addPopup(it.x, it.y, '磁铁 8s', '#e88a8a');
+          sfx('power');
+        } else if (it.type === 'heart') {
+          state.lives = Math.min(3, state.lives + 1);
+          addPopup(it.x, it.y, '+1 命', '#e6a7c3');
+          sfx('power');
         } else {
-          const gain = it.type === 'star' ? 5 : it.type === 'token' ? 2 : 1;
+          const base = it.type === 'star' ? 5 : it.type === 'token' ? 2 : 1;
+          state.combo += 1;
+          if (state.combo > state.comboMax) state.comboMax = state.combo;
+          state.mult = multOf(state.combo);
+          const gain = base * state.mult;
           state.score += gain;
-          addPopup(it.x, it.y, '+' + gain, it.type === 'star' ? '#e8c46a' : '#bcd9ea');
+          state.caught += 1;
+          state.grow = Math.min(3, Math.floor(state.score / 25));
+          addPopup(it.x, it.y, '+' + gain + (state.mult > 1 ? ' ×' + state.mult : ''), it.type === 'star' ? '#e8c46a' : '#bcd9ea');
+          sfx(it.type === 'star' ? 'star' : 'pick', state.combo);
         }
         state.items.splice(i, 1);
         continue;
       }
-      if (it.y > H + 50) state.items.splice(i, 1);
+
+      if (it.y > H + 50) {
+        if (it.type !== 'jelly' && it.type !== 'bubble' && it.type !== 'magnet' && it.type !== 'heart') {
+          state.missed += 1;
+          if (state.combo > 0) {
+            state.combo = 0;
+            state.mult = 1;
+          }
+        }
+        state.items.splice(i, 1);
+      }
     }
 
     // 特效衰减
@@ -272,21 +391,35 @@
     const x = state.px;
     const y = H - 74;
     const sway = Math.sin(state.t * 2.2) * 2;
+    const pw = playerW(), ph = playerH();
     ctx.save();
     line(3.4, '#dbe9f4', 0.96);
     ctx.translate(x, y + sway);
 
+    // 护盾泡泡
+    if (state.shield) {
+      line(2, '#7fc4e8', 0.5);
+      ctx.beginPath();
+      ctx.arc(0, 0, pw / 2 + 16, 0, Math.PI * 2);
+      ctx.stroke();
+      line(1.2, '#7fc4e8', 0.25);
+      ctx.beginPath();
+      ctx.arc(0, 0, pw / 2 + 22, 0, Math.PI * 2);
+      ctx.stroke();
+    }
+
+    line(3.4, '#dbe9f4', 0.96);
     // 身体
     ctx.beginPath();
-    ctx.ellipse(0, 0, PLAYER_W / 2, PLAYER_H / 2, 0, 0, Math.PI * 2);
+    ctx.ellipse(0, 0, pw / 2, ph / 2, 0, 0, Math.PI * 2);
     ctx.stroke();
 
     // 尾巴
     ctx.beginPath();
-    ctx.moveTo(-PLAYER_W / 2 + 8, 4);
-    ctx.bezierCurveTo(-PLAYER_W / 2 - 18, 10, -PLAYER_W / 2 - 26, -18, -PLAYER_W / 2 - 34, -20);
-    ctx.moveTo(-PLAYER_W / 2 + 8, 4);
-    ctx.bezierCurveTo(-PLAYER_W / 2 - 18, 16, -PLAYER_W / 2 - 26, 30, -PLAYER_W / 2 - 34, 32);
+    ctx.moveTo(-pw / 2 + 8, 4);
+    ctx.bezierCurveTo(-pw / 2 - 18, 10, -pw / 2 - 26, -18, -pw / 2 - 34, -20);
+    ctx.moveTo(-pw / 2 + 8, 4);
+    ctx.bezierCurveTo(-pw / 2 - 18, 16, -pw / 2 - 26, 30, -pw / 2 - 34, 32);
     ctx.stroke();
 
     // 眼睛
@@ -347,6 +480,38 @@
       }
       ctx.closePath();
       ctx.stroke();
+    } else if (it.type === 'bubble') {
+      // 护盾泡泡
+      line(2.4, '#7fc4e8', 0.9);
+      ctx.beginPath();
+      ctx.arc(0, 0, 15, 0, Math.PI * 2);
+      ctx.stroke();
+      line(1.4, '#7fc4e8', 0.45);
+      ctx.beginPath();
+      ctx.arc(-5, -5, 4, 0, Math.PI * 2);
+      ctx.stroke();
+    } else if (it.type === 'magnet') {
+      // U 形磁铁
+      line(3, '#e88a8a', 0.95);
+      ctx.beginPath();
+      ctx.arc(0, 2, 13, Math.PI, 0);
+      ctx.lineTo(13, 12);
+      ctx.moveTo(-13, 2);
+      ctx.lineTo(-13, 12);
+      ctx.stroke();
+      line(4, '#e88a8a', 0.9);
+      ctx.beginPath();
+      ctx.moveTo(-13, 12); ctx.lineTo(-13, 17);
+      ctx.moveTo(13, 12); ctx.lineTo(13, 17);
+      ctx.stroke();
+    } else if (it.type === 'heart') {
+      // 心
+      line(2.6, '#e6a7c3', 0.95);
+      ctx.beginPath();
+      ctx.moveTo(0, 12);
+      ctx.bezierCurveTo(-20, -2, -10, -16, 0, -6);
+      ctx.bezierCurveTo(10, -16, 20, -2, 0, 12);
+      ctx.stroke();
     } else {
       line(2.6, '#e6a7c3', 0.92);
       // 伞
@@ -382,6 +547,15 @@
     ctx.fillStyle = '#e8c46a';
     ctx.fillText('最高 ' + best, W - 22, 38);
 
+    // 连击
+    if (state.combo >= 2) {
+      ctx.textAlign = 'center';
+      ctx.font = '700 20px "Noto Serif SC", Georgia, serif';
+      ctx.fillStyle = state.mult > 1 ? '#e8c46a' : '#bcd9ea';
+      ctx.fillText('连击 ' + state.combo + (state.mult > 1 ? '  ×' + state.mult : ''), W / 2, 40);
+      ctx.font = '600 18px "Noto Serif SC", Georgia, serif';
+    }
+
     // 命：三条小鱼
     ctx.textAlign = 'left';
     for (let i = 0; i < 3; i++) {
@@ -397,6 +571,20 @@
       ctx.stroke();
       ctx.restore();
     }
+
+    // 状态标记
+    ctx.font = '600 14px "Noto Serif SC", Georgia, serif';
+    ctx.textAlign = 'left';
+    let sy = 100;
+    if (state.shield) {
+      ctx.fillStyle = '#7fc4e8';
+      ctx.fillText('护盾', 22, sy);
+      sy += 20;
+    }
+    if (state.magnetT > 0) {
+      ctx.fillStyle = '#e88a8a';
+      ctx.fillText('磁铁 ' + state.magnetT.toFixed(1) + 's', 22, sy);
+    }
     ctx.restore();
   }
 
@@ -409,6 +597,20 @@
       ctx.fillStyle = p.color;
       ctx.fillText(p.text, p.x, p.y);
     }
+    ctx.restore();
+  }
+
+  function drawPause() {
+    ctx.save();
+    ctx.fillStyle = 'rgba(4,12,20,.6)';
+    ctx.fillRect(0, 0, W, H);
+    ctx.textAlign = 'center';
+    ctx.fillStyle = '#dbe9f4';
+    ctx.font = '600 26px "Noto Serif SC", Georgia, serif';
+    ctx.fillText('暂停', W / 2, H / 2 - 8);
+    ctx.font = '400 15px "Noto Serif SC", Georgia, serif';
+    ctx.globalAlpha = 0.7;
+    ctx.fillText('按 P 或 Esc 继续', W / 2, H / 2 + 26);
     ctx.restore();
   }
 
@@ -429,6 +631,8 @@
       ctx.fillRect(0, 0, W, H);
     }
     ctx.restore();
+
+    if (state.paused) drawPause();
   }
 
   let last = performance.now();
@@ -442,11 +646,14 @@
 
   // ---------- 输入 ----------
   window.addEventListener('keydown', (e) => {
-    if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') state.keys.left = true;
-    if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') state.keys.right = true;
+    if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') { state.keys.left = true; e.preventDefault(); }
+    if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') { state.keys.right = true; e.preventDefault(); }
     if (e.key === ' ' || e.key === 'Enter') {
       if (state.mode === 'ready') start();
       e.preventDefault();
+    }
+    if (e.key === 'p' || e.key === 'P' || e.key === 'Escape') {
+      if (state.mode === 'play') state.paused = !state.paused;
     }
   });
   window.addEventListener('keyup', (e) => {
@@ -460,14 +667,16 @@
   }
   let dragging = false;
   canvas.addEventListener('pointerdown', (e) => {
-    if (state.mode === 'ready') return;
+    if (state.mode === 'ready' || state.paused) return;
     dragging = true;
-    state.px = clamp(pointerX(e), PLAYER_W / 2 + 6, W - PLAYER_W / 2 - 6);
+    const pw = playerW();
+    state.px = clamp(pointerX(e), pw / 2 + 6, W - pw / 2 - 6);
     canvas.setPointerCapture(e.pointerId);
   });
   canvas.addEventListener('pointermove', (e) => {
     if (!dragging) return;
-    state.px = clamp(pointerX(e), PLAYER_W / 2 + 6, W - PLAYER_W / 2 - 6);
+    const pw = playerW();
+    state.px = clamp(pointerX(e), pw / 2 + 6, W - pw / 2 - 6);
   });
   canvas.addEventListener('pointerup', () => { dragging = false; });
   canvas.addEventListener('pointercancel', () => { dragging = false; });
