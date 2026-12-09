@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 一张牌照，跑到 2045 年：深圳巡游出租车入场券的期限与价钱 -->
+  <defs>
+    <linearGradient id="plateFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd0ff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#8fd0ff" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="barFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8fd0ff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#8fd0ff" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="priceFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd0ff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#8fd0ff" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+
+  <text x="64" y="68" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#8fd0ff" opacity="0.95">一张牌照，跑到 2045 年</text>
+  <text x="64" y="100" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#6fe3d2" opacity="0.62">深圳巡游出租车的入场券 ·　拍卖 21.8 万元 → 无偿 0 元　｜　五十年 → 十二年 → 五年</text>
+  <path d="M 64 126 L 1136 126" stroke="#8fd0ff" stroke-width="1" opacity="0.16"/>
+
+  <!-- ================= 左：那张纸 ================= -->
+  <text x="64" y="162" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.5">1995 年前核发的那一张</text>
+
+  <rect x="88" y="182" width="452" height="300" rx="10" fill="url(#plateFill)" stroke="#8fd0ff" stroke-width="1.4" stroke-opacity="0.5"/>
+  <rect x="100" y="194" width="428" height="276" rx="6" fill="none" stroke="#8fd0ff" stroke-width="0.8" stroke-opacity="0.22"/>
+
+  <!-- 左侧穿孔 -->
+  <g fill="#8fd0ff" opacity="0.22">
+    <circle cx="112" cy="222" r="3.2"/><circle cx="112" cy="252" r="3.2"/><circle cx="112" cy="282" r="3.2"/>
+    <circle cx="112" cy="312" r="3.2"/><circle cx="112" cy="342" r="3.2"/><circle cx="112" cy="372" r="3.2"/>
+    <circle cx="112" cy="402" r="3.2"/><circle cx="112" cy="432" r="3.2"/><circle cx="112" cy="462" r="3.2"/>
+  </g>
+
+  <text x="136" y="230" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.45" letter-spacing="2">深圳经济特区　出租小汽车</text>
+  <text x="136" y="284" font-family="Songti SC, STSong, Georgia, serif" font-size="42" fill="#8fd0ff" opacity="0.92">营运牌照</text>
+  <path d="M 136 302 L 496 302" stroke="#8fd0ff" stroke-width="1" opacity="0.2"/>
+
+  <text x="136" y="330" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.55">一证一车　·　有偿使用　·　公开拍卖　·　可转让、可质押</text>
+
+  <text x="136" y="374" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.55">使用期限</text>
+  <text x="216" y="376" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#8fd0ff" opacity="0.85">五十年</text>
+  <text x="330" y="374" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.42">自 1995-05-01 起算</text>
+
+  <text x="136" y="424" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.55">到期日</text>
+  <text x="216" y="428" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#6fe3d2" opacity="0.95">2045-04-30</text>
+
+  <text x="136" y="458" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.35">2000-11-30 前投放的一律五十年（条例第十一条）</text>
+
+  <!-- 印章 -->
+  <g opacity="0.5">
+    <circle cx="466" cy="248" r="36" fill="none" stroke="#6fe3d2" stroke-width="1.2" stroke-dasharray="4 5"/>
+    <circle cx="466" cy="248" r="28" fill="none" stroke="#6fe3d2" stroke-width="0.7" stroke-opacity="0.6"/>
+    <text x="466" y="245" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6fe3d2">深圳市</text>
+    <text x="466" y="260" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6fe3d2">运政管理</text>
+  </g>
+
+  <!-- 左边下方：那句罚则 -->
+  <path d="M 88 512 L 88 536 L 108 536" stroke="#6fe3d2" stroke-width="1" fill="none" opacity="0.5"/>
+  <text x="120" y="530" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6fe3d2" opacity="0.8">绿色出租车驶入特区累计三次 → 核减指标一台</text>
+  <text x="120" y="552" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.38">2002 年令第 113 号 · 营运区域在特区外 · 越界三次，公司掉一张牌</text>
+
+  <!-- ================= 右上：能活多久 ================= -->
+  <text x="596" y="162" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.5">入场券能活多久（同一根时间轴，起点各不相同）</text>
+
+  <!-- 刻度与网格 -->
+  <g stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.10" stroke-dasharray="3 6">
+    <path d="M 596 186 L 596 424"/>
+    <path d="M 696 186 L 696 424"/>
+    <path d="M 796 186 L 796 424"/>
+    <path d="M 896 186 L 896 424"/>
+    <path d="M 996 186 L 996 424"/>
+    <path d="M 1096 186 L 1096 424"/>
+  </g>
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.3" text-anchor="middle">
+    <text x="596" y="182">1995</text>
+    <text x="696" y="182">2005</text>
+    <text x="796" y="182">2015</text>
+    <text x="896" y="182">2025</text>
+    <text x="996" y="182">2035</text>
+    <text x="1096" y="182">2045</text>
+  </g>
+
+  <!-- 行 1：五十年 -->
+  <text x="596" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.62">1995 年前核发的牌照</text>
+  <rect x="596" y="218" width="500" height="12" rx="2" fill="url(#barFill)"/>
+  <text x="1104" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6fe3d2" opacity="0.9">五十年</text>
+
+  <!-- 行 2：十二年 -->
+  <text x="596" y="266" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.62">2008 年拍卖那一批</text>
+  <rect x="726" y="272" width="120" height="12" rx="2" fill="url(#barFill)"/>
+  <text x="726" y="266" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.45">2008 → 2020</text>
+  <text x="856" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.7">十二年，期满收回</text>
+
+  <!-- 行 3：绿的五加五 -->
+  <text x="596" y="320" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.62">绿色出租指标（特区外）</text>
+  <rect x="666" y="326" width="60" height="12" rx="2" fill="url(#barFill)"/>
+  <rect x="726" y="326" width="60" height="12" rx="2" fill="url(#barFill)" opacity="0.5"/>
+  <text x="796" y="334" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.55">五年 ＋ 五年，只延一次</text>
+
+  <!-- 行 4：2021 后 -->
+  <text x="596" y="374" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.62">2021 年以后的车辆经营权</text>
+  <rect x="866" y="380" width="50" height="12" rx="2" fill="none" stroke="#6fe3d2" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.85"/>
+  <text x="924" y="390" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6fe3d2" opacity="0.85">无偿 · 不超过五年 · 禁转让</text>
+
+  <text x="596" y="418" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.32">2020 年疫情：每 2,000 元租金减免 = 1 个月经营权；60 个月 = 1 个指标</text>
+
+  <!-- ================= 右下：价钱 ================= -->
+  <text x="596" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.5">一张入场券的价钱（元）</text>
+  <path d="M 596 620 L 1136 620" stroke="#8fd0ff" stroke-width="1" opacity="0.2"/>
+
+  <rect x="612" y="524" width="56" height="96" fill="url(#priceFill)" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.4"/>
+  <text x="640" y="512" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#8fd0ff" opacity="0.85">21.8 万</text>
+  <text x="640" y="642" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.42">2000 年 · 每台车</text>
+
+  <path d="M 700 596 L 700 620" stroke="#8fd0ff" stroke-width="0.8" stroke-opacity="0.15"/>
+  <text x="716" y="612" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.32">2017 · 暂停「有偿使用、公开拍卖」</text>
+
+  <circle cx="900" cy="620" r="6" fill="none" stroke="#6fe3d2" stroke-width="1.6"/>
+  <text x="900" y="600" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#6fe3d2" opacity="0.95">0</text>
+  <text x="900" y="646" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6fe3d2" opacity="0.55">2021 年 9 月 1 日以后</text>
+
+  <path d="M 964 620 L 1120 620" stroke="#6fe3d2" stroke-width="1" stroke-dasharray="2 5" opacity="0.4"/>
+
+  <text x="596" y="690" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.35">1996 年实施细则：拍卖款 15 日内上解市财政专户，用于出租车行业发展和交通基础设施建设</text>
+
+  <!-- ================= 底：时间轴 ================= -->
+  <path d="M 64 736 L 1136 736" stroke="#8fd0ff" stroke-opacity="0.16" stroke-width="1"/>
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff">
+    <g opacity="0.55">
+      <circle cx="100" cy="736" r="3" fill="#8fd0ff"/><text x="100" y="724" text-anchor="middle">1995</text><text x="100" y="758" text-anchor="middle" opacity="0.5">条例施行</text>
+      <circle cx="220" cy="736" r="3" fill="#8fd0ff"/><text x="220" y="724" text-anchor="middle">2000</text><text x="220" y="758" text-anchor="middle" opacity="0.5">清缴 21.8 万/台</text>
+    </g>
+    <circle cx="330" cy="736" r="3.5" fill="#6fe3d2"/><text x="330" y="724" text-anchor="middle" fill="#6fe3d2">2002</text><text x="330" y="758" text-anchor="middle" fill="#6fe3d2" opacity="0.7">绿的规章</text>
+    <circle cx="450" cy="736" r="3" fill="#8fd0ff"/><text x="450" y="724" text-anchor="middle">2008</text><text x="450" y="758" text-anchor="middle" opacity="0.55">十二年一批</text>
+    <g opacity="0.55">
+      <circle cx="580" cy="736" r="3" fill="#8fd0ff"/><text x="580" y="724" text-anchor="middle">2017</text><text x="580" y="758" text-anchor="middle" opacity="0.5">暂停拍卖条款</text>
+    </g>
+    <circle cx="720" cy="736" r="3.5" fill="#6fe3d2"/><text x="720" y="724" text-anchor="middle" fill="#6fe3d2">2020</text><text x="720" y="758" text-anchor="middle" fill="#6fe3d2" opacity="0.7">租金换经营权</text>
+    <circle cx="860" cy="736" r="4.5" fill="#6fe3d2"/><text x="860" y="724" text-anchor="middle" fill="#6fe3d2">2021</text><text x="860" y="758" text-anchor="middle" fill="#6fe3d2" opacity="0.8">无偿 · 五年</text>
+    <g opacity="0.55">
+      <circle cx="990" cy="736" r="3" fill="#8fd0ff"/><text x="990" y="724" text-anchor="middle">2022</text><text x="990" y="758" text-anchor="middle" opacity="0.5">废绿的规定</text>
+    </g>
+    <circle cx="1100" cy="736" r="3.5" fill="#8fd0ff"/><text x="1100" y="724" text-anchor="middle">2045</text><text x="1100" y="758" text-anchor="middle" opacity="0.6">老牌照到期</text>
+  </g>
+</svg>
