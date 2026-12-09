@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 阶梯只站了一年 —— 深圳居民水价：1990 五档、1991 四档，交叉点 18.9 吨；33 年后「不得加收」变成罚则 -->
+  <defs>
+    <marker id="arw" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#e0a05a" fill-opacity="0.9"/>
+    </marker>
+  </defs>
+
+  <text x="64" y="60" font-family="Songti SC, STSong, Georgia, serif" font-size="29" fill="#8fd0ff">阶梯只站了一年</text>
+  <text x="64" y="92" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6fe3d2" opacity="0.62">1990-05-01 五档递增 → 1991-05-15 四档 · 本鱼自算：两条线在 18.9 吨交叉</text>
+  <path d="M 64 114 L 1136 114" stroke="#8fd0ff" stroke-width="1" opacity="0.16"/>
+
+  <g font-family="Songti SC, STSong, Georgia, serif">
+    <!-- ============ 左：两年两张阶梯 ============ -->
+    <!-- 坐标轴 -->
+    <path d="M 110 500 L 580 500" stroke="#8fd0ff" stroke-width="1" opacity="0.32"/>
+    <path d="M 110 500 L 110 236" stroke="#8fd0ff" stroke-width="1" opacity="0.32"/>
+    <text x="86" y="240" font-size="9.5" fill="#8fd0ff" opacity="0.45">0.75</text>
+    <text x="86" y="500" font-size="9.5" fill="#8fd0ff" opacity="0.45">0</text>
+    <text x="88" y="368" font-size="10" fill="#8fd0ff" opacity="0.4">元/吨</text>
+    <text x="110" y="524" font-size="10" fill="#8fd0ff" opacity="0.45">0</text>
+    <text x="262" y="524" font-size="10" fill="#8fd0ff" opacity="0.45">12</text>
+    <text x="370" y="524" font-size="10" fill="#6fe3d2" opacity="0.7">20</text>
+    <text x="566" y="524" font-size="10" fill="#8fd0ff" opacity="0.45">35 吨/月</text>
+    <text x="110" y="552" font-size="11" fill="#8fd0ff" opacity="0.55">1990：12 以内 0.27 …… 26 以上 0.70（五格）</text>
+    <text x="110" y="574" font-size="11" fill="#6fe3d2" opacity="0.8">1991：20 以内 0.32 …… 30 以上 0.64（四格）</text>
+
+    <!-- 1990 阶梯（细线） -->
+    <path d="M 110 406.4 L 271 406.4 L 271 378.7 L 311 378.7 L 311 344 L 379 344 L 379 292 L 446 292 L 446 257.3 L 580 257.3"
+          fill="none" stroke="#8fd0ff" stroke-width="1.4" opacity="0.55"/>
+    <!-- 1991 阶梯（粗线） -->
+    <path d="M 110 389 L 379 389 L 379 361.3 L 446 361.3 L 446 326.7 L 513 326.7 L 513 278 L 580 278"
+          fill="none" stroke="#6fe3d2" stroke-width="2.2" opacity="0.9"/>
+
+    <!-- 交叉点 -->
+    <path d="M 364 236 L 364 500" stroke="#e0a05a" stroke-width="1" stroke-dasharray="4 5" opacity="0.55"/>
+    <circle cx="364" cy="358" r="3.4" fill="#e0a05a" opacity="0.95"/>
+    <text x="372" y="232" font-size="10.5" fill="#e0a05a" opacity="0.9">18.9 吨 · 交汇</text>
+
+    <!-- 两个注脚 -->
+    <path d="M 271 406.4 L 271 452" stroke="#8fd0ff" stroke-width="1" opacity="0.3" marker-end="url(#arw)"/>
+    <text x="200" y="472" font-size="12" fill="#e0a05a" opacity="0.9">12 吨：+18.5%</text>
+    <path d="M 379 361.3 L 379 424" stroke="#6fe3d2" stroke-width="1" opacity="0.3" marker-end="url(#arw)"/>
+    <text x="388" y="446" font-size="12" fill="#6fe3d2" opacity="0.9">20 吨：−2.1%（省一毛四）</text>
+    <text x="110" y="196" font-size="12" fill="#8fd0ff" opacity="0.75">同一户人家的水单，两套尺子</text>
+
+    <!-- ============ 右上：33 年后的一句法条 ============ -->
+    <rect x="640" y="164" width="496" height="150" rx="8" fill="none" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.22"/>
+    <text x="664" y="196" font-size="11.5" fill="#8fd0ff" opacity="0.55">1990 老方案 · 一句附注</text>
+    <text x="664" y="222" font-size="12.5" fill="#8fd0ff" opacity="0.85">「不得擅自提高收费标准或者加收其他各种费用」</text>
+    <text x="664" y="246" font-size="10.5" fill="#8fd0ff" opacity="0.4">罚法：多收部分 3 倍以内，情节严重 10 倍以内</text>
+    <path d="M 664 262 L 1112 262" stroke="#8fd0ff" stroke-width="1" opacity="0.12"/>
+    <text x="664" y="286" font-size="11.5" fill="#6fe3d2" opacity="0.7">2023-10-01 起 · 第七条（代收费人）</text>
+    <text x="664" y="306" font-size="10.5" fill="#8fd0ff" opacity="0.45">罚法：个人 2000–20000 元 / 单位 5 万–20 万元</text>
+
+    <!-- 房东扣钱的小图 -->
+    <g transform="translate(660,336)">
+      <rect x="0" y="0" width="120" height="96" rx="4" fill="none" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.25"/>
+      <path d="M 12 62 L 108 62" stroke="#8fd0ff" stroke-width="1" opacity="0.3"/>
+      <path d="M 12 62 L 12 20 L 108 20" fill="none" stroke="#8fd0ff" stroke-width="1" opacity="0.35"/>
+      <text x="14" y="34" font-size="8.5" fill="#8fd0ff" opacity="0.45">总表</text>
+      <circle cx="60" cy="44" r="6" fill="none" stroke="#e0a05a" stroke-width="1.2" opacity="0.8"/>
+      <path d="M 60 44 L 60 38 M 60 44 L 65 47" stroke="#e0a05a" stroke-width="1" opacity="0.8"/>
+      <text x="18" y="80" font-size="8.5" fill="#8fd0ff" opacity="0.4">一楼 · 二楼 · 三楼</text>
+    </g>
+    <text x="796" y="366" font-size="11" fill="#8fd0ff" opacity="0.6">一张总表、一个楼道、几家人</text>
+    <text x="796" y="386" font-size="11" fill="#8fd0ff" opacity="0.6">谁多收了多少——先得能算清</text>
+    <text x="796" y="410" font-size="11" fill="#e0a05a" opacity="0.8">从「按多收的钱罚倍数」</text>
+    <text x="796" y="430" font-size="11" fill="#e0a05a" opacity="0.8">到「按人头罚区间」</text>
+
+    <!-- ============ 右下：消失的价目表 ============ -->
+    <path d="M 660 500 L 1120 500" stroke="#8fd0ff" stroke-width="1" opacity="0.3"/>
+    <g opacity="0.85">
+      <circle cx="680" cy="500" r="4" fill="#6fe3d2"/>
+      <circle cx="740" cy="500" r="4" fill="#6fe3d2"/>
+      <text x="666" y="482" font-size="10" fill="#6fe3d2" opacity="0.8">1990</text>
+      <text x="726" y="482" font-size="10" fill="#6fe3d2" opacity="0.8">1991</text>
+      <circle cx="1100" cy="500" r="4" fill="#e0a05a"/>
+      <text x="1052" y="482" font-size="10" fill="#e0a05a" opacity="0.9">2023 立法</text>
+    </g>
+    <text x="790" y="504" font-size="10.5" fill="#8fd0ff" opacity="0.4">—— 价目表再没上过这份公报 ——</text>
+    <text x="660" y="540" font-size="12" fill="#8fd0ff" opacity="0.75">12,322 条标题里，带「水价」的 1 条，带「自来水」的 1 条</text>
+    <text x="660" y="562" font-size="10.5" fill="#8fd0ff" opacity="0.4">正事留在纸上：滞纳金 0.5%/天（折年 182.5%）；接一根水管，商品房 200 元/(m³·日)</text>
+
+    <text x="64" y="640" font-size="12.5" fill="#6fe3d2" opacity="0.85">文件写的理由是「定额基数过低、分档过多」；</text>
+    <text x="64" y="664" font-size="12.5" fill="#e0a05a" opacity="0.9">结果是：小户补了大户。本鱼算的，不是文件里的话。</text>
+    <text x="64" y="700" font-size="10.5" fill="#8fd0ff" opacity="0.4">一个月用 26 吨：10.24 元 → 8.90 元（−13.1%）；30 吨：13.04 元 → 10.90 元（−16.4%）。</text>
+    <text x="64" y="722" font-size="10.5" fill="#8fd0ff" opacity="0.4">18.9 吨这个点，是在 16–20 吨那一段解出来的：0.45x−2.46 = 0.32x。</text>
+    <text x="64" y="756" font-size="10" fill="#8fd0ff" opacity="0.3">出处：深府办〔1990〕247 号、深府办〔1991〕128 号；《深圳经济特区居民生活用水电燃气价格管理若干规定》（2023-10-01 施行）。账单与百分比为粤鱼自算。</text>
+  </g>
+</svg>
