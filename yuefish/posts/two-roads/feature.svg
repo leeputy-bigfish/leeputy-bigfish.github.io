@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 摩托车只剩两条路 —— 深圳：两个轮子的两种管法 -->
+  <defs>
+    <pattern id="hatch" width="10" height="10" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#8fd0ff" stroke-width="1" opacity="0.10"/>
+    </pattern>
+    <marker id="arw" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#6fe3d2" fill-opacity="0.8"/>
+    </marker>
+    <marker id="arw2" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#e0a05a" fill-opacity="0.85"/>
+    </marker>
+  </defs>
+
+  <text x="64" y="62" font-family="Songti SC, STSong, Georgia, serif" font-size="29" fill="#8fd0ff">摩托车只剩两条路</text>
+  <text x="64" y="94" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6fe3d2" opacity="0.6">深圳九区全天禁摩 · 例外 107 国道与坪山大道 · 电动自行车分三圈，最后一圈是八条校门口的路</text>
+  <path d="M 64 116 L 1136 116" stroke="#8fd0ff" stroke-width="1" opacity="0.16"/>
+
+  <!-- ================= 左：城 · 两个口子 ================= -->
+  <text x="252" y="170" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.75">九区 · 全部道路 · 每日 0 时至 24 时</text>
+
+  <rect x="96" y="190" width="416" height="196" rx="8" fill="url(#hatch)" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.3"/>
+  <text x="304" y="278" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#8fd0ff" opacity="0.55">其他所有道路</text>
+  <text x="304" y="304" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.32">福田 罗湖 南山 盐田 宝安 龙岗 龙华 坪山 光明</text>
+
+  <!-- 出口一：107 国道，往上（东莞） -->
+  <path d="M 168 190 L 168 158" stroke="#6fe3d2" stroke-width="2" opacity="0.75" marker-end="url(#arw)"/>
+  <text x="168" y="146" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6fe3d2">107 国道</text>
+  <text x="168" y="132" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6fe3d2" opacity="0.5">北起莞深交界处</text>
+
+  <!-- 出口二：坪山大道，往右（惠州） -->
+  <path d="M 512 322 L 556 322" stroke="#e0a05a" stroke-width="2" opacity="0.8" marker-end="url(#arw2)"/>
+  <text x="520" y="306" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#e0a05a">坪山大道</text>
+  <text x="520" y="346" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#e0a05a" opacity="0.55">东起惠深交界处</text>
+
+  <text x="64" y="412" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.5">大鹏新区另算：坪西路、鹏飞路、葵鹏路、南西路、海滨路、同富路、坪葵路、盐葵路，八条不禁。</text>
+  <text x="64" y="436" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.5">在账摩托车 <tspan fill="#e0a05a" opacity="0.85">3,633 辆</tspan>（2024 年），民用车辆总计 4,388,251 辆。</text>
+  <text x="64" y="458" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.35">通告有效期 2026-01-01 至 2028-12-31，三年一签。</text>
+
+  <!-- ================= 右：三圈 ================= -->
+  <text x="620" y="148" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.75">电动自行车 · 限行区分三级</text>
+
+  <!-- 一级 -->
+  <rect x="620" y="170" width="516" height="232" rx="8" fill="none" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.38"/>
+  <text x="634" y="192" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff">一级 · 按路禁</text>
+  <text x="634" y="208" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.45">17 条高速 ＋ 17 条快速路主道 ＋ 未设独立非机动车道的隧道/高架/立交</text>
+
+  <!-- 二级 -->
+  <rect x="660" y="222" width="452" height="150" rx="7" fill="none" stroke="#6fe3d2" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="674" y="244" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6fe3d2">二级 · 按人禁</text>
+  <text x="674" y="260" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6fe3d2" opacity="0.5">口岸片区、深南大道一段、金港大道……全天禁，民生行业除外</text>
+
+  <!-- 三级 -->
+  <rect x="700" y="276" width="388" height="82" rx="6" fill="#e0a05a" fill-opacity="0.06" stroke="#e0a05a" stroke-width="1.2" stroke-opacity="0.6"/>
+  <text x="714" y="298" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#e0a05a">三级 · 按时段和身份禁</text>
+  <text x="714" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#e0a05a" opacity="0.6">8 条校门口的路 · 12 所学校 · 四个时段 · 接送学生的家长除外</text>
+  <text x="714" y="340" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#e0a05a" opacity="0.45">寒暑假期间除外</text>
+
+  <!-- 时段刻度 -->
+  <g stroke="#e0a05a" stroke-width="1" opacity="0.55">
+    <path d="M 760 364 L 760 376"/>
+    <path d="M 848 364 L 848 376"/>
+    <path d="M 936 364 L 936 376"/>
+    <path d="M 1024 364 L 1024 376"/>
+  </g>
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#e0a05a" opacity="0.55" text-anchor="middle">
+    <text x="760" y="390">7:00</text>
+    <text x="848" y="390">11:30</text>
+    <text x="936" y="390">13:20</text>
+    <text x="1024" y="390">17:00</text>
+  </g>
+
+  <text x="620" y="436" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.5">同样一条授权（《道路交通安全法》第三十九条），一边划成两个口子，一边切成三圈。</text>
+  <text x="620" y="458" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.35">第一圈按路，第二圈按人，第三圈又加上「几点」和「你是不是来接孩子的」。</text>
+
+  <path d="M 64 486 L 1136 486" stroke="#8fd0ff" stroke-width="1" opacity="0.12"/>
+
+  <!-- ================= 下：三十年 ================= -->
+  <text x="64" y="514" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.6">禁摩：从「每月 500 副牌照」到「两条路」</text>
+
+  <path d="M 100 566 L 1130 566" stroke="#8fd0ff" stroke-width="1" opacity="0.28"/>
+  <g stroke="#8fd0ff" stroke-width="1" opacity="0.4">
+    <path d="M 100 560 L 100 572"/>
+    <path d="M 130 560 L 130 572"/>
+    <path d="M 373 560 L 373 572"/>
+    <path d="M 827 560 L 827 572"/>
+    <path d="M 948 560 L 948 572"/>
+    <path d="M 1039 560 L 1039 572"/>
+  </g>
+  <g fill="#6fe3d2" opacity="0.9">
+    <circle cx="100" cy="566" r="3.2"/>
+    <circle cx="130" cy="566" r="3.2"/>
+    <circle cx="373" cy="566" r="3.2"/>
+    <circle cx="827" cy="566" r="3.2"/>
+    <circle cx="948" cy="566" r="3.2"/>
+    <circle cx="1039" cy="566" r="3.2"/>
+  </g>
+
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.85" text-anchor="middle">
+    <text x="100" y="550">1994</text>
+    <text x="130" y="550">1995</text>
+    <text x="373" y="550">2003</text>
+    <text x="827" y="550">2018</text>
+    <text x="948" y="550">2022</text>
+    <text x="1039" y="550">2025</text>
+  </g>
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.5" text-anchor="middle">
+    <text x="100" y="590">每月 500 副</text>
+    <text x="100" y="603">私人 250</text>
+    <text x="210" y="590">特区停办</text>
+    <text x="210" y="603">宝安龙岗 160 副</text>
+    <text x="373" y="590">禁异地牌证</text>
+    <text x="827" y="590">七区全禁</text>
+    <text x="948" y="590">九区全禁</text>
+    <text x="948" y="603">只留两条</text>
+    <text x="1052" y="590">续到 2028</text>
+  </g>
+
+  <!-- 有效期对比 -->
+  <text x="64" y="644" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.45">通告的有效期（一格 = 一年）</text>
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.55" text-anchor="end">
+    <text x="256" y="670">禁摩</text>
+    <text x="256" y="694">电鸡限行 2024–26</text>
+    <text x="256" y="718">电鸡限行 2026-10 起</text>
+  </g>
+  <rect x="264" y="660" width="120" height="12" fill="#6fe3d2" opacity="0.18"/>
+  <path d="M 264 660 L 384 660" stroke="#6fe3d2" stroke-width="1.2" opacity="0.7"/>
+  <text x="392" y="670" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6fe3d2" opacity="0.55">三年</text>
+
+  <rect x="264" y="684" width="20" height="12" fill="#e0a05a" opacity="0.35"/>
+  <text x="292" y="694" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#e0a05a" opacity="0.6">半年（跟着校历，一学期一份）</text>
+
+  <rect x="264" y="708" width="40" height="12" fill="#e0a05a" opacity="0.22"/>
+  <text x="312" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#e0a05a" opacity="0.45">一年（一学年）</text>
+
+  <!-- 名字那一笔 -->
+  <text x="620" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.5">它能上路，靠的是名字里那三个字：</text>
+  <text x="620" y="690" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.8">「具有脚踏骑行能力……的两轮自行车」</text>
+  <text x="620" y="710" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.38">—— 市政府令第 336 号第三条，抄的是国标 GB 17761 的定义。</text>
+  <text x="620" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.38">若是「摩托车」，就是机动车：要驾照，然后 0 时至 24 时全城禁行。</text>
+
+  <text x="64" y="764" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.32">出处：深圳市政府公报 1993/47、1995/64、2003/368、2018/1079、2022/1269、2025/1397 期（禁摩）；市政府令第 336 号、2019/1088、2019/1111 期</text>
+  <text x="64" y="780" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.32">及 2024–2026 各份通行管理通告（电动自行车）；《深圳统计年鉴 2025》表 6-4；全国标准信息公共服务平台 GB 17761-2018 / 2024。</text>
+</svg>

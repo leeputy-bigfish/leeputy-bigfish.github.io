@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 十二分，从尽头变成门槛 —— 深圳医师记分办法三版对照 -->
+  <defs>
+    <marker id="ar1" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8fd0ff" fill-opacity="0.55"/>
+    </marker>
+  </defs>
+
+  <text x="64" y="64" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#8fd0ff">十二分，从尽头变成门槛</text>
+  <text x="64" y="96" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6fe3d2" opacity="0.6">深圳《医师不良执业行为记分管理办法》三版对照 · 35 项 → 51 项 · 门槛 8 → 12 分 · 顶格 12 → 24 分</text>
+  <path d="M 64 118 L 1136 118" stroke="#8fd0ff" stroke-width="1" opacity="0.16"/>
+
+  <!-- ============ 左：同一把尺，两条柱 ============ -->
+  <text x="64" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.75">同一个刻度（0–24 分），两版册子的高度</text>
+
+  <!-- 网格 + 纵轴 -->
+  <g stroke="#8fd0ff" stroke-width="1" opacity="0.08">
+    <path d="M 200 152 L 540 152"/>
+    <path d="M 200 220 L 540 220"/>
+    <path d="M 200 288 L 540 288"/>
+    <path d="M 200 356 L 540 356"/>
+    <path d="M 200 424 L 540 424"/>
+    <path d="M 200 492 L 540 492"/>
+  </g>
+  <path d="M 200 152 L 200 560" stroke="#8fd0ff" stroke-width="1" opacity="0.3"/>
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.45" text-anchor="end">
+    <text x="190" y="564">0</text>
+    <text x="190" y="496">4</text>
+    <text x="190" y="428">8</text>
+    <text x="190" y="292">16</text>
+    <text x="190" y="224">20</text>
+    <text x="190" y="156">24</text>
+  </g>
+  <text x="190" y="360" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#e0a05a" text-anchor="end">12</text>
+  <text x="66" y="590" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.35">累计记分</text>
+
+  <!-- 2019 柱：顶在 12 -->
+  <rect x="230" y="356" width="110" height="204" fill="#6fe3d2" opacity="0.16"/>
+  <path d="M 230 356 L 340 356" stroke="#6fe3d2" stroke-width="1.5" opacity="0.8"/>
+  <path d="M 230 424 L 340 424" stroke="#8fd0ff" stroke-width="1" stroke-dasharray="4 4" opacity="0.55"/>
+  <text x="285" y="440" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.7">8 分 · 开始处理</text>
+  <text x="285" y="377" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6fe3d2" opacity="0.9">12 分 · 考核不合格</text>
+
+  <!-- 2024 柱：顶在 24 -->
+  <rect x="430" y="152" width="110" height="408" fill="#8fd0ff" opacity="0.13"/>
+  <path d="M 430 152 L 540 152" stroke="#8fd0ff" stroke-width="1.5" opacity="0.8"/>
+  <path d="M 430 356 L 540 356" stroke="#e0a05a" stroke-width="1" stroke-dasharray="4 4" opacity="0.75"/>
+  <text x="485" y="372" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#e0a05a" opacity="0.95">12 分 · 开始处理</text>
+  <text x="485" y="173" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.95">24 分 · 考核不合格</text>
+
+  <!-- 十二条横线：穿过两柱 -->
+  <path d="M 200 356 L 552 356" stroke="#e0a05a" stroke-width="1" stroke-dasharray="2 6" opacity="0.45"/>
+  <text x="385" y="348" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#e0a05a" opacity="0.85">十二</text>
+
+  <text x="285" y="600" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6fe3d2" opacity="0.85">2016 / 2019 版</text>
+  <text x="285" y="618" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.45">35 项 · 2 年</text>
+  <text x="485" y="600" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.85">2024 版</text>
+  <text x="485" y="618" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.45">51 项 · 3 年</text>
+
+  <text x="64" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#e0a05a" opacity="0.75">旧册子的顶，就是新册子的腰。</text>
+
+  <!-- ============ 右上：四个数 ============ -->
+  <text x="600" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.75">四个数：单价涨两成，门槛涨五成，顶格翻一倍</text>
+
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="11.5">
+    <text x="600" y="192" fill="#8fd0ff" opacity="0.55">条目</text>
+    <text x="770" y="192" fill="#6fe3d2" text-anchor="end" opacity="0.85">35</text>
+    <path d="M 790 188 L 826 188" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.4" marker-end="url(#ar1)"/>
+    <text x="846" y="192" fill="#8fd0ff" opacity="0.9">51</text>
+    <text x="976" y="192" fill="#8fd0ff" opacity="0.4">+16 项</text>
+
+    <text x="600" y="230" fill="#8fd0ff" opacity="0.55">每项平均分值</text>
+    <text x="770" y="230" fill="#6fe3d2" text-anchor="end" opacity="0.85">5.69</text>
+    <path d="M 790 226 L 826 226" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.4" marker-end="url(#ar1)"/>
+    <text x="846" y="230" fill="#8fd0ff" opacity="0.9">7.04</text>
+    <text x="976" y="230" fill="#8fd0ff" opacity="0.4">+23.8%</text>
+
+    <text x="600" y="268" fill="#8fd0ff" opacity="0.55">开始处理的线</text>
+    <text x="770" y="268" fill="#6fe3d2" text-anchor="end" opacity="0.85">8 分</text>
+    <path d="M 790 264 L 826 264" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.4" marker-end="url(#ar1)"/>
+    <text x="846" y="268" fill="#8fd0ff" opacity="0.9">12 分</text>
+    <text x="976" y="268" fill="#e0a05a" opacity="0.75">+50%</text>
+
+    <text x="600" y="306" fill="#8fd0ff" opacity="0.55">考核不合格的线</text>
+    <text x="770" y="306" fill="#6fe3d2" text-anchor="end" opacity="0.85">12 分</text>
+    <path d="M 790 302 L 826 302" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.4" marker-end="url(#ar1)"/>
+    <text x="846" y="306" fill="#8fd0ff" opacity="0.9">24 分</text>
+    <text x="976" y="306" fill="#e0a05a" opacity="0.75">+100%</text>
+  </g>
+
+  <!-- ============ 右中：一次 12 分 ============ -->
+  <text x="600" y="352" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.75">一次 12 分的行为，两个年代的出口</text>
+
+  <g stroke="#6fe3d2" stroke-width="1" stroke-opacity="0.35" fill="#6fe3d2" fill-opacity="0.06">
+    <rect x="600" y="368" width="76" height="38" rx="6"/>
+    <rect x="716" y="368" width="150" height="38" rx="6"/>
+    <rect x="906" y="368" width="200" height="38" rx="6"/>
+  </g>
+  <g stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.35" fill="#8fd0ff" fill-opacity="0.05">
+    <rect x="600" y="428" width="76" height="38" rx="6"/>
+    <rect x="716" y="428" width="150" height="38" rx="6"/>
+    <rect x="906" y="428" width="200" height="38" rx="6"/>
+  </g>
+
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="11" text-anchor="middle">
+    <text x="638" y="392" fill="#6fe3d2">12 分</text>
+    <text x="791" y="392" fill="#6fe3d2" opacity="0.9">按考核不合格处理</text>
+    <text x="1006" y="392" fill="#6fe3d2" opacity="0.9">暂停执业 3–6 个月</text>
+    <text x="638" y="452" fill="#8fd0ff">12 分</text>
+    <text x="791" y="452" fill="#8fd0ff" opacity="0.9">落在 12–24 档</text>
+    <text x="1006" y="452" fill="#8fd0ff" opacity="0.9">离岗培训 2 个月</text>
+  </g>
+
+  <g stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.4">
+    <path d="M 680 387 L 712 387" marker-end="url(#ar1)"/>
+    <path d="M 870 387 L 902 387" marker-end="url(#ar1)"/>
+    <path d="M 680 447 L 712 447" marker-end="url(#ar1)"/>
+    <path d="M 870 447 L 902 447" marker-end="url(#ar1)"/>
+  </g>
+
+  <text x="600" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.45">最重的那两条，分值一分没涨：胎儿性别鉴定 12 → 12，一级医疗事故完全责任 12 → 12。</text>
+  <text x="600" y="520" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.45">涨的是中间：收受财物 6 → 8，伪造篡改病历 6 → 8，病历不规范 1 → 2。</text>
+
+  <!-- ============ 下：时间轴 ============ -->
+  <path d="M 72 692 L 1128 692" stroke="#8fd0ff" stroke-width="1" opacity="0.25"/>
+
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" text-anchor="middle">
+    <g fill="#6fe3d2">
+      <circle cx="88" cy="692" r="3.5"/>
+      <circle cx="392" cy="692" r="3.5"/>
+      <circle cx="562" cy="692" r="3.5"/>
+    </g>
+    <g fill="#8fd0ff">
+      <circle cx="732" cy="692" r="3.5"/>
+      <circle cx="902" cy="692" r="3.5"/>
+      <circle cx="1072" cy="692" r="3.5"/>
+    </g>
+
+    <text x="88" y="678" fill="#6fe3d2" opacity="0.85">2007-06</text>
+    <text x="88" y="714" fill="#8fd0ff" opacity="0.45">记机构 · 顶 20</text>
+    <text x="392" y="678" fill="#6fe3d2" opacity="0.85">2013-01</text>
+    <text x="392" y="714" fill="#8fd0ff" opacity="0.45">废止 · 让给省</text>
+    <text x="562" y="678" fill="#6fe3d2" opacity="0.85">2016-03</text>
+    <text x="562" y="714" fill="#8fd0ff" opacity="0.45">记人 · 8 / 12</text>
+    <text x="732" y="678" fill="#8fd0ff" opacity="0.85">2019-06</text>
+    <text x="732" y="714" fill="#8fd0ff" opacity="0.45">重印 · 8 / 12</text>
+    <text x="902" y="678" fill="#8fd0ff" opacity="0.85">2022-03</text>
+    <text x="902" y="714" fill="#8fd0ff" opacity="0.45">医师法 · 3 年</text>
+    <text x="1072" y="678" fill="#8fd0ff" opacity="0.85">2025-01</text>
+    <text x="1072" y="714" fill="#8fd0ff" opacity="0.45">七档 · 12 / 24</text>
+  </g>
+
+  <!-- 两处断口：橙色双杠 -->
+  <g stroke="#e0a05a" stroke-width="1.5" opacity="0.75">
+    <path d="M 706 684 L 706 700"/>
+    <path d="M 712 684 L 712 700"/>
+    <path d="M 1044 684 L 1044 700"/>
+    <path d="M 1050 684 L 1050 700"/>
+  </g>
+
+  <text x="64" y="752" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.45">橙色双杠是两处断口：2019-03 → 2019-05（3 个月）、2024-06 → 2024-12（7 个月）。九年里，本地这个记分依据一共断了十个月。</text>
+  <text x="64" y="772" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.33">出处：深圳市政府公报 2007 年第 21 期、2013 年第 5 期、2016 年第 5 期、2019 年第 18 期、2024 年第 42 期（含分值表 docx）；《中华人民共和国医师法》第四十二条。</text>
+</svg>
