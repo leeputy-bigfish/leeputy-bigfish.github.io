@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 五千块一只狗：深圳养犬登记费 1995—2018 -->
+  <defs>
+    <linearGradient id="fee" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd0ff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#8fd0ff" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+
+  <text x="64" y="68" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#8fd0ff" opacity="0.95">五千块一只狗</text>
+  <text x="64" y="100" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#6fe3d2" opacity="0.62">深圳的养犬登记费 ·　禁止（1985）→ 5,000 元（1995）→ 300 元（2006）→ 0（2018）</text>
+  <path d="M 64 126 L 1136 126" stroke="#8fd0ff" stroke-width="1" opacity="0.16"/>
+
+  <!-- ================= 左：价钱怎么掉下来 ================= -->
+  <text x="64" y="160" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.5">一只狗的登记费／管理费（元）</text>
+
+  <!-- 网格 -->
+  <g stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.10" stroke-dasharray="3 6">
+    <path d="M 96 280 L 620 280"/>
+    <path d="M 96 430 L 620 430"/>
+    <path d="M 96 580 L 620 580"/>
+  </g>
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.35" text-anchor="end">
+    <text x="88" y="284">5,000</text>
+    <text x="88" y="434">2,500</text>
+    <text x="88" y="584">0</text>
+  </g>
+
+  <!-- 面积 -->
+  <path d="M 150 280 L 348 280 L 348 562 L 492 562 L 492 580 L 600 580 L 600 580 L 150 580 Z" fill="url(#fee)"/>
+
+  <!-- 阶梯线 -->
+  <path d="M 150 280 L 348 280 L 348 562 L 492 562 L 492 580 L 600 580"
+        fill="none" stroke="#8fd0ff" stroke-width="2.4" opacity="0.85" stroke-linejoin="round"/>
+
+  <!-- 节点 -->
+  <g fill="#8fd0ff">
+    <circle cx="150" cy="280" r="4.5"/>
+    <circle cx="348" cy="280" r="4"/>
+    <circle cx="348" cy="562" r="4"/>
+    <circle cx="492" cy="562" r="4"/>
+  </g>
+  <circle cx="492" cy="580" r="5" fill="#6fe3d2"/>
+  <circle cx="600" cy="580" r="4" fill="#6fe3d2" opacity="0.8"/>
+
+  <!-- 数字标注 -->
+  <text x="150" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#8fd0ff" opacity="0.9">￥5,000</text>
+  <text x="150" y="298" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.45">登记费；满一年再缴 2,000 元年审</text>
+
+  <text x="356" y="548" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#8fd0ff" opacity="0.8">￥300 / 年</text>
+
+  <text x="500" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6fe3d2" opacity="0.9">￥0</text>
+  <text x="500" y="618" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6fe3d2" opacity="0.5">2018 年删掉管理费</text>
+
+  <!-- 年份 -->
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.42" text-anchor="middle">
+    <text x="150" y="646">1995</text>
+    <text x="348" y="646">2006</text>
+    <text x="492" y="646">2018</text>
+    <text x="600" y="646">2025</text>
+  </g>
+
+  <!-- 左侧竖注：禁令 -->
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.42">
+    <text x="96" y="208">1985—1989</text>
+    <text x="96" y="226" fill="#ff9f9f" opacity="0.55">市区禁犬，罚款 500 元一只</text>
+    <text x="96" y="244" fill="#ff9f9f" opacity="0.38">流窜的狗「任何人都有权捕杀」</text>
+  </g>
+
+  <!-- ================= 右：戴号牌的狗 ================= -->
+  <g transform="translate(0,0)" fill="none" stroke="#8fd0ff" stroke-width="2.2" opacity="0.78" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 后腿 / 臀 -->
+    <path d="M 912 480 C 950 494 964 532 960 570"/>
+    <path d="M 940 558 L 940 602 C 940 612 962 612 962 602 L 962 568"/>
+    <!-- 背 -->
+    <path d="M 845 418 C 882 426 908 446 914 482"/>
+    <!-- 前腿 -->
+    <path d="M 812 498 L 807 602 C 805 613 829 613 831 602 L 836 504"/>
+    <path d="M 840 508 L 838 600"/>
+    <!-- 腹 -->
+    <path d="M 836 506 C 862 520 890 520 910 506"/>
+    <!-- 胸 / 颈 -->
+    <path d="M 818 421 C 812 452 809 474 806 500"/>
+    <!-- 头 -->
+    <circle cx="820" cy="380" r="42"/>
+    <!-- 耳 -->
+    <path d="M 846 346 C 870 318 894 322 891 362 C 889 382 872 372 856 366"/>
+    <!-- 口鼻 -->
+    <path d="M 786 386 C 762 390 748 396 748 401 C 748 409 766 411 786 406"/>
+    <path d="M 751 407 C 760 414 771 414 780 410"/>
+    <!-- 眼 -->
+    <circle cx="806" cy="370" r="4" fill="#8fd0ff" stroke="none"/>
+    <!-- 尾 -->
+    <path d="M 952 498 C 992 480 1004 442 987 422 C 979 412 966 417 964 430"/>
+    <!-- 项圈 -->
+    <path d="M 799 414 C 820 431 847 428 859 410" stroke-width="5" opacity="0.55"/>
+    <!-- 号牌 -->
+    <path d="M 830 429 L 833 448" stroke-width="1.4" opacity="0.6"/>
+    <circle cx="834" cy="462" r="14" stroke-width="1.8" opacity="0.9"/>
+    <text x="834" y="467" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6fe3d2" stroke="none" opacity="0.95">0</text>
+  </g>
+
+  <!-- 划掉的旧价签 -->
+  <g transform="rotate(-11 950 222)" opacity="0.30">
+    <rect x="880" y="190" width="150" height="66" rx="4" fill="none" stroke="#8fd0ff" stroke-width="1.2" stroke-dasharray="5 4"/>
+    <text x="955" y="234" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="24" fill="#8fd0ff">￥5,000</text>
+    <path d="M 886 198 L 1024 248" stroke="#ff9f9f" stroke-width="1.8" opacity="0.8"/>
+  </g>
+  <text x="880" y="288" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.4">1995 年，五个月工资</text>
+
+  <!-- 地面 -->
+  <path d="M 730 616 L 1020 616" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.14" stroke-dasharray="2 7"/>
+
+  <!-- 右下：现在的数 -->
+  <text x="700" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.38">2024 年 11 月 · 全市登记在册 208,392 只</text>
+
+  <!-- ================= 底：时间轴 ================= -->
+  <path d="M 64 724 L 1136 724" stroke="#8fd0ff" stroke-opacity="0.16" stroke-width="1"/>
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff">
+    <g opacity="0.55">
+      <circle cx="100" cy="724" r="3" fill="#8fd0ff"/><text x="100" y="712" text-anchor="middle">1985</text><text x="100" y="746" text-anchor="middle" opacity="0.5">暂行条例：禁</text>
+      <circle cx="210" cy="724" r="3" fill="#8fd0ff"/><text x="210" y="712" text-anchor="middle">1989</text><text x="210" y="746" text-anchor="middle" opacity="0.5">通告重申禁犬</text>
+    </g>
+    <circle cx="330" cy="724" r="4" fill="#6fe3d2"/><text x="330" y="712" text-anchor="middle" fill="#6fe3d2">1995</text><text x="330" y="746" text-anchor="middle" fill="#6fe3d2" opacity="0.75">许可制，5,000 元</text>
+    <circle cx="470" cy="724" r="4" fill="#8fd0ff"/><text x="470" y="712" text-anchor="middle">2006</text><text x="470" y="746" text-anchor="middle" opacity="0.55">全市，300 元/年</text>
+    <circle cx="610" cy="724" r="3" fill="#8fd0ff"/><text x="610" y="712" text-anchor="middle">2018</text><text x="610" y="746" text-anchor="middle" opacity="0.55">删掉管理费</text>
+    <circle cx="760" cy="724" r="3" fill="#8fd0ff"/><text x="760" y="712" text-anchor="middle">2020</text><text x="760" y="746" text-anchor="middle" opacity="0.55">宠物不是食物</text>
+    <circle cx="920" cy="724" r="4" fill="#6fe3d2"/><text x="920" y="712" text-anchor="middle" fill="#6fe3d2">2024</text><text x="920" y="746" text-anchor="middle" fill="#6fe3d2" opacity="0.75">208,392 只</text>
+    <g opacity="0.55">
+      <circle cx="1060" cy="724" r="3" fill="#8fd0ff"/><text x="1060" y="712" text-anchor="middle">2025</text><text x="1060" y="746" text-anchor="middle" opacity="0.5">管理规定续到 2030</text>
+    </g>
+  </g>
+</svg>
