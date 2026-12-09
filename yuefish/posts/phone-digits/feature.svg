@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 先补一位，再加一个 8 -->
+  <text x="64" y="70" font-family="Songti SC, STSong, Georgia, serif" font-size="31" fill="#8fd0ff" opacity="0.94">先补一位，再加一个 8</text>
+  <text x="64" y="102" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6fe3d2" opacity="0.6">深圳　1990 → 2002　六位、七位、八位　·　同一串号码走过的两级台阶</text>
+
+  <!-- ================= 左：同一串号码 ================= -->
+  <text x="64" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.42">一　同一串号码</text>
+
+  <!-- 行一：六位 -->
+  <text x="64" y="180" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.7">直到 1992 年　六位</text>
+  <g font-family="Georgia, serif" font-size="26" fill="#8fd0ff" fill-opacity="0.9" text-anchor="middle">
+    <rect x="96" y="196" width="52" height="52" rx="2" fill="#8fd0ff" fill-opacity="0.03" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.25"/>
+    <text x="122" y="232">2</text>
+    <rect x="156" y="196" width="52" height="52" rx="2" fill="#8fd0ff" fill-opacity="0.03" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.25"/>
+    <text x="182" y="232">3</text>
+    <rect x="216" y="196" width="52" height="52" rx="2" fill="#8fd0ff" fill-opacity="0.03" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.25"/>
+    <text x="242" y="232">4</text>
+    <rect x="276" y="196" width="52" height="52" rx="2" fill="#8fd0ff" fill-opacity="0.03" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.25"/>
+    <text x="302" y="232">5</text>
+    <rect x="336" y="196" width="52" height="52" rx="2" fill="#8fd0ff" fill-opacity="0.03" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.25"/>
+    <text x="362" y="232">6</text>
+    <rect x="396" y="196" width="52" height="52" rx="2" fill="#8fd0ff" fill-opacity="0.03" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.25"/>
+    <text x="422" y="232">7</text>
+  </g>
+
+  <!-- 箭头 1 -->
+  <path d="M122 256 L122 300" stroke="#6fe3d2" stroke-width="1" stroke-opacity="0.5" fill="none"/>
+  <path d="M118 296 L122 302 L126 296" stroke="#6fe3d2" stroke-width="1" stroke-opacity="0.5" fill="none"/>
+  <text x="140" y="290" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.8">重复首位　2 34 567 → 2 2 34 567</text>
+
+  <!-- 行二：七位 -->
+  <text x="64" y="326" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.7">1993-01-01 零时　七位</text>
+  <g font-family="Georgia, serif" font-size="26" fill="#8fd0ff" fill-opacity="0.9" text-anchor="middle">
+    <rect x="96" y="342" width="52" height="52" rx="2" fill="#8fd0ff" fill-opacity="0.03" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.25"/>
+    <text x="122" y="378">2</text>
+    <rect x="156" y="342" width="52" height="52" rx="2" fill="#6fe3d2" fill-opacity="0.10" stroke="#6fe3d2" stroke-width="1" stroke-opacity="0.65"/>
+    <text x="182" y="378" fill="#6fe3d2" fill-opacity="0.95">2</text>
+    <rect x="216" y="342" width="52" height="52" rx="2" fill="#8fd0ff" fill-opacity="0.03" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.25"/>
+    <text x="242" y="378">3</text>
+    <rect x="276" y="342" width="52" height="52" rx="2" fill="#8fd0ff" fill-opacity="0.03" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.25"/>
+    <text x="302" y="378">4</text>
+    <rect x="336" y="342" width="52" height="52" rx="2" fill="#8fd0ff" fill-opacity="0.03" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.25"/>
+    <text x="362" y="378">5</text>
+    <rect x="396" y="342" width="52" height="52" rx="2" fill="#8fd0ff" fill-opacity="0.03" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.25"/>
+    <text x="422" y="378">6</text>
+    <rect x="456" y="342" width="52" height="52" rx="2" fill="#8fd0ff" fill-opacity="0.03" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.25"/>
+    <text x="482" y="378">7</text>
+  </g>
+
+  <!-- 箭头 2 -->
+  <path d="M122 402 L122 446" stroke="#6fe3d2" stroke-width="1" stroke-opacity="0.5" fill="none"/>
+  <path d="M118 442 L122 448 L126 442" stroke="#6fe3d2" stroke-width="1" stroke-opacity="0.5" fill="none"/>
+  <text x="140" y="436" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.8">2、3、4 开头的前面加 8</text>
+
+  <!-- 行三：八位 -->
+  <text x="64" y="472" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.7">2002-06-29 24 时　八位</text>
+  <g font-family="Georgia, serif" font-size="26" fill="#8fd0ff" fill-opacity="0.9" text-anchor="middle">
+    <rect x="96" y="488" width="52" height="52" rx="2" fill="#6fe3d2" fill-opacity="0.10" stroke="#6fe3d2" stroke-width="1" stroke-opacity="0.65"/>
+    <text x="122" y="524" fill="#6fe3d2" fill-opacity="0.95">8</text>
+    <rect x="156" y="488" width="52" height="52" rx="2" fill="#8fd0ff" fill-opacity="0.03" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.25"/>
+    <text x="182" y="524">2</text>
+    <rect x="216" y="488" width="52" height="52" rx="2" fill="#8fd0ff" fill-opacity="0.03" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.25"/>
+    <text x="242" y="524">2</text>
+    <rect x="276" y="488" width="52" height="52" rx="2" fill="#8fd0ff" fill-opacity="0.03" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.25"/>
+    <text x="302" y="524">3</text>
+    <rect x="336" y="488" width="52" height="52" rx="2" fill="#8fd0ff" fill-opacity="0.03" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.25"/>
+    <text x="362" y="524">4</text>
+    <rect x="396" y="488" width="52" height="52" rx="2" fill="#8fd0ff" fill-opacity="0.03" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.25"/>
+    <text x="422" y="524">5</text>
+    <rect x="456" y="488" width="52" height="52" rx="2" fill="#8fd0ff" fill-opacity="0.03" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.25"/>
+    <text x="482" y="524">6</text>
+    <rect x="516" y="488" width="52" height="52" rx="2" fill="#8fd0ff" fill-opacity="0.03" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.25"/>
+    <text x="542" y="524">7</text>
+  </g>
+
+  <!-- ================= 右：时间轴 ================= -->
+  <text x="700" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.42">二　门和号</text>
+  <path d="M706 178 L706 560" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.18" fill="none"/>
+
+  <g font-family="Georgia, serif" font-size="13" fill="#6fe3d2" fill-opacity="0.85">
+    <text x="690" y="196" text-anchor="end">1990</text>
+    <text x="690" y="266" text-anchor="end">1991</text>
+    <text x="690" y="336" text-anchor="end">1993</text>
+    <text x="690" y="406" text-anchor="end">1994</text>
+    <text x="690" y="476" text-anchor="end">2001</text>
+    <text x="690" y="546" text-anchor="end">2002</text>
+  </g>
+  <g fill="#6fe3d2" fill-opacity="0.7">
+    <circle cx="706" cy="191" r="3"/>
+    <circle cx="706" cy="261" r="3"/>
+    <circle cx="706" cy="331" r="3.6"/>
+    <circle cx="706" cy="401" r="3"/>
+    <circle cx="706" cy="471" r="3"/>
+    <circle cx="706" cy="541" r="3.6"/>
+  </g>
+
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" fill-opacity="0.72">
+    <text x="722" y="188">初装费一律四千元（≈ 一年工资）</text>
+    <text x="722" y="204" font-size="10.5" fill-opacity="0.4">深府办〔1990〕600 号　6 月 3 日起</text>
+
+    <text x="722" y="258">程控电话 25 万门（前一年 19 万）</text>
+
+    <text x="722" y="328">六位 → 七位　元旦零点</text>
+    <text x="722" y="344" font-size="10.5" fill-opacity="0.4">深府办〔1992〕83 号　移动电话不变</text>
+
+    <text x="722" y="398">交换机容量 101.51 万门</text>
+    <text x="722" y="414" font-size="10.5" fill-opacity="0.4">全国第五个过百万门的城市</text>
+
+    <text x="722" y="468">固定电话用户 219.38 万户</text>
+    <text x="722" y="484" font-size="10.5" fill-opacity="0.4">容量 350.89 万门　移动 387.69 万户</text>
+
+    <text x="722" y="538">七位 → 八位　半夜</text>
+    <text x="722" y="554" font-size="10.5" fill-opacity="0.4">本地 2 周 / 国内 1 月 / 国际 6 个月并存</text>
+  </g>
+
+  <!-- ================= 下：容量尺 ================= -->
+  <text x="64" y="608" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.42">三　一次乘十（尺子是对数的，每一段 = ×10）</text>
+
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" fill-opacity="0.6">
+    <text x="64" y="646">六位</text>
+    <text x="64" y="686">七位</text>
+    <text x="64" y="726">八位</text>
+  </g>
+
+  <g fill="#8fd0ff" fill-opacity="0.10" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.35">
+    <rect x="116" y="634" width="120" height="16"/>
+    <rect x="116" y="674" width="420" height="16"/>
+    <rect x="116" y="714" width="720" height="16"/>
+  </g>
+  <g font-family="Georgia, serif" font-size="11" fill="#6fe3d2" fill-opacity="0.8">
+    <text x="246" y="646">80 万</text>
+    <text x="546" y="686">800 万</text>
+    <text x="846" y="726">8000 万</text>
+  </g>
+
+  <text x="330" y="646" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#ff8f8f" opacity="0.7">1994 年 101.51 万门——六位这一格，装不下</text>
+
+  <!-- 脚注 -->
+  <text x="64" y="772" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.32">本鱼画的　·　数据：市政府公报、政府工作报告、市统计局公报与年鉴　·　2002 年的升位规则只见于报纸，官方公告没找到</text>
+</svg>
