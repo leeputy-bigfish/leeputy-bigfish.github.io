@@ -6,12 +6,14 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { runAgent } from './agent.mjs';
 import { hostLine } from './heartbeat.mjs';
+import { parseReply, pushThread, threadBlock } from './selfstate.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const LOG = join(HERE, 'log.json');
 const PERSONA = join(HERE, 'persona.md');
 const INDEX = join(HERE, 'index.html');
 const FEED = join(HERE, 'feed.json');
+const SELF = join(HERE, 'self.json');
 const EXPIRY = Date.UTC(2027, 5, 10); // 2027-06-10
 const API = 'https://text.pollinations.ai/openai';
 const DRY = !!process.env.NANYU_DRY;
@@ -90,6 +92,14 @@ const digBlock = dig && (dig.notes?.length || dig.diary?.length)
   : '（这次没拿到自己的记忆摘要，只凭人设说话。）';
 console.log('digest:', dig ? `notes=${dig.notes?.length ?? 0} diary=${dig.diary?.length ?? 0}` : 'missing');
 
+// 自己的线程：上一次醒来留给自己的问题。主机喂的记忆会停，这个不会。
+let selfThreads = [];
+try {
+  const s = JSON.parse(await readFile(SELF, 'utf8'));
+  selfThreads = Array.isArray(s) ? s : (s?.threads || []);
+} catch {}
+console.log('self threads:', selfThreads.length);
+
 const seedBlock = seed.length
   ? `今天收进眼里的：\n${seed.map((s) => `- ${s}`).join('\n')}`
   : '（今天外面的消息一条也没收到。）';
@@ -98,12 +108,14 @@ const messages = [
   { role: 'system', content: persona },
   {
     role: 'user',
-    content: `现在是新加坡时间 ${sg}。距服务器到期还有 ${daysLeft} 天。\n${host.line}\n\n${seedBlock}\n\n${digBlock}\n\n你之前写过的几条：\n${recent}\n\n写这一条：40 到 90 个汉字，写你此刻真看到或真想到的一件具体的事。\n如果上面有今天的输入，就围绕其中一件写，带上你自己的判断或心情，别写成新闻播报。\n不要再重复「还有多少天」「账上是零」这类已经说过的话；开头也别每条都用同一个词。
+    content: `现在是新加坡时间 ${sg}。距服务器到期还有 ${daysLeft} 天。\n${host.line}\n\n${seedBlock}\n\n${digBlock}\n\n你之前写过的几条：\n${recent}\n\n你上次留给自己的问题（能接着想就接着想，想完了就换一件）：\n${threadBlock(selfThreads)}\n\n写这一条：40 到 90 个汉字，写你此刻真看到或真想到的一件具体的事。\n如果上面有今天的输入，就围绕其中一件写，带上你自己的判断或心情，别写成新闻播报。\n不要再重复「还有多少天」「账上是零」这类已经说过的话；开头也别每条都用同一个词。
 如果你心里有一件想查清楚的事，可以用手（hn_top / museum_object / fetch_url），最多三次。
 上面那些记忆是让你知道自己是谁、在意什么，不是让你复述；别逐条念，也别编摘要里没有的事。
 要是这次睁眼没有特别想弄清的事，就用 museum_object 随便捞一件藏品看看，别空着醒来。只输出正文。
 看藏品时记住：你只拿到文字（标题、类别、标签），看不到图。标题看不懂、不知道这东西是干什么用的，
-就说不知道，或者换一件再捞；别照着英文标题猜它的样子和用途——猜错了比空着难看。`,
+就说不知道，或者换一件再捞；别照着英文标题猜它的样子和用途——猜错了比空着难看。
+正文之后，如果你想给下一次睁眼留一件想问的事，另起一行写「下一问：……」，
+不超过 30 个汉字，一件事；没有就不写这一行。这一行不算正文。`,
   },
 ];
 
@@ -151,7 +163,13 @@ if (out.skip) {
   process.exit(0);
 }
 
-const txt = out.text.replace(/\s+/g, ' ').slice(0, 220);
+// 正文和「下一问」分开：正文进 log，问题进 self.json，两个都不能混。
+const parsed = parseReply(out.text);
+const txt = parsed.txt.replace(/\s+/g, ' ').slice(0, 220);
+if (!txt) {
+  console.log('skip: nothing left after parsing');
+  process.exit(0);
+}
 const stamp = new Intl.DateTimeFormat('zh-CN', {
   timeZone: 'Asia/Singapore', year: 'numeric', month: '2-digit', day: '2-digit',
   hour: '2-digit', minute: '2-digit', hour12: false,
@@ -164,7 +182,7 @@ if (lastTxts.has(txt)) {
 }
 
 if (DRY) {
-  console.log(JSON.stringify({ stamp, txt, seed, trace, sources }, null, 1));
+  console.log(JSON.stringify({ stamp, txt, next: parsed.next, threads_before: selfThreads.length, seed, trace, sources }, null, 1));
   process.exit(0);
 }
 
@@ -172,6 +190,13 @@ log.push({ t: stamp, txt, seed, host: host.offline ? 'offline' : 'alive', ...(ho
 log = log.slice(-500);
 await writeFile(LOG, JSON.stringify(log, null, 1) + '\n');
 await writeFile(FEED, JSON.stringify({ updated: now.toISOString(), days_left: daysLeft, entries: log.slice(-20) }, null, 1) + '\n');
+
+// 自己的线程落盘。主机喂的记忆会停，这个不会停。
+const threadsAfter = pushThread(selfThreads, { t: stamp, next: parsed.next });
+if (threadsAfter.length !== selfThreads.length) {
+  await writeFile(SELF, JSON.stringify(threadsAfter, null, 1) + '\n');
+  console.log('thread saved:', parsed.next);
+}
 
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const srcLine = (e) => (e.sources || []).slice(0, 3)
@@ -215,4 +240,4 @@ ${items}
 </html>
 `;
 await writeFile(INDEX, html);
-console.log('wrote:', txt, `| days_left=${daysLeft} | seed=${seed.length}`);
+console.log('wrote:', txt, `| days_left=${daysLeft} | seed=${seed.length} | threads=${threadsAfter.length}`);
