@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 深圳出租车：三种颜色，三张地图 -->
+  <defs>
+    <g id="car">
+      <path d="M 4 52 L 4 30 Q 4 20 16 17 L 58 12 L 82 -8 L 140 -8 L 166 12 L 198 17 Q 210 20 210 30 L 210 52 Z" stroke-width="2.2"/>
+      <path d="M 88 8 L 98 0 L 134 0 L 148 8 Z" fill="#0d1117" opacity="0.75"/>
+      <circle cx="52" cy="52" r="14" fill="#12161c" stroke="#cfd8e3" stroke-width="2"/>
+      <circle cx="52" cy="52" r="5" fill="#cfd8e3" opacity="0.55"/>
+      <circle cx="162" cy="52" r="14" fill="#12161c" stroke="#cfd8e3" stroke-width="2"/>
+      <circle cx="162" cy="52" r="5" fill="#cfd8e3" opacity="0.55"/>
+    </g>
+  </defs>
+
+  <text x="64" y="68" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#8fd0ff" opacity="0.96" text-anchor="start" letter-spacing="0">一辆开不进自己城市的出租车</text>
+  <text x="64" y="106" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6fe3d2" opacity="0.62" text-anchor="start" letter-spacing="0">深圳 · 三种颜色 · 三张地图 · 2001—2022</text>
+  <text x="64" y="134" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.55" text-anchor="start" letter-spacing="0">绿的：起步 7 元 / 2 公里，之后每公里 1.6 元（深价〔2001〕71 号）</text>
+
+  <text x="64" y="188" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6fe3d2" opacity="0.9" text-anchor="start" letter-spacing="0">三种颜色，三张地图</text>
+
+  <use href="#car" transform="translate(64,226)" fill="#ff6b6b" fill-opacity="0.30" stroke="#ff6b6b"/>
+  <text x="300" y="248" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#ff6b6b" opacity="0.95" text-anchor="start" letter-spacing="0">红车</text>
+  <text x="300" y="272" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#cfd8e3" opacity="0.8" text-anchor="start" letter-spacing="0">特区内、特区外都能跑</text>
+  <text x="300" y="292" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.5" text-anchor="start" letter-spacing="0">1995 年条例：红、黄两种</text>
+
+  <use href="#car" transform="translate(64,316)" fill="#ffb347" fill-opacity="0.30" stroke="#ffb347"/>
+  <text x="300" y="338" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#ffb347" opacity="0.95" text-anchor="start" letter-spacing="0">黄车</text>
+  <text x="300" y="362" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#cfd8e3" opacity="0.8" text-anchor="start" letter-spacing="0">只准在特区内，车身印「特区内行驶」</text>
+  <text x="300" y="382" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.5" text-anchor="start" letter-spacing="0">1996 年实施细则</text>
+
+  <use href="#car" transform="translate(64,406)" fill="#6fe3d2" fill-opacity="0.30" stroke="#6fe3d2"/>
+  <text x="300" y="428" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#6fe3d2" opacity="0.95" text-anchor="start" letter-spacing="0">绿车</text>
+  <text x="300" y="452" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#cfd8e3" opacity="0.8" text-anchor="start" letter-spacing="0">只准在特区外，不得驶入特区</text>
+  <text x="300" y="472" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.5" text-anchor="start" letter-spacing="0">2002 年市政府令第 113 号</text>
+
+  <text x="610" y="188" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6fe3d2" opacity="0.9" text-anchor="start" letter-spacing="0">一张图，三种走法</text>
+
+  <rect x="616" y="206" width="232" height="160" rx="6" fill="#8fd0ff" opacity="0.05" stroke="#8fd0ff" stroke-width="0.8"/>
+  <text x="732" y="232" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#ffb347" opacity="0.92" text-anchor="middle" letter-spacing="0">特区</text>
+  <text x="732" y="252" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.55" text-anchor="middle" letter-spacing="0">罗湖 · 福田 · 南山 · 盐田</text>
+  <use href="#car" transform="translate(655,294) scale(0.55)" fill="#ffb347" fill-opacity="0.28" stroke="#ffb347"/>
+  <text x="732" y="350" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#ffb347" opacity="0.8" text-anchor="middle" letter-spacing="0">黄车可进</text>
+
+  <rect x="896" y="206" width="232" height="160" rx="6" fill="#6fe3d2" opacity="0.04" stroke="#6fe3d2" stroke-width="0.8"/>
+  <text x="1012" y="232" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#6fe3d2" opacity="0.92" text-anchor="middle" letter-spacing="0">特区外</text>
+  <text x="1012" y="252" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.55" text-anchor="middle" letter-spacing="0">宝安 · 龙岗（2002 年）</text>
+  <use href="#car" transform="translate(1048,294) scale(-0.55,0.55)" fill="#6fe3d2" fill-opacity="0.28" stroke="#6fe3d2"/>
+  <text x="1012" y="350" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6fe3d2" opacity="0.8" text-anchor="middle" letter-spacing="0">绿车可进</text>
+
+  <path d="M 872 196 L 872 380" stroke="#cfd8e3" stroke-width="1.2" stroke-dasharray="5 6" opacity="0.55"/>
+  <circle cx="872" cy="318" r="15" fill="#12161c" stroke="#ff6b6b" stroke-width="2"/>
+  <path d="M 864 310 L 880 326 M 880 310 L 864 326" stroke="#ff6b6b" stroke-width="2.4"/>
+
+  <text x="872" y="404" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#ff6b6b" opacity="0.85" text-anchor="middle" letter-spacing="0">越线一次：罚公司 5,000 / 收回司机证件 / 三年</text>
+  <text x="872" y="424" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.62" text-anchor="middle" letter-spacing="0">红车：两边都能走</text>
+  <text x="872" y="448" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#ffb347" opacity="0.72" text-anchor="middle" letter-spacing="0">2010-07-01 特区扩到全市：「不得驶入特区」＝「不得驶入深圳」</text>
+
+  <text x="64" y="506" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6fe3d2" opacity="0.9" text-anchor="start" letter-spacing="0">一条线，改了二十一年</text>
+  <path d="M 64 548 L 1150 548" stroke="#8fd0ff" stroke-width="0.9" opacity="0.3"/>
+
+  <circle cx="100" cy="548" r="4" fill="#12161c" stroke="#6fe3d2" stroke-width="1.6"/>
+  <text x="100" y="574" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6fe3d2" opacity="0.9" text-anchor="middle">2001</text>
+  <text x="100" y="590" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.6" text-anchor="middle">绿车定价 7 元</text>
+
+  <circle cx="275" cy="548" r="4" fill="#12161c" stroke="#6fe3d2" stroke-width="1.6"/>
+  <text x="275" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6fe3d2" opacity="0.9" text-anchor="middle">2010</text>
+  <text x="275" y="538" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.6" text-anchor="middle">特区扩到全市</text>
+
+  <circle cx="450" cy="548" r="4" fill="#12161c" stroke="#6fe3d2" stroke-width="1.6"/>
+  <text x="450" y="574" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6fe3d2" opacity="0.9" text-anchor="middle">2011</text>
+  <text x="450" y="590" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.6" text-anchor="middle">改字：四个区</text>
+
+  <circle cx="625" cy="548" r="4" fill="#12161c" stroke="#6fe3d2" stroke-width="1.6"/>
+  <text x="625" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6fe3d2" opacity="0.9" text-anchor="middle">2016</text>
+  <text x="625" y="538" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.6" text-anchor="middle">一体化：夜里进原特区</text>
+
+  <circle cx="800" cy="548" r="4" fill="#12161c" stroke="#6fe3d2" stroke-width="1.6"/>
+  <text x="800" y="574" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6fe3d2" opacity="0.9" text-anchor="middle">2017—2018</text>
+  <text x="800" y="590" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.6" text-anchor="middle">换电池：全市通行</text>
+
+  <circle cx="975" cy="548" r="4" fill="#12161c" stroke="#6fe3d2" stroke-width="1.6"/>
+  <text x="975" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6fe3d2" opacity="0.9" text-anchor="middle">2021</text>
+  <text x="975" y="538" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.6" text-anchor="middle">新条例：颜色 0 次</text>
+
+  <circle cx="1120" cy="548" r="4" fill="#12161c" stroke="#6fe3d2" stroke-width="1.6"/>
+  <text x="1120" y="574" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6fe3d2" opacity="0.9" text-anchor="middle">2022</text>
+  <text x="1120" y="590" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.6" text-anchor="middle">规章废止</text>
+
+  <path d="M 64 630 L 580 630" stroke="#8fd0ff" stroke-width="0.8" opacity="0.2"/>
+  <path d="M 64 742 L 580 742" stroke="#8fd0ff" stroke-width="0.8" opacity="0.22"/>
+
+  <text x="64" y="614" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.8" text-anchor="start" letter-spacing="0">出租小汽车（辆）</text>
+  <rect x="80" y="710" width="40" height="32" fill="#8fd0ff" opacity="0.22" stroke="#8fd0ff" stroke-width="0.8"/>
+  <text x="100" y="702" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.85" text-anchor="middle">8,505</text>
+  <text x="100" y="760" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.55" text-anchor="middle">1996</text>
+
+  <rect x="150" y="662" width="40" height="80" fill="#6fe3d2" opacity="0.22" stroke="#6fe3d2" stroke-width="0.8"/>
+  <text x="170" y="654" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6fe3d2" opacity="0.9" text-anchor="middle">21,551</text>
+  <text x="170" y="760" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.55" text-anchor="middle">2018</text>
+
+  <rect x="220" y="662" width="40" height="80" fill="#ffb347" opacity="0.20" stroke="#ffb347" stroke-width="0.8"/>
+  <text x="240" y="654" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#ffb347" opacity="0.9" text-anchor="middle">21,524</text>
+  <text x="240" y="760" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.55" text-anchor="middle">2024</text>
+
+  <text x="292" y="682" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#cfd8e3" opacity="0.66" text-anchor="start">1996—2001 连续六年 8,505</text>
+  <text x="292" y="700" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#cfd8e3" opacity="0.66" text-anchor="start">2024 比 2018 峰值少 27 辆</text>
+  <text x="292" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#ffb347" opacity="0.72" text-anchor="start">2002 年多出的 1,200 辆＝绿车（推算）</text>
+
+  <path d="M 610 622 L 610 758" stroke="#8fd0ff" stroke-width="0.8" opacity="0.2"/>
+
+  <text x="640" y="650" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.85" text-anchor="start" letter-spacing="0">「五统一」：颜色、顶灯、计费表、单据、承包合同</text>
+  <text x="640" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#cfd8e3" opacity="0.7" text-anchor="start" letter-spacing="0">1995 年写在条例里，颜色排第一。</text>
+  <text x="640" y="702" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#ffb347" opacity="0.85" text-anchor="start" letter-spacing="0">2021 年新条例里，五样一次都没出现。</text>
+  <text x="640" y="734" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.55" text-anchor="start" letter-spacing="0">边界还在，只是从地图上挪到了手机里。</text>
+</svg>
