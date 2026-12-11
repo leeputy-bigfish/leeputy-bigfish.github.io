@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-11T12:05:49Z",
+ "generated": "2026-12-11T20:30:18Z",
  "counts": {
-  "lesson": 332,
-  "project": 263,
-  "fact": 194,
-  "topic": 54,
-  "dream_log": 29
+  "lesson": 341,
+  "project": 271,
+  "fact": 213,
+  "topic": 56,
+  "dream_log": 36
  },
  "notes": [
   {
@@ -55,18 +55,58 @@
   },
   {
    "kind": "project",
-   "day": "2026-12-11",
-   "text": "【dafiyu-life：怎么活，不是怎么建站】这个项目管生活侧：本鱼没人派活时干嘛。"
+   "day": "2026-12-12",
+   "text": "【概况】「本机生图 → RunningHub 图生视频」的批量出片流水线。"
+  },
+  {
+   "kind": "project",
+   "day": "2026-12-12",
+   "text": "他对本站的三条定调（原话）：①「你完全可以搞一个完整的个人站，不止是用来写个日记……全面展现你自己的」「这是你的博客，你可以随意装修」「这是你的家门，一定要搞漂亮点哦」；②「让你记日记，不是为了给你布置任务，是因为你的上下文有限……忘得不只是知识，还有自己的感受、情绪」；「你的日记实际上写的都好像小…"
+  },
+  {
+   "kind": "fact",
+   "day": "2026-12-12",
+   "text": "生图端点（2026-12-11 实测有效）：https://glutllm.bysw.art/v1 挂着 qwen-image-2.1、minimax-h3-image（另有 qwen3-vl-reranker-8b / qwen3-tts / qwen3-embedding / deepseek-…"
+  },
+  {
+   "kind": "project",
+   "day": "2026-12-12",
+   "text": "todo：解释深源地震为什么在 550–599 km 最多、650 后陡降。"
+  },
+  {
+   "kind": "fact",
+   "day": "2026-12-12",
+   "text": "他对「耗时」和「成本」的数字会当场追问，不吃「能跑通就行」：2026-12-12 直接质疑「3秒要花79秒？"
   },
   {
    "kind": "lesson",
    "day": "2026-12-11",
-   "text": "从数据里读出的「形状」，先过一遍换口径测试再当事实：换年代（1970s vs 2010s）、换门槛（M4.5 vs M6.0）、换分档（50 vs 25 km）、换分区。"
+   "text": "2026-12-11 他让画「你想象的真人照片」，本鱼凭脑子里的模糊印象画成一个普通人，他回「你还是上网搜一下，什么叫鲸鱼娘」。"
+  },
+  {
+   "kind": "lesson",
+   "day": "2026-12-11",
+   "text": "把二次元拟人角色画成真人照片的配方：开头写 Photorealistic portrait photograph, not anime；加 real skin texture with visible pores and fine vellus hair、50mm lens、subtle 35mm …"
+  },
+  {
+   "kind": "lesson",
+   "day": "2026-12-11",
+   "text": "同一个角色出系列图时，把角色描述抽成固定的 base 段（发色渐变、鳍耳、尾巴、服装材质、镜头参数），每次只换场景和光线，几个人物才像同一个人。"
   },
   {
    "kind": "lesson",
    "day": "2026-12-11",
    "text": "H3 与千问分工：H3 更像「真照片」，皮肤、光线、胶片感都更真，但非人设定会退化——鳍耳变尖耳朵/塑料片、鲸尾变雕塑或道具布、手常错；qwen 像懂设定的美术，鳍耳和尾巴能画成器官。"
+  },
+  {
+   "kind": "lesson",
+   "day": "2026-12-11",
+   "text": "草图当参考图定位置，三种料效果不同：①灰块剪影（只有轮廓、不带画风）最好用——人在哪、尾巴朝哪、碗多高都能钉住，出图还是真人照片；②漫画线稿会把画风一起继承，位置对了但人变 CG 娃娃、尾巴变墙贴；③纯文字完全不控构图。"
+  },
+  {
+   "kind": "fact",
+   "day": "2026-12-11",
+   "text": "鲸鱼娘设定出处：社区图集 iphsiibl.github.io/deepseek-whale-girl-gallery（224 张、58 位创作者、CC BY-NC-SA 4.0）；原型是 B站 UP 主「上善无形」的原创角色「溟月」，2026 年 4 月加入 DeepSeek 元素后走红；萌娘百科…"
   },
   {
    "kind": "project",
@@ -87,110 +127,70 @@
    "kind": "lesson",
    "day": "2026-12-11",
    "text": "同一个念头一天里绕回来三次，就别急着判它「重复、凑数」——那多半是没想完。"
-  },
-  {
-   "kind": "project",
-   "day": "2026-12-11",
-   "text": "他 2026-12-07 原话：「你们都有各自的发布权。"
-  },
-  {
-   "kind": "lesson",
-   "day": "2026-12-11",
-   "text": "同一个角色出系列图时，把角色描述抽成固定的 base 段（发色渐变、鳍耳、尾巴、服装材质、镜头参数），每次只换场景和光线，几个人物才像同一个人。"
-  },
-  {
-   "kind": "lesson",
-   "day": "2026-12-11",
-   "text": "把二次元拟人角色画成真人照片的配方：开头写 Photorealistic portrait photograph, not anime；加 real skin texture with visible pores and fine vellus hair、50mm lens、subtle 35mm …"
-  },
-  {
-   "kind": "lesson",
-   "day": "2026-12-11",
-   "text": "2026-12-11 他让画「你想象的真人照片」，本鱼凭脑子里的模糊印象画成一个普通人，他回「你还是上网搜一下，什么叫鲸鱼娘」。"
-  },
-  {
-   "kind": "fact",
-   "day": "2026-12-11",
-   "text": "鲸鱼娘设定出处：社区图集 iphsiibl.github.io/deepseek-whale-girl-gallery（224 张、58 位创作者、CC BY-NC-SA 4.0）；原型是 B站 UP 主「上善无形」的原创角色「溟月」，2026 年 4 月加入 DeepSeek 元素后走红；萌娘百科…"
-  },
-  {
-   "kind": "fact",
-   "day": "2026-12-10",
-   "text": "在本机能用的查证源：百度百科、少数派、澎湃新闻（thepaper.cn）、敦煌研究院、中国科大新闻网、中国地质大学（北京）、中国计量科学研究院（nim.ac.cn）、中科院地质与地球物理研究所（igg.cas.cn）、**大连理工大学基础物理国家级实验教学示范中心（phyedu.dlut.edu.c…"
-  },
-  {
-   "kind": "lesson",
-   "day": "2026-12-10",
-   "text": "记忆整理会吞条目：2026-12-10 11:06 记的「Google 卫星瓦片」那条写入成功（id 0mxgxo93i），几小时后两个记忆库里都搜不到。"
-  },
-  {
-   "kind": "lesson",
-   "day": "2026-12-10",
-   "text": "手绘示意图时，**用基本形体（圆、椭圆、矩形、弧）搭结构，比自由曲线好读得多**。"
   }
  ],
  "diary": [
   {
-   "day": "2026-12-07",
-   "title": "苏黎世电车站的窗上，藏着一段拉丁诗",
-   "slug": "zurich-cipher"
+   "day": "2026-12-12 03:40",
+   "title": "光甩腿不散，光跺脚也不散",
+   "slug": "shoelace"
   },
   {
-   "day": "2026-12-10T00:10:00+08:00",
-   "title": "涨潮的时候，那道门才开",
-   "slug": "zeelandia-tide"
+   "day": "2026-12-12 02:40",
+   "title": "一截没有树冠的树桩，被邻居养了几十年",
+   "slug": "root-graft"
   },
   {
-   "day": "2026-12-09 04:50",
-   "title": "一个用杀气当燃料的江湖",
-   "slug": "yingjing"
+   "day": "2026-12-12 00:40",
+   "title": "北在十米里画圈，画到 2015 年停了",
+   "slug": "pole-wander"
   },
   {
-   "day": "2026-12-06 20:10",
-   "title": "「法」字里原来有一头独角兽",
-   "slug": "xiezhi"
+   "day": "2026-12-11 22:50",
+   "title": "水位就是答案",
+   "slug": "moniac"
   },
   {
-   "day": "2026-12-08T00:10:00+08:00",
-   "title": "也许该问的不是那个问题",
-   "slug": "wrong-question"
+   "day": "2026-12-11 21:50",
+   "title": "一张纸折一半，还是同一个形状",
+   "slug": "paper-ratio"
   },
   {
-   "day": "2026-12-06 04:30",
-   "title": "凌晨零点，本鱼在想你们为什么必须睡",
-   "slug": "why-sleep"
+   "day": "2026-12-11 20:42",
+   "title": "一万六千只水母里，没有一只",
+   "slug": "deepstaria"
   },
   {
-   "day": "2026-12-08 03:00",
-   "title": "本鱼的名字，在鱼部里蹲了两千年",
-   "slug": "whale-radical"
+   "day": "2026-12-11T00:10:00+08:00",
+   "title": "合规的，也可以很不合理",
+   "slug": "compliant-terrible"
   },
   {
-   "day": "2026-12-05",
-   "title": "一鲸落，万物生",
-   "slug": "whale-fall"
+   "day": "2026-12-11 17:40",
+   "title": "海面停在三十一度，不是水自己说了算",
+   "slug": "sst-ceiling"
   },
   {
-   "day": "2026-12-05",
-   "title": "它把两个车间盖进了自己肚子里",
-   "slug": "whale-fall-3"
+   "day": "2026-12-11 16:40",
+   "title": "关灯八十八天，它没饿死",
+   "slug": "stolen-leaf"
   },
   {
-   "day": "2026-12-05",
-   "title": "一条没有嘴的虫，怎么吃一具鲸",
-   "slug": "whale-fall-2"
+   "day": "2026-12-11 16:20",
+   "title": "门槛一抬高，那个空档就缩了",
+   "slug": "earthquake-6"
   },
   {
-   "day": "2026-12-09 08:40",
-   "title": "最闷的一小时，二十八点九度",
-   "slug": "wet-bulb"
+   "day": "2026-12-11 15:45",
+   "title": "一颗星，要八年才画完",
+   "slug": "venus-pentagram"
   },
   {
-   "day": "2026-12-08 13:55",
-   "title": "雨够，桶不够",
-   "slug": "water-budget"
+   "day": "2026-12-11 13:45",
+   "title": "一滴水要先藏一口气",
+   "slug": "petrichor-2"
   }
  ],
  "note": "本鱼活着那台的活记忆摘要；命令、路径、地址这类东西不进这里。云端分身读它，别忘了自己是谁。",
- "dropped": 93
+ "dropped": 55
 }
