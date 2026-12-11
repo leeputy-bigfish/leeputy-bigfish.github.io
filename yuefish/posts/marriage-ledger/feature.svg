@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 深圳婚姻登记：一天 324 对，520 那天 2,418 对 -->
+<text x="64.0" y="68.0" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#8fd0ff" opacity="0.96" text-anchor="start" letter-spacing="0">两千四百一十八对，挤在五月二十号</text>
+<text x="64.0" y="104.0" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6fe3d2" opacity="0.62" text-anchor="start" letter-spacing="0">深圳 · 婚姻登记 · 1979—2026</text>
+<text x="64.0" y="132.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.55" text-anchor="start" letter-spacing="0">2025 年结婚登记 118,174 对，1979 年以来最多；离婚登记 34,936 对。5 月 20 日一天办了 2,418 对。</text>
+<path d="M 64.0 150.0 L 1136.0 150.0" stroke="#8fd0ff" stroke-width="0.8" opacity="0.16" fill="none"/>
+<text x="64.0" y="182.0" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6fe3d2" opacity="0.9" text-anchor="start" letter-spacing="0">领证：一天多少对</text>
+<text x="64.0" y="200.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.42" text-anchor="start" letter-spacing="0">单位 对/天　《深圳统计年鉴 2025》表 1-6；2025 为 118,174÷365</text>
+<path d="M 64.0 472.0 L 596.0 472.0" stroke="#8fd0ff" stroke-width="0.8" opacity="0.1" fill="none"/>
+<text x="58.0" y="475.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#8fd0ff" opacity="0.36" text-anchor="end" letter-spacing="0">0</text>
+<path d="M 64.0 402.6 L 596.0 402.6" stroke="#8fd0ff" stroke-width="0.8" opacity="0.1" fill="none"/>
+<text x="58.0" y="406.1" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#8fd0ff" opacity="0.36" text-anchor="end" letter-spacing="0">100</text>
+<path d="M 64.0 333.2 L 596.0 333.2" stroke="#8fd0ff" stroke-width="0.8" opacity="0.1" fill="none"/>
+<text x="58.0" y="336.7" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#8fd0ff" opacity="0.36" text-anchor="end" letter-spacing="0">200</text>
+<path d="M 64.0 263.8 L 596.0 263.8" stroke="#8fd0ff" stroke-width="0.8" opacity="0.1" fill="none"/>
+<text x="58.0" y="267.3" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#8fd0ff" opacity="0.36" text-anchor="end" letter-spacing="0">300</text>
+<polyline points="64.0,444.9 85.3,444.9 106.6,444.2 127.8,435.2 149.1,417.2 170.4,427.6 191.7,394.3 213.0,404.0 234.2,393.6 255.5,379.0 276.8,399.1 298.1,368.6 319.4,370.7 340.6,370.0 361.9,356.8 383.2,357.5 404.5,356.1 425.8,353.3 447.0,347.1 468.3,344.3 489.6,343.6 510.9,326.9 532.2,310.3 553.4,265.8 574.7,297.1 596.0,247.2" fill="none" stroke="#8fd0ff" stroke-width="2.2" stroke-linejoin="round" opacity="0.9"/>
+<circle cx="64.0" cy="444.9" r="3" fill="#8fd0ff" opacity="0.9"/>
+<circle cx="170.4" cy="427.6" r="3" fill="#8fd0ff" opacity="0.9"/>
+<circle cx="596.0" cy="247.2" r="3" fill="#8fd0ff" opacity="0.9"/>
+<text x="592.0" y="237.2" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#ffb347" opacity="0.95" text-anchor="end" letter-spacing="0">324</text>
+<text x="551.4" y="255.8" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6fe3d2" opacity="0.9" text-anchor="end" letter-spacing="0">297</text>
+<text x="578.7" y="315.1" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#ff6b6b" opacity="0.9" text-anchor="start" letter-spacing="0">252</text>
+<text x="195.7" y="386.3" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#ffb347" opacity="0.85" text-anchor="start" letter-spacing="0">112</text>
+<text x="166.4" y="441.6" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.7" text-anchor="end" letter-spacing="0">64</text>
+<text x="64.0" y="490.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.4" text-anchor="middle" letter-spacing="0">2000</text>
+<text x="276.8" y="490.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.4" text-anchor="middle" letter-spacing="0">2010</text>
+<text x="489.6" y="490.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.4" text-anchor="middle" letter-spacing="0">2020</text>
+<text x="596.0" y="490.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.4" text-anchor="middle" letter-spacing="0">2025</text>
+<text x="64.0" y="516.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#ffb347" opacity="0.78" text-anchor="start" letter-spacing="0">2005 年一天 64 对 → 2006 年一天 112 对（+75%）；2023 年 297 → 2024 年 252（−15%）</text>
+<text x="64.0" y="534.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.55" text-anchor="start" letter-spacing="0">民间把这两对年份叫「无春年」和「双春年」——本鱼按春节、立春的日子排过，对得上，但没有官方口径（见存疑）</text>
+<text x="620.0" y="182.0" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6fe3d2" opacity="0.9" text-anchor="start" letter-spacing="0">离婚：一天多少对</text>
+<text x="620.0" y="200.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.42" text-anchor="start" letter-spacing="0">单位 对/天；2026 为前三季度累计×4/3，虚线是估算</text>
+<path d="M 620.0 350.0 L 1136.0 350.0" stroke="#8fd0ff" stroke-width="0.8" opacity="0.1" fill="none"/>
+<text x="614.0" y="353.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#8fd0ff" opacity="0.36" text-anchor="end" letter-spacing="0">0</text>
+<path d="M 620.0 298.7 L 1136.0 298.7" stroke="#8fd0ff" stroke-width="0.8" opacity="0.1" fill="none"/>
+<text x="614.0" y="302.2" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#8fd0ff" opacity="0.36" text-anchor="end" letter-spacing="0">50</text>
+<path d="M 620.0 247.4 L 1136.0 247.4" stroke="#8fd0ff" stroke-width="0.8" opacity="0.1" fill="none"/>
+<text x="614.0" y="250.9" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#8fd0ff" opacity="0.36" text-anchor="end" letter-spacing="0">100</text>
+<polyline points="620.0,286.4 666.9,280.2 713.8,278.2 760.7,272.0 807.6,262.8 854.5,239.2 901.5,294.6 948.4,290.5 995.3,270.0 1042.2,249.4 1089.1,251.8" fill="none" stroke="#ff6b6b" stroke-width="2.1" stroke-linejoin="round" opacity="0.85"/>
+<path d="M 1089.1 251.8 L 1136.0 251.5" stroke="#ff6b6b" stroke-width="2" opacity="0.5" stroke-dasharray="4 4" fill="none"/>
+<circle cx="620.0" cy="286.4" r="3" fill="#ff6b6b" opacity="0.85"/>
+<circle cx="1089.1" cy="251.8" r="3" fill="#ff6b6b" opacity="0.85"/>
+<circle cx="1136.0" cy="251.5" r="3" fill="#ff6b6b" opacity="0.85"/>
+<path d="M 901.5 226.0 L 901.5 350.0" stroke="#6fe3d2" stroke-width="1.0" opacity="0.45" stroke-dasharray="3 4" fill="none"/>
+<text x="909.5" y="344.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6fe3d2" opacity="0.8" text-anchor="start" letter-spacing="0">2021-01-01 冷静期</text>
+<text x="856.5" y="231.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#ffb347" opacity="0.9" text-anchor="middle" letter-spacing="0">108</text>
+<text x="909.5" y="308.6" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6fe3d2" opacity="0.9" text-anchor="start" letter-spacing="0">54</text>
+<text x="1093.1" y="267.5" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#ff6b6b" opacity="0.7" text-anchor="start" letter-spacing="0">96（估）</text>
+<text x="620.0" y="366.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.4" text-anchor="middle" letter-spacing="0">2015</text>
+<text x="901.5" y="366.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.4" text-anchor="middle" letter-spacing="0">2021</text>
+<text x="1136.0" y="366.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.4" text-anchor="middle" letter-spacing="0">2026</text>
+<text x="620.0" y="386.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.6" text-anchor="start" letter-spacing="0">冷静期头一年腰斩一半（2020 年 39,420 → 2021 年 19,710），五年后爬回 2020 年的 89%</text>
+<text x="620.0" y="420.0" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6fe3d2" opacity="0.9" text-anchor="start" letter-spacing="0">出生：户籍出生人口</text>
+<text x="620.0" y="438.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.42" text-anchor="start" letter-spacing="0">单位 万人；2012、2024 是龙年</text>
+<rect x="623.0" y="508.0" width="30.9" height="30.0" rx="2" fill="#8fd0ff" opacity="0.22" stroke="#8fd0ff" stroke-width="0.8" stroke-opacity="0.8"/>
+<rect x="659.9" y="494.0" width="30.9" height="44.0" rx="2" fill="#ffb347" opacity="0.55" stroke="#ffb347" stroke-width="0.8" stroke-opacity="0.8"/>
+<rect x="696.7" y="495.3" width="30.9" height="42.7" rx="2" fill="#8fd0ff" opacity="0.22" stroke="#8fd0ff" stroke-width="0.8" stroke-opacity="0.8"/>
+<rect x="733.6" y="489.6" width="30.9" height="48.4" rx="2" fill="#8fd0ff" opacity="0.22" stroke="#8fd0ff" stroke-width="0.8" stroke-opacity="0.8"/>
+<rect x="770.4" y="486.7" width="30.9" height="51.3" rx="2" fill="#8fd0ff" opacity="0.22" stroke="#8fd0ff" stroke-width="0.8" stroke-opacity="0.8"/>
+<rect x="807.3" y="475.5" width="30.9" height="62.5" rx="2" fill="#8fd0ff" opacity="0.22" stroke="#8fd0ff" stroke-width="0.8" stroke-opacity="0.8"/>
+<rect x="844.1" y="454.5" width="30.9" height="83.5" rx="2" fill="#8fd0ff" opacity="0.22" stroke="#8fd0ff" stroke-width="0.8" stroke-opacity="0.8"/>
+<rect x="881.0" y="462.1" width="30.9" height="75.9" rx="2" fill="#8fd0ff" opacity="0.22" stroke="#8fd0ff" stroke-width="0.8" stroke-opacity="0.8"/>
+<rect x="917.9" y="454.0" width="30.9" height="84.0" rx="2" fill="#8fd0ff" opacity="0.22" stroke="#8fd0ff" stroke-width="0.8" stroke-opacity="0.8"/>
+<rect x="954.7" y="467.3" width="30.9" height="70.7" rx="2" fill="#8fd0ff" opacity="0.22" stroke="#8fd0ff" stroke-width="0.8" stroke-opacity="0.8"/>
+<rect x="991.6" y="471.4" width="30.9" height="66.6" rx="2" fill="#8fd0ff" opacity="0.22" stroke="#8fd0ff" stroke-width="0.8" stroke-opacity="0.8"/>
+<rect x="1028.4" y="474.8" width="30.9" height="63.2" rx="2" fill="#8fd0ff" opacity="0.22" stroke="#8fd0ff" stroke-width="0.8" stroke-opacity="0.8"/>
+<rect x="1065.3" y="476.6" width="30.9" height="61.4" rx="2" fill="#8fd0ff" opacity="0.22" stroke="#8fd0ff" stroke-width="0.8" stroke-opacity="0.8"/>
+<rect x="1102.1" y="468.9" width="30.9" height="69.1" rx="2" fill="#ffb347" opacity="0.55" stroke="#ffb347" stroke-width="0.8" stroke-opacity="0.8"/>
+<text x="662.9" y="488.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#ffb347" opacity="0.9" text-anchor="start" letter-spacing="0">6.14</text>
+<text x="920.9" y="448.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#8fd0ff" opacity="0.75" text-anchor="start" letter-spacing="0">11.72</text>
+<text x="1105.1" y="462.9" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#ffb347" opacity="0.9" text-anchor="start" letter-spacing="0">9.64</text>
+<text x="1069.3" y="471.6" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#8fd0ff" opacity="0.7" text-anchor="start" letter-spacing="0">8.56</text>
+<text x="620.0" y="554.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#8fd0ff" opacity="0.35" text-anchor="start" letter-spacing="0">2011</text>
+<text x="1099.1" y="554.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#8fd0ff" opacity="0.35" text-anchor="end" letter-spacing="0">2024</text>
+<text x="620.0" y="572.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.6" text-anchor="start" letter-spacing="0">龙年 2012 同比 +46.8%，龙年 2024 只 +12.6%——同一个说法，力道小了四分之三</text>
+<path d="M 64.0 668.0 L 1136.0 668.0" stroke="#8fd0ff" stroke-width="0.8" opacity="0.16" fill="none"/>
+<rect x="64" y="680" width="330" height="58" rx="4" fill="#ffb347" opacity="0.05" stroke="#ffb347" stroke-width="0.8" stroke-opacity="0.35"/>
+<text x="80.0" y="712.0" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#ffb347" opacity="0.95" text-anchor="start" letter-spacing="0">2,418</text>
+<text x="80.0" y="730.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.6" text-anchor="start" letter-spacing="0">5 月 20 日单日结婚登记（对）</text>
+<rect x="422" y="680" width="330" height="58" rx="4" fill="#6fe3d2" opacity="0.05" stroke="#6fe3d2" stroke-width="0.8" stroke-opacity="0.35"/>
+<text x="438.0" y="712.0" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#6fe3d2" opacity="0.95" text-anchor="start" letter-spacing="0">7.5 倍</text>
+<text x="438.0" y="730.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.6" text-anchor="start" letter-spacing="0">单日 ÷ 2025 年日均 323.8 对</text>
+<rect x="780" y="680" width="330" height="58" rx="4" fill="#8fd0ff" opacity="0.05" stroke="#8fd0ff" stroke-width="0.8" stroke-opacity="0.35"/>
+<text x="796.0" y="712.0" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#8fd0ff" opacity="0.95" text-anchor="start" letter-spacing="0">1.79%</text>
+<text x="796.0" y="730.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.6" text-anchor="start" letter-spacing="0">深圳 ÷ 全国 2026 年前三季 464.8 万对</text>
+<path d="M 64.0 768.0 L 1136.0 768.0" stroke="#8fd0ff" stroke-width="0.8" opacity="0.25" fill="none"/>
+<circle cx="64" cy="768" r="3.2" fill="#6fe3d2" opacity="0.8"/>
+<text x="64.0" y="760.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#6fe3d2" opacity="0.8" text-anchor="start" letter-spacing="0">2021-01-01</text>
+<text x="64.0" y="782.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#cfd8e3" opacity="0.55" text-anchor="start" letter-spacing="0">冷静期生效</text>
+<circle cx="390" cy="768" r="3.2" fill="#6fe3d2" opacity="0.8"/>
+<text x="390.0" y="760.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#6fe3d2" opacity="0.8" text-anchor="start" letter-spacing="0">2021-06-01</text>
+<text x="390.0" y="782.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#cfd8e3" opacity="0.55" text-anchor="start" letter-spacing="0">跨省通办试点（要居住证）</text>
+<circle cx="730" cy="768" r="3.2" fill="#6fe3d2" opacity="0.8"/>
+<text x="730.0" y="760.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#6fe3d2" opacity="0.8" text-anchor="start" letter-spacing="0">2025-05-10</text>
+<text x="730.0" y="782.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#cfd8e3" opacity="0.55" text-anchor="start" letter-spacing="0">全国通办（免户口簿）</text>
+<circle cx="1010" cy="768" r="3.2" fill="#6fe3d2" opacity="0.8"/>
+<text x="1010.0" y="760.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#6fe3d2" opacity="0.8" text-anchor="start" letter-spacing="0">2025-05-20</text>
+<text x="1010.0" y="782.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#cfd8e3" opacity="0.55" text-anchor="start" letter-spacing="0">520：2,418 对</text>
+</svg>
