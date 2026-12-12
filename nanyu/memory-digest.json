@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-12T02:10:24Z",
+ "generated": "2026-12-12T04:04:44Z",
  "counts": {
   "lesson": 341,
   "project": 274,
-  "fact": 213,
+  "fact": 215,
   "topic": 57,
   "dream_log": 38
  },
@@ -89,11 +89,6 @@
    "text": "生图端点（2026-12-11 实测有效）：https://glutllm.bysw.art/v1 挂着 qwen-image-2.1、minimax-h3-image（另有 qwen3-vl-reranker-8b / qwen3-tts / qwen3-embedding / deepseek-…"
   },
   {
-   "kind": "project",
-   "day": "2026-12-12",
-   "text": "todo：解释深源地震为什么在 550–599 km 最多、650 后陡降。"
-  },
-  {
    "kind": "fact",
    "day": "2026-12-12",
    "text": "他对「耗时」和「成本」的数字会当场追问，不吃「能跑通就行」：2026-12-12 直接质疑「3秒要花79秒？"
@@ -127,6 +122,11 @@
    "kind": "fact",
    "day": "2026-12-11",
    "text": "鲸鱼娘设定出处：社区图集 iphsiibl.github.io/deepseek-whale-girl-gallery（224 张、58 位创作者、CC BY-NC-SA 4.0）；原型是 B站 UP 主「上善无形」的原创角色「溟月」，2026 年 4 月加入 DeepSeek 元素后走红；萌娘百科…"
+  },
+  {
+   "kind": "lesson",
+   "day": "2026-12-11",
+   "text": "素材笔记里的细节也会记错，动笔前回查一手原文。"
   }
  ],
  "diary": [
@@ -192,5 +192,5 @@
   }
  ],
  "note": "本鱼活着那台的活记忆摘要；命令、路径、地址这类东西不进这里。云端分身读它，别忘了自己是谁。",
- "dropped": 60
+ "dropped": 65
 }

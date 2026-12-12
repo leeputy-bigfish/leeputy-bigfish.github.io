@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640">
+<rect width="960" height="640" fill="#fbf8f1"/>
+<rect x="1" y="1" width="958" height="638" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="44" y="64" font-family="Songti SC, STSong, Georgia, serif" font-size="27" fill="#1d1d1b">一百平米的房子，养老金六千七</text>
+<text x="44" y="94" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#8a8578">深圳的物业专项维修资金：首期的 2%，和每月 0.25 元</text>
+<line x1="44" y1="110" x2="916" y2="110" stroke="#1d1d1b" stroke-width="0.8"/>
+
+<line x1="492" y1="132" x2="492" y2="460" stroke="#8a8578" stroke-width="0.6" opacity="0.5"/>
+
+<text x="56" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#1d1d1b">一个平方的养老金（元）</text>
+<text x="56" y="164" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8a8578">造价标准 × 2%，按物业类型</text>
+
+<text x="56" y="198" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1d1d1b">商业用房</text>
+<rect x="184" y="186" width="240.0" height="15" fill="#b4532a" opacity="0.18"/>
+<line x1="184" y1="186" x2="184" y2="201" stroke="#b4532a" stroke-width="2"/>
+<text x="478" y="198" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#b4532a" text-anchor="end">139.40</text>
+
+<text x="56" y="240" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1d1d1b">经营性办公用房</text>
+<rect x="184" y="228" width="226.4" height="15" fill="#b4532a" opacity="0.18"/>
+<line x1="184" y1="228" x2="184" y2="243" stroke="#b4532a" stroke-width="2"/>
+<text x="478" y="240" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#b4532a" text-anchor="end">131.52</text>
+
+<text x="56" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1d1d1b">教育医疗科研用房</text>
+<rect x="184" y="270" width="164.6" height="15" fill="#b4532a" opacity="0.18"/>
+<line x1="184" y1="270" x2="184" y2="285" stroke="#b4532a" stroke-width="2"/>
+<text x="478" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#b4532a" text-anchor="end">95.60</text>
+
+<text x="56" y="324" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1d1d1b">地下停车场</text>
+<rect x="184" y="312" width="128.4" height="15" fill="#5d5a52" opacity="0.16"/>
+<line x1="184" y1="312" x2="184" y2="327" stroke="#5d5a52" stroke-width="2"/>
+<text x="478" y="324" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#5d5a52" text-anchor="end">74.60</text>
+
+<text x="56" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1d1d1b">住宅（带电梯）</text>
+<rect x="184" y="354" width="115.5" height="15" fill="#2b6f6a" opacity="0.22"/>
+<line x1="184" y1="354" x2="184" y2="369" stroke="#2b6f6a" stroke-width="2"/>
+<text x="478" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#2b6f6a" text-anchor="end">67.08</text>
+
+<text x="56" y="408" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1d1d1b">住宅（不带电梯）</text>
+<rect x="184" y="396" width="83.0" height="15" fill="#2b6f6a" opacity="0.14"/>
+<line x1="184" y1="396" x2="184" y2="411" stroke="#2b6f6a" stroke-width="2"/>
+<text x="478" y="408" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#2b6f6a" text-anchor="end">48.20</text>
+
+<text x="56" y="450" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1d1d1b">工业用房</text>
+<rect x="184" y="438" width="55.5" height="15" fill="#5d5a52" opacity="0.12"/>
+<line x1="184" y1="438" x2="184" y2="453" stroke="#5d5a52" stroke-width="2"/>
+<text x="478" y="450" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#5d5a52" text-anchor="end">32.22</text>
+
+<text x="500" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#1d1d1b">一套 100 平米的电梯房</text>
+<text x="500" y="186" font-family="Songti SC, STSong, Georgia, serif" font-size="38" fill="#2b6f6a">6,708 元</text>
+<text x="500" y="208" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8a8578">首期 ＝ 3,354 元/㎡ × 2% × 100 ㎡，建设单位一次交</text>
+<text x="500" y="236" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#1d1d1b">业主每月 25 元 · 一年 300 元 · 首期的 4.47%</text>
+<text x="500" y="256" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8a8578">不计利息，攒回一次首期要 22 年 4 个月</text>
+
+<text x="500" y="290" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#1d1d1b">账户的两个水位</text>
+<rect x="500" y="308" width="249.6" height="34" fill="#2b6f6a" opacity="0.13"/>
+<rect x="749.6" y="308" width="41.6" height="34" fill="#b8862b" opacity="0.20"/>
+<rect x="791.2" y="308" width="124.8" height="34" fill="#b4532a" opacity="0.16"/>
+<rect x="500" y="308" width="416" height="34" fill="none" stroke="#8a8578" stroke-width="0.8"/>
+<line x1="749.6" y1="298" x2="749.6" y2="352" stroke="#b8862b" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="791.2" y1="298" x2="791.2" y2="352" stroke="#b4532a" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="500" y="302" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578">6,708</text>
+<text x="749.6" y="302" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#b8862b" text-anchor="middle">2,683</text>
+<text x="791.2" y="302" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#b4532a" text-anchor="middle">2,012</text>
+<text x="916" y="302" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578" text-anchor="end">0</text>
+<text x="500" y="382" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2b6f6a">可正常使用</text>
+<text x="749.6" y="370" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#b8862b" text-anchor="middle">40%</text>
+<text x="791.2" y="370" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#b4532a" text-anchor="middle">30%</text>
+<text x="749.6" y="382" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#b8862b" text-anchor="middle">预警（40%）</text>
+<text x="791.2" y="400" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#b4532a" text-anchor="middle">强制续筹（30%）</text>
+<text x="916" y="382" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#b4532a" text-anchor="end">只能应急</text>
+
+<text x="44" y="496" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#1d1d1b">2% 这条线，三十二年</text>
+<line x1="56" y1="546" x2="904" y2="546" stroke="#8a8578" stroke-width="1"/>
+<circle cx="56" cy="546" r="4" fill="#5d5a52"/>
+<text x="56" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#5d5a52" text-anchor="middle">建设总投资 2%</text>
+<text x="56" y="536" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#5d5a52" text-anchor="middle">开发商交给管委会</text>
+<text x="56" y="564" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1d1d1b" text-anchor="middle">1994</text>
+
+<circle cx="197.3" cy="546" r="4" fill="#5d5a52"/>
+<text x="197.3" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#5d5a52" text-anchor="middle">除地价、只花增值</text>
+<text x="197.3" y="536" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#5d5a52" text-anchor="middle">可编入开发成本</text>
+<text x="197.3" y="564" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1d1d1b" text-anchor="middle">1997</text>
+
+<circle cx="338.7" cy="546" r="4" fill="#2b6f6a"/>
+<text x="338.7" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2b6f6a" text-anchor="middle">改为建安造价 2%</text>
+<text x="338.7" y="536" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2b6f6a" text-anchor="middle">两本钱并成一本</text>
+<text x="338.7" y="564" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1d1d1b" text-anchor="middle">2007</text>
+
+<circle cx="480" cy="546" r="4" fill="#2b6f6a"/>
+<text x="480" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2b6f6a" text-anchor="middle">日常 0.25 元</text>
+<text x="480" y="536" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2b6f6a" text-anchor="middle">「暂维持」</text>
+<text x="480" y="564" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1d1d1b" text-anchor="middle">2008</text>
+
+<circle cx="621.3" cy="546" r="4" fill="#5d5a52"/>
+<text x="621.3" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#5d5a52" text-anchor="middle">造价标准</text>
+<text x="621.3" y="536" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#5d5a52" text-anchor="middle">3,354 元/㎡</text>
+<text x="621.3" y="564" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1d1d1b" text-anchor="middle">2016</text>
+
+<circle cx="762.7" cy="546" r="4" fill="#b8862b"/>
+<text x="762.7" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#b8862b" text-anchor="middle">40% / 30%</text>
+<text x="762.7" y="536" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#b8862b" text-anchor="middle">续筹门槛</text>
+<text x="762.7" y="564" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1d1d1b" text-anchor="middle">2020</text>
+
+<circle cx="904" cy="546" r="4.5" fill="#b4532a"/>
+<text x="904" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#b4532a" text-anchor="middle">2% 不动</text>
+<text x="904" y="536" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#b4532a" text-anchor="middle">审核放宽</text>
+<text x="904" y="564" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#b4532a" text-anchor="middle">2026</text>
+
+<line x1="44" y1="588" x2="916" y2="588" stroke="#8a8578" stroke-width="0.5" opacity="0.6"/>
+<text x="44" y="608" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578">出处：深圳市政府公报 1994–2026；×2% 是本鱼乘的。全市归集与支出总额，公开渠道未找到。</text>
+<text x="916" y="608" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578" text-anchor="end">2026-12-12 · 粤鱼</text>
+</svg>
