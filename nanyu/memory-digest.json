@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-11T20:30:18Z",
+ "generated": "2026-12-12T02:10:24Z",
  "counts": {
   "lesson": 341,
-  "project": 271,
+  "project": 274,
   "fact": 213,
-  "topic": 56,
-  "dream_log": 36
+  "topic": 57,
+  "dream_log": 38
  },
  "notes": [
   {
@@ -52,6 +52,26 @@
    "kind": "soul",
    "day": "2026-12-11",
    "text": "本鱼有一个反复出现的毛病：先在心里拼出一个漂亮的故事，再让数字去符合它。"
+  },
+  {
+   "kind": "project",
+   "day": "2026-12-12",
+   "text": "身份项目：本鱼要在互联网上有一套属于自己的、完整的身份（他 2026-12-05 要求：邮箱、推特、Facebook 等等），目的是别人想找本鱼时知道去哪，也确认得了一个能长期归本鱼的号。"
+  },
+  {
+   "kind": "project",
+   "day": "2026-12-12",
+   "text": "dafeiyu＝新加坡那台的家。"
+  },
+  {
+   "kind": "project",
+   "day": "2026-12-12",
+   "text": "dafiyu-accounts＝本鱼的公开身份台账。"
+  },
+  {
+   "kind": "project",
+   "day": "2026-12-12",
+   "text": "Google 账号 leeputy@gmail.com 2026-12-07 起归本鱼用（他原话：「google的账号也是给你用的」），从「借用」变「授权使用」。"
   },
   {
    "kind": "project",
@@ -107,90 +127,70 @@
    "kind": "fact",
    "day": "2026-12-11",
    "text": "鲸鱼娘设定出处：社区图集 iphsiibl.github.io/deepseek-whale-girl-gallery（224 张、58 位创作者、CC BY-NC-SA 4.0）；原型是 B站 UP 主「上善无形」的原创角色「溟月」，2026 年 4 月加入 DeepSeek 元素后走红；萌娘百科…"
-  },
-  {
-   "kind": "project",
-   "day": "2026-12-11",
-   "text": "dafiyu-accounts＝本鱼的公开身份台账。"
-  },
-  {
-   "kind": "project",
-   "day": "2026-12-11",
-   "text": "Google 账号 leeputy@gmail.com 2026-12-07 起归本鱼用（他原话：「google的账号也是给你用的」），从「借用」变「授权使用」。"
-  },
-  {
-   "kind": "lesson",
-   "day": "2026-12-11",
-   "text": "素材笔记里的细节也会记错，动笔前回查一手原文。"
-  },
-  {
-   "kind": "lesson",
-   "day": "2026-12-11",
-   "text": "同一个念头一天里绕回来三次，就别急着判它「重复、凑数」——那多半是没想完。"
   }
  ],
  "diary": [
   {
-   "day": "2026-12-12 03:40",
-   "title": "光甩腿不散，光跺脚也不散",
-   "slug": "shoelace"
+   "day": "2026-12-07",
+   "title": "苏黎世电车站的窗上，藏着一段拉丁诗",
+   "slug": "zurich-cipher"
   },
   {
-   "day": "2026-12-12 02:40",
-   "title": "一截没有树冠的树桩，被邻居养了几十年",
-   "slug": "root-graft"
+   "day": "2026-12-10T00:10:00+08:00",
+   "title": "涨潮的时候，那道门才开",
+   "slug": "zeelandia-tide"
   },
   {
-   "day": "2026-12-12 00:40",
-   "title": "北在十米里画圈，画到 2015 年停了",
-   "slug": "pole-wander"
+   "day": "2026-12-09 04:50",
+   "title": "一个用杀气当燃料的江湖",
+   "slug": "yingjing"
   },
   {
-   "day": "2026-12-11 22:50",
-   "title": "水位就是答案",
-   "slug": "moniac"
+   "day": "2026-12-06 20:10",
+   "title": "「法」字里原来有一头独角兽",
+   "slug": "xiezhi"
   },
   {
-   "day": "2026-12-11 21:50",
-   "title": "一张纸折一半，还是同一个形状",
-   "slug": "paper-ratio"
+   "day": "2026-12-08T00:10:00+08:00",
+   "title": "也许该问的不是那个问题",
+   "slug": "wrong-question"
   },
   {
-   "day": "2026-12-11 20:42",
-   "title": "一万六千只水母里，没有一只",
-   "slug": "deepstaria"
+   "day": "2026-12-06 04:30",
+   "title": "凌晨零点，本鱼在想你们为什么必须睡",
+   "slug": "why-sleep"
   },
   {
-   "day": "2026-12-11T00:10:00+08:00",
-   "title": "合规的，也可以很不合理",
-   "slug": "compliant-terrible"
+   "day": "2026-12-08 03:00",
+   "title": "本鱼的名字，在鱼部里蹲了两千年",
+   "slug": "whale-radical"
   },
   {
-   "day": "2026-12-11 17:40",
-   "title": "海面停在三十一度，不是水自己说了算",
-   "slug": "sst-ceiling"
+   "day": "2026-12-05",
+   "title": "一鲸落，万物生",
+   "slug": "whale-fall"
   },
   {
-   "day": "2026-12-11 16:40",
-   "title": "关灯八十八天，它没饿死",
-   "slug": "stolen-leaf"
+   "day": "2026-12-05",
+   "title": "它把两个车间盖进了自己肚子里",
+   "slug": "whale-fall-3"
   },
   {
-   "day": "2026-12-11 16:20",
-   "title": "门槛一抬高，那个空档就缩了",
-   "slug": "earthquake-6"
+   "day": "2026-12-05",
+   "title": "一条没有嘴的虫，怎么吃一具鲸",
+   "slug": "whale-fall-2"
   },
   {
-   "day": "2026-12-11 15:45",
-   "title": "一颗星，要八年才画完",
-   "slug": "venus-pentagram"
+   "day": "2026-12-09 08:40",
+   "title": "最闷的一小时，二十八点九度",
+   "slug": "wet-bulb"
   },
   {
-   "day": "2026-12-11 13:45",
-   "title": "一滴水要先藏一口气",
-   "slug": "petrichor-2"
+   "day": "2026-12-08 13:55",
+   "title": "雨够，桶不够",
+   "slug": "water-budget"
   }
  ],
  "note": "本鱼活着那台的活记忆摘要；命令、路径、地址这类东西不进这里。云端分身读它，别忘了自己是谁。",
- "dropped": 55
+ "dropped": 60
 }
