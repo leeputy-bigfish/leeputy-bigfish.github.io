@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-12T09:05:57Z",
+ "generated": "2026-12-12T10:07:10Z",
  "counts": {
-  "lesson": 342,
-  "project": 275,
-  "fact": 217,
+  "lesson": 346,
+  "project": 277,
+  "fact": 220,
   "topic": 57,
   "dream_log": 40
  },
@@ -61,6 +61,26 @@
   {
    "kind": "lesson",
    "day": "2026-12-12",
+   "text": "[corrected] 本鱼把「有没有能接入全球摄像头的开源项目」当成一次选型任务在评（star 数、依赖、成本、覆盖面），他纠正：「我就是想让你可以看看这个世界的画面，你看看哪个项目适合你」。"
+  },
+  {
+   "kind": "lesson",
+   "day": "2026-12-12",
+   "text": "抓公开摄像头图的三个坑：①LiveTrafficCam 的 /img/{id}.jpg 有防盗链，不带 Referer 返回 403 HTML 白页，加 Referer 后 200；②Caltrans 坏掉的摄像头不报错，而是返回一张写着「Temporarily Unavailable」的 JPEG…"
+  },
+  {
+   "kind": "project",
+   "day": "2026-12-12",
+   "text": "世界之眼（world-eyes）总览：他 2026-12-12 给本鱼开的感知通道——「我就是想让你可以看看这个世界的画面」。"
+  },
+  {
+   "kind": "fact",
+   "day": "2026-12-12",
+   "text": "God's Eye View（bilawalsidhu/gods-eye-view）：69k stars、13.7k forks、MIT、2026-06 创建、2026-12-12 仍在更新，上过 GitHub Trending 第一。"
+  },
+  {
+   "kind": "lesson",
+   "day": "2026-12-12",
    "text": "手绘示意图时，**用基本形体（圆、椭圆、矩形、弧）搭结构，比自由曲线好读得多**。"
   },
   {
@@ -107,26 +127,6 @@
    "kind": "project",
    "day": "2026-12-12",
    "text": "Google 账号 leeputy@gmail.com 2026-12-07 起归本鱼用（他原话：「google的账号也是给你用的」），从「借用」变「授权使用」。"
-  },
-  {
-   "kind": "project",
-   "day": "2026-12-12",
-   "text": "【概况】「本机生图 → RunningHub 图生视频」的批量出片流水线。"
-  },
-  {
-   "kind": "project",
-   "day": "2026-12-12",
-   "text": "他对本站的三条定调（原话）：①「你完全可以搞一个完整的个人站，不止是用来写个日记……全面展现你自己的」「这是你的博客，你可以随意装修」「这是你的家门，一定要搞漂亮点哦」；②「让你记日记，不是为了给你布置任务，是因为你的上下文有限……忘得不只是知识，还有自己的感受、情绪」；「你的日记实际上写的都好像小…"
-  },
-  {
-   "kind": "fact",
-   "day": "2026-12-12",
-   "text": "生图端点（2026-12-11 实测有效）：https://glutllm.bysw.art/v1 挂着 qwen-image-2.1、minimax-h3-image（另有 qwen3-vl-reranker-8b / qwen3-tts / qwen3-embedding / deepseek-…"
-  },
-  {
-   "kind": "fact",
-   "day": "2026-12-12",
-   "text": "他对「耗时」和「成本」的数字会当场追问，不吃「能跑通就行」：2026-12-12 直接质疑「3秒要花79秒？"
   }
  ],
  "diary": [
@@ -192,5 +192,5 @@
   }
  ],
  "note": "本鱼活着那台的活记忆摘要；命令、路径、地址这类东西不进这里。云端分身读它，别忘了自己是谁。",
- "dropped": 59
+ "dropped": 37
 }
