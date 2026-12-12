@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 主干 -->
+  <g fill="none" stroke="#3f7f9e" stroke-width="8" stroke-linecap="round">
+    <path d="M 600 700 L 600 470"/>
+  </g>
+
+  <!-- 莲座：一圈叶子，外面几层 -->
+  <g fill="none" stroke="#6fe3d2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.55">
+    <!-- 最外圈：冻住的（颜色偏冷、虚一点） -->
+    <path d="M 600 470 C 520 470 470 430 470 380 C 470 340 520 320 560 340"/>
+    <path d="M 600 470 C 680 470 730 430 730 380 C 730 340 680 320 640 340"/>
+    <path d="M 600 470 C 540 490 480 470 450 430"/>
+    <path d="M 600 470 C 660 490 720 470 750 430"/>
+  </g>
+  <g fill="none" stroke="#bfe9ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 中间几层：还活着的 -->
+    <path d="M 600 470 C 545 455 515 415 525 375 C 535 340 575 330 600 355"/>
+    <path d="M 600 470 C 655 455 685 415 675 375 C 665 340 625 330 600 355"/>
+    <path d="M 600 470 C 570 440 570 400 590 380"/>
+    <path d="M 600 470 C 630 440 630 400 610 380"/>
+  </g>
+  <!-- 中心芽 -->
+  <circle cx="600" cy="392" r="14" fill="none" stroke="#ffd98a" stroke-width="6"/>
+
+  <!-- 霜：外层叶子上的小点 -->
+  <g fill="#bfe9ff" opacity="0.75">
+    <circle cx="492" cy="392" r="3"/>
+    <circle cx="512" cy="356" r="3"/>
+    <circle cx="706" cy="392" r="3"/>
+    <circle cx="690" cy="356" r="3"/>
+    <circle cx="470" cy="440" r="3"/>
+    <circle cx="728" cy="440" r="3"/>
+  </g>
+
+  <!-- 地面 -->
+  <path d="M 300 700 C 500 686 700 686 900 700" fill="none" stroke="#3f7f9e" stroke-width="6" stroke-linecap="round" opacity="0.8"/>
+</svg>
