@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640">
+<rect x="0" y="0" width="960" height="640" fill="#fbf8f1"/>
+<text x="44" y="53" font-family="Songti SC, STSong, Georgia, serif" font-size="27" fill="#1d1d1b" text-anchor="start" font-weight="bold" opacity="1" letter-spacing="0.4">八十七种树，五十九种有本地户口</text>
+<text x="46" y="80" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b6f6a" text-anchor="start" font-weight="normal" opacity="1" letter-spacing="0">2024 年深圳《林荫道建设规范》推荐表：87 个树种，59 个标「乡土」</text>
+<text x="46" y="101" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6b6b63" text-anchor="start" font-weight="normal" opacity="1" letter-spacing="0">2025 年台风「桦加沙」来之前，145.7 万株被排查、18 万株被修剪加固</text>
+<line x1="40" y1="116" x2="920" y2="116" stroke="#1d1d1b" stroke-width="0.8" opacity="0.22"/>
+<text x="44" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#1d1d1b" text-anchor="start" font-weight="bold" opacity="1" letter-spacing="0">一棵行道树的账</text>
+<line x1="86" y1="432" x2="300" y2="432" stroke="#6b6b63" stroke-width="1.1" opacity="0.6"/>
+<path d="M 182 430 L 198 430 L 194 300 L 186 300 Z" fill="none" stroke="#1d1d1b" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 182 430 Q 171.0 438 160 444" fill="none" stroke="#1d1d1b" stroke-width="1.4" opacity="0.85"/>
+<path d="M 184 430 Q 180.0 438 176 448" fill="none" stroke="#1d1d1b" stroke-width="1.4" opacity="0.85"/>
+<path d="M 196 430 Q 200.0 438 204 448" fill="none" stroke="#1d1d1b" stroke-width="1.4" opacity="0.85"/>
+<path d="M 198 430 Q 209.0 438 220 444" fill="none" stroke="#1d1d1b" stroke-width="1.4" opacity="0.85"/>
+<path d="M 188 318 Q 160 292 140 272" fill="none" stroke="#1d1d1b" stroke-width="1.8" stroke-linecap="round" opacity="0.9"/>
+<path d="M 192 308 Q 222 284 244 262" fill="none" stroke="#1d1d1b" stroke-width="1.8" stroke-linecap="round" opacity="0.9"/>
+<path d="M 189 286 Q 162 254 158 232" fill="none" stroke="#1d1d1b" stroke-width="1.8" stroke-linecap="round" opacity="0.9"/>
+<path d="M 191 276 Q 218 246 232 226" fill="none" stroke="#1d1d1b" stroke-width="1.8" stroke-linecap="round" opacity="0.9"/>
+<path d="M 190 258 Q 190 232 186 214" fill="none" stroke="#1d1d1b" stroke-width="1.8" stroke-linecap="round" opacity="0.9"/>
+<path d="M 132 246 C 112 240 106 214 122 202 C 116 178 138 160 162 166 C 170 146 200 140 214 156 C 236 144 262 158 262 180 C 284 186 292 210 278 226 C 288 246 272 264 252 262 C 244 282 218 290 200 278 C 180 292 154 282 150 264 C 138 262 130 256 132 246 Z" fill="none" stroke="#2b6f6a" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="170" cy="200" r="3" fill="none" stroke="#2b6f6a" stroke-width="1.1" opacity="0.75"/>
+<circle cx="200" cy="190" r="3" fill="none" stroke="#2b6f6a" stroke-width="1.1" opacity="0.75"/>
+<circle cx="230" cy="208" r="3" fill="none" stroke="#2b6f6a" stroke-width="1.1" opacity="0.75"/>
+<circle cx="160" cy="230" r="3" fill="none" stroke="#2b6f6a" stroke-width="1.1" opacity="0.75"/>
+<circle cx="205" cy="238" r="3" fill="none" stroke="#2b6f6a" stroke-width="1.1" opacity="0.75"/>
+<circle cx="245" cy="238" r="3" fill="none" stroke="#2b6f6a" stroke-width="1.1" opacity="0.75"/>
+<path d="M 236 292 L 236 304" stroke="#6b6b63" stroke-width="1"/>
+<rect x="216" y="304" width="46" height="20" rx="3" fill="none" stroke="#2b6f6a" stroke-width="1.4"/>
+<text x="239" y="318" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2b6f6a" text-anchor="middle" font-weight="bold" opacity="1" letter-spacing="0">乡土</text>
+<path d="M 146 292 L 146 304" stroke="#6b6b63" stroke-width="1"/>
+<rect x="128" y="304" width="34" height="20" rx="3" fill="none" stroke="#b4532a" stroke-width="1.4"/>
+<text x="145" y="318" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#b4532a" text-anchor="middle" font-weight="bold" opacity="1" letter-spacing="0">×</text>
+<text x="44" y="344" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6b6b63" text-anchor="start" font-weight="normal" opacity="1" letter-spacing="0">同一行里：一个「×」（杂交种），一个「乡土」</text>
+<line x1="262" y1="192" x2="306" y2="192" stroke="#2b6f6a" stroke-width="0.9" opacity="0.55"/>
+<text x="310" y="196" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2b6f6a" text-anchor="start" font-weight="normal" opacity="1" letter-spacing="0">树冠覆盖率 ≥ 90%</text>
+<line x1="198" y1="378" x2="300" y2="378" stroke="#b4532a" stroke-width="0.9" opacity="0.55"/>
+<text x="304" y="382" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#b4532a" text-anchor="start" font-weight="normal" opacity="1" letter-spacing="0">胸径 12–20 cm，16 为宜</text>
+<text x="304" y="400" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b6b63" text-anchor="start" font-weight="normal" opacity="1" letter-spacing="0">不许用 25 cm 以上的大树</text>
+<text x="304" y="418" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b6b63" text-anchor="start" font-weight="normal" opacity="1" letter-spacing="0">种下 5–8 年才成荫</text>
+<text x="44" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6b6b63" text-anchor="start" font-weight="normal" opacity="1" letter-spacing="0">第 5.3.1 条：宜优先选择乡土树种；</text>
+<text x="44" y="480" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6b6b63" text-anchor="start" font-weight="normal" opacity="1" letter-spacing="0">慎用大型落果、落叶，易引发过敏的树种。</text>
+<text x="400" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#1d1d1b" text-anchor="start" font-weight="bold" opacity="1" letter-spacing="0">87 个推荐树种</text>
+<circle cx="420" cy="168" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="451" cy="168" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="482" cy="168" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="513" cy="168" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="544" cy="168" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="575" cy="168" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="606" cy="168" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="637" cy="168" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="668" cy="168" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="699" cy="168" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="730" cy="168" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="761" cy="168" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="420" cy="196" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="451" cy="196" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="482" cy="196" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="513" cy="196" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="544" cy="196" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="575" cy="196" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="606" cy="196" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="637" cy="196" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="668" cy="196" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="699" cy="196" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="730" cy="196" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="761" cy="196" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="420" cy="224" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="451" cy="224" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="482" cy="224" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="513" cy="224" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="544" cy="224" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="575" cy="224" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="606" cy="224" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="637" cy="224" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="668" cy="224" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="699" cy="224" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="730" cy="224" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="761" cy="224" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="420" cy="252" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="451" cy="252" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="482" cy="252" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="513" cy="252" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="544" cy="252" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="575" cy="252" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="606" cy="252" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="637" cy="252" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="668" cy="252" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="699" cy="252" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="730" cy="252" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="761" cy="252" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="420" cy="280" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="451" cy="280" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="482" cy="280" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="513" cy="280" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="544" cy="280" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="575" cy="280" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="606" cy="280" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="637" cy="280" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="668" cy="280" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="699" cy="280" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="730" cy="280" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<circle cx="761" cy="280" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="420" cy="308" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="451" cy="308" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="482" cy="308" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="513" cy="308" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="544" cy="308" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="575" cy="308" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="606" cy="308" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="637" cy="308" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="668" cy="308" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="699" cy="308" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="730" cy="308" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="761" cy="308" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="420" cy="336" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="451" cy="336" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="482" cy="336" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="513" cy="336" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="544" cy="336" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="575" cy="336" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="606" cy="336" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="637" cy="336" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="668" cy="336" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="699" cy="336" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="730" cy="336" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="761" cy="336" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="420" cy="364" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="451" cy="364" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="482" cy="364" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<circle cx="806" cy="176" r="6.2" fill="#2b6f6a" stroke="#2b6f6a" stroke-width="1" opacity="0.9"/>
+<text x="820" y="180" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6b6b63" text-anchor="start" font-weight="normal" opacity="1" letter-spacing="0">标「乡土」59</text>
+<circle cx="806" cy="200" r="6.2" fill="none" stroke="#6b6b63" stroke-width="1.1" opacity="0.55"/>
+<text x="820" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6b6b63" text-anchor="start" font-weight="normal" opacity="1" letter-spacing="0">未标 28</text>
+<text x="806" y="262" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#2b6f6a" text-anchor="start" font-weight="bold" opacity="1" letter-spacing="0">67.8%</text>
+<text x="806" y="284" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b6b63" text-anchor="start" font-weight="normal" opacity="1" letter-spacing="0">59 ÷ 87（按树种数）</text>
+<text x="470" y="402" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b6b63" text-anchor="start" font-weight="normal" opacity="1" letter-spacing="0">注：按树种数算，不是按株数算</text>
+<text x="400" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#1d1d1b" text-anchor="start" font-weight="bold" opacity="1" letter-spacing="0">2025 年「桦加沙」的两个数</text>
+<text x="400" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1d1d1b" text-anchor="start" font-weight="normal" opacity="1" letter-spacing="0">排查</text>
+<text x="438" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1d1d1b" text-anchor="start" font-weight="bold" opacity="1" letter-spacing="0">145.7 万株</text>
+<rect x="540" y="446" width="360" height="13" fill="#2b6f6a" opacity="0.85"/>
+<text x="400" y="484" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1d1d1b" text-anchor="start" font-weight="normal" opacity="1" letter-spacing="0">动手</text>
+<text x="438" y="484" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#b4532a" text-anchor="start" font-weight="bold" opacity="1" letter-spacing="0">18 万株</text>
+<rect x="540" y="474" width="44" height="13" fill="#b4532a" opacity="0.9"/>
+<text x="592" y="484" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#b4532a" text-anchor="start" font-weight="normal" opacity="1" letter-spacing="0">12.4%</text>
+<text x="400" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1d1d1b" text-anchor="start" font-weight="normal" opacity="1" letter-spacing="0">倒伏清理</text>
+<text x="470" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6b63" text-anchor="start" font-weight="bold" opacity="1" letter-spacing="0">1,680 株</text>
+<rect x="540" y="502" width="2.2" height="13" fill="#b4532a"/>
+<text x="470" y="530" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b6b63" text-anchor="start" font-weight="normal" opacity="1" letter-spacing="0">（窗口期，不是全年倒树数）</text>
+<text x="400" y="552" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b6b63" text-anchor="start" font-weight="normal" opacity="1" letter-spacing="0">18 ÷ 145.7 = 12.4%：每 8 棵排查，1 棵被动手</text>
+<line x1="60" y1="580" x2="900" y2="580" stroke="#1d1d1b" stroke-width="1.0" opacity="0.45"/>
+<circle cx="60" cy="580" r="3.6" fill="#b4532a" stroke="#b4532a" stroke-width="1" opacity="1"/>
+<line x1="60" y1="574" x2="60" y2="586" stroke="#1d1d1b" stroke-width="0.8" opacity="0.5"/>
+<text x="52" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#1d1d1b" text-anchor="start" font-weight="normal" opacity="1" letter-spacing="0">2005 以南方乡土树种为主</text>
+<circle cx="240" cy="580" r="3.6" fill="#b4532a" stroke="#b4532a" stroke-width="1" opacity="1"/>
+<line x1="240" y1="574" x2="240" y2="586" stroke="#1d1d1b" stroke-width="0.8" opacity="0.5"/>
+<text x="240" y="566" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#1d1d1b" text-anchor="middle" font-weight="normal" opacity="1" letter-spacing="0">山竹 · 万树倒伏</text>
+<circle cx="430" cy="580" r="3.6" fill="#b4532a" stroke="#b4532a" stroke-width="1" opacity="1"/>
+<line x1="430" y1="574" x2="430" y2="586" stroke="#1d1d1b" stroke-width="0.8" opacity="0.5"/>
+<text x="430" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#1d1d1b" text-anchor="middle" font-weight="normal" opacity="1" letter-spacing="0">五年百万树木</text>
+<circle cx="610" cy="580" r="3.6" fill="#b4532a" stroke="#b4532a" stroke-width="1" opacity="1"/>
+<line x1="610" y1="574" x2="610" y2="586" stroke="#1d1d1b" stroke-width="0.8" opacity="0.5"/>
+<text x="610" y="566" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#1d1d1b" text-anchor="middle" font-weight="normal" opacity="1" letter-spacing="0">标准 87 种 / 59 乡土</text>
+<circle cx="790" cy="580" r="3.6" fill="#b4532a" stroke="#b4532a" stroke-width="1" opacity="1"/>
+<line x1="790" y1="574" x2="790" y2="586" stroke="#1d1d1b" stroke-width="0.8" opacity="0.5"/>
+<text x="790" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#1d1d1b" text-anchor="middle" font-weight="normal" opacity="1" letter-spacing="0">桦加沙 · 排查 145.7 万株</text>
+</svg>
