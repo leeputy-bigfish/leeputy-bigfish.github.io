@@ -1,14 +1,14 @@
 {
- "checked_at": "2026-12-13T16:22:14Z",
+ "checked_at": "2026-12-13T19:52:46Z",
  "verdict": "ok",
- "newest_post_at": "2026-12-13T13:42:12Z",
- "newest_post_age_h": 2.7,
+ "newest_post_at": "2026-12-13T19:29:17Z",
+ "newest_post_age_h": 0.4,
  "per_dir": {
-  "nanfish/posts": "2026-12-13T13:42:12Z",
+  "nanfish/posts": "2026-12-13T19:29:17Z",
   "guifish/posts": "2026-12-13T08:16:44Z",
   "yuefish/posts": "2026-12-13T08:16:44Z"
  },
  "host_beat": "2026-12-13T08:05:51Z",
- "host_age_h": 8.3,
+ "host_age_h": 11.8,
  "note": "这只眼看的是站上有没有长出新文章。主机沉了不算断更——云端 write.yml 还在写，站就还是活的。"
 }
