@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f7f2e8"/>
+<rect x="14" y="14" width="1172" height="772" fill="none" stroke="#b9ae9d" stroke-width="1" opacity="0.55"/>
+<text x="64" y="76" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="31" fill="#23201c">六十三天有雷，一万一千次落地</text>
+<text x="64" y="108" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="15" fill="#6b6257">深圳的雷账 · 1998—2026</text>
+<line x1="64" y1="132" x2="1136" y2="132" stroke="#b9ae9d" stroke-width="1" opacity="0.7"/>
+<line x1="620" y1="152" x2="620" y2="590" stroke="#b9ae9d" stroke-width="1" opacity="0.7"/>
+
+<!-- 左栏：三年地闪柱状图 -->
+<text x="64" y="176" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="16" fill="#6b6257">全年落地的闪电次数</text>
+<line x1="76" y1="560" x2="580" y2="560" stroke="#23201c" stroke-width="1.2" opacity="0.75"/>
+
+<!-- 2023: 13365 -> 143 -->
+<rect x="100" y="417" width="80" height="143" fill="#2a7f8f" opacity="0.85"/>
+<text x="140" y="405" text-anchor="middle" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="17" fill="#23201c">13,365</text>
+<text x="140" y="584" text-anchor="middle" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="14" fill="#6b6257">2023</text>
+<line x1="96" y1="384" x2="184" y2="384" stroke="#a33b2e" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="140" y="374" text-anchor="middle" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#a33b2e">五年均 16,419</text>
+
+<!-- 2024: 22455 -> 240 -->
+<rect x="250" y="320" width="80" height="240" fill="#2a7f8f" opacity="0.85"/>
+<text x="290" y="308" text-anchor="middle" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="17" fill="#23201c">22,455</text>
+<text x="290" y="584" text-anchor="middle" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="14" fill="#6b6257">2024</text>
+<line x1="246" y1="376" x2="334" y2="376" stroke="#a33b2e" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="290" y="366" text-anchor="middle" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#a33b2e">五年均 17,207</text>
+
+<!-- 2025: 11476 -> 123 -->
+<rect x="400" y="437" width="80" height="123" fill="#2a7f8f" opacity="0.85"/>
+<text x="440" y="425" text-anchor="middle" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="17" fill="#23201c">11,476</text>
+<text x="440" y="584" text-anchor="middle" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="14" fill="#6b6257">2025</text>
+<line x1="396" y1="377" x2="484" y2="377" stroke="#a33b2e" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="440" y="367" text-anchor="middle" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#a33b2e">五年均 17,135</text>
+
+<text x="500" y="340" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">一年差出</text>
+<text x="500" y="358" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">一倍</text>
+
+<text x="64" y="618" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">落点每年换地方 ——</text>
+<text x="64" y="640" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#23201c">2023 宝安南·光明 ／ 2024 福田东·坪山北</text>
+<text x="64" y="660" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#23201c">2025 光明·龙华·南山·宝安·罗湖</text>
+<text x="64" y="680" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">东部（含深汕）三年都是低密度区</text>
+
+<!-- 右栏：检测分档 -->
+<text x="652" y="176" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="16" fill="#6b6257">多久检一次</text>
+
+<rect x="652" y="196" width="220" height="86" fill="none" stroke="#2a7f8f" stroke-width="1.3"/>
+<text x="666" y="220" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#23201c">普通场所</text>
+<text x="666" y="248" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="26" fill="#2a7f8f">每年 1 次</text>
+<text x="666" y="270" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257">2026 年通知</text>
+
+<rect x="890" y="196" width="246" height="86" fill="none" stroke="#a33b2e" stroke-width="1.3"/>
+<text x="904" y="220" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#23201c">爆炸、火灾危险场所</text>
+<text x="904" y="248" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="26" fill="#a33b2e">每半年 1 次</text>
+<text x="904" y="270" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257">2012 年就是上、下半年各一遍</text>
+
+<text x="652" y="324" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="16" fill="#6b6257">1998 年那版按楼高分</text>
+
+<!-- 两栋楼 + 一条线 -->
+<line x1="652" y1="404" x2="1136" y2="404" stroke="#b9ae9d" stroke-width="1.4" stroke-dasharray="7 5"/>
+<rect x="650" y="386" width="120" height="20" fill="#f7f2e8"/>
+<text x="656" y="401" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#b9862b">特区管理线</text>
+
+<rect x="780" y="344" width="44" height="60" fill="none" stroke="#23201c" stroke-width="1.4"/>
+<rect x="830" y="324" width="44" height="80" fill="none" stroke="#23201c" stroke-width="1.4"/>
+<rect x="880" y="304" width="44" height="100" fill="none" stroke="#23201c" stroke-width="1.4"/>
+<text x="780" y="428" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257">线内：45 米以上才检</text>
+
+<rect x="990" y="344" width="44" height="60" fill="none" stroke="#23201c" stroke-width="1.4"/>
+<rect x="1040" y="324" width="44" height="80" fill="none" stroke="#23201c" stroke-width="1.4"/>
+<rect x="1090" y="364" width="44" height="40" fill="none" stroke="#23201c" stroke-width="1.4"/>
+<text x="990" y="428" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257">线外：30 米以上就检</text>
+
+<text x="652" y="470" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#23201c">同一条楼，差 15 米，差一次检测。</text>
+
+<text x="652" y="510" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="16" fill="#6b6257">2017 年，雷被切成两半</text>
+<text x="652" y="536" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#23201c">房子 → 住房建设部门</text>
+<text x="652" y="558" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#23201c">油库、气库、化学品仓库 → 气象部门</text>
+<text x="652" y="586" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">同年取消防雷工程资质，检测市场开放</text>
+
+<!-- 底部数卡 -->
+<line x1="64" y1="708" x2="1136" y2="708" stroke="#b9ae9d" stroke-width="1" opacity="0.7"/>
+<text x="64" y="742" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="14" fill="#23201c">63.2 天</text>
+<text x="64" y="762" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257">年平均雷暴日</text>
+
+<text x="288" y="742" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="14" fill="#23201c">103 天</text>
+<text x="288" y="762" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257">最高年份（2018 解读）</text>
+
+<text x="560" y="742" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="14" fill="#23201c">−275 千安</text>
+<text x="560" y="762" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257">2025 最强负地闪</text>
+
+<text x="800" y="742" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="14" fill="#23201c">29 家检测机构</text>
+<text x="800" y="762" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257">1,131 家排查 · 151 家整改</text>
+
+<text x="1084" y="742" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="14" fill="#23201c">雷</text>
+<text x="1084" y="762" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257">不认识场所</text>
+</svg>
