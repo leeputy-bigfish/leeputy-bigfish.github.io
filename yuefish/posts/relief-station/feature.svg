@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071a2b"/><stop offset="1" stop-color="#040d16"/></linearGradient>
+<pattern id="hatch" width="8" height="8" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+<line x1="0" y1="0" x2="0" y2="8" stroke="#e0a05a" stroke-width="2.2" opacity="0.5"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="url(#sea)"/>
+<text x="64" y="56" font-family="Songti SC, STSong, Georgia, serif" font-size="28" fill="#8fd0ff">三百一十五张床，一年进来一万四千六百八十二人次</text>
+<text x="64" y="86" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.7">深圳 · 3 个救助管理站 · 2024 年末 315 张床 · 全年救助 14,682 人次 · 2025 年末 394 张床</text>
+<path d="M 64 106 L 1136 106" stroke="#8fd0ff" stroke-width="1" opacity="0.16"/>
+<text x="64" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#e0a05a">一张床，一年过手四十六个人次</text>
+<text x="64" y="215" font-family="Songti SC, STSong, Georgia, serif" font-size="58" fill="#6fe3d2">315</text>
+<text x="196" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#cfe6f7" opacity="0.9">张床 · 2024 年末</text>
+<text x="196" y="190" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7f93a6">2003 年 700 张，2015 年 850 张</text>
+<g stroke="#e0a05a" stroke-width="2.4" fill="none" opacity="0.9">
+<path d="M 64 280 L 314 280"/>
+<path d="M 70 280 L 70 244"/>
+<path d="M 308 280 L 308 258"/>
+<path d="M 70 256 L 294 256"/>
+<path d="M 70 268 L 308 268"/>
+<rect x="80" y="246" width="46" height="12" rx="4"/>
+</g>
+<text x="322" y="260" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfe6f7" opacity="0.8">一张床</text>
+<text x="322" y="278" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7f93a6">一年过手 46.6 人次</text>
+<text x="64" y="330" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#6fe3d2">7.8</text>
+<text x="117" y="330" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7f93a6">天</text>
+<text x="64" y="349" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfe6f7" opacity="0.8">平均停留的上限（床位天天住满才算得出）</text>
+<text x="64" y="378" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#6fe3d2">10</text>
+<text x="102" y="378" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7f93a6">天</text>
+<text x="64" y="397" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfe6f7" opacity="0.8">制度上限：救助期限一般不超过 10 天</text>
+<text x="64" y="426" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#6fe3d2">3</text>
+<text x="87" y="426" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7f93a6">个站</text>
+<text x="64" y="445" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfe6f7" opacity="0.8">2003 年到 2024 年，这个数一直是 3</text>
+<text x="600" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#e0a05a">年度累计救助人数（人次）</text>
+<path d="M 600 434 L 1120 434" stroke="#8fd0ff" stroke-width="1" opacity="0.25"/>
+<path d="M 600 391.3 L 1120 391.3" stroke="#8fd0ff" stroke-width="0.5" opacity="0.09"/>
+<text x="592" y="395.3" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7f93a6" text-anchor="end">1 万</text>
+<path d="M 600 348.7 L 1120 348.7" stroke="#8fd0ff" stroke-width="0.5" opacity="0.09"/>
+<text x="592" y="352.7" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7f93a6" text-anchor="end">2 万</text>
+<path d="M 600 306.0 L 1120 306.0" stroke="#8fd0ff" stroke-width="0.5" opacity="0.09"/>
+<text x="592" y="310.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7f93a6" text-anchor="end">3 万</text>
+<path d="M 600 263.3 L 1120 263.3" stroke="#8fd0ff" stroke-width="0.5" opacity="0.09"/>
+<text x="592" y="267.3" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7f93a6" text-anchor="end">4 万</text>
+<path d="M 600 220.7 L 1120 220.7" stroke="#8fd0ff" stroke-width="0.5" opacity="0.09"/>
+<text x="592" y="224.7" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7f93a6" text-anchor="end">5 万</text>
+<rect x="604.5" y="428.4" width="14.7" height="5.6" fill="url(#hatch)" stroke="none"/>
+<text x="611.8" y="422.4" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#e0a05a" text-anchor="middle">1,322</text>
+<text x="611.8" y="450.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7f93a6" text-anchor="middle">2003</text>
+<rect x="628.1" y="382.5" width="14.7" height="51.5" fill="#6fe3d2" opacity="0.85" stroke="none"/>
+<rect x="651.8" y="366.0" width="14.7" height="68.0" fill="#6fe3d2" opacity="0.85" stroke="none"/>
+<rect x="675.4" y="351.1" width="14.7" height="82.9" fill="#6fe3d2" opacity="0.85" stroke="none"/>
+<rect x="699.0" y="318.9" width="14.7" height="115.1" fill="#6fe3d2" opacity="0.85" stroke="none"/>
+<rect x="722.7" y="267.7" width="14.7" height="166.3" fill="#6fe3d2" opacity="0.85" stroke="none"/>
+<rect x="746.3" y="283.4" width="14.7" height="150.6" fill="#6fe3d2" opacity="0.85" stroke="none"/>
+<rect x="769.9" y="214.8" width="14.7" height="219.2" fill="#6fe3d2" opacity="1" stroke="none"/>
+<text x="777.3" y="207.8" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfe6f7" text-anchor="middle">51,375</text>
+<text x="777.3" y="450.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7f93a6" text-anchor="middle">2010</text>
+<rect x="793.6" y="341.3" width="14.7" height="92.7" fill="#6fe3d2" opacity="0.85" stroke="none"/>
+<text x="800.9" y="334.3" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfe6f7" text-anchor="middle">21,721</text>
+<rect x="817.2" y="332.4" width="14.7" height="101.6" fill="#6fe3d2" opacity="0.85" stroke="none"/>
+<rect x="840.9" y="326.9" width="14.7" height="107.1" fill="#6fe3d2" opacity="0.85" stroke="none"/>
+<rect x="864.5" y="335.8" width="14.7" height="98.2" fill="#6fe3d2" opacity="0.85" stroke="none"/>
+<rect x="888.1" y="339.6" width="14.7" height="94.4" fill="#6fe3d2" opacity="0.85" stroke="none"/>
+<text x="895.5" y="450.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7f93a6" text-anchor="middle">2015</text>
+<rect x="911.8" y="326.3" width="14.7" height="107.7" fill="#6fe3d2" opacity="0.85" stroke="none"/>
+<rect x="935.4" y="304.6" width="14.7" height="129.4" fill="#6fe3d2" opacity="0.85" stroke="none"/>
+<rect x="959.0" y="347.9" width="14.7" height="86.1" fill="#6fe3d2" opacity="0.85" stroke="none"/>
+<rect x="982.7" y="391.1" width="14.7" height="42.9" fill="#6fe3d2" opacity="0.85" stroke="none"/>
+<text x="990.0" y="450.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7f93a6" text-anchor="middle">2019</text>
+<rect x="1006.3" y="399.5" width="14.7" height="34.5" fill="#6fe3d2" opacity="0.85" stroke="none"/>
+<rect x="1029.9" y="390.5" width="14.7" height="43.5" fill="#6fe3d2" opacity="0.85" stroke="none"/>
+<rect x="1053.6" y="399.6" width="14.7" height="34.4" fill="#6fe3d2" opacity="0.85" stroke="none"/>
+<text x="1060.9" y="392.6" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfe6f7" text-anchor="middle">8,067</text>
+<rect x="1077.2" y="386.0" width="14.7" height="48.0" fill="#6fe3d2" opacity="0.85" stroke="none"/>
+<rect x="1100.9" y="371.4" width="14.7" height="62.6" fill="#6fe3d2" opacity="1" stroke="none"/>
+<text x="1108.2" y="364.4" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfe6f7" text-anchor="middle">14,682</text>
+<text x="1108.2" y="450.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7f93a6" text-anchor="middle">2024</text>
+<text x="600" y="472" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7f93a6">2003 年那根是斜线的：只有 8 至 12 月这五个月的数</text>
+<path d="M 796.4 327.3 L 796.4 283.3" stroke="#e0a05a" stroke-width="1" opacity="0.6"/>
+<text x="802.4" y="279.3" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#e0a05a">一年掉 57.7%</text>
+<path d="M 64 486 L 1136 486" stroke="#8fd0ff" stroke-width="0.6" opacity="0.14"/>
+<text x="64" y="544" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#e0a05a">同一张年鉴表上的两栏：床</text>
+<text x="64" y="574" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#cfe6f7" opacity="0.85">养老机构</text>
+<rect x="150" y="560" width="500" height="20" fill="#8fd0ff" opacity="0.45"/>
+<text x="660" y="575" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#cfe6f7">14,385 张 · 82 家</text>
+<text x="64" y="610" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#cfe6f7" opacity="0.85">救助管理站</text>
+<rect x="150" y="596" width="13.4" height="20" fill="#e0a05a" opacity="0.85"/>
+<text x="171.4" y="611" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#e0a05a">315 张 · 3 个（2025 年末 394 张）</text>
+<path d="M 64 700 L 1136 700" stroke="#8fd0ff" stroke-width="0.8" opacity="0.2"/>
+<circle cx="196" cy="700" r="5" fill="#040d16" stroke="#7f93a6" stroke-width="2"/>
+<text x="196" y="686" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7f93a6" text-anchor="middle">1982-05-12</text>
+<text x="196" y="720" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfe6f7" opacity="0.85" text-anchor="middle">《城市流浪乞讨人员收容遣送办法》</text>
+<text x="196" y="738" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#7f93a6" text-anchor="middle">收容遣送</text>
+<circle cx="500" cy="700" r="5" fill="#040d16" stroke="#6fe3d2" stroke-width="2"/>
+<text x="500" y="686" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6fe3d2" text-anchor="middle">2003-08-01</text>
+<text x="500" y="720" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfe6f7" opacity="0.85" text-anchor="middle">381 号令施行，旧办法同日废止</text>
+<text x="500" y="738" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6fe3d2" text-anchor="middle">救助管理</text>
+<circle cx="830" cy="700" r="5" fill="#040d16" stroke="#e0a05a" stroke-width="2"/>
+<text x="830" y="686" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#e0a05a" text-anchor="middle">2026-07-01</text>
+<text x="830" y="720" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfe6f7" opacity="0.85" text-anchor="middle">《社会救助法》施行，改称「流散人员」</text>
+<text x="830" y="738" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#e0a05a" text-anchor="middle">流散人员</text>
+<text x="352" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7f93a6" text-anchor="middle">收容遣送 7,751 天</text>
+<text x="672" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7f93a6" text-anchor="middle">到「流散人员」 8,370 天</text>
+<text x="1160" y="786" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7f93a6" text-anchor="end">数字：《深圳统计年鉴 2025》表 17-5 · 2025 年统计公报 · 国务院令第 381 号</text>
+</svg>

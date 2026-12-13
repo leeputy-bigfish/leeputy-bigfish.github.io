@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071a2b"/><stop offset="1" stop-color="#040d16"/></linearGradient></defs>
+<rect width="1200" height="800" fill="url(#sea)"/>
+<text x="64" y="56" font-family="Songti SC, STSong, Georgia, serif" font-size="29" fill="#8fd0ff">五百九十二分，两个户口</text>
+<text x="64" y="86" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.72">深圳 2026 中考第一批 · 96 所高中 · AC 类（深户）与 D 类（非深户）两套分数线 · 本鱼按住宿线逐行比对</text>
+<path d="M 64 106 L 1136 106" stroke="#8fd0ff" stroke-width="1" opacity="0.16"/>
+<text x="120" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#e0a05a">D 类线比 AC 类线高多少（分）</text>
+<text x="120" y="168" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7f93a6">每一点一所高中 · 竖轴 0 以上的点＝非深户要多考的分</text>
+<path d="M 452 143 L 476 143" stroke="#f0c27a" stroke-width="2.4" opacity="0.9"/>
+<text x="482" y="147" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#f0c27a">按分数段的平均差</text>
+<path d="M 120 190 L 120 600 L 680 600" fill="none" stroke="#8fd0ff" stroke-width="0.8" opacity="0.25"/>
+<path d="M 120 590.0 L 680 590.0" stroke="#8fd0ff" stroke-width="0.5" opacity="0.07" stroke-dasharray="0 0"/>
+<text x="110" y="594.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7f93a6" text-anchor="end">-5</text>
+<path d="M 120 540.0 L 680 540.0" stroke="#8fd0ff" stroke-width="0.5" opacity="0.22" stroke-dasharray="6 5"/>
+<text x="110" y="544.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7f93a6" text-anchor="end">0</text>
+<path d="M 120 490.0 L 680 490.0" stroke="#8fd0ff" stroke-width="0.5" opacity="0.07" stroke-dasharray="0 0"/>
+<text x="110" y="494.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7f93a6" text-anchor="end">5</text>
+<path d="M 120 440.0 L 680 440.0" stroke="#8fd0ff" stroke-width="0.5" opacity="0.07" stroke-dasharray="0 0"/>
+<text x="110" y="444.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7f93a6" text-anchor="end">10</text>
+<path d="M 120 390.0 L 680 390.0" stroke="#8fd0ff" stroke-width="0.5" opacity="0.07" stroke-dasharray="0 0"/>
+<text x="110" y="394.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7f93a6" text-anchor="end">15</text>
+<path d="M 120 340.0 L 680 340.0" stroke="#8fd0ff" stroke-width="0.5" opacity="0.07" stroke-dasharray="0 0"/>
+<text x="110" y="344.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7f93a6" text-anchor="end">20</text>
+<path d="M 120 290.0 L 680 290.0" stroke="#8fd0ff" stroke-width="0.5" opacity="0.07" stroke-dasharray="0 0"/>
+<text x="110" y="294.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7f93a6" text-anchor="end">25</text>
+<path d="M 120 240.0 L 680 240.0" stroke="#8fd0ff" stroke-width="0.5" opacity="0.07" stroke-dasharray="0 0"/>
+<text x="110" y="244.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7f93a6" text-anchor="end">30</text>
+<path d="M 120 190.0 L 680 190.0" stroke="#8fd0ff" stroke-width="0.5" opacity="0.07" stroke-dasharray="0 0"/>
+<text x="110" y="194.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7f93a6" text-anchor="end">35</text>
+<text x="120.0" y="618" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7f93a6" text-anchor="middle">480</text>
+<text x="260.0" y="618" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7f93a6" text-anchor="middle">510</text>
+<text x="400.0" y="618" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7f93a6" text-anchor="middle">540</text>
+<text x="540.0" y="618" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7f93a6" text-anchor="middle">570</text>
+<text x="680.0" y="618" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7f93a6" text-anchor="middle">600</text>
+<text x="680" y="640" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7f93a6" text-anchor="end">AC 类住宿线（分）→</text>
+<path d="M 187.7 330.0 L 304.3 432.0 L 397.7 510.0 L 491.0 531.0 L 607.7 540.0" fill="none" stroke="#f0c27a" stroke-width="2.4" opacity="0.9"/>
+<rect x="183.7" y="326.0" width="8" height="8" fill="#f0c27a" transform="rotate(45 187.7 330.0)"/>
+<rect x="300.3" y="428.0" width="8" height="8" fill="#f0c27a" transform="rotate(45 304.3 432.0)"/>
+<rect x="393.7" y="506.0" width="8" height="8" fill="#f0c27a" transform="rotate(45 397.7 510.0)"/>
+<rect x="487.0" y="527.0" width="8" height="8" fill="#f0c27a" transform="rotate(45 491.0 531.0)"/>
+<rect x="603.7" y="536.0" width="8" height="8" fill="#f0c27a" transform="rotate(45 607.7 540.0)"/>
+<circle cx="642.7" cy="540.0" r="4.6" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="204.0" cy="310.0" r="4.6" fill="#e0a05a" opacity="0.9"/>
+<circle cx="176.0" cy="290.0" r="4.6" fill="#e0a05a" opacity="0.9"/>
+<circle cx="199.3" cy="300.0" r="4.6" fill="#e0a05a" opacity="0.9"/>
+<circle cx="633.3" cy="540.0" r="4.6" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="544.7" cy="530.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="334.7" cy="500.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="241.3" cy="310.0" r="4.6" fill="#e0a05a" opacity="0.9"/>
+<circle cx="325.3" cy="510.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="334.7" cy="560.0" r="4.2" fill="#9d8ac9" opacity="0.8"/>
+<circle cx="619.3" cy="540.0" r="4.6" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="535.3" cy="550.0" r="4.2" fill="#9d8ac9" opacity="0.8"/>
+<circle cx="334.7" cy="510.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="423.3" cy="570.0" r="4.2" fill="#9d8ac9" opacity="0.8"/>
+<circle cx="302.0" cy="420.0" r="4.6" fill="#e0a05a" opacity="0.9"/>
+<circle cx="302.0" cy="450.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="619.3" cy="540.0" r="4.6" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="526.0" cy="560.0" r="4.2" fill="#9d8ac9" opacity="0.8"/>
+<circle cx="479.3" cy="530.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="386.0" cy="520.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="446.7" cy="540.0" r="4.6" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="428.0" cy="540.0" r="4.6" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="418.7" cy="580.0" r="4.2" fill="#9d8ac9" opacity="0.8"/>
+<circle cx="260.0" cy="350.0" r="4.6" fill="#e0a05a" opacity="0.9"/>
+<circle cx="292.7" cy="350.0" r="4.6" fill="#e0a05a" opacity="0.9"/>
+<circle cx="596.0" cy="540.0" r="4.6" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="460.7" cy="510.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="516.7" cy="520.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="558.7" cy="540.0" r="4.6" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="246.0" cy="360.0" r="4.6" fill="#e0a05a" opacity="0.9"/>
+<circle cx="563.3" cy="540.0" r="4.6" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="395.3" cy="480.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="208.7" cy="320.0" r="4.6" fill="#e0a05a" opacity="0.9"/>
+<circle cx="446.7" cy="550.0" r="4.2" fill="#9d8ac9" opacity="0.8"/>
+<circle cx="582.0" cy="540.0" r="4.6" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="526.0" cy="540.0" r="4.6" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="353.3" cy="490.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="568.0" cy="540.0" r="4.6" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="516.7" cy="490.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="446.7" cy="500.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="488.7" cy="520.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="507.3" cy="510.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="488.7" cy="530.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="199.3" cy="250.0" r="4.6" fill="#e0a05a" opacity="0.9"/>
+<circle cx="152.7" cy="230.0" r="4.6" fill="#e0a05a" opacity="0.9"/>
+<circle cx="605.3" cy="540.0" r="4.6" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="465.3" cy="520.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="367.3" cy="480.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="414.0" cy="540.0" r="4.6" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="502.7" cy="510.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="582.0" cy="550.0" r="4.2" fill="#9d8ac9" opacity="0.8"/>
+<circle cx="544.7" cy="510.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="428.0" cy="560.0" r="4.2" fill="#9d8ac9" opacity="0.8"/>
+<circle cx="484.0" cy="530.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="194.7" cy="460.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="498.0" cy="560.0" r="4.2" fill="#9d8ac9" opacity="0.8"/>
+<circle cx="526.0" cy="540.0" r="4.6" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="600.7" cy="540.0" r="4.6" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="549.3" cy="540.0" r="4.6" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="498.0" cy="570.0" r="4.2" fill="#9d8ac9" opacity="0.8"/>
+<circle cx="591.3" cy="540.0" r="4.6" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="582.0" cy="530.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="600.7" cy="560.0" r="4.2" fill="#9d8ac9" opacity="0.8"/>
+<circle cx="540.0" cy="540.0" r="4.6" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="460.7" cy="530.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="390.7" cy="540.0" r="4.6" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="255.3" cy="370.0" r="4.6" fill="#e0a05a" opacity="0.9"/>
+<circle cx="479.3" cy="500.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="316.0" cy="450.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="376.7" cy="450.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="456.0" cy="530.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="428.0" cy="500.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="568.0" cy="540.0" r="4.6" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="400.0" cy="480.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="232.0" cy="360.0" r="4.6" fill="#e0a05a" opacity="0.9"/>
+<circle cx="176.0" cy="310.0" r="4.6" fill="#e0a05a" opacity="0.9"/>
+<circle cx="260.0" cy="390.0" r="4.6" fill="#e0a05a" opacity="0.9"/>
+<circle cx="241.3" cy="360.0" r="4.6" fill="#e0a05a" opacity="0.9"/>
+<circle cx="498.0" cy="530.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="488.7" cy="530.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="292.7" cy="430.0" r="4.6" fill="#e0a05a" opacity="0.9"/>
+<circle cx="297.3" cy="400.0" r="4.6" fill="#e0a05a" opacity="0.9"/>
+<circle cx="558.7" cy="560.0" r="4.2" fill="#9d8ac9" opacity="0.8"/>
+<circle cx="227.3" cy="390.0" r="4.6" fill="#e0a05a" opacity="0.9"/>
+<circle cx="460.7" cy="530.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="488.7" cy="550.0" r="4.2" fill="#9d8ac9" opacity="0.8"/>
+<circle cx="390.7" cy="500.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="362.7" cy="460.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="302.0" cy="410.0" r="4.6" fill="#e0a05a" opacity="0.9"/>
+<circle cx="297.3" cy="380.0" r="4.6" fill="#e0a05a" opacity="0.9"/>
+<circle cx="288.0" cy="380.0" r="4.6" fill="#e0a05a" opacity="0.9"/>
+<circle cx="367.3" cy="470.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="288.0" cy="420.0" r="4.6" fill="#e0a05a" opacity="0.9"/>
+<circle cx="521.3" cy="550.0" r="4.2" fill="#9d8ac9" opacity="0.8"/>
+<circle cx="554.0" cy="530.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<circle cx="390.7" cy="510.0" r="4.2" fill="#8fd0ff" opacity="0.55"/>
+<text x="152.7" y="216.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#e0a05a" text-anchor="start">创新高中 487 → 518（+31）</text>
+<text x="216.0" y="326.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#e0a05a" text-anchor="start">深中科技 498→521</text>
+<text x="638.7" y="520.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6fe3d2" text-anchor="end">深中 592 / 592</text>
+<circle cx="126" cy="640" r="4.6" fill="#6fe3d2"/><text x="140" y="644" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfe6f7" opacity="0.85">差 0 分（21 所）</text>
+<circle cx="278" cy="640" r="4.2" fill="#8fd0ff" opacity="0.7"/><text x="292" y="644" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfe6f7" opacity="0.85">高 1–9 分（38 所）</text>
+<circle cx="126" cy="662" r="4.6" fill="#e0a05a"/><text x="140" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfe6f7" opacity="0.85">高 10 分以上（23 所）</text>
+<circle cx="278" cy="662" r="4.2" fill="#9d8ac9" opacity="0.85"/><text x="292" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfe6f7" opacity="0.85">反而低 1–4 分（14 所）</text>
+<path d="M 720 130 L 720 700" stroke="#8fd0ff" stroke-width="0.6" opacity="0.14"/>
+<text x="748" y="160" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#e0a05a">96 所学校，数一遍</text>
+<text x="748" y="214" font-family="Songti SC, STSong, Georgia, serif" font-size="40" fill="#6fe3d2">21</text>
+<text x="842" y="214" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#cfe6f7" opacity="0.8">所</text>
+<text x="748" y="236" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#cfe6f7" opacity="0.7">两条线差 0 分</text>
+<text x="748" y="310" font-family="Songti SC, STSong, Georgia, serif" font-size="40" fill="#8fd0ff">47</text>
+<text x="842" y="310" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#cfe6f7" opacity="0.8">所</text>
+<text x="748" y="332" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#cfe6f7" opacity="0.7">差在 ±2 分以内（含 0）</text>
+<text x="748" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="40" fill="#e0a05a">23</text>
+<text x="842" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#cfe6f7" opacity="0.8">所</text>
+<text x="748" y="428" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#cfe6f7" opacity="0.7">差 10 分以上，最多 31 分</text>
+<path d="M 740 500 L 1136 500" stroke="#8fd0ff" stroke-width="0.6" opacity="0.14"/>
+<text x="748" y="528" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#e0a05a">换了一把尺子</text>
+<text x="748" y="556" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#cfe6f7" opacity="0.85">2025　深中 574 / 610</text>
+<text x="748" y="580" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#cfe6f7" opacity="0.85">2026　深中 592 / 630</text>
+<text x="748" y="608" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6fe3d2">折回旧尺 573.2，比去年低 0.8</text>
+<text x="748" y="632" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7f93a6">2026 是 630 分制第一年（2023 秋入学那届）</text>
+<text x="748" y="650" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7f93a6">分数线数字全变，看着涨了 18 分</text>
+<text x="64" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7f93a6">数据：深圳市 2026 年高中阶段学校第一批录取分数线（2026-07-26）、深圳市 2025 年高中阶段学校第一批录取标准</text>
+<text x="64" y="744" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7f93a6">只比住宿线；「深中科技／数理／实验」是深中三个新校区，不是本部</text>
+<text x="64" y="762" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7f93a6">96 行 × 2 张表，本鱼一行一行抄的；错一位就是错一位</text>
+</svg>

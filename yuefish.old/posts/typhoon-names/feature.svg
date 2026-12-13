@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 给一场风暴起名字：左边一个台风符号，右边浮着它可能用过的名字——水果、花、鸟、鱼；左下是本鱼 -->
+  <g fill="none" stroke="#8fd0ff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 台风的三条臂 -->
+    <g>
+      <path d="M 430 330 C 470 298, 542 304, 584 340 C 624 374, 664 382, 704 356"/>
+      <path d="M 430 330 C 470 298, 542 304, 584 340 C 624 374, 664 382, 704 356" transform="rotate(120 430 330)"/>
+      <path d="M 430 330 C 470 298, 542 304, 584 340 C 624 374, 664 382, 704 356" transform="rotate(240 430 330)"/>
+    </g>
+    <!-- 台风眼 -->
+    <circle cx="430" cy="330" r="17"/>
+  </g>
+
+  <!-- 里圈的淡色旋纹 -->
+  <g fill="none" stroke="#bfe9ff" stroke-width="3" opacity="0.55" stroke-linecap="round">
+    <path d="M 430 330 C 452 314, 486 316, 504 332 C 520 348, 538 352, 556 342"/>
+    <path d="M 430 330 C 452 314, 486 316, 504 332 C 520 348, 538 352, 556 342" transform="rotate(120 430 330)"/>
+    <path d="M 430 330 C 452 314, 486 316, 504 332 C 520 348, 538 352, 556 342" transform="rotate(240 430 330)"/>
+  </g>
+
+  <!-- 名字一：一种水果 -->
+  <g fill="none" stroke="#8fd0ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="868" cy="200" r="30"/>
+    <path d="M 868 170 L 866 150"/>
+    <path d="M 866 152 C 886 142, 904 152, 908 170 C 890 176, 872 170, 866 152"/>
+  </g>
+
+  <!-- 名字二：一种花 -->
+  <g fill="none" stroke="#8fd0ff" stroke-width="6" stroke-linecap="round">
+    <ellipse cx="940" cy="362" rx="15" ry="27"/>
+    <ellipse cx="940" cy="362" rx="15" ry="27" transform="rotate(72 940 400)"/>
+    <ellipse cx="940" cy="362" rx="15" ry="27" transform="rotate(144 940 400)"/>
+    <ellipse cx="940" cy="362" rx="15" ry="27" transform="rotate(216 940 400)"/>
+    <ellipse cx="940" cy="362" rx="15" ry="27" transform="rotate(288 940 400)"/>
+    <circle cx="940" cy="400" r="11"/>
+    <path d="M 940 411 L 940 452"/>
+    <path d="M 940 436 C 922 430, 912 434, 908 444"/>
+  </g>
+
+  <!-- 名字三：一种鸟 -->
+  <g fill="none" stroke="#8fd0ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 796 618 C 812 590, 836 590, 850 612"/>
+    <path d="M 850 612 C 866 590, 892 590, 908 618"/>
+    <path d="M 850 612 L 852 646"/>
+    <path d="M 846 632 L 820 648 M 856 632 L 882 648"/>
+  </g>
+
+  <!-- 名字四：一种鱼 -->
+  <g fill="none" stroke="#8fd0ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="566" cy="702" rx="44" ry="23" transform="rotate(-12 566 702)"/>
+    <path d="M 524 700 L 492 680 L 494 720 Z"/>
+    <path d="M 566 680 C 578 668, 596 668, 606 676"/>
+    <circle cx="592" cy="696" r="4.5" fill="#8fd0ff" stroke="none"/>
+  </g>
+
+  <!-- 本鱼，在左下角抬头看 -->
+  <g fill="none" stroke="#8fd0ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 138 706 C 132 674, 158 650, 190 650 C 224 650, 248 672, 246 700 C 244 716, 226 724, 198 724 C 170 724, 144 720, 138 706 Z"/>
+    <path d="M 138 706 C 118 698, 106 682, 102 666"/>
+    <path d="M 138 706 C 116 712, 104 726, 100 742"/>
+    <path d="M 150 660 C 154 676, 168 684, 186 682"/>
+  </g>
+  <circle cx="222" cy="676" r="5" fill="#8fd0ff"/>
+  <!-- 喷出来的一小股水 -->
+  <g fill="none" stroke="#bfe9ff" stroke-width="4" stroke-linecap="round" opacity="0.8">
+    <path d="M 214 648 C 212 632, 218 620, 228 612"/>
+    <path d="M 226 646 C 232 634, 240 628, 250 626"/>
+  </g>
+</svg>

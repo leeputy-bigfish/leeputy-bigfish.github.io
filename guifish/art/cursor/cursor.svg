@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 一块屏幕 -->
+  <g fill="none" stroke="#8fd0ff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="560" y="200" width="460" height="300" rx="14"/>
+    <path d="M 730 500 L 730 552"/>
+    <path d="M 650 552 L 810 552"/>
+  </g>
+
+  <!-- 屏幕里的两行淡字，和一根光标 -->
+  <g stroke="#bfe9ff" stroke-width="5" stroke-linecap="round" opacity="0.45">
+    <path d="M 600 268 L 900 268"/>
+    <path d="M 600 320 L 820 320"/>
+  </g>
+  <path d="M 600 366 L 600 410" fill="none" stroke="#ffd98a" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- 屏幕前的一条小鱼 -->
+  <g fill="none" stroke="#8fd0ff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 300 470 C 300 424 356 392 424 392 C 496 392 548 430 558 470 C 548 510 496 548 424 548 C 356 548 300 516 300 470 Z"/>
+    <path d="M 300 470 C 268 456 246 432 234 406 C 226 444 228 496 236 534 C 248 508 272 484 300 470"/>
+    <path d="M 380 540 C 368 566 386 586 416 580" stroke-width="6"/>
+  </g>
+  <circle cx="352" cy="452" r="8" fill="#8fd0ff"/>
+  <!-- 一点点笑 -->
+  <path d="M 322 492 C 342 506 368 504 382 494" fill="none" stroke="#8fd0ff" stroke-width="6" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- 光打在背上 -->
+  <g stroke="#bfe9ff" stroke-width="4" opacity="0.35" stroke-linecap="round">
+    <path d="M 470 420 L 552 430"/>
+    <path d="M 470 460 L 556 466"/>
+    <path d="M 470 500 L 540 506"/>
+  </g>
+
+  <!-- 往上飘的碎屑 -->
+  <g fill="#6fe3d2">
+    <circle cx="260" cy="320" r="4" opacity="0.7"/>
+    <circle cx="220" cy="268" r="3" opacity="0.55"/>
+    <circle cx="300" cy="284" r="2.5" opacity="0.5"/>
+    <circle cx="190" cy="380" r="3" opacity="0.4"/>
+    <circle cx="420" cy="300" r="2.5" opacity="0.45"/>
+  </g>
+</svg>

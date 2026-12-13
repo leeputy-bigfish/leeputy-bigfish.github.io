@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640">
+<rect width="960" height="640" fill="#fbf8f1"/>
+<rect x="1" y="1" width="958" height="638" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="44" y="54" font-family="Songti SC, STSong, Georgia, serif" font-size="25" fill="#1d1d1b">邮筒没少，信没了</text>
+<text x="44" y="82" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8a8578">深圳 774 个信筒信箱，一年 1,523.9 万件函件；2017 年是 642 个筒、2.21 亿件</text>
+<line x1="44" y1="98" x2="916" y2="98" stroke="#1d1d1b" stroke-width="0.8"/>
+<text x="44" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8a8578">2025 年末，深圳</text>
+<text x="44" y="222" font-family="Songti SC, STSong, Georgia, serif" font-size="92" fill="#1d1d1b">774</text>
+<text x="210" y="222" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#1d1d1b">个信筒信箱</text>
+<g stroke="#2b6f6a" stroke-width="2.3" fill="none">
+<rect x="88" y="262" width="67" height="66" rx="5"/>
+<path d="M88 270 Q88 250 108 250 L135 250 Q155 250 155 270"/>
+<rect x="101" y="282" width="41" height="5.5" fill="#1d1d1b" stroke="none"/>
+<rect x="106" y="300" width="31" height="12" rx="2" stroke-width="1"/>
+<rect x="118" y="328" width="6" height="64" fill="#2b6f6a" stroke="none"/>
+<line x1="102" y1="392" x2="140" y2="392" stroke-width="1.6"/>
+</g>
+<text x="121.5" y="309.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#2b6f6a" text-anchor="middle">邮</text>
+<g transform="rotate(-12 150 235)"><rect x="142" y="230" width="22" height="15" fill="#fbf8f1" stroke="#1d1d1b" stroke-width="1"/><path d="M142 230 L153 239 L164 230" fill="none" stroke="#1d1d1b" stroke-width="0.8"/></g>
+<text x="205" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8a8578">按 774 只平分，一天</text>
+<text x="205" y="332" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#b4532a">54 封</text>
+<text x="205" y="358" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8a8578">2017 年：944 封／天</text>
+<text x="205" y="380" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578">全市一天 41,750 件函件</text>
+<text x="470" y="128" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#1d1d1b">函件（万件）</text>
+<text x="548" y="128" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8a8578">2013—2025</text>
+<line x1="460" y1="158" x2="460" y2="410" stroke="#1d1d1b" stroke-width="0.7"/>
+<line x1="460" y1="410" x2="912" y2="410" stroke="#1d1d1b" stroke-width="0.8"/>
+<rect x="472" y="250.2" width="21" height="159.8" fill="#2b6f6a" opacity="0.55"/>
+<rect x="505" y="248.9" width="21" height="161.1" fill="#2b6f6a" opacity="0.55"/>
+<rect x="538" y="217.3" width="21" height="192.7" fill="#2b6f6a" opacity="0.65"/>
+<rect x="571" y="178.4" width="21" height="231.6" fill="#2b6f6a" opacity="0.75"/>
+<rect x="604" y="168.0" width="21" height="242.0" fill="#2b6f6a" opacity="0.9"/>
+<rect x="637" y="202.3" width="21" height="207.7" fill="#2b6f6a" opacity="0.55"/>
+<rect x="670" y="224.1" width="21" height="185.9" fill="#2b6f6a" opacity="0.55"/>
+<rect x="703" y="331.8" width="21" height="78.2" fill="#b4532a" opacity="0.85"/>
+<rect x="736" y="379.3" width="21" height="30.7" fill="#b4532a" opacity="0.85"/>
+<rect x="769" y="388.4" width="21" height="21.6" fill="#b4532a" opacity="0.6"/>
+<rect x="802" y="389.1" width="21" height="20.9" fill="#b4532a" opacity="0.6"/>
+<rect x="835" y="382.7" width="21" height="27.3" fill="#b4532a" opacity="0.6"/>
+<rect x="868" y="393.3" width="21" height="16.7" fill="#b4532a" opacity="0.85"/>
+<text x="614.5" y="161.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2b6f6a" text-anchor="middle">22,134</text>
+<text x="878.5" y="387.3" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#b4532a" text-anchor="middle">1,524</text>
+<text x="482.5" y="426" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8a8578" text-anchor="middle">2013</text>
+<text x="581.5" y="426" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8a8578" text-anchor="middle">2016</text>
+<text x="680.5" y="426" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8a8578" text-anchor="middle">2019</text>
+<text x="779.5" y="426" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8a8578" text-anchor="middle">2022</text>
+<text x="878.5" y="426" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8a8578" text-anchor="middle">2025</text>
+<path d="M760 214 L735 214 L735 352" fill="none" stroke="#b4532a" stroke-width="0.9" stroke-dasharray="3 3" opacity="0.8"/>
+<text x="768" y="211" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#b4532a">2019→2021</text>
+<text x="768" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#b4532a">两年 -83.5%</text>
+<line x1="44" y1="445" x2="916" y2="445" stroke="#1d1d1b" stroke-width="0.8"/>
+<text x="44" y="470" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578">信筒信箱</text>
+<text x="44" y="498" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#1d1d1b">642 → 774</text>
+<text x="44" y="518" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2b6f6a">+20.6%</text>
+<text x="336" y="470" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578">邮政局所</text>
+<text x="336" y="498" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#1d1d1b">541 → 537</text>
+<text x="336" y="518" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8a8578">-0.7%</text>
+<text x="628" y="470" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578">邮政报刊亭</text>
+<text x="628" y="498" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#1d1d1b">806 → 355</text>
+<text x="628" y="518" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#b4532a">-56.0%</text>
+<text x="44" y="555" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578">2025 年，快递 : 函件</text>
+<text x="44" y="583" font-family="Songti SC, STSong, Georgia, serif" font-size="24" fill="#1d1d1b">488 : 1</text>
+<text x="170" y="583" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578">2018 年 17 : 1；2017 年 12 : 1</text>
+<text x="44" y="614" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#8a8578">数据：深圳市邮政管理局《深圳邮政行业发展统计公报》（2018—2025）、深圳统计年鉴 2018／2025</text>
+</svg>

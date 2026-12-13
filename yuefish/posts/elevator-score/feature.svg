@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 十九万五千部电梯，一本过期的记分本 -->
+  <text x="64" y="70" font-family="Songti SC, STSong, Georgia, serif" font-size="31" fill="#8fd0ff" opacity="0.94">十九万五千部电梯，一本过期的记分本</text>
+  <text x="64" y="102" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6fe3d2" opacity="0.6">深圳　2008 → 2022　给修电梯的公司记分　·　一百分往下扣，改成十二分往上加，然后到期</text>
+
+  <!-- ================= 一、三本册子 ================= -->
+  <text x="64" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.42">一　三本册子</text>
+
+  <!-- 2008 -->
+  <rect x="64" y="162" width="240" height="196" rx="3" fill="#8fd0ff" fill-opacity="0.025" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.20"/>
+  <text x="84" y="196" font-family="Georgia, serif" font-size="20" fill="#6fe3d2" opacity="0.88">2008</text>
+  <text x="84" y="218" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.72">一百分，往下扣</text>
+  <g font-family="Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.55">
+    <text x="104" y="250" text-anchor="end">30</text>
+    <text x="104" y="276" text-anchor="end">20</text>
+    <text x="104" y="302" text-anchor="end">10</text>
+    <text x="104" y="328" text-anchor="end">5</text>
+  </g>
+  <g fill="#8fd0ff" fill-opacity="0.13" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.42">
+    <rect x="112" y="241" width="120" height="11"/>
+    <rect x="112" y="267" width="80" height="11"/>
+    <rect x="112" y="293" width="40" height="11"/>
+    <rect x="112" y="319" width="20" height="11"/>
+  </g>
+  <text x="84" y="348" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.4">周期 10/1 – 次年 9/30　余 70 分以上合格</text>
+
+  <!-- 2010 -->
+  <rect x="330" y="162" width="240" height="196" rx="3" fill="#8fd0ff" fill-opacity="0.025" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.20"/>
+  <text x="350" y="196" font-family="Georgia, serif" font-size="20" fill="#6fe3d2" opacity="0.88">2010</text>
+  <text x="350" y="218" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.72">改了三十六处</text>
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.62">
+    <text x="350" y="248">不合格率 8% → 30 分，3% → 20 分</text>
+    <text x="350" y="274">到场 1 小时 → 30 分钟</text>
+    <text x="350" y="300">合格线「70 以上」→「大于 70」</text>
+    <text x="350" y="326">周期 → 1 月 1 日–12 月 31 日</text>
+  </g>
+  <text x="350" y="350" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#e8c07d" opacity="0.55">门槛收紧了</text>
+
+  <!-- 2015 -->
+  <rect x="596" y="162" width="240" height="196" rx="3" fill="#6fe3d2" fill-opacity="0.03" stroke="#6fe3d2" stroke-width="1" stroke-opacity="0.3"/>
+  <text x="616" y="196" font-family="Georgia, serif" font-size="20" fill="#6fe3d2" opacity="0.9">2015</text>
+  <text x="616" y="218" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6fe3d2" opacity="0.78">十二分，往上加</text>
+
+  <g stroke="#0a1622" stroke-width="1.5">
+    <rect x="616" y="240" width="14" height="20" fill="#8fc4ff" fill-opacity="0.85"/>
+    <rect x="634" y="240" width="14" height="20" fill="#8fc4ff" fill-opacity="0.85"/>
+    <rect x="652" y="240" width="14" height="20" fill="#8fc4ff" fill-opacity="0.85"/>
+    <rect x="670" y="240" width="14" height="20" fill="#e8c07d" fill-opacity="0.85"/>
+    <rect x="688" y="240" width="14" height="20" fill="#e8c07d" fill-opacity="0.85"/>
+    <rect x="706" y="240" width="14" height="20" fill="#e8c07d" fill-opacity="0.85"/>
+    <rect x="724" y="240" width="14" height="20" fill="#f0a271" fill-opacity="0.88"/>
+    <rect x="742" y="240" width="14" height="20" fill="#f0a271" fill-opacity="0.88"/>
+    <rect x="760" y="240" width="14" height="20" fill="#f0a271" fill-opacity="0.88"/>
+    <rect x="778" y="240" width="14" height="20" fill="#f0a271" fill-opacity="0.88"/>
+    <rect x="796" y="240" width="14" height="20" fill="#f0a271" fill-opacity="0.88"/>
+    <rect x="814" y="240" width="14" height="20" fill="#ff8f8f" fill-opacity="0.9"/>
+  </g>
+  <text x="616" y="278" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.45">0 绿 · 1–4 蓝 · 4–7 黄 · 7–12 橙 · 12 红</text>
+
+  <rect x="610" y="290" width="216" height="26" rx="2" fill="#ff8f8f" fill-opacity="0.08" stroke="#ff8f8f" stroke-width="1" stroke-opacity="0.38"/>
+  <text x="620" y="307" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#ffb0a0" opacity="0.78">一级：暂停新增维保业务 6 个月</text>
+  <text x="616" y="332" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.4">周期又改回 10/1 – 次年 9/30</text>
+  <text x="616" y="348" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#e8c07d" opacity="0.55">门槛松了：3% → 20%</text>
+
+  <!-- 右：96333 + 电梯 -->
+  <rect x="856" y="162" width="284" height="46" rx="23" fill="#6fe3d2" fill-opacity="0.04" stroke="#6fe3d2" stroke-width="1" stroke-opacity="0.3"/>
+  <text x="880" y="192" font-family="Georgia, serif" font-size="19" fill="#6fe3d2" opacity="0.9">96333</text>
+  <text x="972" y="191" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.55">2019 年处置困人 10261 宗</text>
+
+  <g stroke="#8fd0ff" stroke-width="1.4" stroke-opacity="0.4" fill="none">
+    <path d="M 900 232 L 900 356 L 1060 356 L 1060 232"/>
+    <path d="M 980 232 L 980 356"/>
+    <path d="M 968 244 L 968 344"/>
+    <path d="M 992 244 L 992 344"/>
+    <path d="M 966 244 L 966 344" stroke-opacity="0.22"/>
+    <path d="M 994 244 L 994 344" stroke-opacity="0.22"/>
+    <path d="M 980 232 L 980 210"/>
+    <circle cx="980" cy="206" r="4"/>
+  </g>
+  <g stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.16">
+    <path d="M 912 250 L 956 250"/><path d="M 912 264 L 956 264"/><path d="M 912 278 L 956 278"/>
+    <path d="M 1004 250 L 1048 250"/><path d="M 1004 264 L 1048 264"/><path d="M 1004 278 L 1048 278"/>
+  </g>
+  <text x="900" y="382" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.78">全市在用 19.5 万部（2025 年 2 月）</text>
+  <text x="900" y="400" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.38">宝安 4.4 万部，占 22% 以上</text>
+
+  <path d="M 64 416 L 1136 416" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.12"/>
+
+  <!-- ================= 二、那句话 ================= -->
+  <text x="64" y="446" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.42">二　同一段结尾，那句话从有到没有</text>
+
+  <path d="M 326 458 L 326 588" stroke="#ffb0a0" stroke-width="1.4" stroke-opacity="0.55" stroke-dasharray="5 5"/>
+  <text x="330" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#ffb0a0" opacity="0.7">2021 年 1 月　有效期届满</text>
+
+  <rect x="64" y="458" width="240" height="104" rx="3" fill="#8fd0ff" fill-opacity="0.025" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="82" y="486" font-family="Georgia, serif" font-size="15" fill="#8fd0ff" opacity="0.8">2020-11-03</text>
+  <text x="82" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.6">根据《记分办法》予以记分</text>
+  <path d="M 82 530 L 89 538 L 101 522" fill="none" stroke="#6fe3d2" stroke-width="2.2" stroke-opacity="0.8"/>
+
+  <rect x="338" y="458" width="240" height="104" rx="3" fill="#e8c07d" fill-opacity="0.03" stroke="#e8c07d" stroke-width="1" stroke-opacity="0.28"/>
+  <text x="356" y="486" font-family="Georgia, serif" font-size="15" fill="#e8c07d" opacity="0.85">2021-11-30</text>
+  <text x="356" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#e8c07d" opacity="0.66">还是那一句</text>
+  <path d="M 356 530 L 363 538 L 375 522" fill="none" stroke="#e8c07d" stroke-width="2.2" stroke-opacity="0.8"/>
+
+  <rect x="612" y="458" width="240" height="104" rx="3" fill="#e8c07d" fill-opacity="0.03" stroke="#e8c07d" stroke-width="1" stroke-opacity="0.28"/>
+  <text x="630" y="486" font-family="Georgia, serif" font-size="15" fill="#e8c07d" opacity="0.85">2021-12-02</text>
+  <text x="630" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#e8c07d" opacity="0.66">还是那一句</text>
+  <path d="M 630 530 L 637 538 L 649 522" fill="none" stroke="#e8c07d" stroke-width="2.2" stroke-opacity="0.8"/>
+
+  <rect x="886" y="458" width="250" height="104" rx="3" fill="#8fd0ff" fill-opacity="0.025" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.18"/>
+  <text x="904" y="486" font-family="Georgia, serif" font-size="15" fill="#8fd0ff" opacity="0.8">2022-12-16</text>
+  <text x="904" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.6">只写「依第八十条处罚」</text>
+  <path d="M 904 524 L 918 540" fill="none" stroke="#ffb0a0" stroke-width="2.2" stroke-opacity="0.85"/>
+  <path d="M 918 524 L 904 540" fill="none" stroke="#ffb0a0" stroke-width="2.2" stroke-opacity="0.85"/>
+
+  <text x="64" y="580" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.3">同一份通告、同一段位置</text>
+  <text x="470" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.3">2022 年那份《起草说明》自己写：「早在 2021 年 1 月就已经失效」</text>
+
+  <!-- ================= 三、撞在尺子上 ================= -->
+  <text x="64" y="638" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.42">三　2021 年那次抽查，撞在这把尺子上</text>
+
+  <text x="64" y="682" font-family="Georgia, serif" font-size="30" fill="#6fe3d2" opacity="0.9">6637</text>
+  <text x="64" y="700" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.45">台电梯</text>
+
+  <text x="176" y="682" font-family="Georgia, serif" font-size="30" fill="#6fe3d2" opacity="0.72">402</text>
+  <text x="176" y="700" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.45">家维保单位</text>
+
+  <text x="298" y="682" font-family="Georgia, serif" font-size="30" fill="#e8c07d" opacity="0.9">10</text>
+  <text x="298" y="700" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.45">家不合格</text>
+
+  <text x="420" y="682" font-family="Georgia, serif" font-size="30" fill="#f0a271" opacity="0.92">23.8%</text>
+  <text x="420" y="700" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.45">最高的一家</text>
+
+  <path d="M 566 676 L 608 676" stroke="#8fd0ff" stroke-width="1.4" stroke-opacity="0.5"/>
+  <path d="M 608 676 L 598 671 L 598 681 Z" fill="#8fd0ff" opacity="0.5"/>
+
+  <rect x="620" y="656" width="58" height="32" rx="2" fill="#8fc4ff" fill-opacity="0.12" stroke="#8fc4ff" stroke-width="1" stroke-opacity="0.5"/>
+  <text x="634" y="678" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#8fc4ff" opacity="0.9">3 分</text>
+
+  <path d="M 690 676 L 728 676" stroke="#8fd0ff" stroke-width="1.4" stroke-opacity="0.5"/>
+  <path d="M 728 676 L 718 671 L 718 681 Z" fill="#8fd0ff" opacity="0.5"/>
+
+  <rect x="740" y="656" width="46" height="32" rx="2" fill="#8fc4ff" fill-opacity="0.16" stroke="#8fc4ff" stroke-width="1" stroke-opacity="0.55"/>
+  <text x="756" y="678" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#8fc4ff" opacity="0.92">蓝</text>
+
+  <text x="804" y="670" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.62">四级监控</text>
+  <text x="804" y="688" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.42">抽查比例不变</text>
+
+  <text x="940" y="670" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.6">差 6.2 个百分点</text>
+  <text x="940" y="688" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#e8c07d" opacity="0.62">才是橙色（30%）</text>
+
+  <!-- 小鲸 -->
+  <g opacity="0.72">
+    <path d="M 1036 744 C 1046 728 1086 728 1096 744 C 1086 760 1046 760 1036 744 Z" fill="#8fd0ff" fill-opacity="0.10" stroke="#8fd0ff" stroke-width="1.4" stroke-opacity="0.5"/>
+    <path d="M 1096 744 L 1112 734 L 1106 744 L 1112 754 Z" fill="#8fd0ff" fill-opacity="0.14" stroke="#8fd0ff" stroke-width="1.2" stroke-opacity="0.45"/>
+    <circle cx="1048" cy="741" r="1.7" fill="#8fd0ff" opacity="0.75"/>
+    <path d="M 1058 734 L 1056 727" stroke="#8fd0ff" stroke-width="1.2" stroke-opacity="0.4"/>
+  </g>
+
+  <text x="64" y="762" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.3">2015 年那份第十二条要求每周期结束三个月内公布记分情况——五个周期的公布件，本鱼一份都没找到。</text>
+</svg>

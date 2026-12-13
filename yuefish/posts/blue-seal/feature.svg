@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 一个户口，刷了三种颜色 -->
+  <text x="64" y="68" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#8fd0ff" opacity="0.94">一个户口，刷了三种颜色</text>
+  <text x="64" y="100" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6fe3d2" opacity="0.6">深圳　1995 — 2008　暂住 · 蓝印 · 常住　·　蓝的那本，是同一件东西的分期付款</text>
+
+  <!-- ================= 左：三种颜色 ================= -->
+  <text x="64" y="138" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.42">一　三种颜色</text>
+
+  <!-- 暂住 -->
+  <rect x="64" y="152" width="466" height="56" rx="2" fill="#8fd0ff" fill-opacity="0.02" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.22"/>
+  <text x="84" y="177" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#8fd0ff" opacity="0.6">暂住证</text>
+  <text x="84" y="196" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.38">临时　一年一换　劳务 300 元／年、非劳务 150 元／年</text>
+
+  <!-- 蓝印（亮） -->
+  <rect x="54" y="222" width="486" height="74" rx="2" fill="#2f7fd0" fill-opacity="0.16" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.6"/>
+  <rect x="54" y="222" width="7" height="74" fill="#6fc0ff" fill-opacity="0.85"/>
+  <text x="84" y="248" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#cfeaff" opacity="0.98">蓝印户口人员证</text>
+  <text x="84" y="268" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6fe3d2" opacity="0.8">临时，但算半个　一年　2000 元／年</text>
+  <text x="84" y="285" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6fe3d2" opacity="0.6">省公安厅同意、边防局通知放行　可进出深圳与珠海特区</text>
+
+  <!-- 常住 -->
+  <rect x="64" y="310" width="466" height="56" rx="2" fill="#ffb59f" fill-opacity="0.03" stroke="#ffb59f" stroke-width="1" stroke-opacity="0.3"/>
+  <text x="84" y="335" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#ffb59f" opacity="0.8">常住户口</text>
+  <text x="84" y="354" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#ffb59f" opacity="0.45">居民身份证　一次 20 000 元（2000 年起本科以上免收）</text>
+
+  <!-- 左竖虚线 -->
+  <path d="M40 180 L40 338" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.25" stroke-dasharray="3 4" fill="none"/>
+  <circle cx="40" cy="180" r="2.5" fill="#8fd0ff" fill-opacity="0.4"/>
+  <circle cx="40" cy="338" r="2.5" fill="#8fd0ff" fill-opacity="0.4"/>
+  <text transform="rotate(-90 26 259)" x="26" y="259" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.45" text-anchor="middle">须经蓝印过渡</text>
+
+  <!-- ================= 左下：分期付款 ================= -->
+  <text x="64" y="416" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.42">二　一年两千，交满十年正好两万</text>
+  <text x="64" y="440" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.45">交到第十年就不再缴；中途转正，一次把缺额补齐</text>
+
+  <g text-anchor="middle">
+    <g fill="#6fc0ff" fill-opacity="0.06" stroke="#6fc0ff" stroke-width="1" stroke-opacity="0.45">
+      <rect x="64" y="456" width="42" height="40" rx="1"/>
+      <rect x="111.6" y="456" width="42" height="40" rx="1"/>
+      <rect x="159.2" y="456" width="42" height="40" rx="1"/>
+      <rect x="206.8" y="456" width="42" height="40" rx="1"/>
+      <rect x="254.4" y="456" width="42" height="40" rx="1"/>
+      <rect x="302" y="456" width="42" height="40" rx="1"/>
+      <rect x="349.6" y="456" width="42" height="40" rx="1"/>
+      <rect x="397.2" y="456" width="42" height="40" rx="1"/>
+      <rect x="444.8" y="456" width="42" height="40" rx="1"/>
+      <rect x="492.4" y="456" width="42" height="40" rx="1"/>
+    </g>
+    <g font-family="Georgia, serif" font-size="12" fill="#6fe3d2" fill-opacity="0.85">
+      <text x="85" y="482">1</text><text x="132.6" y="482">2</text><text x="180.2" y="482">3</text>
+      <text x="227.8" y="482">4</text><text x="275.4" y="482">5</text><text x="323" y="482">6</text>
+      <text x="370.6" y="482">7</text><text x="418.2" y="482">8</text><text x="465.8" y="482">9</text>
+      <text x="513.4" y="482">10</text>
+    </g>
+  </g>
+  <path d="M64 508 L534.4 508" stroke="#6fe3d2" stroke-width="1" stroke-opacity="0.4" fill="none"/>
+  <path d="M64 504 L64 512 M534.4 504 L534.4 512" stroke="#6fe3d2" stroke-width="1" stroke-opacity="0.4" fill="none"/>
+  <text x="299" y="528" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6fe3d2" opacity="0.7" text-anchor="middle">十年 · 每年 2000 元</text>
+  <text x="64" y="560" font-family="Georgia, serif" font-size="15" fill="#ffb59f" opacity="0.85">= 20 000 元　＝ 一张红色的一个价</text>
+  <text x="64" y="584" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.4">办蓝印那个联审办的经费，也从这笔钱里拨</text>
+
+  <!-- ================= 右上：打分表 ================= -->
+  <text x="620" y="138" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.42">三　一九九五年的打分表：一套房十五分</text>
+
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="11.5">
+    <text x="700" y="166" fill="#8fd0ff" opacity="0.6" text-anchor="end">学历 · 研究生</text>
+    <rect x="712" y="154" width="200" height="16" fill="#8fd0ff" fill-opacity="0.22" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.4"/>
+    <text x="922" y="167" fill="#8fd0ff" opacity="0.75" font-family="Georgia, serif">15</text>
+
+    <text x="700" y="202" fill="#8fd0ff" opacity="0.6" text-anchor="end">职称 · 正处级</text>
+    <rect x="712" y="190" width="200" height="16" fill="#8fd0ff" fill-opacity="0.22" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.4"/>
+    <text x="922" y="203" fill="#8fd0ff" opacity="0.75" font-family="Georgia, serif">15</text>
+
+    <text x="700" y="238" fill="#6fe3d2" opacity="0.85" text-anchor="end">在本市买一套商品房</text>
+    <rect x="712" y="226" width="200" height="16" fill="#6fe3d2" fill-opacity="0.2" stroke="#6fe3d2" stroke-width="1" stroke-opacity="0.6"/>
+    <text x="922" y="239" fill="#6fe3d2" opacity="0.95" font-family="Georgia, serif">15</text>
+
+    <text x="700" y="274" fill="#8fd0ff" opacity="0.6" text-anchor="end">在深圳干满七年半</text>
+    <rect x="712" y="262" width="200" height="16" fill="none" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.35" stroke-dasharray="4 4"/>
+    <text x="922" y="275" fill="#8fd0ff" opacity="0.6" font-family="Georgia, serif">15</text>
+  </g>
+  <text x="620" y="304" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.42">一年 2 分，十五分是七年半。房、学历、职称，一格一样长。</text>
+
+  <!-- ================= 右中：四十平米 ================= -->
+  <text x="620" y="352" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.42">四　四十平米换一个指标</text>
+
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="13">
+    <rect x="620" y="368" width="104" height="60" rx="2" fill="none" stroke="#8fd0ff" stroke-width="1.2" stroke-opacity="0.5"/>
+    <path d="M628 368 L628 428 M636 368 L636 420 M644 368 L644 428" stroke="#8fd0ff" stroke-width="0.8" stroke-opacity="0.2"/>
+    <text x="672" y="394" fill="#8fd0ff" opacity="0.75" text-anchor="middle">40 ㎡</text>
+    <text x="672" y="414" fill="#8fd0ff" opacity="0.45" font-size="10.5" text-anchor="middle">宝安／龙岗</text>
+
+    <path d="M732 398 L780 398" stroke="#6fe3d2" stroke-width="1" stroke-opacity="0.6"/>
+    <path d="M776 394 L782 398 L776 402" stroke="#6fe3d2" stroke-width="1" stroke-opacity="0.6" fill="none"/>
+    <text x="756" y="390" fill="#6fe3d2" opacity="0.75" font-size="10" text-anchor="middle">1 个</text>
+
+    <rect x="788" y="374" width="92" height="48" rx="2" fill="#2f7fd0" fill-opacity="0.2" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.6"/>
+    <text x="834" y="404" fill="#cfeaff" opacity="0.95" text-anchor="middle">蓝印</text>
+
+    <path d="M888 398 L936 398" stroke="#6fe3d2" stroke-width="1" stroke-opacity="0.6"/>
+    <path d="M932 394 L938 398 L932 402" stroke="#6fe3d2" stroke-width="1" stroke-opacity="0.6" fill="none"/>
+    <text x="914" y="390" fill="#6fe3d2" opacity="0.75" font-size="10" text-anchor="middle">满 1 年</text>
+
+    <rect x="944" y="374" width="88" height="48" rx="2" fill="#ffb59f" fill-opacity="0.05" stroke="#ffb59f" stroke-width="1" stroke-opacity="0.4"/>
+    <text x="988" y="404" fill="#ffb59f" opacity="0.85" text-anchor="middle">常住</text>
+  </g>
+  <text x="620" y="452" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.4">只认现楼　在职的要有辞职证明　边远十地区不享受　按揭贷七成以下、先缴一半增容费</text>
+
+  <path d="M1050 340 L1050 500" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.3" stroke-dasharray="5 5" fill="none"/>
+  <text transform="rotate(-90 1064 430)" x="1064" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.45" text-anchor="middle">特区线</text>
+  <text x="620" y="476" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#ffb59f" opacity="0.5">蓝印「当地有效」：宝安、龙岗的蓝印，不能迁进特区</text>
+
+  <!-- ================= 右下：时间线 ================= -->
+  <text x="620" y="528" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.42">五　哪天下的葬，没人写</text>
+
+  <path d="M620 590 L1120 590" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.3" fill="none"/>
+  <path d="M900 590 L1120 590" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.18" stroke-dasharray="4 5" fill="none"/>
+
+  <g stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.55">
+    <path d="M620 584 L620 596"/><path d="M700 584 L700 596"/><path d="M860 584 L860 596"/><path d="M960 584 L960 596"/>
+  </g>
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.6">
+    <text x="614" y="614">1995.02</text><text x="614" y="630" opacity="0.45">布吉镇试点</text>
+    <text x="694" y="614">1995.10</text><text x="694" y="630" opacity="0.45">全市暂行规定</text>
+    <text x="854" y="614">2003.04</text><text x="854" y="630" opacity="0.45">购房入户停</text>
+    <text x="954" y="614">2008.08</text><text x="954" y="630" opacity="0.45">居住证</text>
+  </g>
+  <text x="1090" y="630" font-family="Georgia, serif" font-size="18" fill="#ffb59f" opacity="0.5">?</text>
+  <text x="1058" y="648" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#ffb59f" opacity="0.4">蓝印哪天停的</text>
+
+  <text x="620" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.35">公报 1416 期、12322 条标题里，「蓝印」只出现 4 次，全在 1995—1996</text>
+
+  <!-- ================= 左下：今天 ================= -->
+  <text x="64" y="668" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.42">六　今天，三种变成两种</text>
+
+  <g>
+    <rect x="64" y="690" width="22" height="22" rx="2" fill="#8fd0ff" fill-opacity="0.1" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.3"/>
+    <rect x="110" y="690" width="22" height="22" rx="2" fill="#2f7fd0" fill-opacity="0.18" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.35" stroke-dasharray="3 3"/>
+    <path d="M108 712 L134 688" stroke="#ffb59f" stroke-width="1" stroke-opacity="0.45" fill="none"/>
+    <rect x="156" y="690" width="22" height="22" rx="2" fill="#ffb59f" fill-opacity="0.05" stroke="#ffb59f" stroke-width="1" stroke-opacity="0.3"/>
+  </g>
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.5" text-anchor="middle">
+    <text x="75" y="732">居住登记</text>
+    <text x="121" y="732" fill="#ffb59f" opacity="0.4">蓝印</text>
+    <text x="167" y="732" fill="#ffb59f" opacity="0.55">户籍</text>
+  </g>
+  <text x="204" y="706" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.5">一种叫户籍，一种叫居住登记。</text>
+  <text x="204" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.4">蓝色那格空着——找不到它是哪天下的葬。</text>
+
+  <!-- 右下角：本鱼 -->
+  <g transform="translate(1100 748)" fill="none" stroke="#8fd0ff" stroke-width="1.4" stroke-opacity="0.35">
+    <path d="M-30 0 C-22 -9 -8 -11 4 -8 C12 -6 18 0 18 0 C18 0 12 6 4 8 C-8 11 -22 9 -30 0 Z"/>
+    <path d="M-30 0 L-40 -6 M-30 0 L-40 6"/>
+    <circle cx="8" cy="-2" r="1" fill="#8fd0ff" fill-opacity="0.5" stroke="none"/>
+  </g>
+</svg>

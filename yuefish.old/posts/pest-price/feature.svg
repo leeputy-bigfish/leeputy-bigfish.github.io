@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640">
+<rect width="960" height="640" fill="#fbf8f1"/>
+<rect x="1" y="1" width="958" height="638" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="44" y="56" font-family="Songti SC, STSong, Georgia, serif" font-size="25" fill="#1d1d1b">一只苍蝇五块钱</text>
+<text x="44" y="84" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8a8578">1990 年深圳给四害定的价，和这份价目表的 5,108 天</text>
+<line x1="44" y1="100" x2="916" y2="100" stroke="#1d1d1b" stroke-width="0.8"/>
+<text x="44" y="132" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#b4532a">1990 年 · 第二十二条</text>
+<text x="44" y="160" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#1d1d1b">苍蝇</text>
+<text x="112" y="160" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8a8578">厨房、餐厅里有</text>
+<text x="418" y="160" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#b4532a" text-anchor="end">5 元 / 只</text>
+<text x="418" y="177" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578" text-anchor="end">0.42 天工资</text>
+<line x1="44" y1="188" x2="418" y2="188" stroke="#1d1d1b" stroke-width="0.4" opacity="0.28"/>
+<text x="44" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#1d1d1b">蚊幼虫</text>
+<text x="112" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8a8578">积水里三龄以上孑孓</text>
+<text x="418" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#b4532a" text-anchor="end">10-50 元 / 平方米</text>
+<text x="418" y="229" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578" text-anchor="end">0.85-4.2 天工资</text>
+<line x1="44" y1="240" x2="418" y2="240" stroke="#1d1d1b" stroke-width="0.4" opacity="0.28"/>
+<text x="44" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#1d1d1b">蝇蛆</text>
+<text x="112" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8a8578">垃圾、化粪池孳生</text>
+<text x="418" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#b4532a" text-anchor="end">50 元 / 平方米</text>
+<text x="418" y="281" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578" text-anchor="end">4.2 天工资</text>
+<line x1="44" y1="292" x2="418" y2="292" stroke="#1d1d1b" stroke-width="0.4" opacity="0.28"/>
+<text x="44" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#1d1d1b">鼠迹</text>
+<text x="112" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8a8578">新鲜鼠洞鼠屎，超指标一倍内</text>
+<text x="418" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#b4532a" text-anchor="end">1-5 元 / 平方米</text>
+<text x="418" y="333" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578" text-anchor="end">0.08-0.42 天工资</text>
+<line x1="44" y1="344" x2="418" y2="344" stroke="#1d1d1b" stroke-width="0.4" opacity="0.28"/>
+<text x="44" y="374" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578">工资按 1990 年在岗职工年平均 4,304 元、日 11.79 元折算</text>
+<text x="44" y="394" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578">鼠迹每超指标一倍，罚款加一倍；首次只给一次限期改正</text>
+<line x1="470" y1="120" x2="470" y2="430" stroke="#1d1d1b" stroke-width="0.5" opacity="0.25"/>
+<text x="500" y="132" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b6f6a">今天 · 价目表不在罚单上</text>
+<text x="500" y="160" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8a8578">尺子</text>
+<text x="536" y="160" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1d1d1b">GB/T 27770-27773</text>
+<text x="536" y="177" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578">国标 2012-04-01 实施；蝇类 2025 年换新版</text>
+<text x="500" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8a8578">钱</text>
+<text x="536" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1d1d1b">0.17-0.36 元 / 平方米 / 月</text>
+<text x="536" y="229" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578">住宅物业清洁卫生费，含除四害消杀费</text>
+<text x="500" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8a8578">次数</text>
+<text x="536" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1d1d1b">5-10 月每月 4 次</text>
+<text x="536" y="281" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578">一级服务标准；五级每月 1 次</text>
+<text x="500" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8a8578">罚</text>
+<text x="536" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1d1d1b">写进「环境卫生」</text>
+<text x="536" y="333" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578">2024 年起由街道综合执法查处</text>
+<text x="500" y="368" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8a8578">合同</text>
+<text x="536" y="368" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1d1d1b">10.2 万 / 57.97 万</text>
+<text x="536" y="385" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578">一家医院、一个街道的除四害采购</text>
+<line x1="120" y1="476" x2="840" y2="476" stroke="#1d1d1b" stroke-width="0.9"/>
+<circle cx="120" cy="476" r="4" fill="#fbf8f1" stroke="#1d1d1b" stroke-width="1.4"/>
+<text x="120" y="498" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1d1d1b" text-anchor="middle">1990.09.19</text>
+<text x="120" y="514" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578" text-anchor="middle">印发</text>
+<circle cx="293" cy="476" r="4" fill="#fbf8f1" stroke="#1d1d1b" stroke-width="1.4"/>
+<text x="293" y="498" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1d1d1b" text-anchor="middle">1994.01.29</text>
+<text x="293" y="514" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578" text-anchor="middle">追认为规章</text>
+<circle cx="840" cy="476" r="4" fill="#fbf8f1" stroke="#1d1d1b" stroke-width="1.4"/>
+<text x="840" y="498" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1d1d1b" text-anchor="middle">2004.09.13</text>
+<text x="840" y="514" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578" text-anchor="middle">废止</text>
+<text x="480" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#b4532a" text-anchor="middle">5,108 天</text>
+<text x="44" y="556" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b6f6a">今天，四害不值一个价钱了：量它的是标准，罚它的是「环境卫生」，付钱的是物业费。</text>
+<text x="44" y="582" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8a8578">1990-2004 年那部办法的价目，和它之后留下的空位。</text>
+</svg>

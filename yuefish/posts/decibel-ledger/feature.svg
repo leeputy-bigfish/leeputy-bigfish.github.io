@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0b1420"/>
+<text x="72" y="76" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#7fb6e6" opacity="0.95" text-anchor="start" font-weight="normal" letter-spacing="0">二十四年，</text>
+<text x="72" y="118" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#7fb6e6" opacity="0.95" text-anchor="start" font-weight="normal" letter-spacing="0">一直贴着七十</text>
+<text x="72" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#6fe3d2" opacity="0.62" text-anchor="start" font-weight="normal" letter-spacing="0">深圳 · 区域环境噪声 61.3→54.7 dB · 交通干线 73.6→69.3 dB · 噪声投诉 7,861→78,221 宗</text>
+<line x1="96" y1="580" x2="800" y2="580" stroke="#4d6076" stroke-width="1" opacity="0.22"/>
+<text x="86" y="584" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fa6bb" opacity="0.5" text-anchor="end" font-weight="normal" letter-spacing="0">50</text>
+<line x1="96" y1="508.846" x2="800" y2="508.846" stroke="#4d6076" stroke-width="1" opacity="0.22"/>
+<text x="86" y="512.846" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fa6bb" opacity="0.5" text-anchor="end" font-weight="normal" letter-spacing="0">55</text>
+<line x1="96" y1="437.692" x2="800" y2="437.692" stroke="#4d6076" stroke-width="1" opacity="0.22"/>
+<text x="86" y="441.692" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fa6bb" opacity="0.5" text-anchor="end" font-weight="normal" letter-spacing="0">60</text>
+<line x1="96" y1="366.538" x2="800" y2="366.538" stroke="#4d6076" stroke-width="1" opacity="0.22"/>
+<text x="86" y="370.538" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fa6bb" opacity="0.5" text-anchor="end" font-weight="normal" letter-spacing="0">65</text>
+<line x1="96" y1="295.385" x2="800" y2="295.385" stroke="#4d6076" stroke-width="1" opacity="0.22"/>
+<text x="86" y="299.385" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fa6bb" opacity="0.5" text-anchor="end" font-weight="normal" letter-spacing="0">70</text>
+<line x1="96" y1="224.231" x2="800" y2="224.231" stroke="#4d6076" stroke-width="1" opacity="0.22"/>
+<text x="86" y="228.231" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fa6bb" opacity="0.5" text-anchor="end" font-weight="normal" letter-spacing="0">75</text>
+<line x1="96" y1="210" x2="96" y2="580" stroke="#4d6076" stroke-width="1" opacity="0.14"/>
+<text x="96" y="602" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fa6bb" opacity="0.55" text-anchor="middle" font-weight="normal" letter-spacing="0">1994</text>
+<line x1="232.258" y1="210" x2="232.258" y2="580" stroke="#4d6076" stroke-width="1" opacity="0.14"/>
+<text x="232.258" y="602" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fa6bb" opacity="0.55" text-anchor="middle" font-weight="normal" letter-spacing="0">2000</text>
+<line x1="345.806" y1="210" x2="345.806" y2="580" stroke="#4d6076" stroke-width="1" opacity="0.14"/>
+<text x="345.806" y="602" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fa6bb" opacity="0.55" text-anchor="middle" font-weight="normal" letter-spacing="0">2005</text>
+<line x1="459.355" y1="210" x2="459.355" y2="580" stroke="#4d6076" stroke-width="1" opacity="0.14"/>
+<text x="459.355" y="602" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fa6bb" opacity="0.55" text-anchor="middle" font-weight="normal" letter-spacing="0">2010</text>
+<line x1="572.903" y1="210" x2="572.903" y2="580" stroke="#4d6076" stroke-width="1" opacity="0.14"/>
+<text x="572.903" y="602" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fa6bb" opacity="0.55" text-anchor="middle" font-weight="normal" letter-spacing="0">2015</text>
+<line x1="686.452" y1="210" x2="686.452" y2="580" stroke="#4d6076" stroke-width="1" opacity="0.14"/>
+<text x="686.452" y="602" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fa6bb" opacity="0.55" text-anchor="middle" font-weight="normal" letter-spacing="0">2020</text>
+<line x1="800" y1="210" x2="800" y2="580" stroke="#4d6076" stroke-width="1" opacity="0.14"/>
+<text x="800" y="602" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fa6bb" opacity="0.55" text-anchor="middle" font-weight="normal" letter-spacing="0">2025</text>
+<line x1="96" y1="295.385" x2="800" y2="295.385" stroke="#ffb347" stroke-width="1.6" stroke-dasharray="7 6" opacity="0.5"/>
+<text x="796" y="287.385" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#ffb347" opacity="0.75" text-anchor="end" font-weight="normal" letter-spacing="0">&lt; 70  交通标准</text>
+<line x1="96" y1="437.692" x2="800" y2="437.692" stroke="#6fe3d2" stroke-width="1.6" stroke-dasharray="7 6" opacity="0.5"/>
+<text x="796" y="429.692" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6fe3d2" opacity="0.75" text-anchor="end" font-weight="normal" letter-spacing="0">&lt; 60  区域标准</text>
+<polyline points="96,244.154 118.71,244.154 141.419,269.769 164.129,296.808 186.839,298.231 209.548,299.654 232.258,299.654 254.968,319.577 300.387,316.731 323.097,306.769 345.806,303.923 391.226,303.923 413.935,306.769 436.645,302.5 459.355,306.769 482.065,309.615 504.774,311.038 527.484,311.038 550.194,312.462 572.903,305.346 618.323,295.385 641.032,309.615 663.742,299.654 686.452,311.038 709.161,295.385 731.871,303.923 754.581,318.154 777.29,305.346 800,305.346" fill="none" stroke="#ffb347" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>
+<polyline points="96,426.308 118.71,419.192 141.419,466.154 164.129,477.538 186.839,477.538 209.548,478.962 232.258,480.385 254.968,493.192 300.387,494.615 323.097,493.192 345.806,491.769 391.226,487.5 413.935,488.923 436.645,483.231 459.355,484.654 482.065,484.654 504.774,481.808 527.484,483.231 550.194,483.231 572.903,483.231 618.323,473.269 641.032,477.538 663.742,477.538 686.452,491.769 709.161,491.769 731.871,503.154 754.581,500.308 777.29,513.115 800,513.115" fill="none" stroke="#7fb6e6" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.95"/>
+<circle cx="96" cy="244.154" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="118.71" cy="244.154" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="141.419" cy="269.769" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="164.129" cy="296.808" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="186.839" cy="298.231" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="209.548" cy="299.654" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="232.258" cy="299.654" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="254.968" cy="319.577" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="300.387" cy="316.731" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="323.097" cy="306.769" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="345.806" cy="303.923" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="391.226" cy="303.923" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="413.935" cy="306.769" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="436.645" cy="302.5" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="459.355" cy="306.769" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="482.065" cy="309.615" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="504.774" cy="311.038" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="527.484" cy="311.038" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="550.194" cy="312.462" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="572.903" cy="305.346" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="618.323" cy="295.385" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="641.032" cy="309.615" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="663.742" cy="299.654" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="686.452" cy="311.038" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="709.161" cy="295.385" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="731.871" cy="303.923" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="754.581" cy="318.154" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="777.29" cy="305.346" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="800" cy="305.346" r="2.4" fill="#ffb347" opacity="0.85"/>
+<circle cx="96" cy="426.308" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="118.71" cy="419.192" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="141.419" cy="466.154" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="164.129" cy="477.538" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="186.839" cy="477.538" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="209.548" cy="478.962" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="232.258" cy="480.385" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="254.968" cy="493.192" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="300.387" cy="494.615" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="323.097" cy="493.192" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="345.806" cy="491.769" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="391.226" cy="487.5" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="413.935" cy="488.923" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="436.645" cy="483.231" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="459.355" cy="484.654" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="482.065" cy="484.654" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="504.774" cy="481.808" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="527.484" cy="483.231" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="550.194" cy="483.231" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="572.903" cy="483.231" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="618.323" cy="473.269" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="641.032" cy="477.538" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="663.742" cy="477.538" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="686.452" cy="491.769" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="709.161" cy="491.769" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="731.871" cy="503.154" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="754.581" cy="500.308" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="777.29" cy="513.115" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<circle cx="800" cy="513.115" r="2.4" fill="#7fb6e6" opacity="0.85"/>
+<text x="112.71" y="232.154" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#ffb347" opacity="0.95" text-anchor="middle" font-weight="normal" letter-spacing="0">73.6</text>
+<text x="176.129" y="264.808" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#ffb347" opacity="0.95" text-anchor="start" font-weight="normal" letter-spacing="0">1997 年授模范城市</text>
+<text x="256.968" y="339.577" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#ffb347" opacity="0.95" text-anchor="middle" font-weight="normal" letter-spacing="0">68.3</text>
+<text x="618.323" y="283.385" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#ffb347" opacity="0.95" text-anchor="middle" font-weight="normal" letter-spacing="0">70.0</text>
+<text x="810" y="309.346" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#ffb347" opacity="0.95" text-anchor="start" font-weight="normal" letter-spacing="0">69.3</text>
+<text x="130.71" y="409.192" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7fb6e6" opacity="0.95" text-anchor="start" font-weight="normal" letter-spacing="0">61.3</text>
+<text x="790" y="503.115" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7fb6e6" opacity="0.95" text-anchor="end" font-weight="normal" letter-spacing="0">54.7</text>
+<text x="96" y="416.308" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7fb6e6" opacity="0.95" text-anchor="middle" font-weight="normal" letter-spacing="0">60.8</text>
+<text x="482.065" y="560.077" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fa6bb" opacity="0.45" text-anchor="middle" font-weight="normal" letter-spacing="0">2002／2006／2016 三年没找到公报</text>
+<line x1="96" y1="196" x2="122" y2="196" stroke="#ffb347" stroke-width="2.6"/>
+<text x="130" y="200" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#ffb347" opacity="0.8" text-anchor="start" font-weight="normal" letter-spacing="0">道路交通干线噪声</text>
+<line x1="276" y1="196" x2="302" y2="196" stroke="#7fb6e6" stroke-width="2.6"/>
+<text x="310" y="200" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7fb6e6" opacity="0.8" text-anchor="start" font-weight="normal" letter-spacing="0">区域环境噪声</text>
+<text x="884" y="224" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#6fe3d2" opacity="0.85" text-anchor="start" font-weight="normal" letter-spacing="0">功能区噪声 夜间达标率</text>
+<text x="884" y="242" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fa6bb" opacity="0.5" text-anchor="start" font-weight="normal" letter-spacing="0">2021 年公报才第一次报这个数</text>
+<rect x="894" y="343.64" width="31.2" height="168.36" rx="2" fill="#6fe3d2" opacity="0.62"/>
+<text x="909.6" y="336.64" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6fe3d2" opacity="0.95" text-anchor="middle" font-weight="normal" letter-spacing="0">69.0</text>
+<text x="909.6" y="530" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fa6bb" opacity="0.55" text-anchor="middle" font-weight="normal" letter-spacing="0">2021</text>
+<rect x="947.2" y="333.88" width="31.2" height="178.12" rx="2" fill="#6fe3d2" opacity="0.62"/>
+<text x="962.8" y="326.88" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6fe3d2" opacity="0.95" text-anchor="middle" font-weight="normal" letter-spacing="0">73.0</text>
+<text x="962.8" y="530" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fa6bb" opacity="0.55" text-anchor="middle" font-weight="normal" letter-spacing="0">2022</text>
+<rect x="1000.4" y="310.7" width="31.2" height="201.3" rx="2" fill="#6fe3d2" opacity="0.62"/>
+<text x="1016" y="303.7" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6fe3d2" opacity="0.95" text-anchor="middle" font-weight="normal" letter-spacing="0">82.5</text>
+<text x="1016" y="530" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fa6bb" opacity="0.55" text-anchor="middle" font-weight="normal" letter-spacing="0">2023</text>
+<rect x="1053.6" y="277.272" width="31.2" height="234.728" rx="2" fill="#ffb347" opacity="0.85"/>
+<text x="1069.2" y="270.272" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#ffb347" opacity="0.95" text-anchor="middle" font-weight="normal" letter-spacing="0">96.2</text>
+<text x="1069.2" y="530" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fa6bb" opacity="0.55" text-anchor="middle" font-weight="normal" letter-spacing="0">2024</text>
+<rect x="1106.8" y="290.692" width="31.2" height="221.308" rx="2" fill="#6fe3d2" opacity="0.62"/>
+<text x="1122.4" y="283.692" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6fe3d2" opacity="0.95" text-anchor="middle" font-weight="normal" letter-spacing="0">90.7</text>
+<text x="1122.4" y="530" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fa6bb" opacity="0.55" text-anchor="middle" font-weight="normal" letter-spacing="0">2025</text>
+<line x1="884" y1="512" x2="1150" y2="512" stroke="#4d6076" stroke-width="1.2" opacity="0.35"/>
+<text x="1150" y="552" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#ffb347" opacity="0.8" text-anchor="end" font-weight="normal" letter-spacing="0">2024 那个 96.2 白天夜里同数</text>
+<rect x="72" y="636" width="254" height="104" rx="4" fill="none" stroke="#4d6076" stroke-width="1.2" opacity="0.4"/>
+<text x="90" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fa6bb" opacity="0.6" text-anchor="start" font-weight="normal" letter-spacing="0">2001</text>
+<text x="90" y="708" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#6fe3d2" opacity="0.32" text-anchor="start" font-weight="normal" letter-spacing="0">7,861</text>
+<text x="90" y="730" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fa6bb" opacity="0.55" text-anchor="start" font-weight="normal" letter-spacing="0">噪声类投诉</text>
+<rect x="348" y="636" width="254" height="104" rx="4" fill="none" stroke="#4d6076" stroke-width="1.2" opacity="0.4"/>
+<text x="366" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fa6bb" opacity="0.6" text-anchor="start" font-weight="normal" letter-spacing="0">2009</text>
+<text x="366" y="708" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#6fe3d2" opacity="0.5" text-anchor="start" font-weight="normal" letter-spacing="0">13,386</text>
+<text x="366" y="730" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fa6bb" opacity="0.55" text-anchor="start" font-weight="normal" letter-spacing="0">噪声类投诉</text>
+<rect x="624" y="636" width="254" height="104" rx="4" fill="none" stroke="#4d6076" stroke-width="1.2" opacity="0.4"/>
+<text x="642" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fa6bb" opacity="0.6" text-anchor="start" font-weight="normal" letter-spacing="0">2019</text>
+<text x="642" y="708" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#6fe3d2" opacity="1" text-anchor="start" font-weight="normal" letter-spacing="0">78,221</text>
+<text x="642" y="730" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fa6bb" opacity="0.55" text-anchor="start" font-weight="normal" letter-spacing="0">噪声类投诉</text>
+<rect x="900" y="636" width="254" height="104" rx="4" fill="none" stroke="#4d6076" stroke-width="1.2" opacity="0.4"/>
+<text x="918" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fa6bb" opacity="0.6" text-anchor="start" font-weight="normal" letter-spacing="0">2020</text>
+<text x="918" y="708" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#6fe3d2" opacity="0.85" text-anchor="start" font-weight="normal" letter-spacing="0">66,492</text>
+<text x="918" y="730" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fa6bb" opacity="0.55" text-anchor="start" font-weight="normal" letter-spacing="0">噪声类投诉（占信访 80.3%）</text>
+</svg>

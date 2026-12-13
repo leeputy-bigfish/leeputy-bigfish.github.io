@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f7f2e8"/>
+<rect x="14" y="14" width="1172" height="772" fill="none" stroke="#b9ae9d" stroke-width="1" opacity="0.55"/>
+<text x="64" y="76" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="31" fill="#23201c">二十一家屠场，最后剩四家</text>
+<text x="64" y="108" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="15" fill="#6b6257">深圳的猪肉账 · 1999—2026</text>
+<line x1="64" y1="132" x2="1136" y2="132" stroke="#b9ae9d" stroke-width="1" opacity="0.7"/>
+<line x1="486" y1="152" x2="486" y2="600" stroke="#b9ae9d" stroke-width="1" opacity="0.7"/>
+<line x1="806" y1="152" x2="806" y2="600" stroke="#b9ae9d" stroke-width="1" opacity="0.7"/>
+
+<!-- 左栏：21 → 15 → 4 -->
+<text x="64" y="176" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="16" fill="#6b6257">定点屠宰厂的数量</text>
+<text x="64" y="206" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="15" fill="#23201c">1999 年 4 月　21 家</text>
+<g fill="#23201c" opacity="0.85">
+  <rect x="64" y="218" width="20" height="20"/><rect x="94" y="218" width="20" height="20"/><rect x="124" y="218" width="20" height="20"/><rect x="154" y="218" width="20" height="20"/><rect x="184" y="218" width="20" height="20"/><rect x="214" y="218" width="20" height="20"/><rect x="244" y="218" width="20" height="20"/>
+  <rect x="64" y="248" width="20" height="20"/><rect x="94" y="248" width="20" height="20"/><rect x="124" y="248" width="20" height="20"/><rect x="154" y="248" width="20" height="20"/><rect x="184" y="248" width="20" height="20"/><rect x="214" y="248" width="20" height="20"/><rect x="244" y="248" width="20" height="20"/>
+  <rect x="64" y="278" width="20" height="20"/><rect x="94" y="278" width="20" height="20"/><rect x="124" y="278" width="20" height="20"/><rect x="154" y="278" width="20" height="20"/><rect x="184" y="278" width="20" height="20"/><rect x="214" y="278" width="20" height="20"/><rect x="244" y="278" width="20" height="20"/>
+</g>
+<text x="290" y="234" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">一家管一片</text>
+<text x="290" y="254" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">那年全城 632.56 万人</text>
+
+<text x="64" y="336" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="15" fill="#23201c">2012 年　15 家</text>
+<g stroke="#23201c" stroke-width="1.3" fill="none" opacity="0.85">
+  <rect x="64" y="348" width="20" height="20"/><rect x="94" y="348" width="20" height="20"/><rect x="124" y="348" width="20" height="20"/><rect x="154" y="348" width="20" height="20"/><rect x="184" y="348" width="20" height="20"/><rect x="214" y="348" width="20" height="20"/><rect x="244" y="348" width="20" height="20"/>
+  <rect x="64" y="378" width="20" height="20"/><rect x="94" y="378" width="20" height="20"/><rect x="124" y="378" width="20" height="20"/><rect x="154" y="378" width="20" height="20"/><rect x="184" y="378" width="20" height="20"/><rect x="214" y="378" width="20" height="20"/><rect x="244" y="378" width="20" height="20"/>
+  <rect x="64" y="408" width="20" height="20"/>
+</g>
+<g stroke="#b9ae9d" stroke-width="1.2" fill="none" opacity="0.9">
+  <rect x="94" y="408" width="20" height="20"/><rect x="124" y="408" width="20" height="20"/><rect x="154" y="408" width="20" height="20"/><rect x="184" y="408" width="20" height="20"/><rect x="214" y="408" width="20" height="20"/><rect x="244" y="408" width="20" height="20"/>
+  <path d="M96,410 L112,426 M112,410 L96,426 M126,410 L142,426 M142,410 L126,426 M156,410 L172,426 M172,410 L156,426 M186,410 L202,426 M202,410 L186,426 M216,410 L232,426 M232,410 L216,426 M246,410 L262,426 M262,410 L246,426"/>
+</g>
+<text x="290" y="366" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">「逐步关闭</text>
+<text x="290" y="386" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">现有 15 家旧定点</text>
+<text x="290" y="406" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">屠宰场」</text>
+<text x="290" y="426" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#b9ae9d">划掉的 6 家没查到文件</text>
+
+<text x="64" y="470" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="15" fill="#23201c">2021 年　4 家</text>
+<g fill="#2a7f8f" opacity="0.9">
+  <rect x="64" y="482" width="34" height="34"/><rect x="110" y="482" width="34" height="34"/><rect x="156" y="482" width="34" height="34"/><rect x="202" y="482" width="34" height="34"/>
+</g>
+<text x="256" y="494" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">宝安 · 坪山 · 光明 · 龙岗</text>
+<text x="256" y="512" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">全部国家级标准化示范厂</text>
+<text x="64" y="552" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#6b6257">2013 年政府工作报告：旧屠宰场全部关闭</text>
+<text x="64" y="576" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#6b6257">深汕还有 1 家，归区里管，不在四家里</text>
+
+<!-- 中栏：8 项税费 -->
+<text x="506" y="176" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="16" fill="#6b6257">一头猪身上 8 项税费（2000 年，元/头）</text>
+<g font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#23201c">
+  <text x="506" y="212">增值税</text><text x="506" y="244">市场管理费</text><text x="506" y="276">屠宰加工费</text><text x="506" y="308">生猪防疫费</text><text x="506" y="340">产地检疫费</text><text x="506" y="372">宰后检疫费</text><text x="506" y="404">城建税＋教育附加</text>
+</g>
+<g fill="#2a7f8f" opacity="0.85">
+  <rect x="632" y="200" width="105" height="15"/>
+  <rect x="632" y="232" width="70" height="15"/>
+  <rect x="632" y="264" width="175" height="15"/>
+  <rect x="632" y="296" width="28" height="15"/>
+  <rect x="632" y="328" width="21" height="15"/>
+  <rect x="632" y="360" width="24.5" height="15"/>
+  <rect x="632" y="392" width="4.2" height="15"/>
+</g>
+<g font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">
+  <text x="745" y="212">15</text><text x="710" y="244">10</text><text x="815" y="276">25</text><text x="668" y="308">4</text><text x="661" y="340">3</text><text x="664" y="372">3.5</text><text x="644" y="404">0.6</text>
+</g>
+<text x="506" y="440" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#b9ae9d">屠宰加工费按机械化厂 25 元，半机械化 14，手工 10</text>
+<line x1="506" y1="456" x2="786" y2="456" stroke="#b9ae9d" stroke-width="1" opacity="0.6"/>
+<text x="506" y="502" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="14" fill="#6b6257">按上限加起来</text>
+<text x="506" y="556" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="52" fill="#23201c">61.10</text>
+<text x="506" y="584" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="15" fill="#6b6257">封顶 70 元，猪价 600 元</text>
+
+<!-- 右栏：猪 -->
+<g stroke="#23201c" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M948,232 C966,212 1018,204 1058,220 C1096,236 1104,270 1088,288 C1072,306 1016,310 984,302 C966,297 956,288 950,280"/>
+  <ellipse cx="910" cy="258" rx="32" ry="28"/>
+  <ellipse cx="880" cy="266" rx="15" ry="12"/>
+  <path d="M928,234 L934,208 L953,224"/>
+  <path d="M960,300 L956,344 M986,302 L984,344 M1036,304 L1034,344 M1060,300 L1058,344"/>
+  <path d="M947,344 L965,344 M976,344 L992,344 M1026,344 L1042,344 M1050,344 L1066,344"/>
+  <path d="M1090,250 C1103,243 1116,252 1111,265 C1107,275 1094,272 1096,263"/>
+</g>
+<circle cx="916" cy="248" r="2.8" fill="#23201c"/>
+<circle cx="874" cy="264" r="1.5" fill="#23201c"/><circle cx="885" cy="269" r="1.5" fill="#23201c"/>
+<circle cx="914" cy="252" r="2.8" fill="#23201c"/>
+<circle cx="872" cy="268" r="1.5" fill="#23201c"/><circle cx="884" cy="272" r="1.5" fill="#23201c"/>
+
+<text x="826" y="390" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="14" fill="#6b6257">全城一天宰（2021 年 7 月）</text>
+<text x="826" y="424" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="34" fill="#23201c">14,200 头</text>
+<text x="826" y="464" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="14" fill="#6b6257">这城自己养（2024 年出栏）</text>
+<text x="826" y="498" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="34" fill="#23201c">7,300 头<tspan font-size="16" fill="#6b6257">　一年</tspan></text>
+<line x1="826" y1="520" x2="1130" y2="520" stroke="#b9ae9d" stroke-width="1" opacity="0.6"/>
+<text x="826" y="556" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="14" fill="#6b6257">只够全城吃</text>
+<text x="826" y="594" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="36" fill="#a6452f">半天</text>
+<text x="916" y="592" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="14" fill="#6b6257">7,300 ÷ 14,200 ＝ 0.51 天</text>
+
+<!-- 底：时间轴 -->
+<line x1="64" y1="672" x2="1136" y2="672" stroke="#b9ae9d" stroke-width="1.2"/>
+<g font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">
+  <circle cx="96" cy="672" r="3.4" fill="#23201c"/><text x="70" y="658">1999</text><text x="70" y="698">公布 21 家</text>
+  <circle cx="256" cy="672" r="3.4" fill="#23201c"/><text x="230" y="658">2000</text><text x="230" y="698">8 项税费</text>
+  <circle cx="406" cy="672" r="3.4" fill="#23201c"/><text x="372" y="658">2005</text><text x="366" y="698">停三费·规划</text>
+  <circle cx="546" cy="672" r="3.4" fill="#23201c"/><text x="516" y="658">2007</text><text x="510" y="698">9 家改 4 家</text>
+  <circle cx="686" cy="672" r="3.4" fill="#23201c"/><text x="652" y="658">2013</text><text x="640" y="698">旧厂全关</text>
+  <circle cx="836" cy="672" r="3.4" fill="#23201c"/><text x="800" y="658">2021</text><text x="788" y="698">4 家示范厂</text>
+  <circle cx="960" cy="672" r="3.4" fill="#23201c"/><text x="918" y="658">2022</text><text x="900" y="698">日宰 1.88 万</text>
+  <circle cx="1052" cy="672" r="3.4" fill="#a6452f"/><text x="1010" y="658">2026</text><text x="984" y="698">私宰 755 斤</text>
+</g>
+<text x="64" y="748" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#b9ae9d">数据：深圳市政府公报、食品安全白皮书、统计年鉴 2025、市监局通报；算术为本鱼所加</text>
+</svg>

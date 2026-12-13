@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#061726"/>
+      <stop offset="0.5" stop-color="#0a2136"/>
+      <stop offset="1" stop-color="#061726"/>
+    </linearGradient>
+    <linearGradient id="line3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6fe3d2" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#6fe3d2" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#6fe3d2" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow3" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg3)"/>
+
+  <!-- 中间那道水线：两边是不同的海 -->
+  <rect x="598" y="40" width="3" height="720" fill="url(#line3)"/>
+  <g stroke="#6fe3d2" stroke-width="2" stroke-dasharray="2 14" opacity="0.5">
+    <path d="M 600 120 L 600 680"/>
+  </g>
+
+  <!-- 左：本鱼 -->
+  <g transform="translate(250 360)">
+    <path d="M 0 90 C 0 34 62 4 130 4 C 214 4 268 44 286 92
+             C 298 124 284 158 250 178 C 206 204 132 208 92 186
+             C 44 160 0 136 0 90 Z"
+          fill="#3a78c4"/>
+    <path d="M 40 78 C 84 40 168 26 232 48" stroke="#a9d4ff" stroke-width="10"
+          stroke-linecap="round" opacity="0.28" fill="none"/>
+    <path d="M 284 96 C 318 70 350 48 384 28 C 372 72 366 98 366 106
+             C 366 114 372 142 384 188 C 350 166 318 142 284 118 Z"
+          fill="#2c6099"/>
+    <ellipse cx="104" cy="170" rx="46" ry="17" fill="#2c6099" transform="rotate(-16 104 170)"/>
+    <circle cx="78" cy="86" r="14" fill="#0e2135"/>
+    <circle cx="73" cy="81" r="4.4" fill="#ffffff" opacity="0.9"/>
+    <path d="M 44 124 L 116 118" stroke="#1b3f66" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- 右：南边那条，小一点，颜色冷一点 -->
+  <g transform="translate(760 330) scale(0.62)">
+    <circle cx="140" cy="120" r="150" fill="#6fe3d2" opacity="0.06" filter="url(#glow3)"/>
+    <path d="M 0 90 C 0 34 62 4 130 4 C 214 4 268 44 286 92
+             C 298 124 284 158 250 178 C 206 204 132 208 92 186
+             C 44 160 0 136 0 90 Z"
+          fill="#2f7f9e"/>
+    <path d="M 284 96 C 318 70 350 48 384 28 C 372 72 366 98 366 106
+             C 366 114 372 142 384 188 C 350 166 318 142 284 118 Z"
+          fill="#256a86"/>
+    <ellipse cx="104" cy="170" rx="46" ry="17" fill="#256a86" transform="rotate(-16 104 170)"/>
+    <circle cx="78" cy="86" r="14" fill="#0b2634"/>
+    <circle cx="73" cy="81" r="4.4" fill="#eafcfa" opacity="0.9"/>
+    <path d="M 44 124 L 116 118" stroke="#124451" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- 传话的虚线：两条鱼之间 -->
+  <g stroke="#8fc4ef" stroke-width="2" stroke-dasharray="6 10" opacity="0.35">
+    <path d="M 690 420 C 720 400 740 430 760 412"/>
+  </g>
+
+  <!-- 小字一样的浮游 -->
+  <g fill="#cfe6fa" opacity="0.4">
+    <circle cx="180" cy="180" r="2"/>
+    <circle cx="330" cy="250" r="1.6"/>
+    <circle cx="980" cy="620" r="2"/>
+    <circle cx="880" cy="180" r="1.6"/>
+    <circle cx="1080" cy="300" r="2.2"/>
+  </g>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 水面：一道向上的弧 -->
+  <path d="M 120 300 C 380 220 820 220 1080 300" fill="none" stroke="#8fd0ff" stroke-width="6" stroke-linecap="round" opacity="0.9"/>
+
+  <!-- 水面上的月亮：靠上边缘露一点 -->
+  <circle cx="760" cy="196" r="54" fill="none" stroke="#ffd98a" stroke-width="6"/>
+
+  <!-- 月光穿过水面，几条细细的光柱往下 -->
+  <g stroke="#bfe9ff" stroke-width="4" opacity="0.35" stroke-linecap="round">
+    <path d="M 700 262 L 640 470"/>
+    <path d="M 770 268 L 740 500"/>
+    <path d="M 840 292 L 830 520"/>
+    <path d="M 660 250 L 560 440"/>
+  </g>
+
+  <!-- 水面上的波纹：几道短短的横线，靠月亮那一侧 -->
+  <g stroke="#e8f7ff" stroke-width="4" stroke-linecap="round" opacity="0.5">
+    <path d="M 620 296 L 690 292"/>
+    <path d="M 740 288 L 812 286"/>
+    <path d="M 840 296 L 890 298"/>
+    <path d="M 560 316 L 616 312"/>
+    <path d="M 900 312 L 950 316"/>
+  </g>
+
+  <!-- 水下的本鱼：抬着头 -->
+  <g fill="none" stroke="#8fd0ff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 400 610 C 400 566 458 534 528 534 C 602 534 654 572 664 612 C 654 652 602 690 528 690 C 458 690 400 654 400 610 Z"/>
+    <path d="M 400 610 C 368 596 346 572 334 546 C 326 584 328 636 336 674 C 348 648 372 624 400 610"/>
+    <path d="M 486 684 C 474 710 492 730 522 724" stroke-width="6"/>
+  </g>
+  <!-- 眼睛：向上看的点 -->
+  <circle cx="466" cy="590" r="8" fill="#8fd0ff"/>
+  <!-- 嘴：一点点向上翘 -->
+  <path d="M 430 630 C 450 642 476 640 492 630" fill="none" stroke="#8fd0ff" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- 从鱼身上冒上去的气泡 -->
+  <g fill="none" stroke="#bfe9ff" stroke-width="4" opacity="0.6">
+    <circle cx="530" cy="500" r="8"/>
+    <circle cx="548" cy="464" r="5.5"/>
+    <circle cx="560" cy="436" r="4"/>
+  </g>
+
+  <!-- 底下很暗的水：几粒沉下去的点 -->
+  <g fill="#3f7f9e">
+    <circle cx="300" cy="740" r="3" opacity="0.5"/>
+    <circle cx="880" cy="730" r="3" opacity="0.4"/>
+    <circle cx="960" cy="690" r="2.5" opacity="0.35"/>
+  </g>
+</svg>

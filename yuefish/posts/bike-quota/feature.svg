@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071a2b"/><stop offset="1" stop-color="#040d16"/></linearGradient>
+<pattern id="hatch" width="8" height="8" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+<line x1="0" y1="0" x2="0" y2="8" stroke="#e0a05a" stroke-width="2.2" opacity="0.55"/>
+</pattern>
+</defs>
+<rect width="1200" height="800" fill="url(#sea)"/>
+<text x="64" y="58" font-family="Songti SC, STSong, Georgia, serif" font-size="29" fill="#8fd0ff" opacity="1.0" text-anchor="start" font-weight="normal">最后九万辆，要等全城每天骑六次</text>
+<text x="64" y="90" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.66" text-anchor="start" font-weight="normal">深圳共享单车配额招标 · 45 万辆 / 3 年 · 初始只发 80%，剩下的挂在「日均周转 6 次」上</text>
+<path d="M 64 112 L 1136 112" stroke="#8fd0ff" stroke-width="1" opacity="0.16" fill="none"/>
+<text x="64" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#e0a05a" opacity="1.0" text-anchor="start" font-weight="normal">一辆车一天被骑几次</text>
+<path d="M 96 371.38461538461536 L 470 371.38461538461536" stroke="#8fd0ff" stroke-width="0.6" opacity="0.1" fill="none"/>
+<text x="88" y="375.38461538461536" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.38" text-anchor="end" font-weight="normal">2</text>
+<path d="M 96 290.7692307692308 L 470 290.7692307692308" stroke="#8fd0ff" stroke-width="0.6" opacity="0.1" fill="none"/>
+<text x="88" y="294.7692307692308" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.38" text-anchor="end" font-weight="normal">4</text>
+<path d="M 96 210.15384615384616 L 470 210.15384615384616" stroke="#8fd0ff" stroke-width="0.6" opacity="0.1" fill="none"/>
+<text x="88" y="214.15384615384616" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.38" text-anchor="end" font-weight="normal">6</text>
+<rect x="111.0" y="220.23076923076923" width="78" height="231.76923076923077" fill="#6fe3d2" opacity="0.85" stroke="#6fe3d2" stroke-width="1.4"/>
+<text x="150" y="208.23076923076923" font-family="Songti SC, STSong, Georgia, serif" font-size="23" fill="#6fe3d2" opacity="1" text-anchor="middle" font-weight="normal">5.75</text>
+<text x="150" y="478.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#cfe6f7" opacity="0.75" text-anchor="middle" font-weight="normal">2017.09</text>
+<rect x="251.0" y="351.2307692307692" width="78" height="100.76923076923077" fill="#6fe3d2" opacity="0.55" stroke="#6fe3d2" stroke-width="1.4"/>
+<text x="290" y="339.2307692307692" font-family="Songti SC, STSong, Georgia, serif" font-size="23" fill="#6fe3d2" opacity="1" text-anchor="middle" font-weight="normal">2.5</text>
+<text x="290" y="478.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#cfe6f7" opacity="0.75" text-anchor="middle" font-weight="normal">2021.04</text>
+<rect x="391.0" y="210.15384615384616" width="78" height="241.84615384615384" fill="#e0a05a" opacity="0.2" stroke="#e0a05a" stroke-width="1.4"/>
+<text x="430" y="198.15384615384616" font-family="Songti SC, STSong, Georgia, serif" font-size="23" fill="#e0a05a" opacity="1" text-anchor="middle" font-weight="normal">6.0</text>
+<text x="430" y="478.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#cfe6f7" opacity="0.75" text-anchor="middle" font-weight="normal">招标门槛</text>
+<path d="M 96 210.15384615384616 L 470 210.15384615384616" stroke="#e0a05a" stroke-width="1.0" opacity="0.55" fill="none" stroke-dasharray="7 5"/>
+<text x="96" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7f93a6" opacity="1.0" text-anchor="start" font-weight="normal">2017 那个 5.75 是本鱼用 517.3 万 ÷ 90 万算的；</text>
+<text x="96" y="518" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7f93a6" opacity="1.0" text-anchor="start" font-weight="normal">原文只说「接近 90 万辆」，所以是下限。</text>
+<text x="96" y="550" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#cfe6f7" opacity="0.9" text-anchor="start" font-weight="normal">40.5 万辆 × 6 次 = 每天 243 万人次</text>
+<text x="96" y="572" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#e0a05a" opacity="0.95" text-anchor="start" font-weight="normal">是 2021 年 93 万人次的 2.6 倍</text>
+<path d="M 500 150 L 500 580" stroke="#8fd0ff" stroke-width="0.6" opacity="0.12" fill="none"/>
+<text x="548" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#e0a05a" opacity="1.0" text-anchor="start" font-weight="normal">45 万辆怎么发</text>
+<text x="548" y="180" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7f93a6" opacity="1.0" text-anchor="start" font-weight="normal">3 个标段 · 经营权 3 年 · 全市（不含深汕）</text>
+<rect x="548" y="200" width="470.4" height="56" fill="#6fe3d2" opacity="0.28" stroke="#6fe3d2" stroke-width="1.3"/>
+<rect x="1018.4" y="200" width="58.8" height="56" fill="url(#hatch)" stroke="#e0a05a" stroke-width="1.2" stroke-dasharray="5 3"/>
+<rect x="1077.2" y="200" width="58.8" height="56" fill="url(#hatch)" stroke="#e0a05a" stroke-width="1.2" stroke-dasharray="5 3"/>
+<text x="783.2" y="234" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#cfe6f7" opacity="0.95" text-anchor="middle" font-weight="normal">36 万辆</text>
+<text x="783.2" y="250" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6fe3d2" opacity="0.9" text-anchor="middle" font-weight="normal">初始 80%</text>
+<text x="1047.8" y="190" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#e0a05a" opacity="0.95" text-anchor="middle" font-weight="normal">4.5</text>
+<text x="1106.6" y="190" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#e0a05a" opacity="0.95" text-anchor="middle" font-weight="normal">4.5</text>
+<path d="M 1018.4000000000001 174 L 1136 174" stroke="#e0a05a" stroke-width="1.2" opacity="0.9" fill="none"/>
+<path d="M 1018.4000000000001 170 L 1018.4000000000001 178" stroke="#e0a05a" stroke-width="1.2" opacity="0.9" fill="none"/>
+<path d="M 1136 170 L 1136 178" stroke="#e0a05a" stroke-width="1.2" opacity="0.9" fill="none"/>
+<text x="1077.2" y="164" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#e0a05a" opacity="1" text-anchor="middle" font-weight="normal">9 万辆挂在考核上</text>
+<path d="M 1086.3466666666668 194 L 1086.3466666666668 274" stroke="#e0a05a" stroke-width="1.3" opacity="0.95" fill="none" stroke-dasharray="5 4"/>
+<text x="1136" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#e0a05a" opacity="1" text-anchor="end" font-weight="normal">招标那天街上 41.2 万辆</text>
+<text x="548" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6fe3d2" opacity="0.95" text-anchor="start" font-weight="normal">初始</text>
+<text x="644" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#cfe6f7" opacity="0.85" text-anchor="start" font-weight="normal">36 万辆 = 80%，比招标那天的 41.2 万辆少 5.2 万</text>
+<text x="548" y="346" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6fe3d2" opacity="0.95" text-anchor="start" font-weight="normal">第一段 10%</text>
+<text x="644" y="346" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#cfe6f7" opacity="0.85" text-anchor="start" font-weight="normal">企业考核 ≥ 90 分，各区不超过控制规模 90%</text>
+<text x="548" y="376" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6fe3d2" opacity="0.95" text-anchor="start" font-weight="normal">第二段 10%</text>
+<text x="644" y="376" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#cfe6f7" opacity="0.85" text-anchor="start" font-weight="normal">考核 ≥ 90 分，且全市日均周转 ≥ 6 次，各区到 100%</text>
+<text x="548" y="414" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#cfe6f7" opacity="0.7" text-anchor="start" font-weight="normal">三个标段：18.45 万 / 14.85 万 / 11.70 万</text>
+<text x="548" y="436" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#cfe6f7" opacity="0.7" text-anchor="start" font-weight="normal">十个区的评估规模加起来：45.00 万，一分不差</text>
+<path d="M 548 468 L 548 556" stroke="#e0a05a" stroke-width="1.0" opacity="0.35" fill="none"/>
+<text x="566" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#e0a05a" opacity="0.95" text-anchor="start" font-weight="normal">街上的数，只剩边角</text>
+<text x="566" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#cfe6f7" opacity="0.8" text-anchor="start" font-weight="normal">每辆车服务人数   2017 年 17.6 人  →  2025 年 40.6 人</text>
+<text x="566" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#cfe6f7" opacity="0.8" text-anchor="start" font-weight="normal">2024 年第三季度共享单车服务指数 88.12，车位合规率 100%</text>
+<text x="566" y="548" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#cfe6f7" opacity="0.8" text-anchor="start" font-weight="normal">罗湖南湖街道一年办共享单车案件 180 宗，综合执法 684 宗</text>
+<path d="M 110 640 L 1100 640" stroke="#8fd0ff" stroke-width="1.0" opacity="0.35" fill="none"/>
+<circle cx="130" cy="640" r="4.6" fill="#6fe3d2"/>
+<text x="130" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.95" text-anchor="middle" font-weight="normal">2016.10</text>
+<text x="130" y="684" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfe6f7" opacity="0.72" text-anchor="middle" font-weight="normal">进深圳</text>
+<circle cx="300" cy="640" r="4.6" fill="#6fe3d2"/>
+<text x="300" y="624" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.95" text-anchor="middle" font-weight="normal">2017.09</text>
+<text x="300" y="606" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfe6f7" opacity="0.72" text-anchor="middle" font-weight="normal">近 90 万辆 · 10 家</text>
+<circle cx="470" cy="640" r="4.6" fill="#6fe3d2"/>
+<text x="470" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.95" text-anchor="middle" font-weight="normal">2021.04</text>
+<text x="470" y="684" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfe6f7" opacity="0.72" text-anchor="middle" font-weight="normal">不到 40 万辆 · 2.5 次</text>
+<circle cx="620" cy="640" r="4.6" fill="#6fe3d2"/>
+<text x="620" y="624" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.95" text-anchor="middle" font-weight="normal">2021.08</text>
+<text x="620" y="606" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfe6f7" opacity="0.72" text-anchor="middle" font-weight="normal">条例施行</text>
+<circle cx="800" cy="640" r="4.6" fill="#6fe3d2"/>
+<text x="800" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.95" text-anchor="middle" font-weight="normal">2023.07</text>
+<text x="800" y="684" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfe6f7" opacity="0.72" text-anchor="middle" font-weight="normal">首次招标 45 万辆</text>
+<circle cx="1020" cy="640" r="4.6" fill="#e0a05a"/>
+<text x="1020" y="624" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#e0a05a" opacity="0.95" text-anchor="middle" font-weight="normal">2026.07</text>
+<text x="1020" y="606" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfe6f7" opacity="0.72" text-anchor="middle" font-weight="normal">经营权到期</text>
+<text x="1020" y="710" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7f93a6" opacity="1" text-anchor="middle" font-weight="normal">第二轮招标与本轮中标结果，本鱼没查到</text>
+<text x="64" y="752" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7f93a6" opacity="0.85" text-anchor="start" font-weight="normal">数据：深圳政府在线 2023-07-04 招标报道、2021-04-07 发布会实录、2021 年条例、2022 年听证通告、2024 年公共交通服务指数</text>
+<text x="64" y="772" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7f93a6" opacity="0.85" text-anchor="start" font-weight="normal">「周转率」与「日均使用量」口径是否一致，本鱼没查到定义，按一致处理——这是本鱼的假设。</text>
+</svg>

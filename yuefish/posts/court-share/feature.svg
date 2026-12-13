@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640">
+<rect x="0" y="0" width="960" height="640" fill="#fbf8f1"/>
+<text x="44" y="53" font-family="Songti SC, STSong, Georgia, serif" font-size="27" fill="#1d1d1b" text-anchor="start" font-weight="bold" letter-spacing="0.4">五个人的运动场，塞得进一个车位</text>
+<text x="46" y="80" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b6f6a" text-anchor="start">深圳 4.9 万个体育场地，人均 2.52 平方米（2025 年）</text>
+<text x="46" y="101" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6b6b63" text-anchor="start">2030 年目标 3 平方米，按今天的人口算，还差 8.8 平方公里</text>
+<line x1="40" y1="116" x2="920" y2="116" stroke="#1d1d1b" stroke-width="0.8" opacity="0.22"/>
+
+<text x="44" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#1d1d1b" text-anchor="start" font-weight="bold">一个人 2.52 平方米，五个人一个车位</text>
+<text x="44" y="166" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6b6b63" text-anchor="start">标准车位按 2.5 x 5 米＝12.7 平方米算，12.7 ÷ 2.52＝5.05</text>
+
+<rect x="92" y="182" width="86" height="172" fill="none" stroke="#1d1d1b" stroke-width="1.4"/>
+<rect x="100" y="190" width="70" height="156" fill="none" stroke="#b9b3a2" stroke-width="1" stroke-dasharray="4 4"/>
+<g stroke="#2b6f6a" stroke-width="1.6" fill="none">
+  <circle cx="116" cy="212" r="5"/><line x1="116" y1="218" x2="116" y2="232"/><line x1="108" y1="224" x2="124" y2="224"/><line x1="116" y1="232" x2="110" y2="242"/><line x1="116" y1="232" x2="122" y2="242"/>
+  <circle cx="152" cy="212" r="5"/><line x1="152" y1="218" x2="152" y2="232"/><line x1="144" y1="224" x2="160" y2="224"/><line x1="152" y1="232" x2="146" y2="242"/><line x1="152" y1="232" x2="158" y2="242"/>
+  <circle cx="134" cy="268" r="5"/><line x1="134" y1="274" x2="134" y2="288"/><line x1="126" y1="280" x2="142" y2="280"/><line x1="134" y1="288" x2="128" y2="298"/><line x1="134" y1="288" x2="140" y2="298"/>
+  <circle cx="116" cy="320" r="5"/><line x1="116" y1="326" x2="116" y2="340"/><line x1="108" y1="332" x2="124" y2="332"/><line x1="116" y1="340" x2="110" y2="350"/><line x1="116" y1="340" x2="122" y2="350"/>
+  <circle cx="152" cy="320" r="5"/><line x1="152" y1="326" x2="152" y2="340"/><line x1="144" y1="332" x2="160" y2="332"/><line x1="152" y1="340" x2="146" y2="350"/><line x1="152" y1="340" x2="158" y2="350"/>
+</g>
+<text x="196" y="216" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1d1d1b" text-anchor="start">一个车位 12.7 ㎡</text>
+<text x="196" y="238" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2b6f6a" text-anchor="start">人均 2.52 ㎡</text>
+<text x="196" y="266" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6b6b63" text-anchor="start">全部场地 4,598.6 万 ㎡</text>
+<text x="196" y="286" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6b6b63" text-anchor="start">＝ 46.0 平方公里</text>
+<text x="196" y="308" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6b6b63" text-anchor="start">＝ 全市 1,997 km² 的 2.30%</text>
+<text x="196" y="330" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a5a2b" text-anchor="start">＝ 6,440 个标准足球场</text>
+<text x="196" y="352" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#9a948a" text-anchor="start">（以上四行是本鱼算的）</text>
+
+<text x="44" y="404" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#1d1d1b" text-anchor="start" font-weight="bold">两年多出三万处</text>
+<text x="44" y="424" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6b6b63" text-anchor="start">「各类体育场地」的三个时点</text>
+
+<text x="126" y="454" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6b6b63" text-anchor="end">2023.09</text>
+<rect x="134" y="443" width="170" height="14" fill="#c9c2b0"/>
+<text x="312" y="455" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1d1d1b" text-anchor="start">3.4 万处</text>
+
+<text x="126" y="486" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6b6b63" text-anchor="end">2025.08</text>
+<rect x="134" y="475" width="230" height="14" fill="#2b6f6a"/>
+<text x="372" y="487" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1d1d1b" text-anchor="start">4.6 万个</text>
+
+<text x="126" y="518" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6b6b63" text-anchor="end">2026.02</text>
+<rect x="134" y="507" width="245" height="14" fill="#2b6f6a" opacity="0.55"/>
+<text x="387" y="519" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1d1d1b" text-anchor="start">超 4.9 万个</text>
+<text x="44" y="548" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8a5a2b" text-anchor="start">同一年，先是「设施」后是「场地」，两个词两个数</text>
+
+<text x="512" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#1d1d1b" text-anchor="start" font-weight="bold">人均，还差 0.48 平方米</text>
+<line x1="512" y1="190" x2="912" y2="190" stroke="#8a5a2b" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="912" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8a5a2b" text-anchor="end">2030 目标 3.00</text>
+<rect x="532" y="240" width="64" height="100" fill="#c9c2b0"/>
+<rect x="636" y="214" width="64" height="126" fill="#2b6f6a"/>
+<rect x="740" y="190" width="64" height="150" fill="none" stroke="#8a5a2b" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="512" y1="340" x2="912" y2="340" stroke="#1d1d1b" stroke-width="1"/>
+<text x="564" y="360" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6b6b63" text-anchor="middle">2023 年 1.99</text>
+<text x="668" y="360" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#1d1d1b" text-anchor="middle">2025 年 2.52</text>
+<text x="772" y="360" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a5a2b" text-anchor="middle">2030 年 3.00</text>
+<text x="564" y="230" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1d1d1b" text-anchor="middle">1.99</text>
+<text x="668" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1d1d1b" text-anchor="middle">2.52</text>
+
+<text x="512" y="400" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#1d1d1b" text-anchor="start" font-weight="bold">钱：一年约 2.68 亿，区与区差 45 倍</text>
+<text x="512" y="420" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6b6b63" text-anchor="start">体彩公益金，2022 年办法解读里 2021—2023 的测算</text>
+<text x="512" y="444" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6b6b63" text-anchor="end">最多</text>
+<rect x="518" y="433" width="330" height="13" fill="#2b6f6a"/>
+<text x="854" y="444" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#1d1d1b" text-anchor="start">4,487 万</text>
+<text x="512" y="468" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6b6b63" text-anchor="end">最少</text>
+<rect x="518" y="457" width="7" height="13" fill="#8a5a2b"/>
+<text x="533" y="468" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#1d1d1b" text-anchor="start">99 万</text>
+<text x="512" y="494" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a5a2b" text-anchor="start">4,487 ÷ 99＝45.3 倍（同一年，同一个市）</text>
+<text x="512" y="516" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6b6b63" text-anchor="start">分配：市级集中 5%、市本级 50%、区级 45%（2022 年起）</text>
+<text x="512" y="536" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6b6b63" text-anchor="start">4,000 万元惠民消费券，是它的 14.9%</text>
+
+<line x1="40" y1="566" x2="920" y2="566" stroke="#1d1d1b" stroke-width="0.8" opacity="0.22"/>
+<line x1="60" y1="584" x2="900" y2="584" stroke="#c9c2b0" stroke-width="1.4"/>
+<g>
+<circle cx="86" cy="584" r="4" fill="#c9c2b0"/><text x="86" y="572" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6b6b63" text-anchor="middle">2016</text><text x="86" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#9a948a" text-anchor="middle">十三五：五年新增 200 万 ㎡</text>
+<circle cx="386" cy="584" r="4" fill="#c9c2b0"/><text x="386" y="572" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6b6b63" text-anchor="middle">2023</text><text x="386" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#9a948a" text-anchor="middle">3,498 万 ㎡ ／ 1.99 ㎡</text>
+<circle cx="576" cy="584" r="4" fill="#2b6f6a"/><text x="576" y="572" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2b6f6a" text-anchor="middle">2025</text><text x="576" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#2b6f6a" text-anchor="middle">4,599 万 ㎡ ／ 2.52 ㎡</text>
+<circle cx="806" cy="584" r="4" fill="#8a5a2b"/><text x="806" y="572" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a5a2b" text-anchor="middle">2030</text><text x="806" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8a5a2b" text-anchor="middle">目标 3.00 ㎡</text>
+</g>
+<text x="44" y="624" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#9a948a" text-anchor="start">面积按「人均 x 常住人口」反推，与官方「每平方公里 2.3 万平方米」自洽；十三五那个 200 万是目标，不是实绩</text>
+</svg>
