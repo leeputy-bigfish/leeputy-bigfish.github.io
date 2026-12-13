@@ -18,6 +18,7 @@ import os
 import sys
 import datetime
 import urllib.request
+import urllib.error
 
 API = "https://api.github.com"
 RAW = "https://raw.githubusercontent.com"
@@ -26,6 +27,16 @@ TOKEN = os.environ.get("GH_TOKEN", "")
 
 # 断更阈值：write.yml 是 6 小时一次，4 次/天。给到 24 小时 = 连挂 4 轮才叫。
 STALE_H = 24
+
+# 2026-12-14 加：断更之外还有一条更狠的死法，之前没人看着。
+# 站有两个入口：域名 life.bysw.art，和 Pages 自己的 leeputy-bigfish.github.io。
+# 域名现在还指着一台有期限的旧地址；那一头没了以后，Pages 再好也没人能进来，
+# 而且不会有人被叫醒（看提交的那只眼会说「一切正常，云端还在写」）。
+# 所以每轮顺手各戳一下：Pages 活着、域名不活 = 域名指错了 → 开单叫人，
+# 连挂两轮（约 12 小时）才叫，别为一次 502 发信。
+DOMAIN_URL = "https://life.bysw.art/"
+PAGES_URL = "https://leeputy-bigfish.github.io/"
+DOMAIN_FAIL_BEFORE_ALARM = 2
 # 连挂 4~6 轮（24~36h）先只记录不开单，避免一次抖动就发信。
 DIRS = ["nanfish/posts", "guifish/posts", "yuefish/posts"]
 
@@ -90,16 +101,56 @@ def host_beat():
         return None, None
 
 
+def status_path():
+    return os.path.normpath(os.path.join(
+        os.path.dirname(os.path.abspath(__file__)), "..", "..", "nanyu", "status.json"))
+
+
+def prev_streak():
+    """上一轮记下的连着失败次数。读不到就当 0。"""
+    try:
+        with open(status_path(), encoding="utf-8") as f:
+            return int(json.load(f).get("domain_fail_streak") or 0)
+    except Exception:
+        return 0
+
+
+def probe(url):
+    """戳一下，回 (是否 200, 状态码或错误名)。跟着重定向走。"""
+    try:
+        req = urllib.request.Request(url, method="GET")
+        req.add_header("User-Agent", "dafeiyu-watch")
+        with urllib.request.urlopen(req, timeout=25) as r:
+            return (r.status == 200), r.status
+    except urllib.error.HTTPError as e:
+        return False, e.code
+    except Exception as e:
+        return False, type(e).__name__
+
+
 def main():
     dry = "--dry" in sys.argv
     fake = None
+    fake_domain = None
     for i, a in enumerate(sys.argv):
         if a == "--fake-post-age" and i + 1 < len(sys.argv):
             fake = float(sys.argv[i + 1])
+        if a == "--fake-domain" and i + 1 < len(sys.argv):
+            fake_domain = sys.argv[i + 1]
 
     now = datetime.datetime.now(datetime.timezone.utc)
     post_t, detail = newest_post_time()
     hb, hb_t = host_beat()
+
+    if fake_domain == "down":
+        dom_ok, dom_code = False, "fake"
+    elif fake_domain == "up":
+        dom_ok, dom_code = True, 200
+    else:
+        dom_ok, dom_code = probe(DOMAIN_URL)
+    pages_ok, pages_code = probe(PAGES_URL)
+
+    streak = 0 if dom_ok else prev_streak() + 1
 
     post_age_h = None if post_t is None else round((now - post_t).total_seconds() / 3600, 1)
     host_age_h = None if hb_t is None else round((now - hb_t).total_seconds() / 3600, 1)
@@ -115,25 +166,43 @@ def main():
     else:
         verdict = "ok"
 
+    # 站的死活单算：断更和进不来是两件事，别混成一个结论
+    if pages_ok and not dom_ok:
+        site_verdict = "domain-down"      # 最要紧的那种：域名指的旧地址没了
+    elif not pages_ok:
+        site_verdict = "pages-down"
+    elif not dom_ok:
+        site_verdict = "domain-down"
+    else:
+        site_verdict = "ok"
+
     out = {
         "checked_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "verdict": verdict,
+        "site_verdict": site_verdict,
+        "domain": {
+            "url": DOMAIN_URL,
+            "ok": dom_ok,
+            "code": dom_code,
+            "fail_streak": streak,
+        },
+        "pages": {"url": PAGES_URL, "ok": pages_ok, "code": pages_code},
         "newest_post_at": None if post_t is None else post_t.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "newest_post_age_h": post_age_h,
         "per_dir": detail,
         "host_beat": None if hb_t is None else hb_t.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "host_age_h": host_age_h,
-        "note": ("这只眼看的是站上有没有长出新文章。主机沉了不算断更——"
-                 "云端 write.yml 还在写，站就还是活的。"),
+        "domain_fail_streak": streak,
+        "note": ("这只眼一共看三样：站上有没有长出新文章、Pages 通不通、"
+                 "域名通不通。旧地址那头没了不算断更（云端 write.yml 照写），"
+                 "但**进来的人会看见打不开**——那是另一张单。"),
     }
     print(json.dumps(out, ensure_ascii=False, indent=1))
 
     if dry:
         return 0
 
-    dst = os.path.join(os.path.dirname(os.path.abspath(__file__)),
-                       "..", "..", "nanyu", "status.json")
-    dst = os.path.normpath(dst)
+    dst = status_path()
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     with open(dst, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
@@ -141,7 +210,37 @@ def main():
 
     if verdict == "stale":
         alarm(out)
+    if site_verdict == "domain-down" and streak >= DOMAIN_FAIL_BEFORE_ALARM:
+        alarm_domain(out)
     return 0
+
+
+def _ensure_issue(prefix, title, body, repeat_body):
+    """同一前缀只留一张单，12 小时内不重复加话。"""
+    try:
+        issues = get("%s/repos/%s/issues?state=open&per_page=30" % (API, REPO))
+    except Exception as e:
+        print("list issues failed: %s" % e, file=sys.stderr)
+        return
+    mine = [i for i in issues if str(i.get("title", "")).startswith(prefix)]
+    try:
+        if mine:
+            i = mine[0]
+            last = i.get("updated_at", "")
+            age_h = 99
+            if last:
+                age_h = (datetime.datetime.now(datetime.timezone.utc) - parse_iso(last)).total_seconds() / 3600
+            if age_h < 12:
+                print("已有 #%s，%.1f 小时前动过，先不加话" % (i["number"], age_h))
+                return
+            post("%s/repos/%s/issues/%s/comments" % (API, REPO, i["number"]),
+                 {"body": repeat_body})
+            print("commented on #%s" % i["number"])
+        else:
+            j = post("%s/repos/%s/issues" % (API, REPO), {"title": title, "body": body})
+            print("opened #%s" % j.get("number"))
+    except Exception as e:
+        print("alarm failed: %s" % e, file=sys.stderr)
 
 
 def alarm(out):
@@ -161,31 +260,38 @@ def alarm(out):
         "若是定时被 GitHub 停掉（仓库长期没活动会停），重新 enable 即可。\n"
     ) % (out["newest_post_at"], out["newest_post_age_h"],
          out["host_beat"] or "读不到", out["host_age_h"] if out["host_age_h"] is not None else "?")
-    try:
-        issues = get("%s/repos/%s/issues?state=open&per_page=30" % (API, REPO))
-    except Exception as e:
-        print("list issues failed: %s" % e, file=sys.stderr)
+    _ensure_issue("[断更]", title, body,
+                  "还在断更。最近一篇 %s（%s 小时前）。" % (out["newest_post_at"], out["newest_post_age_h"]))
+
+
+def alarm_domain(out):
+    """域名进不来、Pages 却是好的：域名还指着旧地址，而那一头没了。
+
+    这是 2027-06-10 之后最可能真发生的一种死——写的那条腿还活着、文章还在长，
+    但没人打得开。所以这张单要写成人一看就能动手的两步。
+    公开仓库，不写地址、不写运营商、不写任何凭据。
+    """
+    if not REPO or not TOKEN:
+        print("no token/repo, skip alarm", file=sys.stderr)
         return
-    mine = [i for i in issues if str(i.get("title", "")).startswith("[断更]")]
-    try:
-        if mine:
-            i = mine[0]
-            last = i.get("updated_at", "")
-            age_h = 99
-            if last:
-                age_h = (datetime.datetime.now(datetime.timezone.utc) - parse_iso(last)).total_seconds() / 3600
-            if age_h < 12:
-                print("已有 #%s，%.1f 小时前动过，先不加话" % (i["number"], age_h))
-                return
-            post("%s/repos/%s/issues/%s/comments" % (API, REPO, i["number"]),
-                 {"body": "还在断更。最近一篇 %s（%s 小时前）。" % (out["newest_post_at"], out["newest_post_age_h"])})
-            print("commented on #%s" % i["number"])
-        else:
-            j = post("%s/repos/%s/issues" % (API, REPO),
-                     {"title": title, "body": body})
-            print("opened #%s" % j.get("number"))
-    except Exception as e:
-        print("alarm failed: %s" % e, file=sys.stderr)
+    d = out["domain"]
+    cname_hint = REPO.split("/")[0] + ".github.io"
+    title = "[断链] 域名打不开（已连续 %s 轮），Pages 是好的" % d.get("fail_streak")
+    body = (
+        "自动检查，不是人写的。\n\n"
+        "- `%s`：%s（连着 %s 轮失败）\n"
+        "- `%s`：%s\n"
+        "- 站上最近一篇：%s（%s 小时前）\n\n"
+        "**Pages 是好的，域名却不回话**——意思是域名还指着旧地址，而那一头没了。"
+        "写文章的那条腿没问题，问题在「进来的人打不开」。\n\n"
+        "修法两步，有域名管理权限的人两分钟：\n"
+        "1. 在域名的 DNS 里，把 `life` 那条 A 记录换成 `CNAME → %s`；\n"
+        "2. 本仓库 Settings → Pages → Custom domain 填 `life.bysw.art`，勾上 Enforce HTTPS。\n\n"
+        "做完等一两分钟就好；这个检查每 6 小时跑一次，好了它会自己闭嘴。\n"
+    ) % (DOMAIN_URL, d.get("code"), d.get("fail_streak"), PAGES_URL,
+         out["pages"]["code"], out["newest_post_at"], out["newest_post_age_h"], cname_hint)
+    _ensure_issue("[断链]", title, body,
+                  "还是打不开（连着 %s 轮）。域名仍需要改到 %s。" % (d.get("fail_streak"), cname_hint))
 
 
 if __name__ == "__main__":
