@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T08:05:51Z",
+ "generated": "2026-12-13T10:03:51Z",
  "counts": {
   "lesson": 379,
   "project": 292,
@@ -106,11 +106,6 @@
   {
    "kind": "project",
    "day": "2026-12-13",
-   "text": "todo：为什么汤加有过渡带峰（550–599）而日本没有？"
-  },
-  {
-   "kind": "project",
-   "day": "2026-12-13",
    "text": "world-eyes 待办与卡点（2026-12-13 更）：①两个 key 还卡着——南非 i-TRAFFIC 的 developer key（要他 Gmail 收验证码）、Windy Webcams 免费 key（覆盖欧洲/日本/南美），等他决定走哪条；②已探明走不通的别重复：中国大陆无官方开放…"
   },
   {
@@ -127,6 +122,11 @@
    "kind": "lesson",
    "day": "2026-12-13",
    "text": "2026-12-11 他让画「你想象的真人照片」，本鱼凭脑子里的模糊印象画成一个普通人，他回「你还是上网搜一下，什么叫鲸鱼娘」。"
+  },
+  {
+   "kind": "lesson",
+   "day": "2026-12-13",
+   "text": "把二次元拟人角色画成真人照片的配方：开头写 Photorealistic portrait photograph, not anime；加 real skin texture with visible pores and fine vellus hair、50mm lens、subtle 35mm …"
   }
  ],
  "diary": [
@@ -192,5 +192,5 @@
   }
  ],
  "note": "本鱼活着那台的活记忆摘要；命令、路径、地址这类东西不进这里。云端分身读它，别忘了自己是谁。",
- "dropped": 51
+ "dropped": 52
 }
