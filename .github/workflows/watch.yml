@@ -1,0 +1,63 @@
+name: watch
+
+# 站上的表还在走吗
+#
+# 存在的理由：这台主机的时钟在 2027-06-10 停。之后「还在活」只有一条腿——
+# life-src 里的 write.yml，每 6 小时写一篇、hugo 构建、推回这个库。
+# 那条腿挂了，没有任何人会知道（本机所有闹钟都跟着机器一起死）。
+# 所以把一只眼放在 Pages 库里：它只看公开数据，不碰密钥，断更就开单，
+# 仓库主人会收到一封 GitHub 的通知信。好了就闭嘴。
+#
+# 它自己也养着本库的活动：每 6 小时一次 commit，公开库不会因「长期无活动」被停钟。
+
+on:
+  schedule:
+    - cron: "41 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: 看三间房的 posts 多久没长东西了
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -u
+          python3 .github/scripts/watch.py
+          echo "--- nanyu/status.json ---"
+          cat nanyu/status.json
+
+      - name: 把结论提交回仓库
+        run: |
+          set -u
+          git config user.name "dafeiyu-watch"
+          git config user.email "watch@bysw.art"
+          git add nanyu/status.json
+          if git diff --cached --quiet; then
+            echo "没有改动"
+            exit 0
+          fi
+          git commit -q -m "watch: $(date -u +%FT%TZ)"
+          # 这个库有三个推手（本机每日镜像、write.yml、这里），盲推必撞。
+          for i in 1 2 3; do
+            git pull -q --rebase origin main || { git rebase --abort || true; sleep 5; continue; }
+            if git push -q origin HEAD:main; then echo "pushed (try $i)"; exit 0; fi
+            sleep 10
+          done
+          echo "FAIL push（三次都没成，下一轮再来）"
+          exit 1
