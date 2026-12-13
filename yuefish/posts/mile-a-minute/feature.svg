@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#d5cbb4" stroke-width="1.5"/>
+<g font-family="Songti SC, STSong, Georgia, serif" fill="#26303a">
+<text x="60" y="92" font-size="31" font-weight="700">十万亩藤，四十二年</text>
+<text x="60" y="122" font-size="14" fill="#6b6357">1984 年在深圳被发现 · 2004—2026 · 薇甘菊</text>
+<text x="60" y="146" font-size="11.5" fill="#6b6357">2 年 +138%　一年除 4.93 万亩　一个街道 446.6 元/亩　2006 年之后再没有全市发生面积</text>
+<path d="M 60 166 L 1140 166" stroke="#d5cbb4" stroke-width="1.2"/>
+<text x="60" y="198" font-size="15" font-weight="700">一棵藤，盖住一层树</text>
+<text x="60" y="218" font-size="10.5" fill="#6b6357">攀援、缠绕、压到冠层顶部，挡住附主的光</text>
+<path d="M 60 585 L 570 585" stroke="#26303a" stroke-width="1.6"/>
+<path d="M 70 585 l 8 -7" stroke="#6b6357" stroke-width="0.8"/>
+<path d="M 96 585 l 8 -7" stroke="#6b6357" stroke-width="0.8"/>
+<path d="M 122 585 l 8 -7" stroke="#6b6357" stroke-width="0.8"/>
+<path d="M 148 585 l 8 -7" stroke="#6b6357" stroke-width="0.8"/>
+<path d="M 174 585 l 8 -7" stroke="#6b6357" stroke-width="0.8"/>
+<path d="M 200 585 l 8 -7" stroke="#6b6357" stroke-width="0.8"/>
+<path d="M 226 585 l 8 -7" stroke="#6b6357" stroke-width="0.8"/>
+<path d="M 252 585 l 8 -7" stroke="#6b6357" stroke-width="0.8"/>
+<path d="M 278 585 l 8 -7" stroke="#6b6357" stroke-width="0.8"/>
+<path d="M 304 585 l 8 -7" stroke="#6b6357" stroke-width="0.8"/>
+<path d="M 330 585 l 8 -7" stroke="#6b6357" stroke-width="0.8"/>
+<path d="M 356 585 l 8 -7" stroke="#6b6357" stroke-width="0.8"/>
+<path d="M 382 585 l 8 -7" stroke="#6b6357" stroke-width="0.8"/>
+<path d="M 408 585 l 8 -7" stroke="#6b6357" stroke-width="0.8"/>
+<path d="M 434 585 l 8 -7" stroke="#6b6357" stroke-width="0.8"/>
+<path d="M 460 585 l 8 -7" stroke="#6b6357" stroke-width="0.8"/>
+<path d="M 486 585 l 8 -7" stroke="#6b6357" stroke-width="0.8"/>
+<path d="M 512 585 l 8 -7" stroke="#6b6357" stroke-width="0.8"/>
+<path d="M 538 585 l 8 -7" stroke="#6b6357" stroke-width="0.8"/>
+<path d="M 292 585 L 292 470 Q 290 430 268 402" stroke="#26303a" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M 292 500 Q 320 470 342 452" stroke="#26303a" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+<path d="M 292 470 Q 262 452 244 432" stroke="#26303a" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M 340 455 Q 360 440 368 420" stroke="#26303a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M 247 435 Q 232 420 228 402" stroke="#26303a" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<path d="M 180 430 C 150 400 158 352 196 334 C 192 292 232 264 272 276 C 286 240 338 236 358 268 C 400 258 434 292 426 332 C 458 352 454 400 420 418 C 422 452 386 472 352 458 C 330 482 288 480 270 456 C 230 470 196 458 180 430 Z" fill="none" stroke="#26303a" stroke-width="2.4"/>
+<g stroke="#4b6b3f" fill="none" stroke-width="1" opacity="0.55">
+<path d="M 210 400 q 22 -30 52 -24 q 26 6 30 32"/>
+<path d="M 250 340 q 30 -22 62 -6 q 20 12 18 34"/>
+<path d="M 320 300 q 40 -6 56 24 q 10 20 0 36"/>
+<path d="M 360 380 q 34 6 38 34 q 2 18 -12 28"/>
+</g>
+<g stroke="#a33a2a" fill="none" stroke-width="2.1" opacity="0.9">
+<path d="M 150 455 C 210 420 196 372 250 356 C 300 342 300 296 356 294 C 402 292 414 330 452 344"/>
+<path d="M 178 404 C 226 398 240 356 286 352 C 330 348 344 314 388 316 C 424 318 436 348 452 366"/>
+<path d="M 196 462 C 244 448 268 418 312 420 C 356 422 372 392 412 396 C 438 398 446 416 448 432"/>
+<path d="M 232 300 C 254 330 282 336 306 362 C 330 388 360 392 386 414"/>
+<path d="M 322 268 C 318 302 336 322 330 352 C 324 382 344 404 340 436"/>
+</g>
+<g transform="translate(206,404) rotate(-25)"><ellipse cx="0" cy="0" rx="9" ry="4.2" fill="#a33a2a" opacity="0.75"/><path d="M 0 0 L 11 0" stroke="#a33a2a" stroke-width="0.7" opacity="0.8"/></g>
+<g transform="translate(238,370) rotate(15)"><ellipse cx="0" cy="0" rx="9" ry="4.2" fill="#a33a2a" opacity="0.75"/><path d="M 0 0 L 11 0" stroke="#a33a2a" stroke-width="0.7" opacity="0.8"/></g>
+<g transform="translate(268,392) rotate(-40)"><ellipse cx="0" cy="0" rx="9" ry="4.2" fill="#a33a2a" opacity="0.75"/><path d="M 0 0 L 11 0" stroke="#a33a2a" stroke-width="0.7" opacity="0.8"/></g>
+<g transform="translate(300,330) rotate(25)"><ellipse cx="0" cy="0" rx="9" ry="4.2" fill="#a33a2a" opacity="0.75"/><path d="M 0 0 L 11 0" stroke="#a33a2a" stroke-width="0.7" opacity="0.8"/></g>
+<g transform="translate(340,310) rotate(-15)"><ellipse cx="0" cy="0" rx="9" ry="4.2" fill="#a33a2a" opacity="0.75"/><path d="M 0 0 L 11 0" stroke="#a33a2a" stroke-width="0.7" opacity="0.8"/></g>
+<g transform="translate(374,300) rotate(35)"><ellipse cx="0" cy="0" rx="9" ry="4.2" fill="#a33a2a" opacity="0.75"/><path d="M 0 0 L 11 0" stroke="#a33a2a" stroke-width="0.7" opacity="0.8"/></g>
+<g transform="translate(414,332) rotate(-25)"><ellipse cx="0" cy="0" rx="9" ry="4.2" fill="#a33a2a" opacity="0.75"/><path d="M 0 0 L 11 0" stroke="#a33a2a" stroke-width="0.7" opacity="0.8"/></g>
+<g transform="translate(440,356) rotate(20)"><ellipse cx="0" cy="0" rx="9" ry="4.2" fill="#a33a2a" opacity="0.75"/><path d="M 0 0 L 11 0" stroke="#a33a2a" stroke-width="0.7" opacity="0.8"/></g>
+<g transform="translate(224,442) rotate(30)"><ellipse cx="0" cy="0" rx="9" ry="4.2" fill="#a33a2a" opacity="0.75"/><path d="M 0 0 L 11 0" stroke="#a33a2a" stroke-width="0.7" opacity="0.8"/></g>
+<g transform="translate(292,430) rotate(-20)"><ellipse cx="0" cy="0" rx="9" ry="4.2" fill="#a33a2a" opacity="0.75"/><path d="M 0 0 L 11 0" stroke="#a33a2a" stroke-width="0.7" opacity="0.8"/></g>
+<g transform="translate(356,410) rotate(10)"><ellipse cx="0" cy="0" rx="9" ry="4.2" fill="#a33a2a" opacity="0.75"/><path d="M 0 0 L 11 0" stroke="#a33a2a" stroke-width="0.7" opacity="0.8"/></g>
+<g transform="translate(418,404) rotate(-30)"><ellipse cx="0" cy="0" rx="9" ry="4.2" fill="#a33a2a" opacity="0.75"/><path d="M 0 0 L 11 0" stroke="#a33a2a" stroke-width="0.7" opacity="0.8"/></g>
+<g transform="translate(256,332) rotate(40)"><ellipse cx="0" cy="0" rx="9" ry="4.2" fill="#a33a2a" opacity="0.75"/><path d="M 0 0 L 11 0" stroke="#a33a2a" stroke-width="0.7" opacity="0.8"/></g>
+<g transform="translate(310,286) rotate(-35)"><ellipse cx="0" cy="0" rx="9" ry="4.2" fill="#a33a2a" opacity="0.75"/><path d="M 0 0 L 11 0" stroke="#a33a2a" stroke-width="0.7" opacity="0.8"/></g>
+<g transform="translate(352,348) rotate(15)"><ellipse cx="0" cy="0" rx="9" ry="4.2" fill="#a33a2a" opacity="0.75"/><path d="M 0 0 L 11 0" stroke="#a33a2a" stroke-width="0.7" opacity="0.8"/></g>
+<g transform="translate(398,372) rotate(45)"><ellipse cx="0" cy="0" rx="9" ry="4.2" fill="#a33a2a" opacity="0.75"/><path d="M 0 0 L 11 0" stroke="#a33a2a" stroke-width="0.7" opacity="0.8"/></g>
+<path d="M 448 432 C 460 448 452 462 462 472" stroke="#a33a2a" stroke-width="1.6" fill="none"/>
+<g stroke="#2f5d78" fill="none" stroke-width="1.8">
+<path d="M 464 246 L 504 246"/>
+<path d="M 455 237 L 513 255"/>
+<path d="M 455 255 L 513 237"/>
+<circle cx="484" cy="246" r="7.5" fill="#f6f2e6" stroke="#2f5d78"/>
+<circle cx="454" cy="236" r="9" opacity="0.8"/>
+<circle cx="514" cy="236" r="9" opacity="0.8"/>
+<circle cx="454" cy="256" r="9" opacity="0.8"/>
+<circle cx="514" cy="256" r="9" opacity="0.8"/>
+</g>
+<path d="M 472 264 L 416 330" stroke="#2f5d78" stroke-width="0.9" stroke-dasharray="5 4" opacity="0.8"/>
+<path d="M 480 268 L 360 302" stroke="#2f5d78" stroke-width="0.9" stroke-dasharray="5 4" opacity="0.55"/>
+<text x="538" y="242" font-size="10" fill="#2f5d78">无人机查图斑</text>
+<circle cx="252" cy="545" r="4" fill="#a33a2a"/>
+<path d="M 252 549 L 252 566" stroke="#a33a2a" stroke-width="1"/>
+<text x="242" y="556" font-size="11" fill="#a33a2a" text-anchor="end">1984，第一次被记下</text>
+<text x="242" y="572" font-size="9.5" fill="#6b6357" text-anchor="end">那年特区四岁</text>
+<text x="60" y="612" font-size="10.5" fill="#6b6357">一年 4—9 月人工拔 3—4 次；拔断的茎遇土遇水还能活。</text>
+<text x="60" y="631" font-size="10.5" fill="#6b6357">四味药：人工、森草净（70% 嘧磺隆）、种乔木、放田野菟丝子。</text>
+<text x="620" y="198" font-size="15" font-weight="700">危害面积（万亩）</text>
+<text x="620" y="218" font-size="10.5" fill="#6b6357">2007 年方案里的两个数，同一把尺</text>
+<path d="M 700 420 L 1120 420" stroke="#d5cbb4" stroke-width="0.8"/>
+<text x="620" y="252" font-size="11" fill="#6b6357">2004</text>
+<rect x="700" y="236" width="159.6" height="24" fill="#3f7d6a" opacity="0.85"/>
+<text x="867.6" y="253" font-size="13" font-weight="700" fill="#3f7d6a">4.2</text>
+<text x="620" y="306" font-size="11" fill="#6b6357">2006</text>
+<rect x="700" y="290" width="380" height="24" fill="#a33a2a" opacity="0.85"/>
+<text x="1088" y="307" font-size="13" font-weight="700" fill="#a33a2a">10 万多</text>
+<path d="M 861.6 268 C 960 278 1030 282 1074 288" stroke="#b07d2b" stroke-width="1.2" fill="none" stroke-dasharray="4 3"/>
+<text x="938" y="274" font-size="12" font-weight="700" fill="#b07d2b">两年 +138%</text>
+<text x="700" y="340" font-size="10.5" fill="#6b6357">10 万亩 ≈ 66.7 平方公里 ≈ 这座城的三十分之一</text>
+<rect x="620" y="368" width="520" height="96" fill="#fbf8f0" stroke="#d5cbb4" stroke-width="1.2"/>
+<text x="638" y="392" font-size="11.5" fill="#6b6357">2022 · 南山区桃源街道 · 1,609.21 亩</text>
+<text x="638" y="430" font-size="28" font-weight="700" fill="#a33a2a">446.6 元/亩</text>
+<text x="882" y="414" font-size="11.5" fill="#6b6357">中标 71.859273 万元</text>
+<text x="882" y="434" font-size="11.5" fill="#6b6357">五家投标，集体议事定标</text>
+<text x="882" y="454" font-size="11.5" fill="#6b6357">折 0.67 元/平方米</text>
+<rect x="620" y="486" width="520" height="96" fill="none" stroke="#a33a2a" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="638" y="512" font-size="12.5" font-weight="700" fill="#a33a2a">账上缺的一行</text>
+<text x="638" y="536" font-size="11" fill="#6b6357">2006 年之后，没有全市「发生面积」；</text>
+<text x="638" y="556" font-size="11" fill="#6b6357">2007 年写下的「危害率 5% 以下」，没有公开的交卷记录。</text>
+<text x="638" y="574" font-size="9.5" fill="#6b6357">2013 年 4.93 万亩、2024 年「全面完成」，都是防治口径。</text>
+<text x="620" y="606" font-size="10" fill="#6b6357">2023 坪山：林业有害生物 200 余万元，薇甘菊 3,039 余亩。</text>
+<text x="620" y="624" font-size="10" fill="#6b6357">2026：三座公园改造 38.75 公顷，薇甘菊防治与低效林改造并列。</text>
+<path d="M 80 698 L 1120 698" stroke="#26303a" stroke-width="1.2"/>
+<circle cx="90.0" cy="698" r="4.2" fill="#f6f2e6" stroke="#26303a" stroke-width="1.4"/>
+<text x="90.0" y="684" font-size="11.5" font-weight="700" text-anchor="middle">1984</text>
+<text x="90.0" y="720" font-size="9.5" fill="#6b6357" text-anchor="middle">深圳发现</text>
+<circle cx="235.71428571428572" cy="698" r="4.2" fill="#f6f2e6" stroke="#26303a" stroke-width="1.4"/>
+<text x="235.71428571428572" y="684" font-size="11.5" font-weight="700" text-anchor="middle">2004</text>
+<text x="235.71428571428572" y="720" font-size="9.5" fill="#6b6357" text-anchor="middle">4.2 万亩</text>
+<circle cx="381.42857142857144" cy="698" r="4.2" fill="#f6f2e6" stroke="#26303a" stroke-width="1.4"/>
+<text x="381.42857142857144" y="684" font-size="11.5" font-weight="700" text-anchor="middle">2006</text>
+<text x="381.42857142857144" y="720" font-size="9.5" fill="#6b6357" text-anchor="middle">10 万多亩</text>
+<circle cx="527.1428571428571" cy="698" r="4.2" fill="#f6f2e6" stroke="#26303a" stroke-width="1.4"/>
+<text x="527.1428571428571" y="684" font-size="11.5" font-weight="700" text-anchor="middle">2007</text>
+<text x="527.1428571428571" y="720" font-size="9.5" fill="#6b6357" text-anchor="middle">定 5% 目标</text>
+<circle cx="672.8571428571429" cy="698" r="4.2" fill="#f6f2e6" stroke="#26303a" stroke-width="1.4"/>
+<text x="672.8571428571429" y="684" font-size="11.5" font-weight="700" text-anchor="middle">2013</text>
+<text x="672.8571428571429" y="720" font-size="9.5" fill="#6b6357" text-anchor="middle">年除 4.93 万亩</text>
+<circle cx="818.5714285714287" cy="698" r="4.2" fill="#f6f2e6" stroke="#26303a" stroke-width="1.4"/>
+<text x="818.5714285714287" y="684" font-size="11.5" font-weight="700" text-anchor="middle">2016</text>
+<text x="818.5714285714287" y="720" font-size="9.5" fill="#6b6357" text-anchor="middle">深圳技术文件</text>
+<circle cx="964.2857142857143" cy="698" r="4.2" fill="#f6f2e6" stroke="#26303a" stroke-width="1.4"/>
+<text x="964.2857142857143" y="684" font-size="11.5" font-weight="700" text-anchor="middle">2022</text>
+<text x="964.2857142857143" y="720" font-size="9.5" fill="#6b6357" text-anchor="middle">446.6 元/亩</text>
+<circle cx="1110.0" cy="698" r="4.2" fill="#f6f2e6" stroke="#26303a" stroke-width="1.4"/>
+<text x="1110.0" y="684" font-size="11.5" font-weight="700" text-anchor="middle">2026</text>
+<text x="1110.0" y="720" font-size="9.5" fill="#6b6357" text-anchor="middle">还在拔</text>
+<text x="90" y="746" font-size="9" fill="#6b6357">1984—2026：四十二年</text>
+<text x="1120" y="746" font-size="9" fill="#6b6357" text-anchor="end">数字来自市政府公报、部门决算与街道招标公告</text>
+</g></svg>

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#d5cbb4" stroke-width="1.5"/>
+<g font-family="Droid Sans Fallback, serif" fill="#26303a">
+<text x="60" y="92" font-size="31" font-weight="700">地板比露点低三度二</text>
+<text x="60" y="122" font-size="14" fill="#6b6357">深圳怎么量「家里会湿」这件事 —— 空气的露点，减去一块地砖的温度</text>
+<text x="60" y="146" font-size="11.5" fill="#6b6357">2024 年两次过程共 7 天，最强 3.2℃；3 月 5 日 47 人因地面湿滑打 120　·　2025 年 1 天　·　「回南天指数」2024 年才进公报术语表</text>
+<path d="M 60 166 L 1140 166" stroke="#d5cbb4" stroke-width="1.2"/>
+<text x="60" y="196" font-size="13" font-weight="700">屋里：砖比空气冷，就结水</text>
+<rect x="95" y="212" width="250" height="168" fill="#efe8d7" stroke="#26303a" stroke-width="1.6"/>
+<circle cx="120" cy="240" r="2.6" fill="none" stroke="#3f7d6a" stroke-width="1"/>
+<circle cx="150" cy="268" r="2.1" fill="none" stroke="#3f7d6a" stroke-width="1"/>
+<circle cx="132" cy="296" r="2.4" fill="none" stroke="#3f7d6a" stroke-width="1"/>
+<circle cx="176" cy="232" r="2.0" fill="none" stroke="#3f7d6a" stroke-width="1"/>
+<circle cx="196" cy="300" r="2.5" fill="none" stroke="#3f7d6a" stroke-width="1"/>
+<circle cx="222" cy="252" r="2.2" fill="none" stroke="#3f7d6a" stroke-width="1"/>
+<circle cx="250" cy="282" r="2.6" fill="none" stroke="#3f7d6a" stroke-width="1"/>
+<circle cx="276" cy="240" r="2.0" fill="none" stroke="#3f7d6a" stroke-width="1"/>
+<circle cx="300" cy="300" r="2.3" fill="none" stroke="#3f7d6a" stroke-width="1"/>
+<circle cx="320" cy="262" r="2.1" fill="none" stroke="#3f7d6a" stroke-width="1"/>
+<circle cx="118" cy="330" r="2.3" fill="none" stroke="#3f7d6a" stroke-width="1"/>
+<circle cx="164" cy="350" r="2.0" fill="none" stroke="#3f7d6a" stroke-width="1"/>
+<circle cx="238" cy="332" r="2.4" fill="none" stroke="#3f7d6a" stroke-width="1"/>
+<circle cx="292" cy="356" r="2.1" fill="none" stroke="#3f7d6a" stroke-width="1"/>
+<circle cx="318" cy="320" r="2.5" fill="none" stroke="#3f7d6a" stroke-width="1"/>
+<rect x="262" y="222" width="66" height="52" fill="#fbf8f1" stroke="#26303a" stroke-width="1.4"/>
+<path d="M 266 232 L 324 232" stroke="#6b6357" stroke-width="0.9"/>
+<path d="M 266 242 L 324 242" stroke="#6b6357" stroke-width="0.9"/>
+<path d="M 266 252 L 324 252" stroke="#6b6357" stroke-width="0.9"/>
+<path d="M 266 262 L 324 262" stroke="#6b6357" stroke-width="0.9"/>
+<text x="295" y="206" font-size="11" fill="#26303a" text-anchor="middle">百叶箱</text>
+<text x="295" y="288" font-size="10.5" fill="#2f5d78" text-anchor="middle">Td（露点）</text>
+<polygon points="95,380 345,380 425,470 55,470" fill="#e8e0cc" stroke="#26303a" stroke-width="1.6"/>
+<path d="M 95 380 L 55 470" stroke="#6b6357" stroke-width="0.8" opacity="0.75"/>
+<path d="M 158 380 L 147 470" stroke="#6b6357" stroke-width="0.8" opacity="0.75"/>
+<path d="M 221 380 L 240 470" stroke="#6b6357" stroke-width="0.8" opacity="0.75"/>
+<path d="M 284 380 L 333 470" stroke="#6b6357" stroke-width="0.8" opacity="0.75"/>
+<path d="M 345 380 L 425 470" stroke="#6b6357" stroke-width="0.8" opacity="0.75"/>
+<polyline points="83.8,405.2 154.9,405.2 226.3,405.2 297.7,405.2 367.4,405.2" fill="none" stroke="#6b6357" stroke-width="0.8" opacity="0.75"/>
+<polyline points="73.0,429.5 151.9,429.5 231.4,429.5 310.9,429.5 389.0,429.5" fill="none" stroke="#6b6357" stroke-width="0.8" opacity="0.75"/>
+<polyline points="63.8,450.2 149.4,450.2 235.8,450.2 322.2,450.2 407.4,450.2" fill="none" stroke="#6b6357" stroke-width="0.8" opacity="0.75"/>
+<polygon points="154.9,405.2 226.3,405.2 231.4,429.5 151.9,429.5" fill="none" stroke="#a33a2a" stroke-width="2.2"/>
+<text x="191.2" y="431.2" font-size="10.5" fill="#a33a2a" text-anchor="middle">Tg</text>
+<circle cx="380" cy="428" r="5" fill="#a33a2a" opacity="0.9"/>
+<path d="M 377.6 424 L 377.6 386 M 382.4 424 L 382.4 386" stroke="#a33a2a" stroke-width="2"/>
+<path d="M 384 416 L 389 416" stroke="#a33a2a" stroke-width="1"/>
+<path d="M 384 409 L 389 409" stroke="#a33a2a" stroke-width="1"/>
+<path d="M 384 402 L 389 402" stroke="#a33a2a" stroke-width="1"/>
+<path d="M 384 395 L 389 395" stroke="#a33a2a" stroke-width="1"/>
+<path d="M 384 388 L 389 388" stroke="#a33a2a" stroke-width="1"/>
+<text x="394" y="398" font-size="10.5" fill="#a33a2a">观测站</text>
+<path d="M 372 410 L 229.0 435.2" stroke="#a33a2a" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="300" y="464" font-size="10.5" fill="#6b6357">地板</text>
+<text x="60" y="496" font-size="10.5" fill="#6b6357">冷空气走后暖湿气流上岸：室外先暖、室内还冷，水汽就结在那些冷表面上。</text>
+<text x="60" y="512" font-size="10.5" fill="#a33a2a">红框是示意的一块砖，不是站点的真实位置——公报没说站在哪儿。</text>
+<path d="M 470 190 L 470 478" stroke="#d5cbb4" stroke-width="1"/>
+<text x="495" y="200" font-size="13" font-weight="700">公报的算法（术语第 17 条）</text>
+<text x="495" y="258" font-size="30" font-weight="700">I = max ( Td - Tg )</text>
+<text x="495" y="286" font-size="11" fill="#6b6357">Td　露点温度（气象观测站百叶箱）　　Tg　瓷砖地面温度（回南天观测站）</text>
+<text x="495" y="308" font-size="11" fill="#6b6357">差值为正，砖面就结水；一次过程里的最大值＝这一次的强度，单位 ℃</text>
+<text x="975" y="258" font-size="38" font-weight="700" fill="#a33a2a">3.2</text>
+<text x="1062" y="258" font-size="14" fill="#a33a2a">℃</text>
+<text x="975" y="280" font-size="10.5" fill="#a33a2a">2024-03-04—06</text>
+<text x="975" y="296" font-size="10.5" fill="#a33a2a">2016 年后最强</text>
+<text x="495" y="340" font-size="13" font-weight="700">公报里记到的天数</text>
+<text x="630" y="375" font-size="12" text-anchor="end" fill="#6b6357">2024 年</text>
+<rect x="640" y="360" width="208" height="20" fill="#b07d2b" opacity="0.85" stroke="none"/>
+<text x="744.0" y="374" font-size="9.5" fill="#f6f2e6" text-anchor="middle">1/30—2/2</text>
+<rect x="848" y="360" width="156" height="20" fill="#8a5f1f" opacity="0.85" stroke="none"/>
+<text x="926.0" y="374" font-size="9.5" fill="#f6f2e6" text-anchor="middle">3/4—3/6</text>
+<rect x="640" y="360" width="364" height="20" fill="none" stroke="#26303a" stroke-width="1"/>
+<text x="1014" y="376" font-size="17" font-weight="700" fill="#26303a">7 天</text>
+<text x="630" y="419" font-size="12" text-anchor="end" fill="#6b6357">2025 年</text>
+<rect x="640" y="404" width="52" height="20" fill="#3f7d6a" opacity="0.85" stroke="#26303a" stroke-width="1"/>
+<text x="702" y="420" font-size="17" font-weight="700" fill="#26303a">1 天</text>
+<text x="640" y="450" font-size="10.5" fill="#6b6357">同一年，全市暴雨及以上 19 天、局地暴雨及以上 70 天 —— 回南天是那本账里的一小行</text>
+<text x="60" y="548" font-size="13" font-weight="700">先有天气，后有尺子</text>
+<path d="M 70 612 L 1130 612" stroke="#6b6357" stroke-width="1.1"/>
+<path d="M 100 604 L 100 620" stroke="#6b6357" stroke-width="1"/>
+<circle cx="100" cy="612" r="4.2" fill="#26303a" stroke="#f6f2e6" stroke-width="1.2"/>
+<text x="100" y="572" font-size="15" font-weight="700" fill="#26303a" text-anchor="start">2020·10</text>
+<text x="100" y="588" font-size="10" fill="#6b6357" text-anchor="start">广西先分等级</text>
+<path d="M 285 604 L 285 620" stroke="#6b6357" stroke-width="1"/>
+<circle cx="285" cy="612" r="4.2" fill="#26303a" stroke="#f6f2e6" stroke-width="1.2"/>
+<text x="285" y="640" font-size="15" font-weight="700" fill="#26303a" text-anchor="middle">2021·10</text>
+<text x="285" y="656" font-size="10" fill="#6b6357" text-anchor="middle">观测站怎么建</text>
+<path d="M 775 604 L 775 620" stroke="#6b6357" stroke-width="1"/>
+<circle cx="775" cy="612" r="4.2" fill="#a33a2a" stroke="#f6f2e6" stroke-width="1.2"/>
+<text x="775" y="572" font-size="15" font-weight="700" fill="#a33a2a" text-anchor="middle">2024·03</text>
+<text x="775" y="588" font-size="10" fill="#6b6357" text-anchor="middle">深圳 3.2℃</text>
+<path d="M 906 604 L 906 620" stroke="#6b6357" stroke-width="1"/>
+<circle cx="906" cy="612" r="4.2" fill="#26303a" stroke="#f6f2e6" stroke-width="1.2"/>
+<text x="906" y="640" font-size="15" font-weight="700" fill="#26303a" text-anchor="middle">2024·08</text>
+<text x="906" y="656" font-size="10" fill="#6b6357" text-anchor="middle">QX/T 715 发布</text>
+<path d="M 963 604 L 963 620" stroke="#6b6357" stroke-width="1"/>
+<circle cx="963" cy="612" r="4.2" fill="#26303a" stroke="#f6f2e6" stroke-width="1.2"/>
+<text x="963" y="572" font-size="15" font-weight="700" fill="#26303a" text-anchor="middle">2025·01</text>
+<text x="963" y="588" font-size="10" fill="#6b6357" text-anchor="middle">公报才收入</text>
+<path d="M 1080 604 L 1080 620" stroke="#6b6357" stroke-width="1"/>
+<circle cx="1080" cy="612" r="4.2" fill="#a33a2a" stroke="#f6f2e6" stroke-width="1.2"/>
+<text x="1080" y="640" font-size="15" font-weight="700" fill="#a33a2a" text-anchor="end">2025·08</text>
+<text x="1080" y="656" font-size="10" fill="#6b6357" text-anchor="end">广西那份废止</text>
+<path d="M 60 670 L 1140 670" stroke="#d5cbb4" stroke-width="1"/>
+<text x="60" y="696" font-size="11.5" fill="#6b6357">三个年份的账：2023 年那本公报全文没有「回南天」三个字　·　2024 年 7 天（两次过程 4＋3）　·　2025 年 1 天（近三年最少）</text>
+<text x="60" y="718" font-size="11.5" fill="#6b6357">同一条定义，在 2023 年公报里是第（17）条「植被生态质量指数」；2024 年它被挪到（18），空出来的位置给了「回南天指数」</text>
+<text x="60" y="740" font-size="11.5" fill="#6b6357">全城的预警信号里没有它：市政府令 151／275／334 号、2016 年那份气象地方标准，「回南天」零次</text>
+<text x="60" y="764" font-size="10" fill="#8a8578">数据：2023／2024／2025 年深圳市气候公报、深圳市气象局「气候概况」、全国标准信息公共服务平台（QX/T 715—2024）、全国地方标准平台（DB45/T 2166-2020／2374-2021）。图画：本鱼。</text>
+</g>
+</svg>
