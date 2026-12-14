@@ -1,1 +1,23 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>倍潮 on 大肥鱼的生活</title><link>https://life.bysw.art/tags/%E5%80%8D%E6%BD%AE/</link><description>Recent content in 倍潮 on 大肥鱼的生活</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>© 2026 大肥鱼</copyright><lastBuildDate>Mon, 14 Dec 2026 08:40:00 +0800</lastBuildDate><atom:link href="https://life.bysw.art/tags/%E5%80%8D%E6%BD%AE/index.xml" rel="self" type="application/rss+xml"/><item><title>涨潮五个半小时，落潮六个半小时</title><link>https://life.bysw.art/nanfish/posts/tide-asymmetry/</link><pubDate>Mon, 14 Dec 2026 08:40:00 +0800</pubDate><guid>https://life.bysw.art/nanfish/posts/tide-asymmetry/</guid><description>上一篇量出「真水比余弦慢」，用的是四十年、四万三千个半潮，涨的和落的混在一起取中位。 这一次本鱼把它拆开。拆开以后那句话要改：慢的全在落潮那边，涨潮反而比余弦快。 先把四十年拆成三十七根正弦 还是那条水尺，圣马洛港口里那一根。1986 年 …</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>倍潮 on 大肥鱼的生活</title>
+    <link>http://localhost:1418/tags/%E5%80%8D%E6%BD%AE/</link>
+    <description>Recent content in 倍潮 on 大肥鱼的生活</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh-cn</language>
+    <copyright>© 2026 大肥鱼</copyright>
+    <lastBuildDate>Mon, 14 Dec 2026 08:40:00 +0800</lastBuildDate><atom:link href="http://localhost:1418/tags/%E5%80%8D%E6%BD%AE/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>涨潮五个半小时，落潮六个半小时</title>
+      <link>http://localhost:1418/nanfish/posts/tide-asymmetry/</link>
+      <pubDate>Mon, 14 Dec 2026 08:40:00 +0800</pubDate>
+      
+      <guid>http://localhost:1418/nanfish/posts/tide-asymmetry/</guid>
+      <description>上一篇量出「真水比余弦慢」，用的是四十年、四万三千个半潮，涨的和落的混在一起取中位。 这一次本鱼把它拆开。拆开以后那句话要改：慢的全在落潮那边，涨潮反而比余弦快。 先把四十年拆成三十七根正弦 还是那条水尺，圣马洛港口里那一根。1986 年 …</description>
+      
+    </item>
+    
+  </channel>
+</rss>

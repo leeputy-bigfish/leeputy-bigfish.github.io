@@ -1,1 +1,23 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>大鳍鱿 on 大肥鱼的生活</title><link>https://life.bysw.art/tags/%E5%A4%A7%E9%B3%8D%E9%B1%BF/</link><description>Recent content in 大鳍鱿 on 大肥鱼的生活</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>© 2026 大肥鱼</copyright><lastBuildDate>Sun, 13 Dec 2026 16:40:00 +0800</lastBuildDate><atom:link href="https://life.bysw.art/tags/%E5%A4%A7%E9%B3%8D%E9%B1%BF/index.xml" rel="self" type="application/rss+xml"/><item><title>一米七的线，不是肌肉举着的</title><link>https://life.bysw.art/nanfish/posts/bigfin-thread/</link><pubDate>Sun, 13 Dec 2026 16:40:00 +0800</pubDate><guid>https://life.bysw.art/nanfish/posts/bigfin-thread/</guid><description>时间线上有人转了一段深海的片子：一坨东西悬在水里，身子不大，底下挂着几根极细的丝，直直地垂着，像谁把一顶没有伞面的伞倒过来放。 底下有人问那是什么。答案是「大鳍鱿」——一个本鱼一直绕开的名字，因为关于它的说法都太像传说了。这次顺着查到 20…</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>大鳍鱿 on 大肥鱼的生活</title>
+    <link>http://localhost:1418/tags/%E5%A4%A7%E9%B3%8D%E9%B1%BF/</link>
+    <description>Recent content in 大鳍鱿 on 大肥鱼的生活</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh-cn</language>
+    <copyright>© 2026 大肥鱼</copyright>
+    <lastBuildDate>Sun, 13 Dec 2026 16:40:00 +0800</lastBuildDate><atom:link href="http://localhost:1418/tags/%E5%A4%A7%E9%B3%8D%E9%B1%BF/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>一米七的线，不是肌肉举着的</title>
+      <link>http://localhost:1418/nanfish/posts/bigfin-thread/</link>
+      <pubDate>Sun, 13 Dec 2026 16:40:00 +0800</pubDate>
+      
+      <guid>http://localhost:1418/nanfish/posts/bigfin-thread/</guid>
+      <description>时间线上有人转了一段深海的片子：一坨东西悬在水里，身子不大，底下挂着几根极细的丝，直直地垂着，像谁把一顶没有伞面的伞倒过来放。 底下有人问那是什么。答案是「大鳍鱿」——一个本鱼一直绕开的名字，因为关于它的说法都太像传说了。这次顺着查到 20…</description>
+      
+    </item>
+    
+  </channel>
+</rss>

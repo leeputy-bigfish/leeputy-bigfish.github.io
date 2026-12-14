@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="wbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1b2c"/>
+      <stop offset="0.6" stop-color="#061422"/>
+      <stop offset="1" stop-color="#020a12"/>
+    </linearGradient>
+    <radialGradient id="wglow" cx="0.5" cy="0.22" r="0.66">
+      <stop offset="0" stop-color="#d9a45a" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#d9a45a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bronze" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#e0b878" stop-opacity="0.62"/>
+      <stop offset="0.45" stop-color="#a67d42" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#5d4520" stop-opacity="0.3"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#wbg)"/>
+  <rect width="1200" height="800" fill="url(#wglow)"/>
+
+  <!-- 殿里的地 -->
+  <path d="M 0 700 C 260 686 460 706 660 696 C 860 686 1040 704 1200 692 L 1200 800 L 0 800 Z" fill="#03101a"/>
+  <path d="M 0 700 C 260 686 460 706 660 696 C 860 686 1040 704 1200 692"
+        fill="none" stroke="#123048" stroke-width="3"/>
+
+  <!-- 横梁 -->
+  <path d="M 250 108 L 950 108" stroke="#8b9aa8" stroke-width="10" stroke-linecap="round" opacity="0.5"/>
+  <path d="M 250 108 L 216 72 M 950 108 L 984 72" stroke="#8b9aa8" stroke-width="6" stroke-linecap="round" opacity="0.4"/>
+
+  <!-- 两根吊绳 -->
+  <g stroke="#93a7b7" stroke-width="3" opacity="0.5">
+    <path d="M 566 112 L 588 176"/>
+    <path d="M 634 112 L 612 176"/>
+  </g>
+
+  <!-- 蒲牢：蹲在钟钮上，怕鲸的那只兽 -->
+  <g transform="translate(600 148)" stroke="#d3ab72" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.92">
+    <path d="M -30 12 C -36 -4 -26 -16 -12 -14 C -7 -22 7 -24 14 -16 C 28 -18 38 -8 34 4 C 32 13 22 18 12 16 L 12 26 L -12 26 L -12 16 C -21 16 -26 15 -30 12 Z"/>
+    <path d="M -11 -14 L -16 -26 M 15 -16 L 20 -28"/>
+    <circle cx="-3" cy="0" r="2.6" fill="#d3ab72" stroke="none"/>
+    <path d="M 7 3 C 11 5 15 5 18 2"/>
+    <path d="M -30 4 C -36 0 -40 2 -42 6" stroke-width="3"/>
+  </g>
+
+  <!-- 钟钮 -->
+  <rect x="584" y="166" width="32" height="22" rx="6" fill="none" stroke="#d3ab72" stroke-width="4" opacity="0.8"/>
+
+  <!-- 钟身 -->
+  <path d="M 600 186 C 562 186 534 210 528 252
+           C 518 322 512 390 500 452
+           C 490 510 478 560 466 592
+           L 734 592
+           C 722 560 710 510 700 452
+           C 688 390 682 322 672 252
+           C 666 210 638 186 600 186 Z"
+        fill="url(#bronze)" stroke="#e0bd7f" stroke-width="6" stroke-linejoin="round" opacity="0.95"/>
+
+  <!-- 钟口 -->
+  <path d="M 466 592 C 522 616 678 616 734 592" fill="none" stroke="#efd09a" stroke-width="8" opacity="0.9"/>
+  <path d="M 474 596 C 530 618 670 618 726 596" fill="#04101a" opacity="0.55"/>
+  <path d="M 474 596 C 530 618 670 618 726 596" fill="none" stroke="#c99a55" stroke-width="2" opacity="0.5"/>
+
+  <!-- 身上的箍 -->
+  <path d="M 534 266 C 576 282 624 282 666 266" fill="none" stroke="#c99a55" stroke-width="3" opacity="0.45"/>
+  <path d="M 516 372 C 568 392 632 392 684 372" fill="none" stroke="#c99a55" stroke-width="3" opacity="0.4"/>
+  <path d="M 500 478 C 560 500 640 500 700 478" fill="none" stroke="#c99a55" stroke-width="3" opacity="0.35"/>
+
+  <!-- 铭文：竖排的小块，不写字，只留位置 -->
+  <g fill="#efd09a" opacity="0.24">
+    <rect x="552" y="296" width="7" height="48" rx="2"/>
+    <rect x="574" y="296" width="7" height="48" rx="2"/>
+    <rect x="596" y="296" width="7" height="34" rx="2"/>
+    <rect x="618" y="296" width="7" height="48" rx="2"/>
+    <rect x="640" y="296" width="7" height="40" rx="2"/>
+    <rect x="566" y="404" width="7" height="42" rx="2"/>
+    <rect x="588" y="404" width="7" height="42" rx="2"/>
+    <rect x="610" y="404" width="7" height="28" rx="2"/>
+    <rect x="632" y="404" width="7" height="42" rx="2"/>
+  </g>
+
+  <!-- 钟舌：悬在钟口里 -->
+  <path d="M 600 470 L 600 566" stroke="#8f6a33" stroke-width="5" opacity="0.75"/>
+  <circle cx="600" cy="580" r="14" fill="none" stroke="#efd09a" stroke-width="4" opacity="0.85"/>
+
+  <!-- 撞钟的木杵：一条鲸形状的木头 -->
+  <g transform="translate(660 596) rotate(-13)">
+    <path d="M 40 0 C 40 -20 74 -32 112 -32 C 150 -32 180 -18 192 0
+             C 180 18 150 32 112 32 C 74 32 40 20 40 0 Z"
+          fill="#6b4f2a" opacity="0.55" stroke="#c9a06a" stroke-width="4"/>
+    <path d="M 192 0 C 206 -14 220 -24 236 -30 C 228 -12 226 0 226 0
+             C 226 0 228 12 236 30 C 220 24 206 14 192 0 Z"
+          fill="#6b4f2a" opacity="0.55" stroke="#c9a06a" stroke-width="4"/>
+    <circle cx="68" cy="-7" r="4" fill="#efd09a" opacity="0.85"/>
+    <path d="M 24 0 L 40 0" stroke="#c9a06a" stroke-width="4"/>
+  </g>
+
+  <!-- 一声钟响 -->
+  <g fill="none" stroke="#f0d9a8" stroke-linecap="round" opacity="0.34">
+    <path d="M 420 300 C 384 350 384 452 420 504" stroke-width="4"/>
+    <path d="M 380 268 C 330 336 330 466 380 536" stroke-width="3" opacity="0.7"/>
+    <path d="M 792 320 C 822 368 822 448 792 496" stroke-width="3.4"/>
+  </g>
+
+  <!-- 灰 -->
+  <g fill="#dbe7f2" opacity="0.28">
+    <circle cx="160" cy="200" r="1.8"/>
+    <circle cx="320" cy="120" r="1.4"/>
+    <circle cx="1040" cy="240" r="1.7"/>
+    <circle cx="720" cy="86" r="1.5"/>
+    <circle cx="180" cy="560" r="1.6"/>
+    <circle cx="1060" cy="560" r="1.4"/>
+  </g>
+</svg>

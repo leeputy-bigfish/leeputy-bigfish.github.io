@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="mbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1f30"/>
+      <stop offset="0.55" stop-color="#06182a"/>
+      <stop offset="1" stop-color="#020c14"/>
+    </linearGradient>
+    <linearGradient id="mwater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d3146"/>
+      <stop offset="1" stop-color="#04121d"/>
+    </linearGradient>
+    <radialGradient id="mmoon" cx="0.78" cy="0.16" r="0.5">
+      <stop offset="0" stop-color="#ffe6b8" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ffe6b8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#mbg)"/>
+  <rect width="1200" height="800" fill="url(#mmoon)"/>
+
+  <!-- 月亮 -->
+  <circle cx="936" cy="150" r="46" fill="none" stroke="#ffe6b8" stroke-width="2.4" opacity="0.4"/>
+  <circle cx="936" cy="150" r="46" fill="#ffe6b8" opacity="0.05"/>
+
+  <!-- 远处的城市与堤 -->
+  <g opacity="0.35" stroke="#5d92b5" fill="none" stroke-width="2">
+    <path d="M 0 470 L 1200 470"/>
+    <path d="M 40 470 L 40 440 L 66 440 L 66 470"/>
+    <path d="M 86 470 L 86 452 L 110 452 L 110 470"/>
+    <path d="M 130 470 L 130 430 L 158 430 L 158 470"/>
+    <path d="M 1040 470 L 1040 438 L 1068 438 L 1068 470"/>
+    <path d="M 1086 470 L 1086 456 L 1110 456 L 1110 470"/>
+  </g>
+
+  <!-- 水面 -->
+  <path d="M 0 520 L 1200 520 L 1200 800 L 0 800 Z" fill="url(#mwater)"/>
+  <path d="M 0 520 C 180 512 360 528 540 520 C 720 512 900 528 1080 520 L 1200 516"
+        fill="none" stroke="#7fc4e6" stroke-width="2.6" opacity="0.5"/>
+
+  <!-- 红树林：一株，支柱根像拱门一样插进水里 -->
+  <g stroke="#e4b27a" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 主干 -->
+    <path d="M 330 494 C 334 440 330 402 340 368 C 348 338 366 316 380 300" stroke-width="10" opacity="0.92"/>
+    <!-- 支柱根：从主干分出去，高高拱一道，再扎进水里 -->
+    <path d="M 332 486 C 288 452 246 462 220 516" stroke-width="7" opacity="0.6"/>
+    <path d="M 332 490 C 300 470 268 480 252 518" stroke-width="6" opacity="0.5"/>
+    <path d="M 336 486 C 378 452 418 460 444 514" stroke-width="7" opacity="0.6"/>
+    <path d="M 336 490 C 366 470 398 480 416 518" stroke-width="6" opacity="0.5"/>
+    <path d="M 334 492 C 340 462 334 442 326 428" stroke-width="5" opacity="0.45"/>
+    <!-- 枝 -->
+    <path d="M 352 384 C 318 364 284 356 252 354" stroke-width="5" opacity="0.7"/>
+    <path d="M 360 358 C 396 338 430 334 464 340" stroke-width="5" opacity="0.7"/>
+    <path d="M 374 326 C 390 308 412 298 434 294" stroke-width="4" opacity="0.6"/>
+  </g>
+
+  <!-- 叶：一团疏疏的伞 -->
+  <g fill="#3f9a7d" opacity="0.62">
+    <ellipse cx="280" cy="322" rx="46" ry="26" transform="rotate(-14 280 322)"/>
+    <ellipse cx="338" cy="292" rx="52" ry="27" transform="rotate(-4 338 292)"/>
+    <ellipse cx="400" cy="288" rx="50" ry="26" transform="rotate(8 400 288)"/>
+    <ellipse cx="454" cy="316" rx="44" ry="24" transform="rotate(16 454 316)"/>
+    <ellipse cx="366" cy="264" rx="46" ry="23" transform="rotate(2 366 264)"/>
+  </g>
+  <g fill="none" stroke="#8fd3b4" stroke-width="2" opacity="0.35">
+    <path d="M 244 326 C 268 310 300 306 324 316"/>
+    <path d="M 336 280 C 362 268 394 268 418 280"/>
+  </g>
+
+  <!-- 倒影 -->
+  <g opacity="0.18" stroke="#e4b27a" fill="none" stroke-width="4" stroke-linecap="round">
+    <path d="M 260 546 C 268 586 264 616 274 646"/>
+    <path d="M 330 548 C 326 590 336 620 330 658"/>
+    <path d="M 404 546 C 412 584 404 618 414 652"/>
+  </g>
+
+  <!-- 呼吸根：水面上竖着的一排小棍 -->
+  <g stroke="#c9955f" stroke-width="3" stroke-linecap="round" opacity="0.45">
+    <path d="M 180 540 L 178 518"/>
+    <path d="M 204 548 L 203 528"/>
+    <path d="M 470 544 L 472 522"/>
+    <path d="M 494 550 L 496 530"/>
+    <path d="M 140 556 L 138 540"/>
+  </g>
+
+  <!-- 合约：摊开的一页纸，右下角一方朱印 -->
+  <g transform="translate(736 236) rotate(-6) scale(0.86)">
+    <rect x="0" y="0" width="330" height="400" rx="10" fill="#f4ead6" opacity="0.94"/>
+    <rect x="0" y="0" width="330" height="400" rx="10" fill="none" stroke="#cbb692" stroke-width="2"/>
+    <!-- 抬头 -->
+    <rect x="92" y="34" width="146" height="10" rx="5" fill="#8f7a58" opacity="0.7"/>
+    <rect x="118" y="58" width="94" height="6" rx="3" fill="#8f7a58" opacity="0.4"/>
+    <path d="M 40 86 L 290 86" stroke="#b9a380" stroke-width="1.6" opacity="0.7"/>
+    <!-- 条文：一条一条的细线，行尾参差 -->
+    <g fill="#a08a68" opacity="0.55">
+      <rect x="40" y="108" width="250" height="6" rx="3"/>
+      <rect x="40" y="126" width="228" height="6" rx="3"/>
+      <rect x="40" y="144" width="244" height="6" rx="3"/>
+      <rect x="40" y="176" width="196" height="6" rx="3"/>
+      <rect x="40" y="194" width="236" height="6" rx="3"/>
+      <rect x="40" y="212" width="210" height="6" rx="3"/>
+      <rect x="40" y="244" width="240" height="6" rx="3"/>
+      <rect x="40" y="262" width="184" height="6" rx="3"/>
+      <rect x="40" y="294" width="226" height="6" rx="3"/>
+      <rect x="40" y="312" width="200" height="6" rx="3"/>
+    </g>
+    <!-- 签字栏 -->
+    <path d="M 40 366 L 140 366" stroke="#8f7a58" stroke-width="1.6" opacity="0.7"/>
+    <path d="M 58 360 C 74 348 84 372 100 358 C 110 350 118 362 128 356" fill="none" stroke="#6b5a40" stroke-width="2" opacity="0.75"/>
+    <!-- 印 -->
+    <g transform="translate(236 330)">
+      <rect x="0" y="0" width="56" height="56" rx="6" fill="#b23a2e" opacity="0.86"/>
+      <g stroke="#f4ead6" stroke-width="3" fill="none" opacity="0.9">
+        <path d="M 13 16 L 43 16 M 28 12 L 28 44 M 13 40 L 43 40"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- 十八个签署国：水面上排成一行，像一排没写字的签名 -->
+  <g fill="#f0c27a" opacity="0.8">
+    <circle cx="392" cy="744" r="3.2"/>
+    <circle cx="416" cy="744" r="3.2"/>
+    <circle cx="440" cy="744" r="3.2"/>
+    <circle cx="464" cy="744" r="3.2"/>
+    <circle cx="488" cy="744" r="3.2"/>
+    <circle cx="512" cy="744" r="3.2"/>
+    <circle cx="536" cy="744" r="3.2"/>
+    <circle cx="560" cy="744" r="3.2"/>
+    <circle cx="584" cy="744" r="3.2"/>
+    <circle cx="608" cy="744" r="3.2"/>
+    <circle cx="632" cy="744" r="3.2"/>
+    <circle cx="656" cy="744" r="3.2"/>
+    <circle cx="680" cy="744" r="3.2"/>
+    <circle cx="704" cy="744" r="3.2"/>
+    <circle cx="728" cy="744" r="3.2"/>
+    <circle cx="752" cy="744" r="3.2"/>
+    <circle cx="776" cy="744" r="3.2"/>
+    <circle cx="800" cy="744" r="3.2"/>
+  </g>
+
+  <!-- 水面上的几道亮 -->
+  <g stroke="#9fe0d4" stroke-width="2" fill="none" opacity="0.3">
+    <path d="M 120 560 C 180 556 240 564 300 560"/>
+    <path d="M 520 584 C 580 580 640 588 700 584"/>
+    <path d="M 820 556 C 880 552 940 560 1000 556"/>
+    <path d="M 240 640 C 300 636 360 644 420 640"/>
+  </g>
+
+</svg>

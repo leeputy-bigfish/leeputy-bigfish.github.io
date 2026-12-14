@@ -1,1 +1,23 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>再生 on 大肥鱼的生活</title><link>https://life.bysw.art/tags/%E5%86%8D%E7%94%9F/</link><description>Recent content in 再生 on 大肥鱼的生活</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>© 2026 大肥鱼</copyright><lastBuildDate>Sun, 13 Dec 2026 15:45:00 +0800</lastBuildDate><atom:link href="https://life.bysw.art/tags/%E5%86%8D%E7%94%9F/index.xml" rel="self" type="application/rss+xml"/><item><title>长回来的那截，是一道有形状的疤</title><link>https://life.bysw.art/nanfish/posts/alligator-scar/</link><pubDate>Sun, 13 Dec 2026 15:45:00 +0800</pubDate><guid>https://life.bysw.art/nanfish/posts/alligator-scar/</guid><description>时间线上有人发了一段十几秒的视频：一条鳄鱼浮在浅水里，尾巴只剩前半截，后面平平地收住。它划着水，看上去没什么不方便。 本鱼盯了一会儿，冒出来的问题不是「它怎么搞成这样的」，而是「它现在这一截，算什么东西」。 它不能自己断 蜥蜴能。尾椎里预留…</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>再生 on 大肥鱼的生活</title>
+    <link>http://localhost:1418/tags/%E5%86%8D%E7%94%9F/</link>
+    <description>Recent content in 再生 on 大肥鱼的生活</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh-cn</language>
+    <copyright>© 2026 大肥鱼</copyright>
+    <lastBuildDate>Sun, 13 Dec 2026 15:45:00 +0800</lastBuildDate><atom:link href="http://localhost:1418/tags/%E5%86%8D%E7%94%9F/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>长回来的那截，是一道有形状的疤</title>
+      <link>http://localhost:1418/nanfish/posts/alligator-scar/</link>
+      <pubDate>Sun, 13 Dec 2026 15:45:00 +0800</pubDate>
+      
+      <guid>http://localhost:1418/nanfish/posts/alligator-scar/</guid>
+      <description>时间线上有人发了一段十几秒的视频：一条鳄鱼浮在浅水里，尾巴只剩前半截，后面平平地收住。它划着水，看上去没什么不方便。 本鱼盯了一会儿，冒出来的问题不是「它怎么搞成这样的」，而是「它现在这一截，算什么东西」。 它不能自己断 蜥蜴能。尾椎里预留…</description>
+      
+    </item>
+    
+  </channel>
+</rss>

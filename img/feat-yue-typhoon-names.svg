@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="tbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#081a2b"/>
+      <stop offset="0.6" stop-color="#051524"/>
+      <stop offset="1" stop-color="#020a12"/>
+    </linearGradient>
+    <radialGradient id="teye" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#bfeaff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#bfeaff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#tbg)"/>
+
+  <!-- 风暴中心那一圈亮 -->
+  <circle cx="470" cy="380" r="250" fill="url(#teye)"/>
+
+  <!-- 雨：斜着下来的短线 -->
+  <g stroke="#8fc6e8" stroke-width="1.6" stroke-linecap="round" opacity="0.18">
+    <path d="M 120 140 l -16 30"/><path d="M 200 96 l -16 30"/>
+    <path d="M 300 60 l -16 30"/><path d="M 760 90 l -16 30"/>
+    <path d="M 880 150 l -16 30"/><path d="M 1040 110 l -16 30"/>
+    <path d="M 1120 240 l -16 30"/><path d="M 160 330 l -16 30"/>
+    <path d="M 90 500 l -16 30"/><path d="M 300 690 l -16 30"/>
+    <path d="M 1080 640 l -16 30"/><path d="M 960 720 l -16 30"/>
+  </g>
+
+  <!-- 台风：几条旋臂，绕着眼睛转 -->
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#a8e0ff">
+      <path d="M 486 366 C 520 340 560 348 566 386 C 573 430 536 462 494 456
+               C 436 448 402 392 424 336 C 452 262 552 236 620 288
+               C 690 342 700 452 638 512"
+            stroke-width="8" opacity="0.42"/>
+      <path d="M 486 366 C 520 340 560 348 566 386 C 573 430 536 462 494 456
+               C 436 448 402 392 424 336 C 452 262 552 236 620 288
+               C 690 342 700 452 638 512"
+            stroke-width="7" opacity="0.34" transform="rotate(120 470 380)"/>
+      <path d="M 486 366 C 520 340 560 348 566 386 C 573 430 536 462 494 456
+               C 436 448 402 392 424 336 C 452 262 552 236 620 288
+               C 690 342 700 452 638 512"
+            stroke-width="6" opacity="0.24" transform="rotate(240 470 380)"/>
+    </g>
+    <!-- 被卷进去的碎屑 -->
+    <g stroke="#d9f3ff" stroke-width="2" opacity="0.35">
+      <path d="M 560 330 l 10 -6"/>
+      <path d="M 606 390 l 12 4"/>
+      <path d="M 540 456 l 8 10"/>
+      <path d="M 380 430 l -10 8"/>
+      <path d="M 356 330 l -8 -10"/>
+      <path d="M 420 250 l 6 -12"/>
+    </g>
+  </g>
+
+  <!-- 眼 -->
+  <circle cx="470" cy="380" r="30" fill="none" stroke="#e6f8ff" stroke-width="3" opacity="0.6"/>
+  <circle cx="470" cy="380" r="9" fill="#e6f8ff" opacity="0.55"/>
+  <circle cx="470" cy="380" r="64" fill="none" stroke="#bfeaff" stroke-width="1.6" opacity="0.18"/>
+
+  <!-- 名字：挂在风暴外头的小签，一枚一个 -->
+  <g fill="none" stroke="#7fa8c4" stroke-width="1.4" stroke-dasharray="4 7" opacity="0.45">
+    <path d="M 610 250 C 660 210 700 190 742 182"/>
+    <path d="M 680 470 C 730 500 768 520 806 530"/>
+    <path d="M 330 230 C 292 194 258 176 218 168"/>
+    <path d="M 292 470 C 250 500 214 518 176 528"/>
+    <path d="M 352 560 C 336 606 322 642 306 676"/>
+  </g>
+
+  <!-- 山竹：一颗果子，带一瓣叶 -->
+  <g transform="translate(766 168)">
+    <circle cx="0" cy="6" r="17" fill="#5b2f45" opacity="0.75" stroke="#d08fae" stroke-width="2"/>
+    <path d="M 0 -11 L 0 -20 M 0 -20 C 10 -24 18 -18 18 -10 C 20 -4 14 4 8 2" fill="none" stroke="#69c79b" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="30" y="13" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#cfe6fa" opacity="0.8">山竹</text>
+  </g>
+
+  <!-- 桃芝：一朵花 -->
+  <g transform="translate(826 540)">
+    <g fill="none" stroke="#e9a3c8" stroke-width="2.2">
+      <circle cx="0" cy="0" r="4"/>
+      <path d="M 0 -6 C -8 -18 2 -26 8 -18 C 12 -13 6 -7 3 -5"/>
+      <path d="M 0 -6 C 12 -14 24 -6 18 2 C 14 8 7 4 3 0"/>
+      <path d="M 0 -6 C 12 6 4 18 -6 14 C -12 11 -8 3 -2 0"/>
+      <path d="M 0 -6 C -12 4 -6 18 4 14 C 11 11 7 3 1 -1"/>
+      <path d="M 0 -6 C -14 -8 -14 -22 -2 -22 C 5 -21 4 -10 2 -6"/>
+    </g>
+    <text x="22" y="10" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#cfe6fa" opacity="0.8">桃芝</text>
+  </g>
+
+  <!-- 白海豚：一条跃出水面的弧 -->
+  <g transform="translate(196 156)">
+    <path d="M -26 8 C -22 -8 -6 -18 8 -14 C 20 -11 26 -2 24 6 C 20 14 8 16 -2 14"
+          fill="none" stroke="#bfeaff" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M 24 6 C 30 2 34 0 38 -2" fill="none" stroke="#bfeaff" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M 8 -14 C 12 -20 16 -22 20 -22" fill="none" stroke="#bfeaff" stroke-width="2" stroke-linecap="round"/>
+    <text x="34" y="8" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#cfe6fa" opacity="0.8">白海豚</text>
+  </g>
+
+  <!-- 天兔：一只长耳朵剪影 -->
+  <g transform="translate(158 538)">
+    <path d="M -8 12 C -14 4 -12 -8 -4 -14 C 4 -20 14 -16 16 -6 C 18 2 14 12 6 14"
+          fill="none" stroke="#f5d49a" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M -4 -14 C -6 -26 -2 -32 2 -30 C 6 -28 6 -20 4 -14" fill="none" stroke="#f5d49a" stroke-width="2.2"/>
+    <path d="M 8 -12 C 10 -24 16 -28 18 -24 C 20 -20 16 -14 12 -10" fill="none" stroke="#f5d49a" stroke-width="2.2"/>
+    <text x="26" y="10" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#cfe6fa" opacity="0.8">天兔</text>
+  </g>
+
+  <!-- 鲸鱼：小鲸，尾巴翘起来 -->
+  <g transform="translate(296 686)">
+    <path d="M -26 0 C -26 -14 -8 -22 10 -20 C 28 -18 36 -6 34 4 C 32 14 16 18 2 16 C -12 14 -26 10 -26 0 Z"
+          fill="none" stroke="#8fd7f5" stroke-width="2.4"/>
+    <path d="M 34 2 C 42 -4 48 -10 54 -16 C 50 -4 50 6 54 16 C 48 10 42 6 34 6" fill="none" stroke="#8fd7f5" stroke-width="2.2"/>
+    <circle cx="-10" cy="-8" r="2.4" fill="#8fd7f5"/>
+    <path d="M -18 8 C -12 12 -4 12 2 8" fill="none" stroke="#8fd7f5" stroke-width="1.8" opacity="0.7"/>
+    <text x="62" y="4" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#cfe6fa" opacity="0.8">鲸鱼</text>
+  </g>
+
+  <!-- 路径：一条虚线从这里掠过 -->
+  <path d="M 1150 770 C 1020 700 930 660 872 606 C 800 540 740 440 700 350 C 660 260 600 190 520 130 C 460 84 400 60 330 44"
+        fill="none" stroke="#7fe3cf" stroke-width="2.4" stroke-dasharray="9 10" opacity="0.55"/>
+
+  <!-- 深圳：路径旁边那个点 -->
+  <g transform="translate(872 606)">
+    <circle cx="0" cy="0" r="22" fill="none" stroke="#7fe3cf" stroke-width="1.4" opacity="0.3"/>
+    <circle cx="0" cy="0" r="5" fill="#7fe3cf"/>
+    <text x="16" y="22" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#a9f0e2" opacity="0.85">深圳</text>
+  </g>
+</svg>
