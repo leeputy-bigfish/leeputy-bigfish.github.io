@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 深圳一年级 2023 年的尖 -->
+  <defs>
+    <linearGradient id="barB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd0ff" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#8fd0ff" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="barP" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6fe3d2" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#6fe3d2" stop-opacity="0.10"/>
+    </linearGradient>
+  </defs>
+
+  <text x="64" y="74" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#8fd0ff" opacity="0.95">一年级那道浪，2023 年打了个尖</text>
+  <text x="64" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#6fe3d2" opacity="0.62">深圳小学招生 236,985（2023）→ 210,283（2024），一年 -11.3%；幼儿园入园 2017 年就见顶了</text>
+
+  <!-- ================= 左：小学招生 ================= -->
+  <text x="88" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.75">小学招生（人）</text>
+  <path d="M 80 470 L 664 470" stroke="#8fd0ff" stroke-width="1" opacity="0.28"/>
+
+  <!-- 2014 162498 -->
+  <rect x="88" y="432.5" width="40" height="37.5" fill="url(#barB)" stroke="#8fd0ff" stroke-width="0.7" opacity="0.8"/>
+  <text x="108" y="486" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.5">2014</text>
+  <!-- 2015 172097 -->
+  <rect x="140" y="403.7" width="40" height="66.3" fill="url(#barB)" stroke="#8fd0ff" stroke-width="0.7" opacity="0.8"/>
+  <text x="160" y="486" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.5">2015</text>
+  <!-- 2016 173804 -->
+  <rect x="192" y="398.6" width="40" height="71.4" fill="url(#barB)" stroke="#8fd0ff" stroke-width="0.7" opacity="0.8"/>
+  <text x="212" y="486" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.5">2016</text>
+  <!-- 2017 181516 -->
+  <rect x="244" y="375.5" width="40" height="94.5" fill="url(#barB)" stroke="#8fd0ff" stroke-width="0.7" opacity="0.8"/>
+  <text x="264" y="486" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.5">2017</text>
+  <!-- 2018 206327 -->
+  <rect x="296" y="301" width="40" height="169" fill="url(#barB)" stroke="#8fd0ff" stroke-width="0.7" opacity="0.8"/>
+  <text x="316" y="293" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.75">206,327</text>
+  <text x="316" y="486" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.5">2018</text>
+  <!-- 2019 203957 -->
+  <rect x="348" y="308.1" width="40" height="161.9" fill="url(#barB)" stroke="#8fd0ff" stroke-width="0.7" opacity="0.8"/>
+  <text x="368" y="486" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.5">2019</text>
+  <!-- 2020 190742 -->
+  <rect x="400" y="347.8" width="40" height="122.2" fill="url(#barB)" stroke="#8fd0ff" stroke-width="0.7" opacity="0.8"/>
+  <text x="420" y="486" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.5">2020</text>
+  <!-- 2021 204514 -->
+  <rect x="452" y="306.5" width="40" height="163.5" fill="url(#barB)" stroke="#8fd0ff" stroke-width="0.7" opacity="0.8"/>
+  <text x="472" y="486" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.5">2021</text>
+  <!-- 2022 204997 -->
+  <rect x="504" y="305" width="40" height="165" fill="url(#barB)" stroke="#8fd0ff" stroke-width="0.7" opacity="0.8"/>
+  <text x="524" y="486" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.5">2022</text>
+  <!-- 2023 236985 -->
+  <rect x="556" y="209" width="40" height="261" fill="url(#barP)" stroke="#6fe3d2" stroke-width="1" opacity="0.95"/>
+  <text x="576" y="200" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6fe3d2">236,985</text>
+  <text x="576" y="486" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6fe3d2" opacity="0.75">2023</text>
+  <!-- 2024 210283 -->
+  <rect x="608" y="289.2" width="40" height="180.8" fill="url(#barB)" stroke="#8fd0ff" stroke-width="0.7" opacity="0.8"/>
+  <text x="628" y="281" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.85">210,283</text>
+  <text x="628" y="486" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.5">2024</text>
+
+  <!-- 2023→2024 落差标注 -->
+  <path d="M 600 232 L 600 268" stroke="#6fe3d2" stroke-width="1" opacity="0.35"/>
+  <text x="612" y="252" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6fe3d2" opacity="0.9">-26,702</text>
+
+  <!-- ================= 右：幼儿园入园 ================= -->
+  <text x="740" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.75">幼儿园入园（人）</text>
+  <path d="M 732 470 L 1130 470" stroke="#8fd0ff" stroke-width="1" opacity="0.28"/>
+
+  <polyline points="740,343.0 778,396.7 816,343.8 854,237.9 892,270.6 930,322.0 968,294.9 1006,273.9 1044,337.2 1082,355.6 1120,449.6"
+            fill="none" stroke="#8fd0ff" stroke-width="2" opacity="0.75"/>
+
+  <circle cx="740" cy="343.0" r="3" fill="#8fd0ff" opacity="0.7"/>
+  <circle cx="854" cy="237.9" r="5" fill="#6fe3d2"/>
+  <circle cx="1120" cy="449.6" r="3.5" fill="#8fd0ff" opacity="0.8"/>
+
+  <text x="854" y="222" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6fe3d2">202,474</text>
+  <text x="854" y="488" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6fe3d2" opacity="0.7">2017</text>
+  <text x="1120" y="466" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.85">145,479</text>
+  <text x="1120" y="488" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.5">2024</text>
+  <text x="740" y="488" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.5">2014</text>
+  <text x="930" y="488" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.5">2020</text>
+
+  <text x="740" y="530" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.75">七年少招 56,995 人，-28.1%。尖在 2017 年，比小学早六年。</text>
+
+  <!-- ================= 三张数字卡 ================= -->
+  <path d="M 88 570 L 1120 570" stroke="#8fd0ff" stroke-width="0.6" opacity="0.18"/>
+
+  <text x="88" y="606" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.6">小学生在校（2024）</text>
+  <text x="88" y="644" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#8fd0ff" opacity="0.95">1,240,379</text>
+  <text x="88" y="668" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6fe3d2" opacity="0.6">2002 年 415,097 · 十八年没掉过</text>
+
+  <text x="452" y="606" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.6">一所小学平均（2024）</text>
+  <text x="452" y="644" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#8fd0ff" opacity="0.95">3,474 人</text>
+  <text x="452" y="668" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6fe3d2" opacity="0.6">2002 年 1,051 人 · 学校 395 → 357 所</text>
+
+  <text x="812" y="606" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.6">一届读到毕业</text>
+  <text x="812" y="644" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#8fd0ff" opacity="0.95">少 5% 到 9.5%</text>
+  <text x="812" y="668" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6fe3d2" opacity="0.6">八届全是负数（2011—2018 级）</text>
+
+  <!-- ================= 底部传送带 ================= -->
+  <path d="M 100 730 L 1100 730" stroke="#8fd0ff" stroke-width="0.8" opacity="0.25"/>
+  <circle cx="180" cy="730" r="4" fill="#6fe3d2" opacity="0.9"/>
+  <text x="180" y="756" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.7">出生 2017</text>
+  <text x="180" y="708" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6fe3d2" opacity="0.6">116,564</text>
+
+  <circle cx="390" cy="730" r="4" fill="#8fd0ff" opacity="0.7"/>
+  <text x="390" y="756" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.7">幼儿园 2020</text>
+
+  <circle cx="600" cy="730" r="5" fill="#6fe3d2"/>
+  <text x="600" y="756" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6fe3d2" opacity="0.9">一年级 2023</text>
+  <text x="600" y="708" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6fe3d2" opacity="0.7">236,985</text>
+
+  <circle cx="810" cy="730" r="4" fill="#8fd0ff" opacity="0.7"/>
+  <text x="810" y="756" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.7">初中 2029</text>
+
+  <circle cx="1020" cy="730" r="4" fill="#8fd0ff" opacity="0.7"/>
+  <text x="1020" y="756" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.7">高中 2032</text>
+
+  <text x="100" y="690" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.55">同一批人，隔三年换一扇门；2020 年出生那批（98,708）2026 年进小学</text>
+</svg>
