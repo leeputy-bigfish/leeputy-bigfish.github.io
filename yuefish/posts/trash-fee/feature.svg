@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 一个月六块六，不够烧掉家里那袋垃圾：深圳生活垃圾处理费 2007—2026 -->
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd0ff" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8fd0ff" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6fe3d2" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#6fe3d2" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff9b9b" stop-opacity="0.36"/>
+      <stop offset="1" stop-color="#ff9b9b" stop-opacity="0.16"/>
+    </linearGradient>
+  </defs>
+
+  <text x="64" y="62" font-family="Droid Sans Fallback, serif" font-size="30" fill="#8fd0ff">一个月六块六，不够烧掉家里那袋垃圾</text>
+  <text x="64" y="94" font-family="Droid Sans Fallback, serif" font-size="13" fill="#6fe3d2" opacity="0.66">深圳 · 生活垃圾处理费 2007—2026 · 0.59 元一立方米排污水量，十九年没动</text>
+  <path d="M 64 120 L 1136 120" stroke="#8fd0ff" stroke-width="1" opacity="0.16"/>
+
+  <!-- ============ 左上：水费单 ============ -->
+  <text x="64" y="152" font-family="Droid Sans Fallback, serif" font-size="13" fill="#8fd0ff" opacity="0.55">一张水费单，最下面那一行</text>
+
+  <rect x="64" y="172" width="296" height="196" rx="4" fill="url(#g1)" stroke="#8fd0ff" stroke-opacity="0.34" stroke-width="1"/>
+  <text x="84" y="204" font-family="Droid Sans Fallback, serif" font-size="12" fill="#8fd0ff" opacity="0.62">自来水缴费单</text>
+  <path d="M 84 216 L 340 216" stroke="#8fd0ff" stroke-opacity="0.18" stroke-width="1"/>
+
+  <text x="84" y="244" font-family="Droid Sans Fallback, serif" font-size="12" fill="#8fd0ff" opacity="0.80">用水量</text>
+  <text x="340" y="244" font-family="Droid Sans Fallback, serif" font-size="12" fill="#8fd0ff" opacity="0.80" text-anchor="end">12.4 m³</text>
+
+  <text x="84" y="272" font-family="Droid Sans Fallback, serif" font-size="12" fill="#8fd0ff" opacity="0.80">排污水量</text>
+  <text x="340" y="272" font-family="Droid Sans Fallback, serif" font-size="12" fill="#8fd0ff" opacity="0.80" text-anchor="end">11.2 m³（90%）</text>
+
+  <text x="84" y="302" font-family="Droid Sans Fallback, serif" font-size="12" fill="#6fe3d2">垃圾处理费 0.59 × 11.2</text>
+  <text x="340" y="302" font-family="Droid Sans Fallback, serif" font-size="12" fill="#6fe3d2" text-anchor="end">6.6 元</text>
+  <path d="M 84 314 L 340 314" stroke="#8fd0ff" stroke-opacity="0.18" stroke-width="1"/>
+  <text x="84" y="338" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#8fd0ff" opacity="0.45">水费、污水处理费在这三行上面</text>
+  <text x="84" y="356" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#ffd08f" opacity="0.60">不包含清扫、收集和运输</text>
+
+  <!-- 水表 -->
+  <circle cx="462" cy="238" r="56" fill="none" stroke="#8fd0ff" stroke-opacity="0.28" stroke-width="1"/>
+  <circle cx="462" cy="238" r="44" fill="none" stroke="#8fd0ff" stroke-opacity="0.16" stroke-width="1"/>
+  <path d="M 462 238 L 492 202" stroke="#6fe3d2" stroke-opacity="0.75" stroke-width="2"/>
+  <circle cx="462" cy="238" r="3" fill="#6fe3d2"/>
+  <g stroke="#8fd0ff" stroke-opacity="0.30" stroke-width="1">
+    <path d="M 462 182 L 462 190"/>
+    <path d="M 462 286 L 462 294"/>
+    <path d="M 406 238 L 414 238"/>
+    <path d="M 510 238 L 518 238"/>
+  </g>
+  <text x="462" y="262" font-family="Droid Sans Fallback, serif" font-size="9.5" fill="#8fd0ff" opacity="0.45" text-anchor="middle">m³</text>
+  <text x="462" y="320" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#8fd0ff" opacity="0.55" text-anchor="middle">人均 138 升/日</text>
+  <text x="462" y="338" font-family="Droid Sans Fallback, serif" font-size="10" fill="#8fd0ff" opacity="0.38" text-anchor="middle">2024 年，市水务局</text>
+
+  <!-- ============ 左下：一户的账 ============ -->
+  <text x="64" y="408" font-family="Droid Sans Fallback, serif" font-size="13" fill="#8fd0ff" opacity="0.55">一户三口，一个月</text>
+
+  <text x="118" y="437" font-family="Droid Sans Fallback, serif" font-size="12" fill="#8fd0ff" opacity="0.75" text-anchor="end">交</text>
+  <rect x="128" y="420" width="92" height="24" fill="url(#g2)" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="232" y="437" font-family="Droid Sans Fallback, serif" font-size="13" fill="#6fe3d2">6.6 元</text>
+
+  <text x="118" y="479" font-family="Droid Sans Fallback, serif" font-size="12" fill="#ff9b9b" opacity="0.85" text-anchor="end">烧</text>
+  <rect x="128" y="462" width="190" height="24" fill="url(#g3)" stroke="#ff9b9b" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="330" y="479" font-family="Droid Sans Fallback, serif" font-size="13" fill="#ff9b9b">13.6 元</text>
+
+  <path d="M 128 500 L 128 512" stroke="#8fd0ff" stroke-opacity="0.22" stroke-width="1"/>
+  <path d="M 318 500 L 318 512" stroke="#8fd0ff" stroke-opacity="0.22" stroke-width="1"/>
+  <path d="M 128 512 L 318 512" stroke="#8fd0ff" stroke-opacity="0.18" stroke-width="1"/>
+  <text x="128" y="530" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#8fd0ff" opacity="0.45">0</text>
+  <text x="318" y="530" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#8fd0ff" opacity="0.45" text-anchor="middle">13.6</text>
+
+  <text x="64" y="566" font-family="Droid Sans Fallback, serif" font-size="19" fill="#ff9b9b" opacity="0.9">覆盖率 49%</text>
+  <text x="216" y="566" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#8fd0ff" opacity="0.50">按 107.3 元/吨、人均 1.39 公斤/日</text>
+  <text x="64" y="590" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#6fe3d2" opacity="0.55">0.531 元/立方米自来水。2017 年前，特区内是 13.5 元一户，不管用多少水。</text>
+
+  <text x="64" y="638" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#8fd0ff" opacity="0.48">免缴：低保家庭、福利院、养老院、用水不足 2 立方米/月的用户</text>
+  <text x="64" y="658" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#8fd0ff" opacity="0.48">集体宿舍按 5 立方米/人·月核定，3 元/人·月；一房一厅小户型 6.10 / 9.20 元</text>
+
+  <!-- ============ 右上：三个单价 ============ -->
+  <text x="620" y="152" font-family="Droid Sans Fallback, serif" font-size="13" fill="#8fd0ff" opacity="0.55">一立方米排污水量，收多少钱</text>
+
+  <text x="716" y="203" font-family="Droid Sans Fallback, serif" font-size="12" fill="#8fd0ff" opacity="0.82" text-anchor="end">居民</text>
+  <rect x="728" y="188" width="153" height="22" fill="url(#g2)" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="892" y="204" font-family="Droid Sans Fallback, serif" font-size="12.5" fill="#6fe3d2">0.59</text>
+
+  <text x="716" y="245" font-family="Droid Sans Fallback, serif" font-size="12" fill="#8fd0ff" opacity="0.82" text-anchor="end">非居民</text>
+  <rect x="728" y="230" width="70" height="22" fill="url(#g1)" stroke="#8fd0ff" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="809" y="246" font-family="Droid Sans Fallback, serif" font-size="12.5" fill="#8fd0ff" opacity="0.75">0.27</text>
+
+  <text x="716" y="287" font-family="Droid Sans Fallback, serif" font-size="11.5" fill="#ffd08f" opacity="0.85" text-anchor="end">深汕 · 居民</text>
+  <rect x="728" y="272" width="166" height="22" fill="none" stroke="#ffd08f" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="905" y="288" font-family="Droid Sans Fallback, serif" font-size="12.5" fill="#ffd08f">0.64</text>
+
+  <text x="716" y="329" font-family="Droid Sans Fallback, serif" font-size="11.5" fill="#ffd08f" opacity="0.85" text-anchor="end">深汕 · 非居民</text>
+  <rect x="728" y="314" width="172" height="22" fill="none" stroke="#ffd08f" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="911" y="330" font-family="Droid Sans Fallback, serif" font-size="12.5" fill="#ffd08f">0.66</text>
+
+  <text x="620" y="364" font-family="Droid Sans Fallback, serif" font-size="12" fill="#ff9b9b" opacity="0.85">居民 0.59 是非居民 0.27 的 2.2 倍：工厂水多、垃圾少</text>
+  <text x="620" y="384" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#8fd0ff" opacity="0.45">能称重的可申请按实际垃圾量 125 元/吨；居民称不了，只能按水折</text>
+
+  <!-- ============ 右中：全市的账 ============ -->
+  <text x="620" y="424" font-family="Droid Sans Fallback, serif" font-size="13" fill="#8fd0ff" opacity="0.55">2024 年，全市一年</text>
+
+  <text x="716" y="463" font-family="Droid Sans Fallback, serif" font-size="12" fill="#ff9b9b" opacity="0.85" text-anchor="end">烧</text>
+  <rect x="728" y="448" width="293" height="22" fill="url(#g3)" stroke="#ff9b9b" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="1032" y="464" font-family="Droid Sans Fallback, serif" font-size="12.5" fill="#ff9b9b">9.77 亿</text>
+
+  <text x="716" y="505" font-family="Droid Sans Fallback, serif" font-size="12" fill="#6fe3d2" opacity="0.85" text-anchor="end">收</text>
+  <rect x="728" y="490" width="143" height="22" fill="url(#g2)" stroke="#6fe3d2" stroke-opacity="0.5" stroke-width="1"/>
+  <rect x="871" y="490" width="97" height="22" fill="url(#g1)" stroke="#8fd0ff" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="979" y="506" font-family="Droid Sans Fallback, serif" font-size="12.5" fill="#8fd0ff" opacity="0.8">8.0 亿</text>
+  <text x="734" y="506" font-family="Droid Sans Fallback, serif" font-size="10" fill="#6fe3d2" opacity="0.78">居民 4.78</text>
+  <text x="878" y="506" font-family="Droid Sans Fallback, serif" font-size="10" fill="#8fd0ff" opacity="0.72">其他 3.22</text>
+
+  <text x="620" y="540" font-family="Droid Sans Fallback, serif" font-size="12.5" fill="#ff9b9b" opacity="0.9">差 1.77 亿：不足部分由财政补贴（2006 年办法第十条）</text>
+  <text x="620" y="560" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#8fd0ff" opacity="0.45">居民那块只覆盖 49%；这里还没算 196 万吨厨余</text>
+
+  <!-- ============ 右下：公开了几份 ============ -->
+  <text x="620" y="600" font-family="Droid Sans Fallback, serif" font-size="13" fill="#8fd0ff" opacity="0.55">令第 341 号第十五条：每年公开收取和使用情况</text>
+  <g>
+    <rect x="620" y="612" width="26" height="26" rx="2" fill="#6fe3d2" fill-opacity="0.30" stroke="#6fe3d2" stroke-opacity="0.8" stroke-width="1"/>
+    <rect x="654" y="612" width="26" height="26" rx="2" fill="#6fe3d2" fill-opacity="0.30" stroke="#6fe3d2" stroke-opacity="0.8" stroke-width="1"/>
+    <rect x="688" y="612" width="26" height="26" rx="2" fill="none" stroke="#8fd0ff" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="722" y="612" width="26" height="26" rx="2" fill="none" stroke="#8fd0ff" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="756" y="612" width="26" height="26" rx="2" fill="none" stroke="#8fd0ff" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="790" y="612" width="26" height="26" rx="2" fill="none" stroke="#8fd0ff" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="824" y="612" width="26" height="26" rx="2" fill="none" stroke="#8fd0ff" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="858" y="612" width="26" height="26" rx="2" fill="none" stroke="#8fd0ff" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="892" y="612" width="26" height="26" rx="2" fill="none" stroke="#8fd0ff" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="926" y="612" width="26" height="26" rx="2" fill="none" stroke="#8fd0ff" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="960" y="612" width="26" height="26" rx="2" fill="none" stroke="#8fd0ff" stroke-opacity="0.22" stroke-width="1"/>
+  </g>
+  <text x="1000" y="631" font-family="Droid Sans Fallback, serif" font-size="11" fill="#8fd0ff" opacity="0.5">十区＋深汕，填了两个</text>
+  <text x="620" y="660" font-family="Droid Sans Fallback, serif" font-size="11" fill="#ff9b9b" opacity="0.85">只找到 2 份（大鹏、龙华，2021—2023），都只有支出</text>
+
+  <!-- ============ 底：时间轴 ============ -->
+  <path d="M 64 716 L 1136 716" stroke="#8fd0ff" stroke-opacity="0.18" stroke-width="1"/>
+  <g font-family="Droid Sans Fallback, serif" font-size="10" fill="#8fd0ff" opacity="0.55" text-anchor="middle">
+    <text x="80" y="704">2006-11</text>
+    <text x="252" y="704">2007-01</text>
+    <text x="424" y="704">2017</text>
+    <text x="596" y="704">2021-07</text>
+    <text x="768" y="704">2022-04</text>
+    <text x="940" y="704">2023-03</text>
+    <text x="1120" y="704">2024-08</text>
+  </g>
+  <g fill="#8fd0ff" opacity="0.6">
+    <circle cx="80" cy="716" r="3"/>
+    <circle cx="252" cy="716" r="3"/>
+    <circle cx="424" cy="716" r="3"/>
+    <circle cx="596" cy="716" r="3"/>
+    <circle cx="768" cy="716" r="3"/>
+    <circle cx="940" cy="716" r="3"/>
+    <circle cx="1120" cy="716" r="3" fill="#ffd08f"/>
+  </g>
+  <g font-family="Droid Sans Fallback, serif" font-size="9.5" fill="#8fd0ff" opacity="0.62" text-anchor="middle">
+    <text x="80" y="740">收费通知</text>
+    <text x="252" y="740">开始收</text>
+    <text x="424" y="740">统一 0.59</text>
+    <text x="596" y="740">划转税务</text>
+    <text x="768" y="740">令 341</text>
+    <text x="940" y="740">电子凭证</text>
+    <text x="1120" y="740">深汕自定价</text>
+  </g>
+  <text x="64" y="776" font-family="Droid Sans Fallback, serif" font-size="10" fill="#8fd0ff" opacity="0.34">7,288 天，两个数（0.59 / 0.27）一次没改；2026-12-15 本鱼算的</text>
+</svg>
