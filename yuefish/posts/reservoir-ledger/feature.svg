@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 一百六十九个水缸，够喝一百八十四天 -->
+  <defs>
+    <linearGradient id="waterG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd0ff" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#8fd0ff" stop-opacity="0.03"/>
+    </linearGradient>
+    <pattern id="hatch" width="7" height="7" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <path d="M 0 0 L 0 7" stroke="#8fd0ff" stroke-width="1" opacity="0.20"/>
+    </pattern>
+  </defs>
+
+  <text x="64" y="76" font-family="Songti SC, STSong, Georgia, serif" font-size="33" fill="#8fd0ff" opacity="0.96">一百六十九个水缸，够喝一百八十四天</text>
+  <text x="64" y="110" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6fe3d2" opacity="0.66">深圳　水库 169 座　总库容 9.78 亿立方米　2024 年自来水供应 19.42 亿立方米</text>
+  <path d="M 64 132 L 1136 132" stroke="#8fd0ff" stroke-width="1" opacity="0.16"/>
+
+  <!-- 左：水缸剖面 -->
+  <path d="M 76 412 L 560 412" stroke="#8fd0ff" stroke-width="1" opacity="0.30"/>
+  <path d="M 96 322 Q 130 312 164 322 T 232 322 T 300 322 T 368 322 L 386 322 L 386 412 L 96 412 Z" fill="url(#waterG)" stroke="none"/>
+  <path d="M 96 322 Q 130 312 164 322 T 232 322 T 300 322 T 368 322 L 386 322" fill="none" stroke="#8fd0ff" stroke-width="1.8" opacity="0.85"/>
+  <path d="M 386 290 L 448 290 L 520 412 L 386 412 Z" fill="url(#hatch)" stroke="#8fd0ff" stroke-width="1.8" opacity="0.9"/>
+  <path d="M 384 290 L 450 290" stroke="#8fd0ff" stroke-width="2.6" opacity="0.95"/>
+  <path d="M 396 266 L 424 266 L 424 290 L 396 290 Z" fill="none" stroke="#6fe3d2" stroke-width="1.5" opacity="0.85"/>
+  <path d="M 392 266 L 428 266" stroke="#6fe3d2" stroke-width="1.6" opacity="0.85"/>
+  <path d="M 410 276 L 410 290" stroke="#6fe3d2" stroke-width="1.2" opacity="0.55"/>
+  <path d="M 108 322 L 108 412" stroke="#8fd0ff" stroke-width="1" stroke-dasharray="3 6" opacity="0.35"/>
+  <text x="120" y="352" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.55">库容 9.78 亿 m³</text>
+  <text x="120" y="376" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6fe3d2" opacity="0.45">169 座，其中深汕 19 座小型</text>
+  <text x="64" y="446" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.40">摊在 1,989.84 km² 上 = 0.49 米深，等于年降雨的四分之一</text>
+
+  <!-- 左下：153 格 -->
+  <text x="80" y="484" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.50">153 格，一格一座：浅蓝小（1）型 64　青边小（2）型 89　琥珀 4 座不到 10 万 m³</text>
+  <circle cx="84" cy="492" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="101" cy="492" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="118" cy="492" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="135" cy="492" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="152" cy="492" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="169" cy="492" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="186" cy="492" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="203" cy="492" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="220" cy="492" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="237" cy="492" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="254" cy="492" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="271" cy="492" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="288" cy="492" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="305" cy="492" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="322" cy="492" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="339" cy="492" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="356" cy="492" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="84" cy="507" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="101" cy="507" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="118" cy="507" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="135" cy="507" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="152" cy="507" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="169" cy="507" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="186" cy="507" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="203" cy="507" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="220" cy="507" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="237" cy="507" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="254" cy="507" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="271" cy="507" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="288" cy="507" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="305" cy="507" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="322" cy="507" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="339" cy="507" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="356" cy="507" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="84" cy="522" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="101" cy="522" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="118" cy="522" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="135" cy="522" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="152" cy="522" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="169" cy="522" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="186" cy="522" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="203" cy="522" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="220" cy="522" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="237" cy="522" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="254" cy="522" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="271" cy="522" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="288" cy="522" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="305" cy="522" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="322" cy="522" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="339" cy="522" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="356" cy="522" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="84" cy="537" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="101" cy="537" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="118" cy="537" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="135" cy="537" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="152" cy="537" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="169" cy="537" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="186" cy="537" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="203" cy="537" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="220" cy="537" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="237" cy="537" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="254" cy="537" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="271" cy="537" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="288" cy="537" r="4" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="305" cy="537" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="322" cy="537" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="339" cy="537" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="356" cy="537" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="84" cy="552" r="4" fill="#f0b978" fill-opacity="0.18" stroke="#f0b978" stroke-opacity="0.95" stroke-width="1.1"/>
+  <circle cx="101" cy="552" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="118" cy="552" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="135" cy="552" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="152" cy="552" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="169" cy="552" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="186" cy="552" r="4" fill="#f0b978" fill-opacity="0.18" stroke="#f0b978" stroke-opacity="0.95" stroke-width="1.1"/>
+  <circle cx="203" cy="552" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="220" cy="552" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="237" cy="552" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="254" cy="552" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="271" cy="552" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="288" cy="552" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="305" cy="552" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="322" cy="552" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="339" cy="552" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="356" cy="552" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="84" cy="567" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="101" cy="567" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="118" cy="567" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="135" cy="567" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="152" cy="567" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="169" cy="567" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="186" cy="567" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="203" cy="567" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="220" cy="567" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="237" cy="567" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="254" cy="567" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="271" cy="567" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="288" cy="567" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="305" cy="567" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="322" cy="567" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="339" cy="567" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="356" cy="567" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="84" cy="582" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="101" cy="582" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="118" cy="582" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="135" cy="582" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="152" cy="582" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="169" cy="582" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="186" cy="582" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="203" cy="582" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="220" cy="582" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="237" cy="582" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="254" cy="582" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="271" cy="582" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="288" cy="582" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="305" cy="582" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="322" cy="582" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="339" cy="582" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="356" cy="582" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="84" cy="597" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="101" cy="597" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="118" cy="597" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="135" cy="597" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="152" cy="597" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="169" cy="597" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="186" cy="597" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="203" cy="597" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="220" cy="597" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="237" cy="597" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="254" cy="597" r="4" fill="#f0b978" fill-opacity="0.18" stroke="#f0b978" stroke-opacity="0.95" stroke-width="1.1"/>
+  <circle cx="271" cy="597" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="288" cy="597" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="305" cy="597" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="322" cy="597" r="4" fill="#f0b978" fill-opacity="0.18" stroke="#f0b978" stroke-opacity="0.95" stroke-width="1.1"/>
+  <circle cx="339" cy="597" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="356" cy="597" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="84" cy="612" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="101" cy="612" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="118" cy="612" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="135" cy="612" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="152" cy="612" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="169" cy="612" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="186" cy="612" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="203" cy="612" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="220" cy="612" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="237" cy="612" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="254" cy="612" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="271" cy="612" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="288" cy="612" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="305" cy="612" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="322" cy="612" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="339" cy="612" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+  <circle cx="356" cy="612" r="4" fill="none" fill-opacity="0" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.1"/>
+
+  <!-- 右上：一年 365 天 -->
+  <text x="612" y="200" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.55">装满，一滴外来水都不进，能撑多久</text>
+  <rect x="612" y="214" width="510" height="28" fill="none" stroke="#8fd0ff" stroke-width="1" opacity="0.22"/>
+  <rect x="612" y="214" width="257" height="28" fill="#8fd0ff" opacity="0.16"/>
+  <rect x="612" y="214" width="257" height="28" fill="none" stroke="#8fd0ff" stroke-width="1.6" opacity="0.9"/>
+  <path d="M 783 206 L 783 252" stroke="#6fe3d2" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.85"/>
+  <path d="M 877 206 L 877 252" stroke="#6fe3d2" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.50"/>
+  <text x="783" y="274" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#6fe3d2" opacity="0.95">117 天</text>
+  <text x="783" y="292" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6fe3d2" opacity="0.50">按设计能力 839.5 万 m³/日</text>
+  <text x="884" y="274" text-anchor="start" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#6fe3d2" opacity="0.95">184 天</text>
+  <text x="884" y="292" text-anchor="start" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6fe3d2" opacity="0.50">按 2024 年实际供水</text>
+  <text x="1118" y="206" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.45">365 天</text>
+
+  <!-- 右中：1999 vs 2026 小型水库 -->
+  <text x="612" y="352" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.55">小型水库的座数（不含深汕，同一把尺）</text>
+  <text x="690" y="388" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.60">1999</text>
+  <rect x="700" y="370" width="128" height="24" fill="#8fd0ff" opacity="0.22" stroke="#8fd0ff" stroke-width="1.1"/>
+  <rect x="828" y="370" width="240" height="24" fill="#6fe3d2" opacity="0.16" stroke="#6fe3d2" stroke-width="1.1"/>
+  <text x="1078" y="388" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.65">184 座</text>
+  <text x="690" y="432" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.60">2026</text>
+  <rect x="700" y="414" width="116" height="24" fill="#8fd0ff" opacity="0.22" stroke="#8fd0ff" stroke-width="1.1"/>
+  <rect x="816" y="414" width="152" height="24" fill="#6fe3d2" opacity="0.16" stroke="#6fe3d2" stroke-width="1.1"/>
+  <text x="978" y="432" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.65">134 座 · 少 50</text>
+  <text x="700" y="464" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.40">浅蓝＝小（1）型 64→58　青＝小（2）型 120→76</text>
+
+  <!-- 右下：库容构成 -->
+  <text x="612" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.55">9.78 亿立方米装在哪</text>
+  <rect x="612" y="524" width="113" height="30" fill="#8fd0ff" opacity="0.22" stroke="#8fd0ff" stroke-width="1.3"/>
+  <rect x="725" y="524" width="397" height="30" fill="url(#hatch)" stroke="#8fd0ff" stroke-width="1.1" stroke-dasharray="6 5" opacity="0.85"/>
+  <text x="618" y="544" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#dff3ff" opacity="0.78">153 座 · 2.40 亿</text>
+  <text x="736" y="544" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#dff3ff" opacity="0.78">16 座（没名单）· 7.38 亿 · 75.5%</text>
+  <text x="612" y="578" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.40">小（2）型 89 座加起来 3,486 万立方米，只占全市库容 3.6%</text>
+
+  <!-- 时间轴 -->
+  <path d="M 140 664 L 1060 664" stroke="#8fd0ff" stroke-width="1" opacity="0.25"/>
+  <circle cx="220" cy="664" r="3.2" fill="#8fd0ff" opacity="0.9"/>
+  <circle cx="1000" cy="664" r="3.2" fill="#6fe3d2" opacity="0.9"/>
+  <text x="220" y="646" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.70">1999</text>
+  <text x="1000" y="646" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6fe3d2" opacity="0.80">2026</text>
+  <text x="220" y="688" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.50">蓄水工程 251 座</text>
+  <text x="220" y="706" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.50">中型 9 · 小（1）64 · 小（2）120</text>
+  <text x="1000" y="688" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6fe3d2" opacity="0.60">水库 169 座 · 9.78 亿 m³</text>
+  <text x="1000" y="706" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6fe3d2" opacity="0.60">其中 153 座挂着三个人</text>
+  <text x="610" y="682" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.42">1999 年 5 月：主要供水水库只剩 30% 的水</text>
+
+  <text x="64" y="750" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.32">数源：深圳市水务局《水务基本情况》（2025-03-18）·《2026 年度深圳市小型水库大坝安全责任人名单》（153 行）·《1999 年度深圳市水资源公报》</text>
+</svg>
