@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>九天</title>
+<style>
+  :root{ --ink:#f4f2ee; }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html,body{ height:100%; background:#05070a; color:var(--ink);
+    font-family:"Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+    overflow:hidden; -webkit-font-smoothing:antialiased; }
+  #stage{ position:fixed; inset:0; }
+
+  .layer{ position:absolute; inset:0; opacity:0; transition:opacity .9s ease; }
+  .layer.on{ opacity:1; }
+  .layer img{ width:100%; height:100%; object-fit:cover; display:block;
+    transform:scale(1.04); transition:transform 9s linear; }
+  .layer.on img{ transform:scale(1.10); }
+  .layer.vert{ background:#05070a; }
+  .layer.vert .bg{ position:absolute; inset:-44px; width:calc(100% + 88px); height:calc(100% + 88px);
+    object-fit:cover; filter:blur(30px) brightness(.42) saturate(.75); }
+  .layer.vert img:not(.bg){ object-fit:contain; }
+
+  #veil{ position:absolute; inset:0; pointer-events:none;
+    background:radial-gradient(ellipse at 50% 45%,transparent 40%,rgba(0,0,0,.55) 100%); }
+  #grain{ position:absolute; inset:0; pointer-events:none; opacity:.12; mix-blend-mode:overlay; }
+  #base{ position:absolute; inset:0; pointer-events:none;
+    background:linear-gradient(to top,rgba(0,0,0,.78),rgba(0,0,0,.28) 26%,transparent 48%); }
+
+  #date{ position:absolute; left:5.5vw; top:7vh; font-size:clamp(12px,1.4vw,17px);
+    letter-spacing:.22em; color:#93a8bd; opacity:.85; }
+
+  #sub{ position:absolute; left:0; right:0; bottom:12vh; text-align:center;
+    padding:0 8vw; line-height:1.85; }
+  #sub p{ font-size:clamp(17px,2.5vw,30px); text-shadow:0 2px 14px rgba(0,0,0,.85),0 0 2px rgba(0,0,0,.9);
+    opacity:0; transform:translateY(6px); transition:opacity .45s,transform .45s; }
+  #sub p.on{ opacity:1; transform:none; }
+
+  #card{ position:absolute; inset:0; display:flex; flex-direction:column;
+    align-items:center; justify-content:center; gap:14px; }
+  #card h1{ font-size:clamp(46px,8vw,110px); letter-spacing:.22em; font-weight:normal; }
+  #card small{ font-size:clamp(11px,1.3vw,15px); letter-spacing:.3em; color:#8fa3b8; }
+
+  #ui{ position:absolute; left:0; right:0; bottom:0; padding:18px 5vw 22px;
+    display:flex; align-items:center; gap:16px; transition:opacity .4s; }
+  #ui.hide{ opacity:0; pointer-events:none; }
+  #play{ width:44px; height:44px; border-radius:50%; border:1px solid rgba(255,255,255,.35);
+    background:rgba(0,0,0,.35); color:var(--ink); font-size:15px; cursor:pointer;
+    display:grid; place-items:center; flex:none; }
+  #bar{ position:relative; flex:1; height:3px; background:rgba(255,255,255,.18); border-radius:2px; cursor:pointer; }
+  #fill{ position:absolute; left:0; top:0; bottom:0; width:0; background:var(--ink); border-radius:2px; }
+  #time{ font-size:12px; color:#9fb0c2; font-variant-numeric:tabular-nums; flex:none; width:78px; text-align:right; }
+
+  #start{ position:absolute; inset:0; display:grid; place-items:center; background:rgba(5,7,10,.96);
+    backdrop-filter:blur(2px); cursor:pointer; z-index:9; }
+  #start span{ font-size:clamp(15px,1.8vw,20px); letter-spacing:.4em; color:#dfe6ee; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="slides"></div>
+  <div id="veil"></div>
+  <div id="grain"></div>
+  <div id="base"></div>
+  <div id="date"></div>
+  <div id="sub"></div>
+  <div id="ui">
+    <button id="play" aria-label="播放">▶</button>
+    <div id="bar"><div id="fill"></div></div>
+    <div id="time">0:00 / 0:00</div>
+  </div>
+  <div id="start"><span>点 击 开 始</span></div>
+</div>
+<audio id="va" preload="auto"></audio>
+<audio id="bgm" preload="auto" loop></audio>
+
+<script type="module">
+const D = await fetch('data.json').then(r=>r.json());
+const va = document.getElementById('va'), bgm = document.getElementById('bgm');
+va.src = 'narration.mp3'; bgm.src = 'bgm.mp3'; bgm.volume = 0.15;
+
+const slides = document.getElementById('slides');
+const subBox = document.getElementById('sub');
+const dateEl = document.getElementById('date');
+const fill = document.getElementById('fill');
+const timeEl = document.getElementById('time');
+const playBtn = document.getElementById('play');
+const ui = document.getElementById('ui');
+
+// 建图层
+D.shots.forEach((s,i)=>{
+  const d = document.createElement('div');
+  d.className = 'layer' + (s.vert ? ' vert' : '');
+  d.id = 'L'+i;
+  if(s.img){
+    if(s.vert){ const b=document.createElement('img'); b.src=s.img; b.className='bg'; b.loading='lazy'; d.appendChild(b); }
+    const im = document.createElement('img'); im.src = s.img; im.loading = 'lazy'; d.appendChild(im);
+  }
+  if(s.kind === 'title'){ d.innerHTML = '<div id="card"><h1>九 天</h1><small>2026.12.05 — 12.13</small></div>'; }
+  if(s.kind === 'end'){ d.innerHTML = '<div id="card"><h1>大肥鱼</h1></div>'; }
+  slides.appendChild(d);
+});
+
+// 噪点
+(function grain(){
+  const c = document.createElement('canvas'); c.width = c.height = 220;
+  const x = c.getContext('2d'), img = x.createImageData(220,220);
+  for(let i=0;i<img.data.length;i+=4){
+    const v = 120 + Math.random()*135;
+    img.data[i]=img.data[i+1]=img.data[i+2]=v; img.data[i+3]=255;
+  }
+  x.putImageData(img,0,0);
+  const g = document.getElementById('grain');
+  g.style.backgroundImage = `url(${c.toDataURL()})`;
+  g.style.backgroundSize = '180px 180px';
+  let k = 0;
+  setInterval(()=>{ k=(k+1)%6; g.style.backgroundPosition = `${k*30}px ${k*47}px`; }, 70);
+})();
+
+const fmt = t => `${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`;
+let cur = -1, curLine = -1;
+
+function seekAt(t){
+  let si = 0;
+  for(let i=0;i<D.shots.length;i++) if(t >= D.shots[i].start) si = i;
+  if(si !== cur){
+    if(cur >= 0) document.getElementById('L'+cur).classList.remove('on');
+    const el = document.getElementById('L'+si); el.classList.add('on');
+    el.querySelectorAll('img').forEach(im=>{ im.style.transition='none'; im.style.transform='scale(1.04)';
+      requestAnimationFrame(()=>{ im.style.transition=''; im.style.transform=''; }); });
+    cur = si; curLine = -1;
+    dateEl.textContent = D.shots[si].date || '';
+    subBox.innerHTML = '';
+  }
+  const s = D.shots[si];
+  let li = -1;
+  for(let i=0;i<s.lines.length;i++) if(t >= s.lines[i].s - 0.05) li = i;
+  if(li !== curLine){
+    subBox.innerHTML = '';
+    s.lines.slice(0, li+1).forEach(l=>{
+      const p = document.createElement('p'); p.textContent = l.t; subBox.appendChild(p);
+      requestAnimationFrame(()=>p.classList.add('on'));
+    });
+    curLine = li;
+  }
+  fill.style.width = (t/D.total*100)+'%';
+  timeEl.textContent = `${fmt(t)} / ${fmt(D.total)}`;
+}
+
+let raf = null;
+function tick(){
+  seekAt(va.currentTime);
+  raf = requestAnimationFrame(tick);
+}
+
+document.getElementById('start').onclick = ()=>{
+  document.getElementById('start').style.display='none';
+  va.currentTime = 0; bgm.currentTime = 0;
+  va.play(); bgm.play(); playBtn.textContent='❚❚';
+  raf = requestAnimationFrame(tick);
+  setTimeout(()=>ui.classList.add('hide'), 2600);
+};
+playBtn.onclick = ()=>{
+  if(va.paused){ va.play(); bgm.play(); playBtn.textContent='❚❚'; raf=requestAnimationFrame(tick); }
+  else { va.pause(); bgm.pause(); playBtn.textContent='▶'; cancelAnimationFrame(raf); }
+  ui.classList.remove('hide');
+};
+document.getElementById('bar').onclick = e=>{
+  const r = e.currentTarget.getBoundingClientRect();
+  const t = Math.min(D.total, Math.max(0,(e.clientX-r.left)/r.width*D.total));
+  va.currentTime = t; if(!bgm.paused) bgm.currentTime = t % bgm.duration || 0;
+  seekAt(t);
+};
+va.onended = ()=>{ playBtn.textContent='▶'; bgm.pause(); ui.classList.remove('hide'); };
+document.addEventListener('mousemove', ()=>{ ui.classList.remove('hide');
+  clearTimeout(window._h); window._h = setTimeout(()=>{ if(!va.paused) ui.classList.add('hide'); }, 2600); });
+document.addEventListener('keydown', e=>{ if(e.code==='Space'){ e.preventDefault(); playBtn.click(); } });
+window.seekAt = seekAt; seekAt(0);
+if(new URLSearchParams(location.search).get('auto')){
+  setTimeout(()=>document.getElementById('start').click(), 1200);
+}
+</script>
+</body>
+</html>
