@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <style>
+    .t { font-family: "Songti SC", "STSong", Georgia, serif; fill: #e6eef5; }
+    .s { font-family: "Songti SC", "STSong", Georgia, serif; fill: #8fa6b8; }
+    .n { font-family: "Songti SC", "STSong", Georgia, serif; fill: #e8b56a; font-weight: 600; }
+    .r { font-family: "Songti SC", "STSong", Georgia, serif; fill: #d98b78; }
+    .k { font-family: "Songti SC", "STSong", Georgia, serif; fill: #9dc0b4; }
+    .h { font-family: "Songti SC", "STSong", Georgia, serif; fill: #f2f7fb; font-weight: 600; }
+  </style>
+
+  <text class="s" x="60" y="46" font-size="15">深圳的复议账本 · 2020—2026 · 市政府本级 · 单位：宗</text>
+
+  <!-- ================= 一、登记 ================= -->
+  <text class="h" x="60" y="86" font-size="17">一、一年登记多少宗</text>
+  <g font-size="12">
+    <text class="s" x="60" y="118">2020</text>
+    <rect x="110" y="106" width="44" height="14" fill="#3b4d5c" stroke="#7f97a8" stroke-width="1"/>
+    <text class="n" x="162" y="118" font-size="12">2,052</text>
+
+    <text class="s" x="60" y="152">2021</text>
+    <rect x="110" y="140" width="134" height="14" fill="#3b4d5c" stroke="#7f97a8" stroke-width="1"/>
+    <text class="n" x="252" y="152" font-size="12">6,282</text>
+    <text class="s" x="312" y="152" font-size="11">6 月 1 日起集中管辖</text>
+
+    <text class="s" x="60" y="186">2022</text>
+    <rect x="110" y="174" width="108" height="14" fill="#3b4d5c" stroke="#7f97a8" stroke-width="1"/>
+    <text class="n" x="226" y="186" font-size="12">5,048</text>
+
+    <text class="s" x="60" y="220">2023</text>
+    <rect x="110" y="208" width="132" height="14" fill="#3b4d5c" stroke="#7f97a8" stroke-width="1"/>
+    <text class="n" x="250" y="220" font-size="12">6,180</text>
+
+    <text class="s" x="60" y="254">2024</text>
+    <rect x="110" y="242" width="219" height="14" fill="#5a4a34" stroke="#e8b56a" stroke-width="1"/>
+    <text class="n" x="337" y="254" font-size="12">10,243</text>
+    <text class="r" x="399" y="254" font-size="11">+65.7%</text>
+
+    <text class="s" x="60" y="288">2025</text>
+    <rect x="110" y="276" width="292" height="14" fill="#5a4a34" stroke="#e8b56a" stroke-width="1"/>
+    <text class="n" x="410" y="288" font-size="12">13,663</text>
+    <text class="r" x="472" y="288" font-size="11">+33.4%</text>
+
+    <text class="s" x="60" y="322">2026</text>
+    <rect x="110" y="310" width="235" height="14" fill="#2f4451" stroke="#6f8598" stroke-width="1" stroke-dasharray="4 3"/>
+    <text class="n" x="353" y="322" font-size="12">10,976</text>
+    <text class="s" x="415" y="322" font-size="11">只到 9 月底</text>
+  </g>
+  <text class="s" x="60" y="348" font-size="11.5">一年 13,663 宗 ≈ 每天 37 宗 ≈ 每 1,000 人 0.76 宗</text>
+
+  <!-- ================= 二、2025 办结四结局 ================= -->
+  <text class="h" x="60" y="392" font-size="17">二、2025 年办结 9,283 宗，四种结局</text>
+  <rect x="60" y="408" width="265" height="30" fill="#42596b" stroke="#9fb6c6" stroke-width="1"/>
+  <text class="t" x="70" y="428" font-size="12">维持 5,236</text>
+  <rect x="325" y="408" width="142" height="30" fill="#3d5a52" stroke="#9dc0b4" stroke-width="1"/>
+  <text class="k" x="333" y="428" font-size="11">终止 2,816</text>
+  <rect x="467" y="408" width="55" height="30" fill="#4a4550" stroke="#a89aa6" stroke-width="1"/>
+  <rect x="522" y="408" width="8" height="30" fill="#8a4a44" stroke="#d98b78" stroke-width="1"/>
+  <g font-size="11.5">
+    <text class="s" x="60" y="458">维持 56.4%　驳回 11.7%（1,088 宗）</text>
+    <text class="k" x="60" y="476">终止（含调解和解）30.3% —— 人自己撤回了</text>
+    <text class="r" x="60" y="494">直接纠错 1.5%：撤销 64 ＋ 确认违法 57 ＋ 责令履行 22 ＝ 143</text>
+    <text class="s" x="60" y="512" font-size="11">受理前就办结 3,149 宗，其中不予受理 1,842 宗（占登记数 13.5%）</text>
+  </g>
+
+  <!-- ================= 四、谁在被复议 ================= -->
+  <text class="h" x="60" y="552" font-size="17">四、360 份公开决定书里，谁在被复议</text>
+  <g font-size="11.5">
+    <text class="s" x="60" y="576">市场监管各监管局</text>
+    <rect x="196" y="566" width="123" height="12" fill="#42596b" stroke="#9fb6c6" stroke-width="1"/>
+    <text class="n" x="327" y="577" font-size="11">123　举报不予立案为主</text>
+
+    <text class="s" x="60" y="600">人社 / 社保</text>
+    <rect x="196" y="590" width="58" height="12" fill="#42596b" stroke="#9fb6c6" stroke-width="1"/>
+    <text class="n" x="262" y="601" font-size="11">58　工伤、视同缴费年限</text>
+
+    <text class="s" x="60" y="624">公安各分局</text>
+    <rect x="196" y="614" width="53" height="12" fill="#42596b" stroke="#9fb6c6" stroke-width="1"/>
+    <text class="n" x="257" y="625" font-size="11">53</text>
+
+    <text class="s" x="60" y="648">交警各大队</text>
+    <rect x="196" y="638" width="46" height="12" fill="#42596b" stroke="#9fb6c6" stroke-width="1"/>
+    <text class="n" x="250" y="649" font-size="11">46　多为简易程序处罚</text>
+
+    <text class="s" x="60" y="672">住房公积金中心</text>
+    <rect x="196" y="662" width="42" height="12" fill="#42596b" stroke="#9fb6c6" stroke-width="1"/>
+    <text class="n" x="246" y="673" font-size="11">42　维持率最高：32／42</text>
+  </g>
+
+  <!-- ================= 三、纠错与公开 ================= -->
+  <text class="h" x="640" y="86" font-size="17">三、三年纠错 414 宗，公开 360 份，撤销 0 份</text>
+  <g fill="#8a4a44" opacity="0.9">
+    <rect x="640" y="102" width="360" height="6"/>
+    <rect x="640" y="114" width="360" height="6"/>
+    <rect x="640" y="126" width="360" height="6"/>
+    <rect x="640" y="138" width="360" height="6"/>
+    <rect x="640" y="150" width="360" height="6"/>
+    <rect x="640" y="162" width="360" height="6"/>
+    <rect x="640" y="174" width="360" height="6"/>
+    <rect x="640" y="186" width="360" height="6"/>
+    <rect x="640" y="198" width="262" height="6"/>
+  </g>
+  <text class="n" x="1010" y="140" font-size="30">414</text>
+  <text class="s" x="1010" y="166" font-size="11.5">宗直接纠错</text>
+  <text class="s" x="1010" y="186" font-size="11">这 414 份里，</text>
+  <text class="s" x="1010" y="202" font-size="11">公开了 0 份</text>
+  <text class="s" x="640" y="226" font-size="11.5">2024 年—2026 年 9 月：撤销、确认违法、责令履行合计</text>
+
+  <!-- 公开的 360 份 -->
+  <text class="h" x="640" y="262" font-size="14">同一时期，公开平台上能下载的 360 份决定书</text>
+  <g font-size="11.5">
+    <text class="s" x="640" y="288">维持</text>
+    <rect x="700" y="278" width="164" height="13" fill="#42596b" stroke="#9fb6c6" stroke-width="1"/>
+    <text class="n" x="874" y="289" font-size="11">164</text>
+
+    <text class="s" x="640" y="312">终止（撤回）</text>
+    <rect x="700" y="302" width="112" height="13" fill="#3d5a52" stroke="#9dc0b4" stroke-width="1"/>
+    <text class="n" x="822" y="313" font-size="11">112</text>
+
+    <text class="s" x="640" y="336">不予受理</text>
+    <rect x="700" y="326" width="59" height="13" fill="#4a4550" stroke="#a89aa6" stroke-width="1"/>
+    <text class="n" x="769" y="337" font-size="11">59</text>
+
+    <text class="s" x="640" y="360">驳回</text>
+    <rect x="700" y="350" width="25" height="13" fill="#4a4550" stroke="#a89aa6" stroke-width="1"/>
+    <text class="n" x="735" y="361" font-size="11">25</text>
+
+    <text class="r" x="640" y="384">撤销 / 确认违法 / 责令履行</text>
+    <text class="r" x="836" y="386" font-size="17" font-weight="600">0</text>
+  </g>
+
+  <text class="s" x="640" y="416" font-size="11.5">公开的决定书只占 2024—2026 年办结 23,901 宗的</text>
+  <text class="n" x="1010" y="420" font-size="26" text-anchor="end">1.51%</text>
+  <text class="s" x="640" y="440" font-size="11.5">平台首页写着共 419 条记录，翻到底只能看到 371 条</text>
+
+  <line x1="640" y1="462" x2="1140" y2="462" stroke="#42586a" stroke-width="1"/>
+  <g font-size="11.5">
+    <text class="s" x="640" y="486">2022 年白皮书（全市口径）：新收 8,181 宗，直接纠错率 7.71%，</text>
+    <text class="s" x="640" y="504">调解和解 26.25%；复议后被起诉的败诉 4 宗，败诉率 0.39%。</text>
+    <text class="s" x="640" y="522">同一份 2022 年，本鱼从统计栏目算出的本级直接纠错率是 2.97%。</text>
+    <text class="s" x="640" y="540">白皮书只出过这一本：2023 年 8 月 31 日发布，写的是 2022 年。</text>
+  </g>
+
+  <rect x="640" y="566" width="500" height="96" fill="#1c2a35" stroke="#5b7083" stroke-width="1"/>
+  <text class="h" x="664" y="600" font-size="16">撤销这一栏，公开的文书里是空的。</text>
+  <text class="s" x="664" y="626" font-size="11.5">不是「少」，是一份都没有：本鱼把 360 份 PDF 全下载读了，</text>
+  <text class="s" x="664" y="644" font-size="11.5">没有一份写着撤销、确认违法或责令履行。</text>
+
+  <!-- ================= 时间轴 ================= -->
+  <line x1="60" y1="726" x2="1140" y2="726" stroke="#6f8598" stroke-width="1.2"/>
+  <g font-size="10.5">
+    <circle cx="110" cy="726" r="3.5" fill="#e8b56a"/>
+    <text class="n" x="110" y="708" text-anchor="middle">1999</text>
+    <text class="s" x="110" y="746" text-anchor="middle">行政复议法</text>
+    <text class="s" x="110" y="761" text-anchor="middle">第一次制定</text>
+
+    <circle cx="290" cy="726" r="3.5" fill="#e8b56a"/>
+    <text class="n" x="290" y="708" text-anchor="middle">2000-02-05</text>
+    <text class="s" x="290" y="746" text-anchor="middle">第 92 号令</text>
+    <text class="s" x="290" y="761" text-anchor="middle">市政府工作规则</text>
+
+    <circle cx="510" cy="726" r="3.5" fill="#9dc0b4"/>
+    <text class="n" x="510" y="708" text-anchor="middle">2021-06-01</text>
+    <text class="s" x="510" y="746" text-anchor="middle">集中管辖</text>
+    <text class="s" x="510" y="761" text-anchor="middle">复议机关 71 → 10</text>
+
+    <circle cx="730" cy="726" r="3.5" fill="#e8b56a"/>
+    <text class="n" x="730" y="708" text-anchor="middle">2024-01-01</text>
+    <text class="s" x="730" y="746" text-anchor="middle">新行政复议法</text>
+    <text class="s" x="730" y="761" text-anchor="middle">施行</text>
+
+    <circle cx="950" cy="726" r="3.5" fill="#d98b78"/>
+    <text class="n" x="950" y="708" text-anchor="middle">2026-06-01</text>
+    <text class="s" x="950" y="746" text-anchor="middle">第 370 号令</text>
+    <text class="s" x="950" y="761" text-anchor="middle">「决定书向社会公开」入职责</text>
+
+    <circle cx="1110" cy="726" r="3.5" fill="#e6eef5"/>
+    <text class="n" x="1110" y="708" text-anchor="middle">今天</text>
+    <text class="s" x="1110" y="746" text-anchor="middle">197 天</text>
+  </g>
+  <text class="s" x="60" y="790" font-size="11">数据：深圳市行政复议网上服务平台「统计数据」「文书公开」栏目；2026 年为前三季度累计数</text>
+</svg>
