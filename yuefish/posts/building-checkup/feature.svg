@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs>
+  <pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="14" stroke="#a83a2a" stroke-width="2" opacity="0.45"/>
+  </pattern>
+</defs>
+<rect width="1200" height="800" fill="#f6f2e6"/>
+
+<text x="60" y="74" font-family="Songti SC, STSong, Georgia, serif" font-size="40" fill="#1c1a16">六十五万栋，二十岁体检</text>
+<text x="60" y="108" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#6b6152">2020—2026 · 深圳的房屋家底，和三句对不上的数</text>
+<line x1="60" y1="130" x2="1140" y2="130" stroke="#d8cfba" stroke-width="1"/>
+
+<text x="60" y="166" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#1c1a16">同一座城，三个数</text>
+
+<text x="60" y="216" font-family="Songti SC, STSong, Georgia, serif" font-size="40" fill="#16405c">65 万栋</text>
+<text x="252" y="202" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b6152">2020-06-04 · 既有房屋</text>
+<text x="252" y="224" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b6152">10 亿余平方米</text>
+<line x1="60" y1="236" x2="560" y2="236" stroke="#d8cfba" stroke-width="1"/>
+
+<text x="60" y="288" font-family="Songti SC, STSong, Georgia, serif" font-size="40" fill="#16405c">60 万栋</text>
+<text x="252" y="274" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b6152">2020-09-27 · 建市 40 年建设</text>
+<text x="252" y="296" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b6152">超过 10 亿平方米</text>
+<line x1="60" y1="308" x2="560" y2="308" stroke="#d8cfba" stroke-width="1"/>
+
+<text x="60" y="360" font-family="Songti SC, STSong, Georgia, serif" font-size="40" fill="#16405c">62 万栋</text>
+<text x="252" y="346" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b6152">2022-07-18 · 含深汕</text>
+<text x="252" y="368" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b6152">百日攻坚排查统计</text>
+<line x1="60" y1="380" x2="560" y2="380" stroke="#d8cfba" stroke-width="1"/>
+
+<text x="60" y="412" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#1c1a16">四个月差 5 万栋，两年差 3 万栋。</text>
+<text x="60" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#a83a2a">三句话都没写口径，本鱼不知道哪个对。</text>
+<text x="60" y="472" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b6152">27 人一栋；一人 57 ㎡（住宅、厂房、写字楼全算）</text>
+
+<circle cx="700" cy="172" r="30" fill="#f6f2e6" stroke="#a83a2a" stroke-width="2"/>
+<line x1="700" y1="172" x2="700" y2="152" stroke="#a83a2a" stroke-width="2"/>
+<line x1="700" y1="172" x2="714" y2="180" stroke="#a83a2a" stroke-width="2"/>
+<text x="683" y="218" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#a83a2a">20 岁</text>
+
+<rect x="770" y="326" width="260" height="144" fill="#e8e0cf" stroke="#16405c" stroke-width="2"/>
+<rect x="770" y="182" width="260" height="144" fill="url(#hatch)" stroke="#a83a2a" stroke-width="2"/>
+<line x1="770" y1="326" x2="1030" y2="326" stroke="#1c1a16" stroke-width="2"/>
+<line x1="750" y1="470" x2="1050" y2="470" stroke="#1c1a16" stroke-width="2"/>
+
+<rect x="800" y="440" width="46" height="20" fill="#f6f2e6" stroke="#16405c" stroke-width="1"/>
+<rect x="866" y="440" width="46" height="20" fill="#f6f2e6" stroke="#16405c" stroke-width="1"/>
+<rect x="932" y="440" width="46" height="20" fill="#f6f2e6" stroke="#16405c" stroke-width="1"/>
+<rect x="800" y="404" width="46" height="20" fill="#f6f2e6" stroke="#16405c" stroke-width="1"/>
+<rect x="866" y="404" width="46" height="20" fill="#f6f2e6" stroke="#16405c" stroke-width="1"/>
+<rect x="932" y="404" width="46" height="20" fill="#f6f2e6" stroke="#16405c" stroke-width="1"/>
+<rect x="800" y="368" width="46" height="20" fill="#f6f2e6" stroke="#16405c" stroke-width="1"/>
+<rect x="866" y="368" width="46" height="20" fill="#f6f2e6" stroke="#16405c" stroke-width="1"/>
+<rect x="932" y="368" width="46" height="20" fill="#f6f2e6" stroke="#16405c" stroke-width="1"/>
+<rect x="800" y="332" width="46" height="20" fill="#f6f2e6" stroke="#16405c" stroke-width="1"/>
+<rect x="866" y="332" width="46" height="20" fill="#f6f2e6" stroke="#16405c" stroke-width="1"/>
+<rect x="932" y="332" width="46" height="20" fill="#f6f2e6" stroke="#16405c" stroke-width="1"/>
+
+<rect x="800" y="296" width="46" height="20" fill="#f6f2e6" stroke="#a83a2a" stroke-width="1"/>
+<rect x="866" y="296" width="46" height="20" fill="#f6f2e6" stroke="#a83a2a" stroke-width="1"/>
+<rect x="932" y="296" width="46" height="20" fill="#f6f2e6" stroke="#a83a2a" stroke-width="1"/>
+<rect x="800" y="260" width="46" height="20" fill="#f6f2e6" stroke="#a83a2a" stroke-width="1"/>
+<rect x="866" y="260" width="46" height="20" fill="#f6f2e6" stroke="#a83a2a" stroke-width="1"/>
+<rect x="932" y="260" width="46" height="20" fill="#f6f2e6" stroke="#a83a2a" stroke-width="1"/>
+<rect x="800" y="224" width="46" height="20" fill="#f6f2e6" stroke="#a83a2a" stroke-width="1"/>
+<rect x="866" y="224" width="46" height="20" fill="#f6f2e6" stroke="#a83a2a" stroke-width="1"/>
+<rect x="932" y="224" width="46" height="20" fill="#f6f2e6" stroke="#a83a2a" stroke-width="1"/>
+<rect x="800" y="188" width="46" height="20" fill="#f6f2e6" stroke="#a83a2a" stroke-width="1"/>
+<rect x="866" y="188" width="46" height="20" fill="#f6f2e6" stroke="#a83a2a" stroke-width="1"/>
+<rect x="932" y="188" width="46" height="20" fill="#f6f2e6" stroke="#a83a2a" stroke-width="1"/>
+
+<line x1="746" y1="470" x2="746" y2="326" stroke="#16405c" stroke-width="1.5"/>
+<line x1="740" y1="470" x2="752" y2="470" stroke="#16405c" stroke-width="1.5"/>
+<line x1="740" y1="326" x2="752" y2="326" stroke="#16405c" stroke-width="1.5"/>
+<text x="740" y="410" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#16405c">480 ㎡ · 4 层</text>
+
+<line x1="746" y1="326" x2="746" y2="182" stroke="#a83a2a" stroke-width="1.5"/>
+<line x1="740" y1="182" x2="752" y2="182" stroke="#a83a2a" stroke-width="1.5"/>
+<text x="740" y="254" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#a83a2a">超建 480 ㎡</text>
+
+<text x="770" y="494" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b6152">例：8 层 × 120 ㎡ = 960 ㎡</text>
+<text x="1046" y="250" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#a83a2a">超出部分</text>
+<text x="1046" y="274" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#a83a2a">30 / 60 / 100</text>
+<text x="1046" y="296" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#a83a2a">元每平方米</text>
+<text x="1046" y="392" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#16405c">480 ㎡ 以内</text>
+<text x="1046" y="414" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#16405c">免罚 · 免地价</text>
+<text x="1046" y="436" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#16405c">再谈确权</text>
+
+<line x1="60" y1="512" x2="1140" y2="512" stroke="#d8cfba" stroke-width="1"/>
+<line x1="60" y1="572" x2="1140" y2="572" stroke="#1c1a16" stroke-width="1.5"/>
+
+<circle cx="60" cy="572" r="4" fill="#1c1a16"/>
+<line x1="60" y1="556" x2="60" y2="566" stroke="#1c1a16" stroke-width="1"/>
+<text x="60" y="546" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#1c1a16">1999-03-05</text>
+<text x="60" y="528" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b6152">查违决定</text>
+
+<circle cx="240" cy="572" r="4" fill="#1c1a16"/>
+<line x1="240" y1="578" x2="240" y2="588" stroke="#1c1a16" stroke-width="1"/>
+<text x="240" y="602" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#1c1a16">2001-10-17</text>
+<text x="240" y="620" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b6152">「两规」定价</text>
+
+<circle cx="420" cy="572" r="4" fill="#1c1a16"/>
+<line x1="420" y1="556" x2="420" y2="566" stroke="#1c1a16" stroke-width="1"/>
+<text x="420" y="546" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#1c1a16">2009-05-21</text>
+<text x="420" y="528" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b6152">全面普查</text>
+
+<circle cx="600" cy="572" r="4" fill="#1c1a16"/>
+<line x1="600" y1="578" x2="600" y2="588" stroke="#1c1a16" stroke-width="1"/>
+<text x="600" y="602" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#1c1a16">2014-04-01</text>
+<text x="600" y="620" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b6152">试点办法</text>
+
+<circle cx="780" cy="572" r="4" fill="#1c1a16"/>
+<line x1="780" y1="556" x2="780" y2="566" stroke="#1c1a16" stroke-width="1"/>
+<text x="780" y="546" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#1c1a16">2018-10-10</text>
+<text x="780" y="528" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b6152">产业类办法</text>
+
+<circle cx="960" cy="572" r="5" fill="#a83a2a"/>
+<line x1="960" y1="578" x2="960" y2="588" stroke="#a83a2a" stroke-width="1"/>
+<text x="960" y="602" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#a83a2a">2020-06-06</text>
+<text x="960" y="620" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#a83a2a">二十岁线</text>
+
+<circle cx="1100" cy="572" r="4" fill="#1c1a16"/>
+<line x1="1100" y1="556" x2="1100" y2="566" stroke="#1c1a16" stroke-width="1"/>
+<text x="1100" y="546" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#1c1a16">2030-06-05</text>
+<text x="1100" y="528" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b6152">续期到期</text>
+
+<rect x="60" y="652" width="520" height="104" fill="none" stroke="#cfc6b2" stroke-width="1"/>
+<text x="80" y="680" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#1c1a16">罚则挂在“鉴定”上，不挂在“排查”上</text>
+<text x="80" y="706" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b6152">未委托鉴定：个人 1,000 元 / 单位 5-10 万元</text>
+<text x="80" y="730" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b6152">机构出假报告：3-10 万元 + 除名；人 1,000 元 + 3 年禁业</text>
+
+<rect x="620" y="652" width="520" height="104" fill="none" stroke="#cfc6b2" stroke-width="1"/>
+<text x="640" y="680" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#1c1a16">总账：公报和年鉴里都没有</text>
+<text x="640" y="706" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b6152">12,323 条公报标题：带“违法建筑”27 条，无总数</text>
+<text x="640" y="730" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b6152">年鉴 395 页：“违法建筑”“违建”各 0 次</text>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#f6f2e6" stroke="none"/>
+<text x="48" y="62" font-family="Songti SC, STSong, Georgia, serif" font-size="23" fill="#2b2b2b" text-anchor="start" font-weight="bold">抓一个碰瓷的，现在算见义勇为</text>
+<text x="48" y="90" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b665c" text-anchor="start">深圳经济特区见义勇为条例 · 2026-12-01 施行 · 六章四十五条 · 零个金额</text>
+<line x1="48" y1="108" x2="1152" y2="108" stroke="#c9c2b2" stroke-width="1"/>
+
+<text x="48" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2b2b2b" font-weight="bold">每一段时间，都算到了天</text>
+
+<line x1="96" y1="186" x2="96" y2="470" stroke="#c9c2b2" stroke-width="1.4"/>
+
+<circle cx="96" cy="200" r="4.5" fill="#2b2b2b"/>
+<text x="116" y="205" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b">申报、举荐（自行为发生之日起）</text>
+<text x="596" y="205" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#9a3b2e" text-anchor="end" font-weight="bold">6 个月　→　3 年</text>
+
+<circle cx="96" cy="248" r="4.5" fill="#2b2b2b"/>
+<text x="116" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b">受理后开展核查</text>
+<text x="596" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#9a3b2e" text-anchor="end" font-weight="bold">3 个工作日</text>
+
+<circle cx="96" cy="296" r="4.5" fill="#2b2b2b"/>
+<text x="116" y="301" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b">拟确认事迹向社会公示</text>
+<text x="596" y="301" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#9a3b2e" text-anchor="end" font-weight="bold">不少于 7 日</text>
+
+<circle cx="96" cy="344" r="4.5" fill="#2b2b2b"/>
+<text x="116" y="349" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b">作出书面决定</text>
+<text x="596" y="349" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#9a3b2e" text-anchor="end" font-weight="bold">30 日　+15 日</text>
+
+<circle cx="96" cy="392" r="4.5" fill="#2b2b2b"/>
+<text x="116" y="397" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b">对结果申请复核</text>
+<text x="596" y="397" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#9a3b2e" text-anchor="end" font-weight="bold">30 日</text>
+
+<circle cx="96" cy="440" r="4.5" fill="#2b2b2b"/>
+<text x="116" y="445" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b">市级复核决定</text>
+<text x="596" y="445" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#9a3b2e" text-anchor="end" font-weight="bold">60 日</text>
+
+<text x="48" y="496" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8b8378">只有第一步写的是「工作日」，后面全是自然日；公示、鉴定时间不计入时限</text>
+
+<line x1="48" y1="518" x2="600" y2="518" stroke="#c9c2b2" stroke-width="1"/>
+
+<text x="48" y="550" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b">正常路径，申报到拿证：</text>
+<text x="48" y="588" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#2b2b2b" font-weight="bold">40 天</text>
+<text x="150" y="586" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b665c">＝ 3 个工作日 ＋ 7 天公示 ＋ 30 天决定</text>
+<text x="48" y="620" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b665c">要鉴定、要复核的，三个月起步</text>
+
+<text x="48" y="664" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#2b2b2b">第十条多写进去的两段：</text>
+<rect x="48" y="682" width="150" height="34" rx="17" fill="none" stroke="#9a3b2e" stroke-width="1.4"/>
+<text x="123" y="704" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#9a3b2e" text-anchor="middle">网上制止犯罪</text>
+<rect x="212" y="682" width="140" height="34" rx="17" fill="none" stroke="#9a3b2e" stroke-width="1.4"/>
+<text x="282" y="704" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#9a3b2e" text-anchor="middle">制止校园欺凌</text>
+<rect x="366" y="682" width="130" height="34" rx="17" fill="none" stroke="#9a3b2e" stroke-width="1.4"/>
+<text x="431" y="704" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#9a3b2e" text-anchor="middle">制止碰瓷</text>
+<text x="48" y="740" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8b8378">后两个写在同一款里，一前一后，用「，」隔开</text>
+
+<line x1="640" y1="130" x2="640" y2="740" stroke="#c9c2b2" stroke-width="1"/>
+
+<text x="660" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2b2b2b" font-weight="bold">一张证，和一处空白</text>
+
+<rect x="676" y="176" width="270" height="150" rx="3" fill="none" stroke="#2b2b2b" stroke-width="2"/>
+<rect x="686" y="186" width="250" height="130" rx="2" fill="none" stroke="#8b8378" stroke-width="1"/>
+<text x="696" y="214" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b665c">深圳经济特区</text>
+<text x="696" y="252" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#2b2b2b" font-weight="bold">见义勇为证书</text>
+<text x="696" y="286" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b665c">区评定委员会核发 · 报市备案</text>
+<circle cx="886" cy="298" r="20" fill="none" stroke="#9a3b2e" stroke-width="1.6"/>
+<text x="886" y="303" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#9a3b2e" text-anchor="middle">评</text>
+
+<text x="970" y="200" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#2b2b2b">凭这张证：</text>
+<text x="970" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b665c">免费市内公交、地铁</text>
+<text x="970" y="248" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b665c">免费政府投资景区</text>
+<text x="970" y="270" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b665c">子女公办高中·中职免学费</text>
+<text x="970" y="292" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b665c">优先配租配售保障房</text>
+<text x="970" y="314" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b665c">法律援助不限经济困难</text>
+
+<text x="660" y="368" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b">受伤了，钱的顺序（第二十一条）</text>
+<text x="660" y="392" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b665c">侵权人 → 专项经费先行垫付 → 向侵权人追偿</text>
+<text x="660" y="414" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b665c">找不到人赔 → 医保·工伤保险 → 缺口由专项经费付</text>
+<text x="660" y="436" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b665c">医院先救治、后收费；医疗期视为正常出勤</text>
+
+<rect x="660" y="466" width="492" height="86" rx="4" fill="none" stroke="#9a3b2e" stroke-width="1.6" stroke-dasharray="7 5"/>
+<text x="676" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b">奖金</text>
+<text x="716" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b">＿＿＿＿＿＿ 元</text>
+<text x="676" y="528" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#9a3b2e">由市人民政府另行制定并向社会公布（第四十四条）</text>
+
+<text x="660" y="586" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b665c">第十七条只给了三种奖励形式：</text>
+<text x="660" y="608" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#2b2b2b">通报嘉奖　·　颁发奖金　·　其他奖励</text>
+
+<line x1="660" y1="632" x2="1152" y2="632" stroke="#c9c2b2" stroke-width="1"/>
+<text x="660" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b665c">2023—2026 年公报 1,013 条标题里，「见义勇为」出现 1 次：</text>
+<text x="660" y="682" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#2b2b2b">就是这份条例。收支公示，一条都没有。</text>
+<text x="660" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8b8378">第七条要求基金会「每年向社会公布」基金收支</text>
+
+<text x="48" y="774" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8b8378">出处：深圳市人民政府公报 2026 年第 25 期（总第 1424 期），第二三三号公告</text>
+</svg>
