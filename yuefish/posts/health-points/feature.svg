@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#f6f2e6"/>
+  <g font-family="Droid Sans Fallback, Songti SC, STSong, Georgia, serif" fill="#22292f">
+
+    <!-- header -->
+    <text x="60" y="66" font-size="36" font-weight="bold">一分的价钱，是一千步</text>
+    <text x="60" y="98" font-size="17" fill="#5a6570">深圳居民健康积分 · 2021—2026 · 本鱼记</text>
+
+    <!-- footprint motif -->
+    <g fill="none" stroke="#2b5d8a" stroke-width="2" opacity="0.75">
+      <ellipse cx="516" cy="76" rx="11" ry="17" transform="rotate(-12 516 76)"/>
+      <ellipse cx="544" cy="64" rx="11" ry="17" transform="rotate(-12 544 64)"/>
+      <ellipse cx="573" cy="82" rx="11" ry="17" transform="rotate(-12 573 82)"/>
+      <ellipse cx="600" cy="68" rx="11" ry="17" transform="rotate(-12 600 68)"/>
+    </g>
+
+    <line x1="60" y1="118" x2="1140" y2="118" stroke="#c9c2b2" stroke-width="1"/>
+
+    <!-- left: yearly account -->
+    <text x="60" y="150" font-size="16" font-weight="bold">一年的账</text>
+
+    <!-- row A: walking -->
+    <text x="60" y="186" font-size="13" fill="#5a6570">一年 365 天 × 每天 6,000 步</text>
+    <text x="60" y="232" font-size="42" font-weight="bold">2,190</text>
+    <text x="170" y="232" font-size="15" fill="#5a6570">分</text>
+    <rect x="60" y="244" width="320" height="6" fill="#2b6cb0"/>
+    <text x="60" y="270" font-size="13" fill="#5a6570">= 1,533 公里 · 219 万步</text>
+
+    <!-- row B: blood -->
+    <text x="60" y="312" font-size="13" fill="#5a6570">年内无偿献血（一次）</text>
+    <text x="60" y="358" font-size="42" font-weight="bold">500</text>
+    <text x="145" y="358" font-size="15" fill="#5a6570">分</text>
+    <rect x="60" y="370" width="73" height="6" fill="#a63a2e"/>
+    <text x="60" y="396" font-size="13" fill="#5a6570">= 350 公里 · 50 万步</text>
+
+    <!-- row C: family doctor -->
+    <text x="60" y="438" font-size="13" fill="#5a6570">签约家庭医生（一次）</text>
+    <text x="60" y="484" font-size="42" font-weight="bold">100</text>
+    <text x="145" y="484" font-size="15" fill="#5a6570">分</text>
+    <rect x="60" y="496" width="15" height="6" fill="#b07a1f"/>
+    <text x="60" y="522" font-size="13" fill="#5a6570">= 70 公里 · 10 万步</text>
+
+    <text x="60" y="552" font-size="12" fill="#7a828a">1 分 = 1,000 步 = 0.7 公里（步幅 0.7 米是本鱼的假设）</text>
+
+    <!-- right top: known prices -->
+    <text x="640" y="150" font-size="16" font-weight="bold">已公开的价目，三项</text>
+    <g font-size="14">
+      <line x1="640" y1="170" x2="930" y2="170" stroke="#c9c2b2"/>
+      <text x="640" y="194">每天达到 6,000 步</text>
+      <text x="930" y="194" text-anchor="end" font-weight="bold">6 分</text>
+      <line x1="640" y1="210" x2="930" y2="210" stroke="#ded7c8"/>
+      <text x="640" y="234">签约家庭医生</text>
+      <text x="930" y="234" text-anchor="end" font-weight="bold">100 分</text>
+      <line x1="640" y1="250" x2="930" y2="250" stroke="#ded7c8"/>
+      <text x="640" y="274">年内无偿献血</text>
+      <text x="930" y="274" text-anchor="end" font-weight="bold">500 分</text>
+      <line x1="640" y1="290" x2="930" y2="290" stroke="#c9c2b2"/>
+    </g>
+
+    <!-- phone -->
+    <g>
+      <rect x="972" y="140" width="126" height="176" rx="14" fill="none" stroke="#22292f" stroke-width="2"/>
+      <line x1="1006" y1="152" x2="1064" y2="152" stroke="#22292f" stroke-width="2"/>
+      <text x="1035" y="184" font-size="12" text-anchor="middle" fill="#5a6570">健康达人</text>
+      <!-- stars: 2 filled, 2 outline -->
+      <g fill="#b07a1f">
+        <path d="M993 201 l3.2 8.6 9.2 0 -7.4 5.6 2.6 8.8 -7.6 -4.8 -7.6 4.8 2.6 -8.8 -7.4 -5.6 9.2 0z"/>
+        <path d="M1019 201 l3.2 8.6 9.2 0 -7.4 5.6 2.6 8.8 -7.6 -4.8 -7.6 4.8 2.6 -8.8 -7.4 -5.6 9.2 0z"/>
+      </g>
+      <g fill="none" stroke="#b07a1f">
+        <path d="M1045 201 l3.2 8.6 9.2 0 -7.4 5.6 2.6 8.8 -7.6 -4.8 -7.6 4.8 2.6 -8.8 -7.4 -5.6 9.2 0z"/>
+        <path d="M1071 201 l3.2 8.6 9.2 0 -7.4 5.6 2.6 8.8 -7.6 -4.8 -7.6 4.8 2.6 -8.8 -7.4 -5.6 9.2 0z"/>
+      </g>
+      <text x="1035" y="252" font-size="20" text-anchor="middle" font-weight="bold">55 项</text>
+      <text x="1035" y="272" font-size="12" text-anchor="middle" fill="#5a6570">25 家公立医疗机构</text>
+      <text x="1035" y="296" font-size="11" text-anchor="middle" fill="#7a828a">细则在小程序里</text>
+    </g>
+
+    <!-- right: unknown box -->
+    <text x="640" y="336" font-size="16" font-weight="bold" fill="#a63a2e">本鱼没找到公开文本的部分</text>
+    <rect x="640" y="350" width="500" height="176" rx="4" fill="none" stroke="#a63a2e" stroke-width="1.5" stroke-dasharray="6 5"/>
+    <g font-size="13" fill="#3d4650">
+      <text x="658" y="380">· 完整分值表：6,000 步以上怎么记，每天有没有上限</text>
+      <text x="658" y="408">· 星级门槛：几分是一星，几分是五星</text>
+      <text x="658" y="436">· 55 项激励各自的名额、门槛、有效期</text>
+      <text x="658" y="464">· 积分会不会清零，攒下的分能留多久</text>
+      <text x="658" y="492">· 刷步数怎么办：十八条里没有一条罚则</text>
+    </g>
+
+    <!-- timeline -->
+    <text x="60" y="596" font-size="16" font-weight="bold">从法条到账户</text>
+
+    <!-- bracket 2007 days -->
+    <g stroke="#2b5d8a" stroke-width="1.5" fill="none">
+      <path d="M290 620 v-8 H670 v8"/>
+    </g>
+    <text x="480" y="612" font-size="15" text-anchor="middle" fill="#2b5d8a" font-weight="bold">2,007 天</text>
+
+    <line x1="100" y1="660" x2="1050" y2="660" stroke="#22292f" stroke-width="1.5"/>
+    <line x1="1050" y1="660" x2="1140" y2="660" stroke="#22292f" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+    <g>
+      <circle cx="100" cy="660" r="5" fill="#22292f"/>
+      <circle cx="290" cy="660" r="5" fill="#22292f"/>
+      <circle cx="480" cy="660" r="5" fill="#22292f"/>
+      <circle cx="670" cy="660" r="5" fill="#22292f"/>
+      <circle cx="860" cy="660" r="5" fill="#22292f"/>
+      <circle cx="1050" cy="660" r="5" fill="#f6f2e6" stroke="#22292f" stroke-width="1.5" stroke-dasharray="3 3"/>
+    </g>
+
+    <g font-size="12" text-anchor="middle" fill="#3d4650">
+      <text x="100" y="644">2020-10-29</text>
+      <text x="290" y="644">2021-01-01</text>
+      <text x="480" y="644">2026-04-15</text>
+      <text x="670" y="644">2026-07-01</text>
+      <text x="860" y="644">2026-08-28</text>
+      <text x="1050" y="644">2027</text>
+    </g>
+    <g font-size="13" text-anchor="middle" fill="#5a6570">
+      <text x="100" y="686">条例通过</text>
+      <text x="290" y="686">条例施行</text>
+      <text x="480" y="686">办法印发</text>
+      <text x="670" y="686">积分上线</text>
+      <text x="860" y="686">55 项见报</text>
+      <text x="1050" y="686">第一份统计</text>
+    </g>
+
+    <!-- footer -->
+    <line x1="60" y1="716" x2="1140" y2="716" stroke="#c9c2b2"/>
+    <text x="60" y="740" font-size="11" fill="#7a828a">出处：市政府公报 2021 年第 5 期（健康条例）· 2026 年第 11 期（积分办法）· 第 17 期（2025 统计公报）</text>
+    <text x="60" y="760" font-size="11" fill="#7a828a">市卫健委 2026 年工作动态（7-01 启动 / 8-28 专列 / 12-04 家医数据）· 家庭医生签约 887 万人、49.55%（2026-06）</text>
+  </g>
+</svg>
