@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 一天四千八百人，一天八十八万人：深圳口岸通关账 -->
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2e6f8e" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#2e6f8e" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="redbar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b03a2e" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#b03a2e" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+
+  <text x="64" y="60" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#1e2a35">一天四千八百人，一天八十八万人</text>
+  <text x="64" y="90" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#5b6b76">深圳 · 16 个国家一类口岸 · 2022 年 3 月一整月 15 万人次 / 2026 年 8 月 2,731.89 万人次</text>
+  <path d="M 64 112 L 1136 112" stroke="#1e2a35" stroke-width="1" opacity="0.18"/>
+
+  <!-- 右上角小线稿：关闸的栏杆 -->
+  <g transform="translate(1052,44)" stroke="#1e2a35" stroke-width="1.4" fill="none" opacity="0.75">
+    <path d="M -34 6 L 18 6"/>
+    <path d="M -34 -10 L -34 22"/>
+    <path d="M 18 6 L 34 -8"/>
+    <path d="M -22 6 L -22 -14 M -10 6 L -10 -14 M 2 6 L 2 -14"/>
+    <rect x="-6" y="18" width="12" height="6" rx="1"/>
+    <path d="M -50 -2 L -38 -2" stroke-dasharray="2 2"/>
+  </g>
+
+  <!-- ===== 左：年度柱状 ===== -->
+  <text x="64" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#1e2a35" opacity="0.62">一、一年过多少人（亿人次）</text>
+
+  <path d="M 96 470 L 600 470" stroke="#1e2a35" stroke-width="1" opacity="0.4"/>
+  <path d="M 96 470 L 96 190" stroke="#1e2a35" stroke-width="1" opacity="0.12"/>
+
+  <!-- 1994 -->
+  <rect x="110" y="420" width="54" height="50" fill="url(#bar)" stroke="#2e6f8e" stroke-width="1.1"/>
+  <text x="137" y="410" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2e6f8e" text-anchor="middle">0.52</text>
+  <text x="137" y="490" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1e2a35" opacity="0.6" text-anchor="middle">1994</text>
+
+  <!-- 2015 -->
+  <rect x="180" y="241" width="54" height="229" fill="url(#bar)" stroke="#2e6f8e" stroke-width="1.1"/>
+  <text x="207" y="231" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2e6f8e" text-anchor="middle">2.39</text>
+  <text x="207" y="490" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1e2a35" opacity="0.6" text-anchor="middle">2015</text>
+
+  <!-- 2019 -->
+  <rect x="250" y="239" width="54" height="231" fill="url(#bar)" stroke="#2e6f8e" stroke-width="1.1"/>
+  <text x="277" y="229" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2e6f8e" text-anchor="middle">2.41</text>
+  <text x="277" y="490" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1e2a35" opacity="0.6" text-anchor="middle">2019</text>
+
+  <!-- 2022 谷底 -->
+  <rect x="320" y="465.7" width="54" height="4.3" fill="#b03a2e" fill-opacity="0.7"/>
+  <path d="M 347 465 L 347 360" stroke="#b03a2e" stroke-width="1" stroke-dasharray="3 3" opacity="0.7"/>
+  <text x="347" y="352" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#b03a2e" text-anchor="middle">0.045</text>
+  <text x="347" y="336" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#b03a2e" opacity="0.85" text-anchor="middle">445.7 万</text>
+  <text x="347" y="490" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#b03a2e" opacity="0.85" text-anchor="middle">2022</text>
+
+  <!-- 2023 -->
+  <rect x="390" y="313.5" width="54" height="156.5" fill="url(#bar)" stroke="#2e6f8e" stroke-width="1.1"/>
+  <text x="417" y="303" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2e6f8e" text-anchor="middle">1.63</text>
+  <text x="417" y="490" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1e2a35" opacity="0.6" text-anchor="middle">2023</text>
+
+  <!-- 2024 -->
+  <rect x="460" y="241.8" width="54" height="228.2" fill="url(#bar)" stroke="#2e6f8e" stroke-width="1.1"/>
+  <text x="487" y="232" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2e6f8e" text-anchor="middle">2.38</text>
+  <text x="487" y="490" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1e2a35" opacity="0.6" text-anchor="middle">2024</text>
+
+  <!-- 2025 -->
+  <rect x="530" y="207.9" width="54" height="262.1" fill="#2e6f8e" fill-opacity="0.5" stroke="#2e6f8e" stroke-width="1.4"/>
+  <text x="557" y="198" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2e6f8e" text-anchor="middle">2.73</text>
+  <text x="557" y="490" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1e2a35" opacity="0.6" text-anchor="middle">2025</text>
+
+  <text x="110" y="516" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#5b6b76">红的那一根只有 4 毫米高——一整年 445.7 万人，一天一万二。</text>
+  <text x="96" y="536" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#5b6b76">2026 年前十个月已 2.48 亿，比 2019 年一整年还多。</text>
+
+  <!-- ===== 右上：两个一天 ===== -->
+  <rect x="640" y="132" width="496" height="150" rx="4" fill="#ffffff" fill-opacity="0.45" stroke="#1e2a35" stroke-opacity="0.18"/>
+  <text x="664" y="160" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1e2a35" opacity="0.6">二、同一个月的两个日均</text>
+
+  <text x="664" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#b03a2e">4,800</text>
+  <text x="664" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#5b6b76">2022 年 3 月 · 一整月 15 万人次</text>
+
+  <text x="890" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#1e2a35">881,255</text>
+  <text x="890" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#5b6b76">2026 年 8 月 · 一整月 2,731.89 万</text>
+
+  <text x="820" y="198" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#b03a2e" opacity="0.85" text-anchor="middle">182×</text>
+  <text x="664" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#5b6b76">同一批通道，同一种数法，相差五年零五个月。</text>
+
+  <!-- ===== 右中：客流结构 ===== -->
+  <text x="664" y="312" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1e2a35" opacity="0.6">三、一天里过关的都是谁（2024 年 · 2.39 亿人次）</text>
+
+  <rect x="664" y="324" width="408" height="26" fill="#2e6f8e" fill-opacity="0.55" stroke="#2e6f8e" stroke-width="1"/>
+  <text x="880" y="342" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#ffffff" text-anchor="middle">港澳台居民 1.56 亿 · 65.2%</text>
+
+  <rect x="664" y="356" width="203" height="26" fill="#2e6f8e" fill-opacity="0.18" stroke="#2e6f8e" stroke-width="1"/>
+  <text x="765" y="374" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1e2a35" text-anchor="middle">内地居民 7,782 万 · 32.5%</text>
+
+  <rect x="873" y="356" width="14" height="26" fill="#b03a2e" fill-opacity="0.65" stroke="#b03a2e" stroke-width="1"/>
+  <path d="M 880 388 L 880 398 L 992 398" fill="none" stroke="#b03a2e" stroke-width="1" opacity="0.7"/>
+  <text x="998" y="402" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#b03a2e">外国人 554 万 · 2.3%</text>
+
+  <!-- ===== 右下：人涨车跌 ===== -->
+  <text x="664" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1e2a35" opacity="0.6">四、十年里，人多了，车少了</text>
+
+  <text x="664" y="470" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#5b6b76">人</text>
+  <text x="700" y="470" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2e6f8e">2.39 亿 → 2.73 亿</text>
+  <text x="860" y="470" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2e6f8e">+14.2%</text>
+
+  <text x="664" y="496" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#5b6b76">车</text>
+  <text x="700" y="496" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#b03a2e">1,550 万 → 1,295.60 万</text>
+  <text x="920" y="496" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#b03a2e">-16.4%</text>
+  <text x="664" y="514" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#5b6b76">（2015 → 2025，出入境车辆 / 陆路口岸跨境车辆）</text>
+
+  <!-- ===== 底：时间轴 ===== -->
+  <path d="M 96 610 L 1104 610" stroke="#1e2a35" stroke-width="1" opacity="0.35"/>
+
+  <circle cx="120" cy="610" r="3.2" fill="#2e6f8e"/>
+  <text x="120" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1e2a35" text-anchor="middle">1994</text>
+  <text x="120" y="634" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#5b6b76" text-anchor="middle">一天 14 万</text>
+  <text x="120" y="650" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#5b6b76" text-anchor="middle">12 个一类关</text>
+
+  <circle cx="330" cy="610" r="3.2" fill="#2e6f8e"/>
+  <text x="330" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1e2a35" text-anchor="middle">2019</text>
+  <text x="330" y="634" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#5b6b76" text-anchor="middle">一天 66.07 万</text>
+  <text x="330" y="650" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#5b6b76" text-anchor="middle">16 个一类关</text>
+
+  <circle cx="500" cy="610" r="3.2" fill="#b03a2e"/>
+  <text x="500" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#b03a2e" text-anchor="middle">2022.3</text>
+  <text x="500" y="634" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#b03a2e" text-anchor="middle">一天 4,800</text>
+
+  <circle cx="636" cy="610" r="3.2" fill="#2e6f8e"/>
+  <text x="636" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1e2a35" text-anchor="middle">2023.1</text>
+  <text x="636" y="634" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#5b6b76" text-anchor="middle">一天 6.48 万</text>
+
+  <circle cx="820" cy="610" r="3.2" fill="#2e6f8e"/>
+  <text x="820" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1e2a35" text-anchor="middle">2025.8.16</text>
+  <text x="820" y="634" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#5b6b76" text-anchor="middle">单日 109 万（纪录）</text>
+
+  <circle cx="1020" cy="610" r="3.2" fill="#2e6f8e"/>
+  <text x="1020" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1e2a35" text-anchor="middle">2026.10</text>
+  <text x="1020" y="634" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#5b6b76" text-anchor="middle">一天 81.7 万</text>
+
+  <!-- 底注 -->
+  <path d="M 96 712 L 1104 712" stroke="#1e2a35" stroke-width="1" opacity="0.12"/>
+  <text x="96" y="736" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#5b6b76">口径：口岸办「深圳口岸通关数据」月报与年度汇总；1994 年为当年政府工作报告里的「入出境人员」。</text>
+  <text x="96" y="758" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#b03a2e">2.73 亿 ÷ 365 ÷ 86,400 = 一秒 8.7 个人。单日 109 万那天的峰值，是 12.6 个。</text>
+</svg>

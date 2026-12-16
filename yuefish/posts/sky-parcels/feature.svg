@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 天上飞一整天，地上十二秒：深圳载货无人机 2023—2025 / 快递 2025 -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2e6f8e" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#2e6f8e" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b03a2e" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#b03a2e" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+
+  <text x="64" y="60" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#1e2a35">天上飞一整天，地上十二秒</text>
+  <text x="64" y="90" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#5b6b76">深圳 · 载货无人机 100 万架次 / 年 · 快递约 74 亿件 / 年 · 2025</text>
+  <path d="M 64 112 L 1136 112" stroke="#1e2a35" stroke-width="1" opacity="0.18"/>
+
+  <!-- 小无人机 -->
+  <g transform="translate(1080,42)" stroke="#1e2a35" stroke-width="1.4" fill="none" opacity="0.85">
+    <path d="M -26 -14 L -12 -4 M 26 -14 L 12 -4 M -26 14 L -12 4 M 26 14 L 12 4"/>
+    <ellipse cx="-30" cy="-16" rx="9" ry="2.5"/>
+    <ellipse cx="30" cy="-16" rx="9" ry="2.5"/>
+    <ellipse cx="-30" cy="16" rx="9" ry="2.5"/>
+    <ellipse cx="30" cy="16" rx="9" ry="2.5"/>
+    <rect x="-12" y="-6" width="24" height="12" rx="2"/>
+    <path d="M -8 6 L -8 22 L 8 22 L 8 6" stroke-dasharray="2 2"/>
+    <rect x="-11" y="22" width="22" height="15" fill="#b03a2e" fill-opacity="0.18"/>
+  </g>
+
+  <!-- ===== 左上：三年柱状 ===== -->
+  <text x="64" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#1e2a35" opacity="0.62">一、天上：载货无人机飞行（万架次 / 年）</text>
+
+  <path d="M 96 452 L 596 452" stroke="#1e2a35" stroke-width="1" opacity="0.4"/>
+  <path d="M 96 452 L 96 182" stroke="#1e2a35" stroke-width="1" opacity="0.12"/>
+
+  <!-- 2023 -->
+  <rect x="132" y="395" width="82" height="57" fill="url(#sky)" stroke="#2e6f8e" stroke-width="1.2"/>
+  <text x="173" y="385" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2e6f8e" text-anchor="middle">61</text>
+  <text x="173" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1e2a35" opacity="0.6" text-anchor="middle">2023</text>
+
+  <!-- 2024 -->
+  <rect x="248" y="380" width="82" height="72" fill="url(#sky)" stroke="#2e6f8e" stroke-width="1.2"/>
+  <text x="289" y="370" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2e6f8e" text-anchor="middle">77.6</text>
+  <text x="289" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1e2a35" opacity="0.6" text-anchor="middle">2024</text>
+
+  <!-- 2025 -->
+  <rect x="364" y="360" width="82" height="92" fill="#2e6f8e" fill-opacity="0.55" stroke="#2e6f8e" stroke-width="1.4"/>
+  <text x="405" y="350" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2e6f8e" text-anchor="middle">100</text>
+  <text x="405" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1e2a35" opacity="0.6" text-anchor="middle">2025</text>
+
+  <!-- 2026 目标 -->
+  <rect x="486" y="182" width="76" height="270" fill="none" stroke="#b03a2e" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.75"/>
+  <text x="524" y="172" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#b03a2e" text-anchor="middle">300</text>
+  <text x="524" y="494" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#b03a2e" opacity="0.9" text-anchor="middle">2026 系统能力</text>
+
+
+  <!-- ===== 右上：两个数字 ===== -->
+  <rect x="640" y="132" width="496" height="196" rx="4" fill="#ffffff" fill-opacity="0.45" stroke="#1e2a35" stroke-opacity="0.18"/>
+
+  <text x="672" y="166" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#5b6b76">天上 · 每天</text>
+  <text x="672" y="222" font-family="Songti SC, STSong, Georgia, serif" font-size="42" fill="#2e6f8e">2,740</text>
+  <text x="672" y="246" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#2e6f8e" opacity="0.85">架次（31.5 秒一架）</text>
+
+  <text x="1104" y="166" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#5b6b76" text-anchor="end">地上 · 每天</text>
+  <text x="1104" y="222" font-family="Songti SC, STSong, Georgia, serif" font-size="42" fill="#b03a2e" text-anchor="end">2,027</text>
+  <text x="1104" y="246" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#b03a2e" opacity="0.9" text-anchor="end">万件（235 件一秒）</text>
+
+  <text x="888" y="200" font-family="Songti SC, STSong, Georgia, serif" font-size="24" fill="#1e2a35" text-anchor="middle">1 : 7,400</text>
+  <text x="888" y="222" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#5b6b76" text-anchor="middle">一趟按一件算</text>
+
+  <path d="M 672 272 L 1104 272" stroke="#1e2a35" stroke-width="1" opacity="0.15"/>
+  <text x="672" y="304" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#b03a2e">天上飞满一年 ＝ 地上 11.7 秒</text>
+
+  <!-- ===== 右下：设施 ===== -->
+  <text x="640" y="372" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#1e2a35" opacity="0.62">三、路和点</text>
+
+  <text x="640" y="404" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#1e2a35">起降点</text>
+  <text x="712" y="404" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#1e2a35" opacity="0.55">483</text>
+  <path d="M 748 400 L 792 400" stroke="#1e2a35" stroke-width="1" opacity="0.5"/>
+  <path d="M 792 400 L 786 396 M 792 400 L 786 404" stroke="#1e2a35" stroke-width="1" opacity="0.5"/>
+  <text x="802" y="404" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#1e2a35">1,284 个</text>
+  <text x="900" y="404" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#5b6b76">（2024 → 2025，×2.66）</text>
+
+  <text x="640" y="432" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#1e2a35">物流航线</text>
+  <text x="712" y="432" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#1e2a35">310 条</text>
+  <text x="782" y="432" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#b03a2e">另一本账：快递航线 510 条</text>
+
+  <text x="640" y="460" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#1e2a35">一条航线一天</text>
+  <text x="760" y="460" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#1e2a35">8.8 趟</text>
+  <text x="822" y="460" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#5b6b76">（100 万 ÷ 310 ÷ 365）</text>
+
+  <!-- ===== 下：24 小时条 ===== -->
+  <path d="M 64 496 L 1136 496" stroke="#1e2a35" stroke-width="1" opacity="0.15"/>
+
+  <text x="64" y="520" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#1e2a35" opacity="0.62">四、把 11.7 秒放回一天里</text>
+
+  <rect x="64" y="556" width="1072" height="30" fill="url(#ground)" stroke="#b03a2e" stroke-width="1" stroke-opacity="0.5"/>
+  <text x="600" y="576" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#b03a2e" opacity="0.75" text-anchor="middle">地上一天：2,027 万件</text>
+
+  <!-- 11.4s tick -->
+  <path d="M 64.5 552 L 64.5 590" stroke="#1e2a35" stroke-width="2.4"/>
+  <path d="M 76 552 L 65 562" stroke="#1e2a35" stroke-width="1"/>
+  <text x="84" y="550" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1e2a35">这一根 2.4 毫米 ＝ 天上的全年（占一天的 0.013%）</text>
+
+  <text x="64" y="614" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#5b6b76">0 时</text>
+  <text x="1136" y="614" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#5b6b76" text-anchor="end">24 时</text>
+
+  <text x="64" y="650" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1e2a35" opacity="0.75">一趟十件 → 117 秒；一趟三十件 → 350 秒。两种都还在六分钟以内。</text>
+  <text x="64" y="686" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1e2a35" opacity="0.75">每 1.42 万人一个起降点；全市 4,680 间公厕，起降点还不到它的三成。</text>
+  <text x="64" y="714" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1e2a35" opacity="0.75">一年造 745.38 万架无人机，接入系统的只有 4.6 万架——162 架留 1 架。</text>
+
+  <text x="64" y="748" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#b03a2e" opacity="0.9">本鱼画的不是「无人机没用」，是「它现在运的不是量，是急」：一份血 15 分钟到医院，救护车要 1 小时。</text>
+
+  <text x="64" y="778" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#5b6b76" opacity="0.7">数据：2026 年市政府工作报告、市交通局 2025 年工作总结、市邮政管理局（2025 年 1—10 月）、2025 年统计公报。本鱼推算：全年 74 亿件。</text>
+</svg>

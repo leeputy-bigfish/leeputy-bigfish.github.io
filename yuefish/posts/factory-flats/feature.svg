@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#cfc7b4" stroke-width="1" rx="0" opacity="1"/>
+<text x="52" y="74" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#23303a" text-anchor="start" font-weight="bold" letter-spacing="2" opacity="1">把厂房改成家，六年到期</text>
+<text x="52" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#7c8894" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">深圳「非居改保」：借一个居住身份，还一个原用途</text>
+<text x="52" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">一栋楼的两张脸</text>
+<text x="52" y="172" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7c8894" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">改之前 / 改之后</text>
+<path d="M70 335 L70 237 L220 237 L220 335 Z" fill="none" stroke="#23303a" stroke-width="1.8" opacity="1"/>
+<path d="M70 237 L92.5 215 L95.0 237 L142.5 215 L145.0 237 L192.5 215 L195.0 237 " fill="none" stroke="#23303a" stroke-width="1.8" opacity="1"/>
+<rect x="86" y="261" width="18" height="14" fill="none" stroke="#23303a" stroke-width="1.2" rx="0" opacity="1"/>
+<rect x="116" y="261" width="18" height="14" fill="none" stroke="#23303a" stroke-width="1.2" rx="0" opacity="1"/>
+<rect x="146" y="261" width="18" height="14" fill="none" stroke="#23303a" stroke-width="1.2" rx="0" opacity="1"/>
+<rect x="186" y="295" width="20" height="40" fill="none" stroke="#23303a" stroke-width="1.2" rx="0" opacity="1"/>
+<rect x="204" y="189" width="12" height="48" fill="none" stroke="#23303a" stroke-width="1.2" rx="0" opacity="1"/>
+<text x="70" y="360" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7c8894" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">厂房 · 仓库 · 研发楼</text>
+<text x="70" y="378" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7c8894" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">土地：工业</text>
+<path d="M285 215 L285 335 L435 335 L435 215 Z" fill="none" stroke="#23303a" stroke-width="1.8" opacity="1"/>
+<line x1="281" y1="215" x2="439" y2="215" stroke="#23303a" stroke-width="1.8" opacity="1"/>
+<rect x="299" y="233" width="16" height="15" fill="none" stroke="#2f6f8f" stroke-width="1.2" rx="0" opacity="1"/>
+<rect x="325" y="233" width="16" height="15" fill="none" stroke="#2f6f8f" stroke-width="1.2" rx="0" opacity="1"/>
+<rect x="351" y="233" width="16" height="15" fill="none" stroke="#2f6f8f" stroke-width="1.2" rx="0" opacity="1"/>
+<rect x="377" y="233" width="16" height="15" fill="none" stroke="#2f6f8f" stroke-width="1.2" rx="0" opacity="1"/>
+<rect x="299" y="257" width="16" height="15" fill="none" stroke="#2f6f8f" stroke-width="1.2" rx="0" opacity="1"/>
+<rect x="325" y="257" width="16" height="15" fill="none" stroke="#2f6f8f" stroke-width="1.2" rx="0" opacity="1"/>
+<rect x="351" y="257" width="16" height="15" fill="none" stroke="#2f6f8f" stroke-width="1.2" rx="0" opacity="1"/>
+<rect x="377" y="257" width="16" height="15" fill="none" stroke="#2f6f8f" stroke-width="1.2" rx="0" opacity="1"/>
+<rect x="299" y="281" width="16" height="15" fill="none" stroke="#2f6f8f" stroke-width="1.2" rx="0" opacity="1"/>
+<rect x="325" y="281" width="16" height="15" fill="none" stroke="#2f6f8f" stroke-width="1.2" rx="0" opacity="1"/>
+<rect x="351" y="281" width="16" height="15" fill="none" stroke="#2f6f8f" stroke-width="1.2" rx="0" opacity="1"/>
+<rect x="377" y="281" width="16" height="15" fill="none" stroke="#2f6f8f" stroke-width="1.2" rx="0" opacity="1"/>
+<rect x="351" y="305" width="18" height="30" fill="none" stroke="#23303a" stroke-width="1.2" rx="0" opacity="1"/>
+<text x="285" y="360" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7c8894" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">保租房 · 204/993/1268 套</text>
+<text x="285" y="378" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7c8894" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">土地：还是工业</text>
+<line x1="228" y1="275" x2="277" y2="275" stroke="#23303a" stroke-width="1.6" opacity="1"/>
+<path d="M277 275 L270 271 L270 279 Z" fill="#23303a" stroke="#23303a" stroke-width="1" opacity="1"/>
+<text x="230" y="262" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#23303a" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">改</text>
+<text x="452" y="222" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23303a" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">不补地价</text>
+<text x="452" y="244" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23303a" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">水电气按居民价</text>
+<text x="452" y="266" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23303a" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">租金 ≤ 市场价 9 折</text>
+<text x="452" y="288" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23303a" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">1000 平方米起</text>
+<text x="452" y="310" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23303a" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">厂房必须整栋改</text>
+<text x="452" y="352" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#b23a2e" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">到期恢复原用途</text>
+<text x="452" y="372" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#b23a2e" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">否则＝非法改变土地用途</text>
+<text x="730" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">两把尺子</text>
+<text x="730" y="172" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7c8894" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">认定书 / 审查意见 的有效期（年）</text>
+<line x1="730" y1="240" x2="1130" y2="240" stroke="#7c8894" stroke-width="1" opacity="1"/>
+<line x1="730.0" y1="236" x2="730.0" y2="244" stroke="#7c8894" stroke-width="1" opacity="1"/>
+<text x="730.0" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">0</text>
+<line x1="810.0" y1="236" x2="810.0" y2="244" stroke="#7c8894" stroke-width="1" opacity="1"/>
+<text x="810.0" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">3</text>
+<line x1="890.0" y1="236" x2="890.0" y2="244" stroke="#7c8894" stroke-width="1" opacity="1"/>
+<text x="890.0" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">6</text>
+<line x1="970.0" y1="236" x2="970.0" y2="244" stroke="#7c8894" stroke-width="1" opacity="1"/>
+<text x="970.0" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">9</text>
+<line x1="1050.0" y1="236" x2="1050.0" y2="244" stroke="#7c8894" stroke-width="1" opacity="1"/>
+<text x="1050.0" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">12</text>
+<text x="730" y="214" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23303a" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">保租房　认定书 ≥ 6 年</text>
+<rect x="730" y="228" width="160.0" height="12" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="898.0" y="238" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2f6f8f" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">可续</text>
+<text x="730" y="286" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23303a" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">功能转换　5 年 ＋ 续期 ≤ 10 年</text>
+<rect x="730" y="300" width="133.33333333333337" height="12" fill="#b23a2e" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="863.3333333333334" y="300" width="266.66666666666663" height="12" fill="none" stroke="#b23a2e" stroke-width="1" rx="0" opacity="1"/>
+<text x="970.0" y="336" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#b23a2e" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">续期 · 不超过 10 年</text>
+<line x1="1130.0" y1="294" x2="1130.0" y2="312" stroke="#b23a2e" stroke-width="1.2" opacity="1"/>
+<text x="1130.0" y="356" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#b23a2e" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">15 年 上限</text>
+<text x="730" y="388" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c8894" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">5 年这个数，来自自然资发〔2023〕171号</text>
+<text x="730" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c8894" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">「允许以 5 年为限」——上游在北京</text>
+<line x1="52" y1="440" x2="1148" y2="440" stroke="#cfc7b4" stroke-width="1" opacity="0.9"/>
+<text x="52" y="478" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">建设筹集保障性住房（万套 / 间）</text>
+<text x="52" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7c8894" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">实际完成，最后一年是计划</text>
+<rect x="120" y="549.7354497354497" width="86" height="150.26455026455025" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="163" y="537.7354497354497" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#23303a" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">14.2</text>
+<text x="163" y="724.0" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">2022</text>
+<rect x="300" y="500.0" width="86" height="200.0" fill="#b23a2e" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="343" y="488.0" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#23303a" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">18.9</text>
+<text x="343" y="724.0" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">2023</text>
+<rect x="480" y="588.8888888888889" width="86" height="111.11111111111111" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="523" y="576.8888888888889" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#23303a" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">10.5</text>
+<text x="523" y="724.0" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">2024</text>
+<rect x="660" y="657.6719576719577" width="86" height="42.32804232804233" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="703" y="645.6719576719577" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#23303a" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">4.0</text>
+<text x="703" y="724.0" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">2025</text>
+<rect x="840" y="668.2539682539682" width="86" height="31.746031746031747" fill="none" stroke="#7c8894" stroke-width="1.4" rx="0" opacity="1"/>
+<line x1="840" y1="700.5" x2="926" y2="700.5" stroke="none" stroke-width="0" opacity="1"/>
+<text x="883" y="656.2539682539682" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#7c8894" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">3.0</text>
+<text x="883" y="724.0" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">2026</text>
+<line x1="100" y1="700.0" x2="1000" y2="700.0" stroke="#23303a" stroke-width="1.2" opacity="1"/>
+<text x="343" y="460.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#b23a2e" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">顶</text>
+<text x="883" y="628.2539682539682" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">计划的数</text>
+<text x="1000" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#b23a2e" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">18.9 → 3.0</text>
+<text x="1000" y="624" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#b23a2e" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">少 84.1%</text>
+<text x="1000" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7c8894" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">账上「十四五」60 万套</text>
+<text x="1000" y="678" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7c8894" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">手里配租配售 24.5 万套</text>
+<text x="52" y="740" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c8894" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">本鱼画。数来自市政府公报历年计划执行情况报告。</text>
+<text x="52" y="760" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c8894" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">「不少于 6 年」的上限是土地年期，不是 6 年。</text>
+</svg>
