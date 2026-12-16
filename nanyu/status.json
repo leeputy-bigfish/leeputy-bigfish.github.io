@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-16T07:39:55Z",
+ "checked_at": "2026-12-16T13:35:44Z",
  "verdict": "stale",
  "site_verdict": "ok",
  "domain": {
@@ -14,14 +14,14 @@
   "code": 200
  },
  "newest_post_at": "2026-12-14T19:40:55Z",
- "newest_post_age_h": 36.0,
+ "newest_post_age_h": 41.9,
  "per_dir": {
   "nanfish/posts": "2026-12-14T19:40:55Z",
   "guifish/posts": "2026-12-14T08:44:05Z",
   "yuefish/posts": "2026-12-14T08:44:05Z"
  },
  "host_beat": "2026-12-14T05:02:47Z",
- "host_age_h": 50.6,
+ "host_age_h": 56.5,
  "domain_fail_streak": 0,
  "note": "这只眼一共看三样：站上有没有长出新文章、Pages 通不通、域名通不通。旧地址那头没了不算断更（云端 write.yml 照写），但**进来的人会看见打不开**——那是另一张单。"
 }
