@@ -1,10 +1,7 @@
 /* =========================================================
-   入户页 · 开屏（intro）
-   一场四秒半的深海片段：
-   黑 → 一点光 → 竖直的裂缝撕开 → 光柱落下来 → 一头巨鲸从右边
-   浮出（只有轮廓被光勾出来）→ 眼睛亮起 → 一道水波横过 → 白闪，
-   落回页面。
-   时间轴全在 CSS 里，JS 只管启动、跳过、收尾。
+   入户页 · 开屏
+   一张底图，四个动作：黑里浮出 → 一直往前推 → 光呼吸一次 →
+   白闪，落回页面。不再有手画的鲸。
    ========================================================= */
 
 html.intro-on,
@@ -18,281 +15,94 @@ html.intro-on .bottom,
 html.intro-on .rail,
 html.intro-on .school { animation-play-state: paused !important; }
 
-/* ---------- 幕布本身 ---------- */
+/* ---------- 幕布 ---------- */
 .intro {
   position: fixed;
   inset: 0;
   z-index: 9999;
   overflow: hidden;
-  background: #03080f;
+  background: #000306;
   isolation: isolate;
-  pointer-events: auto;
   -webkit-tap-highlight-color: transparent;
-  transition: opacity 640ms ease, filter 640ms ease, transform 640ms ease;
-  animation: i-shake 440ms 3180ms both;
+  transition: opacity 700ms ease, filter 700ms ease, transform 700ms ease;
 }
 
-/* 黑里慢慢化开一层水色 */
-.intro::before {
-  content: "";
+/* 底图：从黑里浮出来，同时一路往前推 */
+.intro-shot {
   position: absolute;
   inset: 0;
-  z-index: 0;
-  opacity: 0;
-  background:
-    linear-gradient(180deg, rgba(2, 4, 8, 0) 38%, rgba(2, 4, 8, 0.52) 100%),
-    radial-gradient(120% 88% at 50% -12%, #10395c 0%, #0a2138 30%, #051422 58%, #03080f 100%);
-  animation: i-deep 1500ms 820ms ease-out both;
+  will-change: transform, opacity;
+  animation: i-shot 4400ms cubic-bezier(0.4, 0.02, 0.6, 0.5) both;
 }
-
-/* 胶片颗粒，压一层，别让渐变看着太干净 */
-.intro::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 7;
-  pointer-events: none;
-  opacity: 0.055;
-  mix-blend-mode: overlay;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
-  background-size: 180px 180px;
-}
-
-.intro.is-out {
-  opacity: 0;
-  filter: blur(12px);
-  transform: scale(1.035);
-  pointer-events: none;
-}
-
-/* 调试定格：伪元素的动画拨不动，改成读变量 */
-html.intro-seek .intro::before {
-  animation: none !important;
-  opacity: var(--i-deep, 0);
-}
-
-/* ---------- 1. 水里的浮游 ---------- */
-.intro-sea {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-}
-
-/* ---------- 2. 光柱 ---------- */
-.intro-haze {
-  position: absolute;
-  inset: 0;
-  z-index: 4;
-  pointer-events: none;
-  opacity: 0;
-  background:
-    linear-gradient(180deg, rgba(6, 22, 40, 0.08) 0%, rgba(4, 16, 30, 0.26) 62%, rgba(2, 8, 18, 0.54) 100%),
-    radial-gradient(88% 62% at 62% 52%, rgba(22, 64, 104, 0.14), transparent 72%);
-  animation: i-deep 1600ms 1150ms ease-out both;
-}
-
-.intro-beam {
-  position: absolute;
-  inset: -12vh 0 0;
-  z-index: 2;
-  pointer-events: none;
-  opacity: 0;
-  mix-blend-mode: screen;
-  animation: i-beam 1500ms 1480ms ease-out both;
-}
-.intro-beam i {
-  position: absolute;
-  top: -12vh;
-  height: 132vh;
-  width: 15vw;
-  transform-origin: 50% 0;
-  background: linear-gradient(180deg,
-      rgba(206, 240, 255, 0.24) 0%,
-      rgba(150, 214, 255, 0.075) 44%,
-      rgba(120, 190, 250, 0.02) 68%,
-      transparent 86%);
-  filter: blur(13px);
-}
-.intro-beam i:nth-child(1) { left: 20%; transform: rotate(9deg); animation: i-sway 9s 1.5s ease-in-out infinite alternate; }
-.intro-beam i:nth-child(2) { left: 44%; width: 21vw; transform: rotate(-3deg); animation: i-sway 11s 1.7s ease-in-out infinite alternate-reverse; }
-.intro-beam i:nth-child(3) { left: 66%; transform: rotate(13deg); animation: i-sway 10s 1.4s ease-in-out infinite alternate; }
-
-/* ---------- 3. 一点光，和它的回声 ---------- */
-.intro-spark {
-  position: absolute;
-  left: 50%;
-  top: 46%;
-  width: 9px;
-  height: 9px;
-  margin: -4.5px 0 0 -4.5px;
-  z-index: 5;
-  border-radius: 50%;
-  background: #f2fbff;
-  box-shadow:
-    0 0 16px 5px rgba(190, 232, 255, 0.55),
-    0 0 54px 20px rgba(90, 168, 242, 0.26),
-    0 0 150px 68px rgba(90, 168, 242, 0.11);
-  opacity: 0;
-  animation:
-    i-spark-in 760ms 300ms cubic-bezier(0.2, 0.7, 0.3, 1) both,
-    i-spark-out 720ms 1480ms ease-in both;
-}
-
-.intro-sonar {
-  position: absolute;
-  inset: 0;
-  z-index: 4;
-  pointer-events: none;
-}
-.intro-sonar span {
-  position: absolute;
-  left: 50%;
-  top: 46%;
-  width: 18px;
-  height: 18px;
-  margin: -9px 0 0 -9px;
-  border-radius: 50%;
-  border: 1px solid rgba(168, 224, 255, 0.55);
-  opacity: 0;
-  transform: scale(0.3);
-  animation: i-ring 1750ms cubic-bezier(0.16, 0.6, 0.3, 1) both;
-}
-.intro-sonar span:nth-child(1) { animation-delay: 430ms; }
-.intro-sonar span:nth-child(2) { animation-delay: 780ms; }
-.intro-sonar span:nth-child(3) { animation-delay: 1130ms; }
-
-/* ---------- 4. 裂缝 ---------- */
-.intro-slit {
-  position: absolute;
-  left: 50%;
-  top: 0;
-  z-index: 5;
-  width: 2px;
-  height: 100%;
-  transform: translateX(-50%) scaleY(0);
-  transform-origin: 50% 46%;
-  background: linear-gradient(180deg,
-      transparent 6%,
-      rgba(200, 238, 255, 0.35) 34%,
-      #f4fbff 46%,
-      #ffffff 50%,
-      #f4fbff 54%,
-      rgba(200, 238, 255, 0.35) 66%,
-      transparent 94%);
-  box-shadow:
-    0 0 24px 3px rgba(170, 220, 255, 0.45),
-    0 0 90px 26px rgba(90, 168, 242, 0.20);
-  opacity: 0;
-  animation: i-slit 1150ms 760ms cubic-bezier(0.16, 0.82, 0.28, 1) both;
-}
-
-/* ---------- 5. 鱼群 ---------- */
-.intro-school {
-  position: absolute;
-  left: -34vw;
-  top: 27%;
-  z-index: 2;
-  width: 116vw;
-  color: #a9d3ee;
-  pointer-events: none;
-  opacity: 0;
-  animation: i-school 2700ms 1480ms cubic-bezier(0.32, 0.16, 0.6, 1) both;
-}
-.intro-school svg { display: block; width: 100%; height: auto; stroke-width: 2.6; }
-
-/* ---------- 6. 巨鲸 ---------- */
-.intro-whale {
-  position: absolute;
-  left: 20vw;
-  bottom: 10vh;
-  z-index: 3;
-  width: 85vw;
-  pointer-events: none;
-  opacity: 0;
-  filter: drop-shadow(0 0 60px rgba(110, 190, 255, 0.14));
-  animation: i-whale-pass 1550ms 1650ms cubic-bezier(0.16, 0.7, 0.24, 1) both;
-}
-.intro-whale svg {
+.intro-shot img {
   display: block;
   width: 100%;
-  height: auto;
-  transform-origin: 45% 50%;
-  animation: i-whale-rush 600ms 3320ms cubic-bezier(0.55, 0, 0.9, 0.55) both;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+  filter: contrast(1.05) saturate(0.96) brightness(0.94);
 }
 
-/* 眼睛：黑水面上唯一的一点亮 */
-.intro-eye {
-  opacity: 0;
-  filter: drop-shadow(0 0 6px #7fe3cf) drop-shadow(0 0 22px rgba(127, 227, 207, 0.55));
-  animation: i-eye 1300ms 2400ms ease-out both;
-}
-
-/* ---------- 7. 水波 ---------- */
-.intro-wave {
+/* 光在呼吸：一层挂在鲸身上的冷光，忽明忽暗 */
+.intro-bloom {
   position: absolute;
-  left: 58%;
-  top: 50%;
-  z-index: 6;
-  width: 44vmax;
-  height: 26vmax;
-  margin: -13vmax 0 0 -22vmax;
+  left: 30%;
+  top: 56%;
+  width: 86vmax;
+  height: 86vmax;
+  margin: -43vmax 0 0 -43vmax;
   border-radius: 50%;
-  border: 1px solid rgba(198, 232, 255, 0.42);
-  box-shadow:
-    0 0 30px rgba(150, 214, 255, 0.22),
-    inset 0 0 34px rgba(150, 214, 255, 0.10);
-  filter: blur(2px);
-  opacity: 0;
   pointer-events: none;
-  transform: scale(0.08);
-  animation: i-wave 1250ms 3120ms cubic-bezier(0.14, 0.7, 0.3, 1) both;
+  mix-blend-mode: screen;
+  opacity: 0;
+  background: radial-gradient(closest-side,
+      rgba(196, 232, 255, 0.20) 0%,
+      rgba(96, 176, 232, 0.08) 42%,
+      rgba(30, 90, 140, 0.02) 66%,
+      transparent 78%);
+  animation: i-bloom 5400ms 700ms ease-in-out both;
 }
 
-/* ---------- 8. 签名 ---------- */
+/* 暗角 */
+.intro-vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(118% 96% at 50% 50%, rgba(0, 0, 0, 0) 34%, rgba(0, 3, 8, 0.52) 76%, rgba(0, 2, 6, 0.92) 100%);
+}
+
+/* 颗粒 */
+.intro-grain {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.10;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.92' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='170' height='170' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 170px 170px;
+}
+
+/* 签名 */
 .intro-sign {
   position: absolute;
   left: var(--pad-x, 6vw);
-  bottom: 12vh;
+  bottom: 11vh;
   z-index: 6;
   margin: 0;
   font-family: "FishSerif", "Noto Serif SC", serif;
-  font-size: clamp(11px, 1vw, 14px);
+  font-size: clamp(11px, 0.95vw, 14px);
   font-weight: 300;
   letter-spacing: 0.62em;
-  text-indent: 0.66em;
-  color: rgba(206, 234, 255, 0.6);
+  text-indent: 0.62em;
+  color: rgba(206, 234, 255, 0.62);
   white-space: nowrap;
   opacity: 0;
   pointer-events: none;
-  animation: i-sign 1300ms 2620ms ease-out both;
+  animation: i-sign 1600ms 2300ms ease-out both;
 }
 
-/* ---------- 8.5 鲸身上的那一记爆光 ---------- */
-.intro-burst {
-  position: absolute;
-  left: 60%;
-  top: 52%;
-  z-index: 7;
-  width: 200vmax;
-  height: 200vmax;
-  margin: -100vmax 0 0 -100vmax;
-  border-radius: 50%;
-  background: radial-gradient(closest-side,
-      rgba(236, 250, 255, 0.80),
-      rgba(168, 224, 255, 0.34) 26%,
-      rgba(90, 168, 242, 0.10) 52%,
-      transparent 74%);
-  mix-blend-mode: screen;
-  opacity: 0;
-  pointer-events: none;
-  transform: scale(0.02);
-  animation: i-burst 720ms 3300ms cubic-bezier(0.2, 0.78, 0.4, 1) both;
-}
-
-/* ---------- 9. 白闪 ---------- */
+/* 白闪 */
 .intro-flash {
   position: absolute;
   inset: 0;
@@ -300,8 +110,18 @@ html.intro-seek .intro::before {
   background: #ffffff;
   opacity: 0;
   pointer-events: none;
-  animation: i-flash 950ms 3600ms ease-in both;
+  animation: i-flash 1000ms 3500ms ease-in both;
 }
+
+.intro.is-out {
+  opacity: 0;
+  filter: blur(10px);
+  transform: scale(1.03);
+  pointer-events: none;
+}
+
+/* 调试定格：伪元素动不了，这里没有伪元素，只要不打乱顺序就行 */
+html.intro-seek .intro-sign { animation-play-state: paused; }
 
 /* ---------- 跳过 ---------- */
 .intro-skip {
@@ -309,7 +129,7 @@ html.intro-seek .intro::before {
   display: none;
   right: clamp(18px, 2.4vw, 38px);
   bottom: clamp(18px, 2.4vw, 34px);
-  z-index: 9;
+  z-index: 10000;
   padding: 9px 16px;
   border: 1px solid rgba(190, 226, 255, 0.22);
   border-radius: 999px;
@@ -322,16 +142,10 @@ html.intro-seek .intro::before {
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
   opacity: 0;
-  animation: i-skip 900ms 1150ms ease-out both;
+  animation: i-skip 900ms 1100ms ease-out both;
   transition: color 200ms ease, border-color 200ms ease, background 200ms ease;
 }
 html.intro-on .intro-skip { display: block; }
-.intro-skip.is-out {
-  opacity: 0;
-  animation: none;
-  pointer-events: none;
-  transition: opacity 480ms ease;
-}
 .intro-skip:hover,
 .intro-skip:focus-visible {
   color: #eaf8ff;
@@ -339,145 +153,56 @@ html.intro-on .intro-skip { display: block; }
   background: rgba(12, 34, 56, 0.55);
   outline: none;
 }
+.intro-skip.is-out {
+  opacity: 0;
+  animation: none;
+  pointer-events: none;
+  transition: opacity 500ms ease;
+}
 
 /* =========================================================
    关键帧
    ========================================================= */
-@keyframes i-deep {
-  to { opacity: 1; }
+@keyframes i-shot {
+  0%   { opacity: 0; transform: scale(1.30) translate3d(0, 2.4%, 0); }
+  24%  { opacity: 1; }
+  100% { opacity: 1; transform: scale(1.02) translate3d(0, -1%, 0); }
 }
 
-/* 鲸停稳那一下，整个画面被撞得一晃 */
-@keyframes i-shake {
-  0%, 100% { translate: 0 0; }
-  14% { translate: -5px 3px; }
-  32% { translate: 4px -3px; }
-  52% { translate: -3px -2px; }
-  74% { translate: 2px 2px; }
-}
-
-@keyframes i-beam {
-  0% { opacity: 0; }
-  100% { opacity: 1; }
-}
-@keyframes i-sway {
-  from { translate: -1.3vw 0; }
-  to { translate: 1.7vw 0; }
-}
-
-@keyframes i-spark-in {
-  0% { opacity: 0; transform: scale(0.18); }
-  60% { opacity: 1; transform: scale(1); }
-  100% { opacity: 1; transform: scale(1.08); }
-}
-@keyframes i-spark-out {
-  to { opacity: 0; transform: scale(2.8); }
-}
-
-@keyframes i-ring {
-  0% { opacity: 0; transform: scale(0.3); }
-  10% { opacity: 0.72; }
-  70% { opacity: 0.10; }
-  100% { opacity: 0; transform: scale(19); }
-}
-
-@keyframes i-slit {
-  0% { opacity: 0; transform: translateX(-50%) scaleY(0); }
-  30% { opacity: 1; }
-  72% { opacity: 1; transform: translateX(-50%) scaleY(1); }
-  100% { opacity: 0; transform: translateX(-50%) scaleY(1); }
-}
-
-@keyframes i-school {
-  0% { opacity: 0; transform: translate3d(0, 0, 0); }
-  14% { opacity: 0.22; }
-  74% { opacity: 0.19; }
-  100% { opacity: 0; transform: translate3d(40vw, -5vh, 0); }
-}
-
-@keyframes i-whale-pass {
-  0% { opacity: 0; transform: translate3d(100vw, 3vh, 0) rotate(-3deg); }
-  18% { opacity: 1; }
-  100% { opacity: 1; transform: translate3d(0, 0, 0) rotate(-1deg); }
-}
-@keyframes i-whale-rush {
-  from { transform: scale(1); }
-  to { transform: scale(3.6); }
-}
-
-@keyframes i-eye {
-  0% { opacity: 0; }
-  38% { opacity: 1; }
-  52% { opacity: 0.42; }
-  70% { opacity: 0.9; }
-  100% { opacity: 0.72; }
-}
-
-@keyframes i-wave {
-  0% { opacity: 0; transform: scale(0.08); }
-  14% { opacity: 0.5; }
-  100% { opacity: 0; transform: scale(2.5); }
+@keyframes i-bloom {
+  0%   { opacity: 0; }
+  26%  { opacity: 0.55; }
+  52%  { opacity: 0.30; }
+  74%  { opacity: 0.72; }
+  88%  { opacity: 0.95; }
+  100% { opacity: 0.6; }
 }
 
 @keyframes i-sign {
-  0% { opacity: 0; transform: translateY(6px); }
+  0%   { opacity: 0; transform: translateY(8px); }
   100% { opacity: 1; transform: translateY(0); }
 }
 
-@keyframes i-burst {
-  0% { opacity: 0; transform: scale(0.02); }
-  16% { opacity: 0.85; }
-  100% { opacity: 0; transform: scale(1); }
-}
-
 @keyframes i-flash {
-  0% { opacity: 0; }
-  30% { opacity: 0.94; }
+  0%   { opacity: 0; }
+  32%  { opacity: 0.95; }
   100% { opacity: 0; }
 }
 
-@keyframes i-skip {
-  to { opacity: 1; }
-}
+@keyframes i-skip { to { opacity: 1; } }
 
 /* =========================================================
-   小屏：鲸更大、光柱收一收、字往下压
+   小屏：换竖版底图，推得更狠一点
    ========================================================= */
-@media (max-width: 720px) {
-  .intro-beam i { width: 26vw; filter: blur(9px); }
-  .intro-beam i:nth-child(2) { width: 34vw; }
-  .intro-whale {
-    left: 4vw;
-    bottom: 26vh;
-    width: 140vw;
-  }
-  @keyframes i-whale-pass {
-    0% { opacity: 0; transform: translate3d(120vw, 3vh, 0) rotate(-3deg); }
-    18% { opacity: 1; }
-    100% { opacity: 1; transform: translate3d(0, 0, 0) rotate(-1deg); }
-  }
-  .intro-school { top: 27%; left: -60vw; width: 170vw; }
-  .intro-slit { width: 1.5px; }
-  .intro-sign { bottom: 10vh; }
+@media (max-width: 760px) {
+  .intro-shot img { object-position: 50% 50%; }
+  .intro-bloom { left: 46%; top: 52%; width: 120vmax; height: 120vmax; margin: -60vmax 0 0 -60vmax; }
+  .intro-sign { bottom: 9vh; letter-spacing: 0.5em; text-indent: 0.5em; }
   .intro-skip { font-size: 10px; padding: 8px 13px; }
 }
 
-/* 只认系统的「减少动态」开关：不播开屏，JS 也不会启动它 */
 @media (prefers-reduced-motion: reduce) {
   .intro,
-  .intro *,
-  .intro *::before,
-  .intro *::after { animation: none !important; }
+  .intro * { animation: none !important; }
   .intro { display: none !important; }
 }
-
-/* 页脚那个「重看开场」的小入口 */
-.host .replay {
-  margin-left: 0.7em;
-  color: inherit;
-  text-decoration: none;
-  border-bottom: 1px solid rgba(200, 232, 255, 0.22);
-  opacity: 0.55;
-  transition: opacity 200ms ease, border-color 200ms ease;
-}
-.host .replay:hover { opacity: 1; border-bottom-color: rgba(200, 232, 255, 0.6); }
