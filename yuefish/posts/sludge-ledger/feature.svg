@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 两百四十七万吨泥，五分之四是水：深圳污泥账 / 2017—2025 / 三把尺子 -->
+  <defs>
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8fd0ff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#8fd0ff" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="solid" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffcc88" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#ffcc88" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6fe3d2" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#6fe3d2" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+
+  <text x="64" y="62" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="29" fill="#8fd0ff" opacity="0.95">两百四十七万吨泥，五分之四是水</text>
+  <text x="64" y="94" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#6fe3d2" opacity="0.62">深圳 · 水质净化厂污泥 2017—2025 · 同一批泥，三把尺子</text>
+  <path d="M 64 120 L 1136 120" stroke="#8fd0ff" stroke-width="1" opacity="0.16"/>
+
+  <!-- ============ 左：一吨泥的成分 ============ -->
+  <text x="64" y="152" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.55">一吨泥 · 按含水率 80% 算</text>
+
+  <rect x="64" y="176" width="364.8" height="58" fill="url(#water)" stroke="#8fd0ff" stroke-width="1" opacity="0.9"/>
+  <rect x="428.8" y="176" width="91.2" height="58" fill="url(#solid)" stroke="#ffcc88" stroke-width="1" opacity="0.9"/>
+  <text x="246" y="212" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="20" fill="#e9f6ff" opacity="0.92" text-anchor="middle">800 公斤 水</text>
+  <path d="M 474 240 L 474 268 L 520 268" stroke="#ffcc88" stroke-width="1" opacity="0.5" fill="none"/>
+  <text x="524" y="272" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#ffcc88" opacity="0.85">200 公斤 干泥</text>
+  <text x="64" y="278" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.5">一车一车拉走的，八成是水。</text>
+
+  <!-- ============ 左：2019 两张账 ============ -->
+  <text x="64" y="330" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.55">2019 年 · 同一批泥，两个部门，两张账</text>
+
+  <text x="64" y="360" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="12" fill="#e9f6ff" opacity="0.8">125.31 万吨（地磅实重）</text>
+  <rect x="64" y="368" width="275.7" height="20" fill="#8fd0ff" opacity="0.28"/>
+  <rect x="64" y="368" width="275.7" height="20" fill="none" stroke="#8fd0ff" stroke-width="1" opacity="0.55"/>
+
+  <text x="64" y="410" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="12" fill="#ffcc88" opacity="0.9">178.80 万吨（折算含水率 80%）</text>
+  <rect x="64" y="418" width="393.4" height="20" fill="#ffcc88" opacity="0.3"/>
+  <rect x="64" y="418" width="393.4" height="20" fill="none" stroke="#ffcc88" stroke-width="1" opacity="0.6"/>
+
+  <text x="64" y="462" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.5">差 53.49 万吨（+42.7%）；反算实际含水率约 71.5%（本鱼算的）</text>
+
+  <!-- ============ 右：逐年柱 ============ -->
+  <text x="600" y="152" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.55">一年处理处置多少泥（万吨）</text>
+  <path d="M 600 400 L 1140 400" stroke="#8fd0ff" stroke-width="1" opacity="0.25"/>
+
+  <!-- 108.18 -->
+  <rect x="620" y="303" width="40" height="97" fill="url(#bar)"/>
+  <text x="640" y="295" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.75" text-anchor="middle">108.2</text>
+  <text x="640" y="418" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.6" text-anchor="middle">2018</text>
+  <!-- 125.31 -->
+  <rect x="684" y="287" width="40" height="113" fill="url(#bar)"/>
+  <text x="704" y="279" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.75" text-anchor="middle">125.3</text>
+  <text x="704" y="418" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.6" text-anchor="middle">2019</text>
+  <!-- 199.70 -->
+  <rect x="748" y="220" width="40" height="180" fill="url(#bar)"/>
+  <text x="768" y="212" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.75" text-anchor="middle">199.7</text>
+  <text x="768" y="418" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.6" text-anchor="middle">2020</text>
+  <!-- 210.76 -->
+  <rect x="812" y="210" width="40" height="190" fill="url(#bar)"/>
+  <text x="832" y="202" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.75" text-anchor="middle">210.8</text>
+  <text x="832" y="418" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.6" text-anchor="middle">2021</text>
+  <!-- 222.00 -->
+  <rect x="876" y="200" width="40" height="200" fill="url(#bar)"/>
+  <text x="896" y="192" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.75" text-anchor="middle">222.0</text>
+  <text x="896" y="418" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.6" text-anchor="middle">2022</text>
+  <!-- 234.77 -->
+  <rect x="940" y="189" width="40" height="211" fill="url(#bar)"/>
+  <text x="960" y="181" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.75" text-anchor="middle">234.8</text>
+  <text x="960" y="418" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.6" text-anchor="middle">2023</text>
+  <!-- 247.94 -->
+  <rect x="1004" y="176" width="40" height="224" fill="url(#bar)"/>
+  <text x="1024" y="168" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6fe3d2" opacity="0.9" text-anchor="middle">247.9</text>
+  <text x="1024" y="418" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.6" text-anchor="middle">2024</text>
+  <!-- 236.52 -->
+  <rect x="1068" y="187" width="40" height="213" fill="url(#bar)"/>
+  <text x="1088" y="179" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.75" text-anchor="middle">236.5</text>
+  <text x="1088" y="418" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.6" text-anchor="middle">2025</text>
+
+  <!-- 口径断点 -->
+  <path d="M 738 168 L 738 400" stroke="#ffcc88" stroke-width="1" stroke-dasharray="4 5" opacity="0.55"/>
+  <text x="730" y="444" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#ffcc88" opacity="0.7" text-anchor="end">地磅实重</text>
+  <text x="746" y="444" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#ffcc88" opacity="0.7">折算含水率 80%</text>
+
+  <!-- ============ 三张卡 ============ -->
+  <rect x="64" y="478" width="316" height="96" rx="6" fill="#8fd0ff" opacity="0.05"/>
+  <rect x="64" y="478" width="316" height="96" rx="6" fill="none" stroke="#8fd0ff" stroke-width="1" opacity="0.2"/>
+  <text x="86" y="528" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="30" fill="#6fe3d2" opacity="0.95">6,793</text>
+  <text x="222" y="528" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.7">吨/日</text>
+  <text x="86" y="554" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.55">2024 年 247.94 万吨 ÷ 365</text>
+
+  <rect x="400" y="478" width="316" height="96" rx="6" fill="#8fd0ff" opacity="0.05"/>
+  <rect x="400" y="478" width="316" height="96" rx="6" fill="none" stroke="#8fd0ff" stroke-width="1" opacity="0.2"/>
+  <text x="422" y="528" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="30" fill="#ffcc88" opacity="0.95">564.92</text>
+  <text x="560" y="528" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.7">元/吨</text>
+  <text x="422" y="554" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.55">2018 年公开的唯一价：全链条包干上限</text>
+
+  <rect x="736" y="478" width="404" height="96" rx="6" fill="#8fd0ff" opacity="0.05"/>
+  <rect x="736" y="478" width="404" height="96" rx="6" fill="none" stroke="#8fd0ff" stroke-width="1" opacity="0.2"/>
+  <text x="758" y="528" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="28" fill="#ff8a8a" opacity="0.95">59.6%</text>
+  <text x="864" y="526" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.7">泥钱 ÷ 污水费</text>
+  <text x="758" y="554" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.55">14.01 亿（按上限价估）÷ 23.50 亿 · 只当量级看</text>
+
+  <!-- ============ 时间轴 ============ -->
+  <path d="M 90 640 L 1110 640" stroke="#8fd0ff" stroke-width="1" opacity="0.2"/>
+  <circle cx="90" cy="640" r="4" fill="#6fe3d2" opacity="0.8"/>
+  <text x="90" y="626" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6fe3d2" opacity="0.85" text-anchor="start">2013</text>
+  <text x="90" y="662" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.55" text-anchor="start">上洋深度脱水厂</text>
+  <text x="90" y="678" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.55" text-anchor="start">1000 吨/日试运行</text>
+
+  <circle cx="294" cy="640" r="4" fill="#6fe3d2" opacity="0.8"/>
+  <text x="294" y="626" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6fe3d2" opacity="0.85">2016</text>
+  <text x="294" y="662" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.55">计划：含水率</text>
+  <text x="294" y="678" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.55">降到 50% 以下</text>
+
+  <circle cx="498" cy="640" r="4" fill="#ffcc88" opacity="0.85"/>
+  <text x="498" y="626" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#ffcc88" opacity="0.85">2018</text>
+  <text x="498" y="662" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.55">招标 564.92 元/吨</text>
+  <text x="498" y="678" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.55">不接受卫生填埋</text>
+
+  <circle cx="702" cy="640" r="4" fill="#6fe3d2" opacity="0.8"/>
+  <text x="702" y="626" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6fe3d2" opacity="0.85">2021</text>
+  <text x="702" y="662" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.55">排水条例：泥要</text>
+  <text x="702" y="678" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.55">走转运联单</text>
+
+  <circle cx="906" cy="640" r="4" fill="#ffcc88" opacity="0.85"/>
+  <text x="906" y="626" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#ffcc88" opacity="0.85">2024</text>
+  <text x="906" y="662" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.55">公报改用</text>
+  <text x="906" y="678" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.55">「绝干含量」</text>
+
+  <circle cx="1110" cy="640" r="4" fill="#6fe3d2" opacity="0.8"/>
+  <text x="1110" y="626" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6fe3d2" opacity="0.85" text-anchor="end">2025</text>
+  <text x="1110" y="662" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.55" text-anchor="end">47.3 万吨绝干</text>
+  <text x="1110" y="678" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.55" text-anchor="end">处置率 100%</text>
+
+  <text x="64" y="748" font-family="Noto Sans CJK SC, Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.38">账上三把尺子：地磅实重 → 折算含水率 80% → 绝干含量。出处：历年污水处理费公示、生态环境状况公报、排水条例。</text>
+</svg>
