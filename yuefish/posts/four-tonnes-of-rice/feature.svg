@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" font-family="Songti SC, STSong, Georgia, serif">
+  <rect width="1200" height="800" fill="#f6f2e6"/>
+  <rect x="24" y="24" width="1152" height="752" fill="none" stroke="#c9bfa6" stroke-width="1.5"/>
+  <text x="60" y="92" font-size="42" fill="#23282d" letter-spacing="2">没有农村的那一年</text>
+  <text x="62" y="126" font-size="16" fill="#6f6a60">深圳的稻谷产量，1979—2005；2017 年起统计含深汕。单位：吨。</text>
+  <line x1="60" y1="144" x2="1140" y2="144" stroke="#c9bfa6" stroke-width="1"/>
+  <text x="60" y="196" font-size="18" fill="#6f6a60">2005 年，全市</text>
+  <text x="56" y="322" font-size="168" fill="#b23b2e">4</text>
+  <text x="160" y="322" font-size="52" fill="#b23b2e">吨</text>
+  <text x="60" y="358" font-size="22" fill="#23282d">稻谷</text>
+  <text x="60" y="388" font-size="14" fill="#6f6a60">碾成米约 2.8 吨，827.75 万人分</text>
+  <text x="60" y="410" font-size="14" fill="#6f6a60">一人 0.34 克，十七颗</text>
+  <ellipse cx="205" cy="466" rx="95" ry="16" fill="#efe7d3" stroke="#23282d" stroke-width="1.5"/>
+  <path d="M110,466 C118,552 155,588 205,588 C255,588 292,552 300,466" fill="#efe7d3" stroke="#23282d" stroke-width="1.5"/>
+  <ellipse cx="205" cy="466" rx="80" ry="10" fill="#f6f2e6" stroke="none"/>
+  <ellipse cx="160" cy="490" rx="4.2" ry="2.7" fill="#b23b2e" fill-opacity="0.8"/>
+  <ellipse cx="185" cy="490" rx="4.2" ry="2.7" fill="#b23b2e" fill-opacity="0.8"/>
+  <ellipse cx="210" cy="490" rx="4.2" ry="2.7" fill="#b23b2e" fill-opacity="0.8"/>
+  <ellipse cx="235" cy="490" rx="4.2" ry="2.7" fill="#b23b2e" fill-opacity="0.8"/>
+  <ellipse cx="255" cy="490" rx="4.2" ry="2.7" fill="#b23b2e" fill-opacity="0.8"/>
+  <ellipse cx="145" cy="510" rx="4.2" ry="2.7" fill="#b23b2e" fill-opacity="0.8"/>
+  <ellipse cx="170" cy="510" rx="4.2" ry="2.7" fill="#b23b2e" fill-opacity="0.8"/>
+  <ellipse cx="195" cy="510" rx="4.2" ry="2.7" fill="#b23b2e" fill-opacity="0.8"/>
+  <ellipse cx="220" cy="510" rx="4.2" ry="2.7" fill="#b23b2e" fill-opacity="0.8"/>
+  <ellipse cx="245" cy="510" rx="4.2" ry="2.7" fill="#b23b2e" fill-opacity="0.8"/>
+  <ellipse cx="270" cy="510" rx="4.2" ry="2.7" fill="#b23b2e" fill-opacity="0.8"/>
+  <ellipse cx="160" cy="535" rx="4.2" ry="2.7" fill="#b23b2e" fill-opacity="0.8"/>
+  <ellipse cx="185" cy="535" rx="4.2" ry="2.7" fill="#b23b2e" fill-opacity="0.8"/>
+  <ellipse cx="210" cy="535" rx="4.2" ry="2.7" fill="#b23b2e" fill-opacity="0.8"/>
+  <ellipse cx="235" cy="535" rx="4.2" ry="2.7" fill="#b23b2e" fill-opacity="0.8"/>
+  <ellipse cx="180" cy="558" rx="4.2" ry="2.7" fill="#b23b2e" fill-opacity="0.8"/>
+  <ellipse cx="205" cy="558" rx="4.2" ry="2.7" fill="#b23b2e" fill-opacity="0.8"/>
+  <text x="205" y="616" font-size="16" fill="#b23b2e" text-anchor="middle">一人一年，十七颗米</text>
+  <text x="470" y="184" font-size="16" fill="#23282d">稻谷产量（吨，对数刻度）</text>
+  <line x1="470" y1="235.0" x2="1120" y2="235.0" stroke="#c9bfa6" stroke-width="0.7" stroke-opacity="0.7"/>
+  <text x="462" y="239.0" font-size="11.5" fill="#6f6a60" text-anchor="end">10 万</text>
+  <line x1="470" y1="297.0" x2="1120" y2="297.0" stroke="#c9bfa6" stroke-width="0.7" stroke-opacity="0.7"/>
+  <text x="462" y="301.0" font-size="11.5" fill="#6f6a60" text-anchor="end">1 万</text>
+  <line x1="470" y1="359.0" x2="1120" y2="359.0" stroke="#c9bfa6" stroke-width="0.7" stroke-opacity="0.7"/>
+  <text x="462" y="363.0" font-size="11.5" fill="#6f6a60" text-anchor="end">1,000</text>
+  <line x1="470" y1="421.0" x2="1120" y2="421.0" stroke="#c9bfa6" stroke-width="0.7" stroke-opacity="0.7"/>
+  <text x="462" y="425.0" font-size="11.5" fill="#6f6a60" text-anchor="end">100</text>
+  <line x1="470" y1="483.0" x2="1120" y2="483.0" stroke="#c9bfa6" stroke-width="0.7" stroke-opacity="0.7"/>
+  <text x="462" y="487.0" font-size="11.5" fill="#6f6a60" text-anchor="end">10</text>
+  <line x1="470" y1="545.0" x2="1120" y2="545.0" stroke="#c9bfa6" stroke-width="0.7" stroke-opacity="0.7"/>
+  <text x="462" y="549.0" font-size="11.5" fill="#6f6a60" text-anchor="end">1</text>
+  <line x1="470" y1="545" x2="1120" y2="545" stroke="#23282d" stroke-width="1"/>
+  <line x1="470" y1="225" x2="470" y2="545" stroke="#23282d" stroke-width="1"/>
+  <rect x="1018.9" y="225" width="101.1" height="320" fill="#b23b2e" fill-opacity="0.05"/>
+  <line x1="1018.9" y1="228" x2="1018.9" y2="545" stroke="#b23b2e" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="0.6"/>
+  <text x="1025.9" y="244" font-size="12" fill="#b23b2e">2017 起含深汕</text>
+  <text x="470.0" y="568" font-size="11.5" fill="#6f6a60" text-anchor="start">1979</text>
+  <text x="556.7" y="568" font-size="11.5" fill="#6f6a60" text-anchor="middle">1985</text>
+  <text x="628.9" y="568" font-size="11.5" fill="#6f6a60" text-anchor="middle">1990</text>
+  <text x="701.1" y="568" font-size="11.5" fill="#6f6a60" text-anchor="middle">1995</text>
+  <text x="773.3" y="568" font-size="11.5" fill="#6f6a60" text-anchor="middle">2000</text>
+  <text x="845.6" y="568" font-size="11.5" fill="#6f6a60" text-anchor="middle">2005</text>
+  <text x="917.8" y="568" font-size="11.5" fill="#6f6a60" text-anchor="middle">2010</text>
+  <text x="990.0" y="568" font-size="11.5" fill="#6f6a60" text-anchor="middle">2015</text>
+  <text x="1062.2" y="568" font-size="11.5" fill="#6f6a60" text-anchor="middle">2020</text>
+  <text x="1120.0" y="568" font-size="11.5" fill="#6f6a60" text-anchor="end">2024</text>
+  <polyline points="470.0,228.4 484.4,229.4 498.9,231.5 513.3,229.9 527.8,229.4 542.2,229.4 556.7,237.8 571.1,238.3 585.6,241.0 600.0,243.8 614.4,241.7 628.9,242.6 643.3,252.2 657.8,269.3 672.2,322.8 686.7,345.4 701.1,342.5 715.6,343.2 730.0,360.3 744.4,367.0 758.9,374.9 773.3,381.8 787.8,396.5 802.2,452.5 816.7,489.0 831.1,496.8 845.6,507.7 860.0,440.2 874.4,441.9 888.9,423.2 903.3,441.9 917.8,444.4 932.2,480.4 946.7,501.7 961.1,515.4 975.6,432.6 990.0,433.4 1004.4,435.7 1018.9,304.8 1033.3,307.2 1047.8,307.9 1062.2,318.7 1076.7,325.0 1091.1,323.7 1105.6,320.7 1120.0,305.3" fill="none" stroke="#2f5d8a" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="470.0" cy="228.4" r="3.6" fill="#b23b2e"/>
+  <text x="476.0" y="220.4" font-size="12.5" fill="#23282d" text-anchor="start">12.76 万吨</text>
+  <circle cx="657.8" cy="269.3" r="3.6" fill="#b23b2e"/>
+  <text x="663.8" y="261.3" font-size="12.5" fill="#23282d" text-anchor="start">2.79 万吨</text>
+  <circle cx="802.2" cy="452.5" r="3.6" fill="#b23b2e"/>
+  <text x="809.2" y="446.5" font-size="12.5" fill="#23282d" text-anchor="start">31 吨</text>
+  <circle cx="845.6" cy="507.7" r="3.6" fill="#b23b2e"/>
+  <text x="852.6" y="501.7" font-size="12.5" fill="#23282d" text-anchor="start">4 吨</text>
+  <circle cx="1018.9" cy="304.8" r="3.6" fill="#b23b2e"/>
+  <text x="1025.9" y="298.8" font-size="12.5" fill="#23282d" text-anchor="start">7,497 吨</text>
+  <circle cx="1120.0" cy="305.3" r="3.6" fill="#b23b2e"/>
+  <text x="1120.0" y="333.3" font-size="12.5" fill="#23282d" text-anchor="end">7,355 吨</text>
+  <text x="678.2" y="338" font-size="11" fill="#6f6a60">一年 -86%</text>
+  <text x="808.2" y="470" font-size="11" fill="#6f6a60">一年 -87.5%</text>
+  <line x1="60" y1="650" x2="1140" y2="650" stroke="#c9bfa6" stroke-width="1"/>
+  <text x="60" y="684" font-size="15" fill="#6f6a60">1979</text>
+  <text x="60" y="724" font-size="30" fill="#23282d">12.76 万吨</text>
+  <text x="60" y="750" font-size="13" fill="#6f6a60">一个深圳人一年 406 公斤</text>
+  <text x="425" y="684" font-size="15" fill="#6f6a60">2017</text>
+  <text x="425" y="724" font-size="30" fill="#23282d">7,497 吨</text>
+  <text x="425" y="750" font-size="13" fill="#6f6a60">统计从这一年起含深汕</text>
+  <text x="790" y="684" font-size="15" fill="#6f6a60">2024</text>
+  <text x="790" y="724" font-size="30" fill="#23282d">7,355 吨</text>
+  <text x="790" y="750" font-size="13" fill="#6f6a60">碾成米，够全城吃不到两天</text>
+</svg>
