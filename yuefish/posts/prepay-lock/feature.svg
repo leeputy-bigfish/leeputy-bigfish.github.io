@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<text x="60" y="50" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="29" fill="#23303a">十七亿锁在合约里，健身卡还在门外</text>
+<text x="60" y="76" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="14.5" fill="#6a7a86">深圳预付式消费的账：条文、智能合约、保险（政府公报、深圳特区报、市消委会）</text>
+<line x1="60" y1="92" x2="1140" y2="92" stroke="#d8cfba"/>
+
+<!-- 一 一张卡，两条路 -->
+<text x="60" y="126" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="17" fill="#23303a">一、一张卡，钱的两条路</text>
+<rect x="80" y="150" width="140" height="86" rx="6" fill="#fffdf7" stroke="#23303a" stroke-width="1.6"/>
+<rect x="80" y="166" width="140" height="14" fill="#2b3a46"/>
+<text x="94" y="206" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="13" fill="#23303a">会员卡 · 年卡</text>
+<text x="94" y="226" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="13" fill="#a8791f">9,800 元</text>
+<path d="M220 193 L246 193" stroke="#23303a" stroke-width="1.6"/>
+<path d="M246 150 L246 252" stroke="#23303a" stroke-width="1.6"/>
+<path d="M246 150 L254 150" stroke="#23303a" stroke-width="1.6"/>
+<path d="M246 252 L254 252" stroke="#23303a" stroke-width="1.6"/>
+<rect x="256" y="128" width="126" height="46" fill="none" stroke="#b4453c" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="266" y="150" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="12.5" fill="#b4453c">直接进商家账户</text>
+<text x="266" y="167" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="11" fill="#6a7a86">店一关，追不回</text>
+<rect x="256" y="230" width="126" height="48" fill="none" stroke="#2f6f8f" stroke-width="1.6"/>
+<text x="266" y="252" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="12.5" fill="#2f6f8f">智能合约冻结</text>
+<text x="266" y="269" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="11" fill="#6a7a86">一课一释 / 一周一释</text>
+<text x="80" y="308" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="11.5" fill="#6a7a86">2022 年：4,000 元家政中介费</text>
+<text x="80" y="326" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="11.5" fill="#6a7a86">2022 年：1 万元早教课包</text>
+<text x="80" y="352" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="12" fill="#23303a">一年投诉：42,638 → 44,097 宗</text>
+<text x="80" y="372" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="12" fill="#23303a">其中 23.6% 是「关门跑路」</text>
+
+<!-- 二 两把尺子 -->
+<line x1="60" y1="400" x2="390" y2="400" stroke="#d8cfba"/>
+<text x="60" y="428" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="17" fill="#23303a">二、两把尺子</text>
+<text x="60" y="452" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="11.5" fill="#6a7a86">左边深圳，右边国家</text>
+
+<text x="62" y="486" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="12" fill="#23303a">深圳条例 2024-01-01</text>
+<text x="240" y="486" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="12" fill="#23303a">国家条例 2024-07-01</text>
+<rect x="62" y="496" width="60" height="13" fill="#2f6f8f" fill-opacity="0.55"/>
+<rect x="240" y="496" width="120" height="13" fill="#2f6f8f"/>
+<text x="130" y="507" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="11" fill="#23303a">15 日</text>
+<text x="368" y="507" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="11" fill="#23303a">30 日</text>
+<text x="62" y="522" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="10.5" fill="#6a7a86">关门前要提前多久说</text>
+
+<text x="62" y="556" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="12" fill="#23303a">不告知的罚款上限</text>
+<text x="62" y="586" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="24" fill="#b4453c">3 万</text>
+<text x="240" y="586" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="24" fill="#23303a">50 万</text>
+<text x="330" y="586" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="12" fill="#b4453c">16.7 倍</text>
+
+<text x="62" y="620" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="12" fill="#23303a">「资金存管」那一条的动词</text>
+<rect x="62" y="630" width="150" height="34" fill="#a8791f" fill-opacity="0.10" stroke="#a8791f" stroke-dasharray="4 3"/>
+<text x="72" y="652" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="13" fill="#a8791f">鼓励</text>
+<text x="112" y="652" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="11" fill="#6a7a86">不是「应当」</text>
+<text x="62" y="692" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="11" fill="#6a7a86">深圳这部条例，到 2026 年 12 月还没改。</text>
+
+<!-- 三 四张数卡 -->
+<rect x="420" y="108" width="162" height="92" fill="#fffdf7" stroke="#d8cfba"/>
+<text x="436" y="140" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="24" fill="#2f6f8f">17.13 亿</text>
+<text x="436" y="162" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="11.5" fill="#23303a">锁在合约里的预付资金</text>
+<text x="436" y="180" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="10.5" fill="#6a7a86">截至 2024-12-31</text>
+
+<rect x="594" y="108" width="162" height="92" fill="#fffdf7" stroke="#d8cfba"/>
+<text x="610" y="140" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="24" fill="#23303a">3,194 家</text>
+<text x="610" y="162" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="11.5" fill="#23303a">签约数币的经营机构</text>
+<text x="610" y="180" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="10.5" fill="#6a7a86">2024 年新增 1,732 家</text>
+
+<rect x="420" y="210" width="162" height="92" fill="#fffdf7" stroke="#d8cfba"/>
+<text x="436" y="242" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="24" fill="#23303a">66,720 家</text>
+<text x="436" y="264" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="11.5" fill="#23303a">纳管的预付式经营主体</text>
+<text x="436" y="282" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="10.5" fill="#6a7a86">市监局通报</text>
+
+<rect x="594" y="210" width="162" height="92" fill="#b4453c" fill-opacity="0.06" stroke="#b4453c" stroke-dasharray="5 3"/>
+<text x="610" y="242" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="24" fill="#b4453c">4.8%</text>
+<text x="610" y="264" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="11" fill="#23303a">二十家店里不到一家</text>
+<text x="610" y="282" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="10.5" fill="#6a7a86">3,194 ÷ 66,720</text>
+
+<!-- 四 点阵 -->
+<text x="420" y="336" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="17" fill="#23303a">三、一百家店里，五家上了锁</text>
+<g fill="#2f6f8f">
+<circle cx="440" cy="376" r="7"/><circle cx="470" cy="376" r="7"/><circle cx="500" cy="376" r="7"/><circle cx="530" cy="376" r="7"/><circle cx="560" cy="376" r="7"/>
+</g>
+<g fill="none" stroke="#8d959c" stroke-width="1.2">
+<circle cx="590" cy="376" r="7"/><circle cx="620" cy="376" r="7"/><circle cx="650" cy="376" r="7"/><circle cx="680" cy="376" r="7"/><circle cx="710" cy="376" r="7"/>
+</g>
+<g fill="none" stroke="#8d959c" stroke-width="1.2">
+<circle cx="440" cy="406" r="7"/><circle cx="470" cy="406" r="7"/><circle cx="500" cy="406" r="7"/><circle cx="530" cy="406" r="7"/><circle cx="560" cy="406" r="7"/>
+<circle cx="590" cy="406" r="7"/><circle cx="620" cy="406" r="7"/><circle cx="650" cy="406" r="7"/><circle cx="680" cy="406" r="7"/><circle cx="710" cy="406" r="7"/>
+</g>
+<g fill="none" stroke="#8d959c" stroke-width="1.2">
+<circle cx="440" cy="436" r="7"/><circle cx="470" cy="436" r="7"/><circle cx="500" cy="436" r="7"/><circle cx="530" cy="436" r="7"/><circle cx="560" cy="436" r="7"/>
+<circle cx="590" cy="436" r="7"/><circle cx="620" cy="436" r="7"/><circle cx="650" cy="436" r="7"/><circle cx="680" cy="436" r="7"/><circle cx="710" cy="436" r="7"/>
+</g>
+<g fill="none" stroke="#8d959c" stroke-width="1.2">
+<circle cx="440" cy="466" r="7"/><circle cx="470" cy="466" r="7"/><circle cx="500" cy="466" r="7"/><circle cx="530" cy="466" r="7"/><circle cx="560" cy="466" r="7"/>
+<circle cx="590" cy="466" r="7"/><circle cx="620" cy="466" r="7"/><circle cx="650" cy="466" r="7"/><circle cx="680" cy="466" r="7"/><circle cx="710" cy="466" r="7"/>
+</g>
+<g fill="none" stroke="#8d959c" stroke-width="1.2">
+<circle cx="440" cy="496" r="7"/><circle cx="470" cy="496" r="7"/><circle cx="500" cy="496" r="7"/><circle cx="530" cy="496" r="7"/><circle cx="560" cy="496" r="7"/>
+<circle cx="590" cy="496" r="7"/><circle cx="620" cy="496" r="7"/><circle cx="650" cy="496" r="7"/><circle cx="680" cy="496" r="7"/><circle cx="710" cy="496" r="7"/>
+</g>
+<g fill="none" stroke="#8d959c" stroke-width="1.2">
+<circle cx="440" cy="526" r="7"/><circle cx="470" cy="526" r="7"/><circle cx="500" cy="526" r="7"/><circle cx="530" cy="526" r="7"/><circle cx="560" cy="526" r="7"/>
+<circle cx="590" cy="526" r="7"/><circle cx="620" cy="526" r="7"/><circle cx="650" cy="526" r="7"/><circle cx="680" cy="526" r="7"/><circle cx="710" cy="526" r="7"/>
+</g>
+<g fill="none" stroke="#8d959c" stroke-width="1.2">
+<circle cx="440" cy="556" r="7"/><circle cx="470" cy="556" r="7"/><circle cx="500" cy="556" r="7"/><circle cx="530" cy="556" r="7"/><circle cx="560" cy="556" r="7"/>
+<circle cx="590" cy="556" r="7"/><circle cx="620" cy="556" r="7"/><circle cx="650" cy="556" r="7"/><circle cx="680" cy="556" r="7"/><circle cx="710" cy="556" r="7"/>
+</g>
+<g fill="none" stroke="#8d959c" stroke-width="1.2">
+<circle cx="440" cy="586" r="7"/><circle cx="470" cy="586" r="7"/><circle cx="500" cy="586" r="7"/><circle cx="530" cy="586" r="7"/><circle cx="560" cy="586" r="7"/>
+<circle cx="590" cy="586" r="7"/><circle cx="620" cy="586" r="7"/><circle cx="650" cy="586" r="7"/><circle cx="680" cy="586" r="7"/><circle cx="710" cy="586" r="7"/>
+</g>
+<g fill="none" stroke="#8d959c" stroke-width="1.2">
+<circle cx="440" cy="616" r="7"/><circle cx="470" cy="616" r="7"/><circle cx="500" cy="616" r="7"/><circle cx="530" cy="616" r="7"/><circle cx="560" cy="616" r="7"/>
+<circle cx="590" cy="616" r="7"/><circle cx="620" cy="616" r="7"/><circle cx="650" cy="616" r="7"/><circle cx="680" cy="616" r="7"/><circle cx="710" cy="616" r="7"/>
+</g>
+<text x="440" y="650" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="11" fill="#6a7a86">示意图，不是实际名单；一点代表约 667 家</text>
+<text x="440" y="680" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="12" fill="#23303a">监管资金摊到人：1,569 元/人次</text>
+<text x="440" y="700" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="12" fill="#23303a">教培退费 200 余万，占监管额 0.26%</text>
+
+<!-- 五 时间轴 -->
+<line x1="820" y1="140" x2="820" y2="672" stroke="#23303a" stroke-width="1.4"/>
+<circle cx="820" cy="140" r="4" fill="#23303a"/>
+<text x="838" y="136" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="11" fill="#6a7a86">2012.11</text>
+<text x="838" y="154" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="12" fill="#23303a">商务部：记名卡限 5,000 元</text>
+
+<circle cx="820" cy="212" r="4" fill="#2f6f8f"/>
+<text x="838" y="208" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="11" fill="#6a7a86">2023.06</text>
+<text x="838" y="226" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="12" fill="#23303a">数币预付试点启动</text>
+
+<circle cx="820" cy="284" r="4" fill="#23303a"/>
+<text x="838" y="280" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="11" fill="#6a7a86">2024.01.01</text>
+<text x="838" y="298" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="12" fill="#23303a">深圳条例：15 日 / 3 万</text>
+
+<circle cx="820" cy="356" r="4" fill="#b4453c"/>
+<text x="838" y="352" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="11" fill="#6a7a86">2024.07.01</text>
+<text x="838" y="370" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="12" fill="#23303a">国家条例：30 日 / 50 万</text>
+
+<circle cx="820" cy="448" r="4" fill="#23303a"/>
+<text x="838" y="444" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="11" fill="#6a7a86">2025.02</text>
+<text x="838" y="462" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="12" fill="#23303a">政协视察：健身、美发、按摩</text>
+<text x="838" y="480" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="12" fill="#23303a">「签约机构和资金都较少」</text>
+
+<circle cx="820" cy="552" r="4" fill="#23303a"/>
+<text x="838" y="548" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="11" fill="#6a7a86">2026</text>
+<text x="838" y="566" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="12" fill="#23303a">「长效治理机制」写进报告</text>
+
+<rect x="838" y="600" width="272" height="72" fill="#a8791f" fill-opacity="0.07" stroke="#a8791f" stroke-dasharray="4 3"/>
+<text x="848" y="622" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="11.5" fill="#23303a">保险只赔八成</text>
+<text x="848" y="640" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="11" fill="#6a7a86">每收一笔预付，买一份保险；</text>
+<text x="848" y="657" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="11" fill="#6a7a86">消费者最多拿回 80%。</text>
+
+
+<text x="60" y="730" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="10.5" fill="#8d959c">数字：市政府公报、深圳特区报、市消委会；比例为本鱼算术</text>
+<text x="60" y="750" font-family="Droid Sans Fallback, Noto Sans CJK SC, serif" font-size="10.5" fill="#8d959c">2026-12-17 · 深圳</text>
+</svg>

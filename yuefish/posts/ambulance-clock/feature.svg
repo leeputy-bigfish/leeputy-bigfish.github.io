@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6" stroke="none" stroke-width="1" rx="0"/>
+<text x="56" y="60" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#1b2a38" text-anchor="start" font-weight="bold" letter-spacing="2">一辆车，几个钟</text>
+<text x="56" y="86" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="1">深圳 120：从拨出电话到车停在你面前</text>
+<line x1="56" y1="100" x2="1144" y2="100" stroke="#e5ddc8" stroke-width="1.5"/>
+<text x="56" y="138" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="1">同一份报告，两个时间（2023 年）</text>
+<text x="56" y="178" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="0">接警 → 到现场</text>
+<text x="56" y="216" font-family="Songti SC, STSong, Georgia, serif" font-size="44" fill="#1b2a38" text-anchor="start" font-weight="bold" letter-spacing="2">13:48</text>
+<text x="56" y="238" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="0">条例第六十一条要的那个数</text>
+<text x="56" y="276" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="0">车动 → 到现场</text>
+<text x="56" y="314" font-family="Songti SC, STSong, Georgia, serif" font-size="44" fill="#1e6f9f" text-anchor="start" font-weight="bold" letter-spacing="2">9:35</text>
+<text x="56" y="336" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="0">标题里那个「不到 10 分钟」</text>
+<line x1="212" y1="196" x2="232" y2="196" stroke="#7c7669" stroke-width="1.2"/>
+<line x1="212" y1="294" x2="232" y2="294" stroke="#7c7669" stroke-width="1.2"/>
+<line x1="232" y1="196" x2="232" y2="294" stroke="#7c7669" stroke-width="1.2"/>
+<text x="240" y="240" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#b03a2e" text-anchor="start" font-weight="bold" letter-spacing="0">4:13</text>
+<text x="240" y="256" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="0">接警 1:13 ＋ 出车 3:00</text>
+<rect x="48" y="362" width="300" height="56" fill="#f1e6d6" stroke="#b03a2e" stroke-width="1.4" rx="2"/>
+<text x="60" y="386" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#b03a2e" text-anchor="start" font-weight="bold" letter-spacing="0">2025 年：11 分 05 秒</text>
+<text x="60" y="405" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="0">五年里快了 8 分 01 秒（对 2020 年的 19:06）</text>
+<line x1="56" y1="588" x2="386" y2="588" stroke="#7c7669" stroke-width="1.2"/>
+<path d="M 66 566 L 66 514 L 206 514 L 242 540 L 242 566 Z" fill="#f6f2e6" stroke="#1b2a38" stroke-width="2.2"/>
+<path d="M 206 514 L 206 540 L 242 540" fill="none" stroke="#1b2a38" stroke-width="2.2"/>
+<rect x="208" y="520" width="26" height="16" fill="#f6f2e6" stroke="#1b2a38" stroke-width="1.6" rx="0"/>
+<rect x="174" y="520" width="32" height="16" fill="#f6f2e6" stroke="#1b2a38" stroke-width="1.6" rx="0"/>
+<rect x="100" y="530" width="12" height="30" fill="#b03a2e" stroke="none" stroke-width="1" rx="0"/>
+<rect x="91" y="539" width="30" height="12" fill="#b03a2e" stroke="none" stroke-width="1" rx="0"/>
+<rect x="212" y="506" width="26" height="7" fill="#1e6f9f" stroke="#1b2a38" stroke-width="1.2" rx="0"/>
+<circle cx="108" cy="570" r="16" fill="#f6f2e6" stroke="#1b2a38" stroke-width="2.4"/>
+<circle cx="108" cy="570" r="6" fill="#1b2a38" stroke="#1b2a38" stroke-width="1"/>
+<circle cx="208" cy="570" r="16" fill="#f6f2e6" stroke="#1b2a38" stroke-width="2.4"/>
+<circle cx="208" cy="570" r="6" fill="#1b2a38" stroke="#1b2a38" stroke-width="1"/>
+<line x1="256" y1="548" x2="292" y2="548" stroke="#7c7669" stroke-width="1.2"/>
+<line x1="256" y1="556" x2="282" y2="556" stroke="#7c7669" stroke-width="1.2"/>
+<text x="56" y="616" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="0">494 辆，一天一辆平均跑 1.55 趟</text>
+<text x="410" y="140" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="1">13 分 48 秒，拆开看（2023 年）</text>
+<rect x="410" y="168" width="24.686666666666664" height="34" fill="#b03a2e" stroke="#b03a2e" stroke-width="0" rx="0"/>
+<rect x="434.68666666666667" y="168" width="60.869565217391305" height="34" fill="#d8b98a" stroke="#d8b98a" stroke-width="0" rx="0"/>
+<rect x="495.556231884058" y="168" width="194.44376811594202" height="34" fill="#1e6f9f" stroke="#1e6f9f" stroke-width="0" rx="0"/>
+<rect x="410" y="168" width="280.0" height="34" fill="none" stroke="#1b2a38" stroke-width="1.4" rx="0"/>
+<text x="410" y="160" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="0">0:00</text>
+<text x="690.0" y="160" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#1b2a38" text-anchor="end" font-weight="normal" letter-spacing="0">13:48</text>
+<text x="410" y="220" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#b03a2e" text-anchor="start" font-weight="bold" letter-spacing="0">1:13</text>
+<text x="444" y="220" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="0">接电话、问地址</text>
+<text x="410" y="240" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#9a7742" text-anchor="start" font-weight="bold" letter-spacing="0">3:00</text>
+<text x="444" y="240" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="0">出车（条例：三分钟内）</text>
+<text x="410" y="260" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1e6f9f" text-anchor="start" font-weight="bold" letter-spacing="0">9:35</text>
+<text x="444" y="260" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="0">车在开往现场的路上</text>
+<text x="410" y="292" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="0">三分钟出车率</text>
+<text x="410" y="322" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#1b2a38" text-anchor="start" font-weight="bold" letter-spacing="0">99%</text>
+<text x="486" y="322" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="0">（2025 年 6 月试运行）</text>
+<text x="410" y="342" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="0">一天 767 趟里，约 8 趟没做到</text>
+<rect x="410" y="362" width="86" height="58" fill="#f1e6d6" stroke="none" stroke-width="0" rx="3"/>
+<text x="453" y="390" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#1b2a38" text-anchor="middle" font-weight="bold" letter-spacing="0">767</text>
+<text x="453" y="408" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7669" text-anchor="middle" font-weight="normal" letter-spacing="0">趟／天</text>
+<rect x="506" y="362" width="86" height="58" fill="#f1e6d6" stroke="none" stroke-width="0" rx="3"/>
+<text x="549" y="390" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#1b2a38" text-anchor="middle" font-weight="bold" letter-spacing="0">494</text>
+<text x="549" y="408" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7669" text-anchor="middle" font-weight="normal" letter-spacing="0">辆车</text>
+<rect x="602" y="362" width="86" height="58" fill="#f1e6d6" stroke="none" stroke-width="0" rx="3"/>
+<text x="645" y="390" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#1b2a38" text-anchor="middle" font-weight="bold" letter-spacing="0">1.55</text>
+<text x="645" y="408" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7669" text-anchor="middle" font-weight="normal" letter-spacing="0">趟／辆·天</text>
+<text x="410" y="442" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1e6f9f" text-anchor="start" font-weight="normal" letter-spacing="0">每辆车一天只有 15 分钟在开往现场的路上</text>
+<text x="410" y="480" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="0">24 小时急救站</text>
+<circle cx="418" cy="514" r="16" fill="#f6f2e6" stroke="#1b2a38" stroke-width="1.6"/>
+<text x="418" y="519" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1b2a38" text-anchor="middle" font-weight="normal" letter-spacing="0">106</text>
+<text x="418" y="548" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7669" text-anchor="middle" font-weight="normal" letter-spacing="0">2023</text>
+<line x1="435" y1="514" x2="471" y2="514" stroke="#7c7669" stroke-width="1.2"/>
+<circle cx="488" cy="514" r="16" fill="#f6f2e6" stroke="#1b2a38" stroke-width="1.6"/>
+<text x="488" y="519" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1b2a38" text-anchor="middle" font-weight="normal" letter-spacing="0">110</text>
+<text x="488" y="548" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7669" text-anchor="middle" font-weight="normal" letter-spacing="0">2024</text>
+<line x1="505" y1="514" x2="541" y2="514" stroke="#7c7669" stroke-width="1.2"/>
+<circle cx="558" cy="514" r="16" fill="#f6f2e6" stroke="#1b2a38" stroke-width="1.6"/>
+<text x="558" y="519" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1b2a38" text-anchor="middle" font-weight="normal" letter-spacing="0">116</text>
+<text x="558" y="548" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7669" text-anchor="middle" font-weight="normal" letter-spacing="0">2025</text>
+<line x1="575" y1="514" x2="611" y2="514" stroke="#7c7669" stroke-width="1.2"/>
+<circle cx="628" cy="514" r="16" fill="#f6f2e6" stroke="#1b2a38" stroke-width="1.6"/>
+<text x="628" y="519" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1b2a38" text-anchor="middle" font-weight="normal" letter-spacing="0">119</text>
+<text x="628" y="548" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7669" text-anchor="middle" font-weight="normal" letter-spacing="0">2026</text>
+<text x="410" y="578" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1e6f9f" text-anchor="start" font-weight="normal" letter-spacing="0">三年半，加了十三个站</text>
+<text x="410" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="0">平均一个站管 15.1 万人／16.7 km²（119 个站摊）</text>
+<text x="780" y="140" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="1">一个站要管多少人</text>
+<text x="780" y="156" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="0">2024 年常住人口 ÷ 名录行数（2026-08-01，共 111 行）</text>
+<text x="780" y="196" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#1b2a38" text-anchor="start" font-weight="normal" letter-spacing="0">龙华</text>
+<rect x="820" y="186" width="230.0" height="13" fill="#b03a2e" stroke="#b03a2e" stroke-width="0" rx="0"/>
+<text x="1054.0" y="197" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#1b2a38" text-anchor="start" font-weight="normal" letter-spacing="0">21.2</text>
+<text x="780" y="222" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#1b2a38" text-anchor="start" font-weight="normal" letter-spacing="0">光明</text>
+<rect x="820" y="212" width="212.64150943396228" height="13" fill="#b03a2e" stroke="#b03a2e" stroke-width="0" rx="0"/>
+<text x="1036.6415094339623" y="223" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#1b2a38" text-anchor="start" font-weight="normal" letter-spacing="0">19.6</text>
+<text x="780" y="248" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#1b2a38" text-anchor="start" font-weight="normal" letter-spacing="0">宝安</text>
+<rect x="820" y="238" width="208.30188679245285" height="13" fill="#b03a2e" stroke="#b03a2e" stroke-width="0" rx="0"/>
+<text x="1032.301886792453" y="249" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#1b2a38" text-anchor="start" font-weight="normal" letter-spacing="0">19.2</text>
+<text x="780" y="274" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#1b2a38" text-anchor="start" font-weight="normal" letter-spacing="0">龙岗</text>
+<rect x="820" y="264" width="203.9622641509434" height="13" fill="#1e6f9f" stroke="#1e6f9f" stroke-width="0" rx="0"/>
+<text x="1027.9622641509434" y="275" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#1b2a38" text-anchor="start" font-weight="normal" letter-spacing="0">18.8</text>
+<text x="780" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#1b2a38" text-anchor="start" font-weight="normal" letter-spacing="0">罗湖</text>
+<rect x="820" y="290" width="188.77358490566036" height="13" fill="#1e6f9f" stroke="#1e6f9f" stroke-width="0" rx="0"/>
+<text x="1012.7735849056603" y="301" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#1b2a38" text-anchor="start" font-weight="normal" letter-spacing="0">17.4</text>
+<text x="780" y="326" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#1b2a38" text-anchor="start" font-weight="normal" letter-spacing="0">南山</text>
+<rect x="820" y="316" width="154.0566037735849" height="13" fill="#1e6f9f" stroke="#1e6f9f" stroke-width="0" rx="0"/>
+<text x="978.0566037735849" y="327" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#1b2a38" text-anchor="start" font-weight="normal" letter-spacing="0">14.2</text>
+<text x="780" y="352" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#1b2a38" text-anchor="start" font-weight="normal" letter-spacing="0">坪山</text>
+<rect x="820" y="342" width="112.8301886792453" height="13" fill="#1e6f9f" stroke="#1e6f9f" stroke-width="0" rx="0"/>
+<text x="936.8301886792453" y="353" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#1b2a38" text-anchor="start" font-weight="normal" letter-spacing="0">10.4</text>
+<text x="780" y="378" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#1b2a38" text-anchor="start" font-weight="normal" letter-spacing="0">福田</text>
+<rect x="820" y="368" width="110.66037735849056" height="13" fill="#1e6f9f" stroke="#1e6f9f" stroke-width="0" rx="0"/>
+<text x="934.6603773584906" y="379" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#1b2a38" text-anchor="start" font-weight="normal" letter-spacing="0">10.2</text>
+<text x="780" y="404" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#1b2a38" text-anchor="start" font-weight="normal" letter-spacing="0">盐田</text>
+<rect x="820" y="394" width="78.11320754716982" height="13" fill="#1e6f9f" stroke="#1e6f9f" stroke-width="0" rx="0"/>
+<text x="902.1132075471698" y="405" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#1b2a38" text-anchor="start" font-weight="normal" letter-spacing="0">7.2</text>
+<text x="780" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#1b2a38" text-anchor="start" font-weight="normal" letter-spacing="0">大鹏</text>
+<rect x="820" y="420" width="46.65094339622642" height="13" fill="#1e6f9f" stroke="#1e6f9f" stroke-width="0" rx="0"/>
+<text x="870.6509433962265" y="431" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#1b2a38" text-anchor="start" font-weight="normal" letter-spacing="0">4.3</text>
+<text x="780" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#1b2a38" text-anchor="start" font-weight="normal" letter-spacing="0">深汕</text>
+<rect x="820" y="446" width="3" height="13" fill="#b03a2e" stroke="#b03a2e" stroke-width="0" rx="0"/>
+<text x="832" y="457" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#b03a2e" text-anchor="start" font-weight="normal" letter-spacing="0">0 行（469 km²、9.61 万人）</text>
+<text x="780" y="486" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="0">大鹏一个站要管 73.9 km²，是福田的 14 倍</text>
+<rect x="780" y="500" width="372" height="108" fill="none" stroke="#7c7669" stroke-width="1" rx="2" stroke-dasharray="4 4"/>
+<text x="794" y="516" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1b2a38" text-anchor="start" font-weight="bold" letter-spacing="0">两处官方，两个数</text>
+<text x="794" y="538" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="0">名录 111 行（2026-08-01）</text>
+<text x="794" y="556" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="0">简介 119 个急救站、74 家网络单位（2026-09-03）</text>
+<text x="794" y="574" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#b03a2e" text-anchor="start" font-weight="normal" letter-spacing="0">差 8 个站，官方没写怎么算</text>
+<text x="794" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="0">本鱼两个分母都用了，正文里分开标</text>
+<line x1="70" y1="690" x2="1136" y2="690" stroke="#1b2a38" stroke-width="1.4"/>
+<circle cx="90" cy="690" r="5" fill="#1b2a38" stroke="#1b2a38" stroke-width="1"/>
+<text x="90" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1b2a38" text-anchor="middle" font-weight="bold" letter-spacing="0">2003.4</text>
+<text x="90" y="716" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7669" text-anchor="middle" font-weight="normal" letter-spacing="0">规划：2005 到 8-10 分</text>
+<text x="90" y="732" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7669" text-anchor="middle" font-weight="normal" letter-spacing="0">2010 到 5-8 分</text>
+<circle cx="330" cy="690" r="5" fill="#1b2a38" stroke="#1b2a38" stroke-width="1"/>
+<text x="330" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1b2a38" text-anchor="middle" font-weight="bold" letter-spacing="0">2018.10</text>
+<text x="330" y="716" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7669" text-anchor="middle" font-weight="normal" letter-spacing="0">条例施行</text>
+<text x="330" y="732" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7669" text-anchor="middle" font-weight="normal" letter-spacing="0">「三分钟出车」入法</text>
+<circle cx="570" cy="690" r="5" fill="#1b2a38" stroke="#1b2a38" stroke-width="1"/>
+<text x="570" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1b2a38" text-anchor="middle" font-weight="bold" letter-spacing="0">2023</text>
+<text x="570" y="716" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7669" text-anchor="middle" font-weight="normal" letter-spacing="0">13:48</text>
+<text x="570" y="732" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7669" text-anchor="middle" font-weight="normal" letter-spacing="0">抵现场 9:35</text>
+<circle cx="810" cy="690" r="5" fill="#1b2a38" stroke="#1b2a38" stroke-width="1"/>
+<text x="810" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1b2a38" text-anchor="middle" font-weight="bold" letter-spacing="0">2025.6</text>
+<text x="810" y="716" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7669" text-anchor="middle" font-weight="normal" letter-spacing="0">新调度系统</text>
+<text x="810" y="732" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7669" text-anchor="middle" font-weight="normal" letter-spacing="0">反应时间 11:05</text>
+<circle cx="1050" cy="690" r="5" fill="#1b2a38" stroke="#1b2a38" stroke-width="1"/>
+<text x="1050" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1b2a38" text-anchor="middle" font-weight="bold" letter-spacing="0">2026</text>
+<text x="1050" y="716" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7669" text-anchor="middle" font-weight="normal" letter-spacing="0">条例要修</text>
+<text x="1050" y="732" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7669" text-anchor="middle" font-weight="normal" letter-spacing="0">账仍未按年公开</text>
+<rect x="70" y="752" width="420" height="32" fill="#f1e6d6" stroke="#b03a2e" stroke-width="1.2" rx="2"/>
+<text x="84" y="774" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#b03a2e" text-anchor="start" font-weight="bold" letter-spacing="0">2025 年实测 11:05 ｜ 2010 年目标 8:00，还差 3 分 05 秒</text>
+<text x="510" y="774" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7669" text-anchor="start" font-weight="normal" letter-spacing="0">第二个数只在新闻里出现，没有按年公开的账</text>
+</svg>
