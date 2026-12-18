@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<text x="60" y="62" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#8a7f6a" letter-spacing="4">深圳 · 社会工作 · 二〇二六</text>
+<text x="60" y="120" font-family="Songti SC, STSong, Georgia, serif" font-size="46" font-weight="bold" fill="#2b2b2b">一年十六万三，一个月八千八</text>
+<text x="60" y="158" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#6b6355">十档薪酬指导价，与一个岗位的年度打包费（深府办规〔2020〕11号 附件2）</text>
+<line x1="60" y1="182" x2="1140" y2="182" stroke="#c9c2b0" stroke-width="1.2"/>
+
+<text x="60" y="218" font-family="Songti SC, STSong, Georgia, serif" font-size="20" font-weight="bold" fill="#2b2b2b">十档价目表（元 / 月）</text>
+<text x="172" y="262" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#4a4438">高级·一级</text>
+<rect x="182" y="244" width="372.0" height="26" fill="#24455f"/>
+<text x="172" y="307" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#4a4438">高级·二级</text>
+<rect x="182" y="289" width="334.4" height="26" fill="#24455f"/>
+<text x="172" y="352" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#4a4438">高级·三级</text>
+<rect x="182" y="334" width="300.7" height="26" fill="#24455f"/>
+<text x="172" y="397" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#4a4438">中级·一级</text>
+<rect x="182" y="379" width="270.3" height="26" fill="#3f6f9e"/>
+<text x="172" y="442" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#4a4438">中级·二级</text>
+<rect x="182" y="424" width="243.0" height="26" fill="#3f6f9e"/>
+<text x="172" y="487" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#4a4438">中级·三级</text>
+<rect x="182" y="469" width="218.5" height="26" fill="#3f6f9e"/>
+<text x="172" y="532" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#4a4438">助理·一级</text>
+<rect x="182" y="514" width="196.5" height="26" fill="#7fa6c9"/>
+<text x="172" y="577" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#4a4438">助理·二级</text>
+<rect x="182" y="559" width="176.6" height="26" fill="#7fa6c9"/>
+<text x="172" y="622" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#4a4438">助理·三级</text>
+<rect x="182" y="604" width="158.8" height="26" fill="#7fa6c9"/>
+<text x="172" y="667" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#4a4438">辅助人员</text>
+<rect x="182" y="649" width="108.4" height="26" fill="#b9b2a2"/>
+<line x1="365.7" y1="228" x2="365.7" y2="700" stroke="#b03a2e" stroke-width="1.4" stroke-dasharray="6 5" opacity="0.85"/>
+<text x="371.7" y="238" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#b03a2e">全体平均 8,891</text>
+<rect x="557.0" y="242" width="59.2" height="30" fill="#f6f2e6"/>
+<text x="562.0" y="262" font-family="Songti SC, STSong, Georgia, serif" font-size="16" font-weight="bold" fill="#2b2b2b">18,000</text>
+<rect x="519.4" y="287" width="59.2" height="30" fill="#f6f2e6"/>
+<text x="524.4" y="307" font-family="Songti SC, STSong, Georgia, serif" font-size="16" font-weight="bold" fill="#2b2b2b">16,183</text>
+<rect x="485.7" y="332" width="59.2" height="30" fill="#f6f2e6"/>
+<text x="490.7" y="352" font-family="Songti SC, STSong, Georgia, serif" font-size="16" font-weight="bold" fill="#2b2b2b">14,549</text>
+<rect x="455.3" y="377" width="59.2" height="30" fill="#f6f2e6"/>
+<text x="460.3" y="397" font-family="Songti SC, STSong, Georgia, serif" font-size="16" font-weight="bold" fill="#2b2b2b">13,081</text>
+<rect x="428.0" y="422" width="59.2" height="30" fill="#f6f2e6"/>
+<text x="433.0" y="442" font-family="Songti SC, STSong, Georgia, serif" font-size="16" font-weight="bold" fill="#2b2b2b">11,760</text>
+<rect x="403.5" y="467" width="59.2" height="30" fill="#f6f2e6"/>
+<text x="408.5" y="487" font-family="Songti SC, STSong, Georgia, serif" font-size="16" font-weight="bold" fill="#2b2b2b">10,573</text>
+<rect x="381.5" y="512" width="50.0" height="30" fill="#f6f2e6"/>
+<text x="386.5" y="532" font-family="Songti SC, STSong, Georgia, serif" font-size="16" font-weight="bold" fill="#2b2b2b">9,506</text>
+<rect x="361.6" y="557" width="50.0" height="30" fill="#f6f2e6"/>
+<text x="366.6" y="577" font-family="Songti SC, STSong, Georgia, serif" font-size="16" font-weight="bold" fill="#2b2b2b">8,547</text>
+<rect x="343.8" y="602" width="50.0" height="30" fill="#f6f2e6"/>
+<text x="348.8" y="622" font-family="Songti SC, STSong, Georgia, serif" font-size="16" font-weight="bold" fill="#2b2b2b">7,684</text>
+<rect x="293.4" y="647" width="50.0" height="30" fill="#f6f2e6"/>
+<text x="298.4" y="667" font-family="Songti SC, STSong, Georgia, serif" font-size="16" font-weight="bold" fill="#2b2b2b">5,245</text>
+<text x="182" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#8a7f6a">特殊领域（精神卫生、禁毒、矫治等八类）同档高 334—782 元</text>
+
+<line x1="632" y1="205" x2="632" y2="700" stroke="#d9d2bf" stroke-width="1"/>
+
+<text x="660" y="218" font-family="Songti SC, STSong, Georgia, serif" font-size="20" font-weight="bold" fill="#2b2b2b">一个岗位，一年十六万三</text>
+<text x="660" y="241" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#4a4438">财政打包费 163,000 元 / 人 / 年</text>
+<rect x="660" y="250" width="374.0" height="50" fill="#3f6f9e"/>
+<rect x="1034.0" y="250" width="66.0" height="50" fill="#c9c2b0"/>
+<text x="668" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="16" font-weight="bold" fill="#ffffff">人力成本 138,550（≥85%）</text>
+<text x="1106.0" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b6355">15%</text>
+<text x="660" y="339" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#4a4438">切开那 85%</text>
+<rect x="660" y="348" width="288.0" height="50" fill="#24455f"/>
+<rect x="948.0" y="348" width="86.0" height="50" fill="#7fa6c9"/>
+<text x="668" y="380" font-family="Songti SC, STSong, Georgia, serif" font-size="16" font-weight="bold" fill="#ffffff">工资 106,692</text>
+<rect x="660" y="410" width="12" height="12" fill="#7fa6c9"/>
+<text x="680" y="421" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b6355">社保＋公积金 31,858（按 85% 线倒推，文件未拆）</text>
+<text x="660" y="470" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#4a4438">工资 = 价目表整体平均值 8,891 × 12 = 106,692，占打包费 65.5%</text>
+<text x="660" y="496" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#4a4438">特殊领域 16.9 万：人力 143,650、工资 111,060、社保 32,590</text>
+
+<text x="660" y="552" font-family="Songti SC, STSong, Georgia, serif" font-size="19" font-weight="bold" fill="#b03a2e">8,891 卡在哪里</text>
+<text x="660" y="595" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#4a4438">私营平均</text>
+<rect x="756" y="578" width="166.6" height="24" fill="#b9b2a2"/>
+<text x="930.6" y="595" font-family="Songti SC, STSong, Georgia, serif" font-size="15" font-weight="bold" fill="#2b2b2b">7,527</text>
+<text x="660" y="637" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#4a4438">社工</text>
+<rect x="756" y="620" width="196.7" height="24" fill="#b03a2e"/>
+<text x="960.7" y="637" font-family="Songti SC, STSong, Georgia, serif" font-size="15" font-weight="bold" fill="#2b2b2b">8,891</text>
+<text x="660" y="679" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#4a4438">非私营平均</text>
+<rect x="756" y="662" width="300.0" height="24" fill="#3f6f9e"/>
+<text x="1064.0" y="679" font-family="Songti SC, STSong, Georgia, serif" font-size="15" font-weight="bold" fill="#2b2b2b">13,557</text>
+<text x="660" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#8a7f6a">灰色与蓝色为深圳市统计局 2022 年公报折出的月均</text>
+<text x="60" y="762" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#8a7f6a">数据：深府办规〔2020〕11号 附件2、深圳市统计局 2022 年工资公报；除法由本鱼完成</text>
+</svg>

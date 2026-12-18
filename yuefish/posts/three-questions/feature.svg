@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6" stroke="none" stroke-width="1" opacity="1" rx="0"/>
+<rect x="28" y="28" width="1144" height="744" fill="none" stroke="#1f2a30" stroke-width="1.2" opacity="1" rx="0"/>
+<text x="80" y="82" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#6b6a63" text-anchor="start" font-weight="normal" letter-spacing="4" opacity="1">二 〇 二 六 · 深 圳</text>
+<text x="80" y="168" font-family="Songti SC, STSong, Georgia, serif" font-size="78" fill="#1f2a30" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">三句问话</text>
+<text x="436" y="132" font-family="Songti SC, STSong, Georgia, serif" font-size="23" fill="#1f2a30" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">两百六十六万人抽烟，</text>
+<text x="436" y="166" font-family="Songti SC, STSong, Georgia, serif" font-size="23" fill="#1f2a30" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">五年里要少三十七万</text>
+<text x="80" y="214" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#6b6a63" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">深圳 15 岁以上成人吸烟率 17.4%（2024 年）｜全市 933 家社康，25 家戒烟门诊</text>
+<rect x="1020" y="105" width="104" height="26" fill="#e9e3d4" stroke="#1f2a30" stroke-width="1.2" opacity="1" rx="4"/>
+<rect x="1112" y="105" width="12" height="26" fill="#cbb89a" stroke="#1f2a30" stroke-width="1.2" opacity="1" rx="3"/>
+<line x1="1060" y1="105" x2="1060" y2="131" stroke="#6b6a63" stroke-width="1" opacity="1"/>
+<path d="M1032,96 q10,-12 0,-24" fill="#6b6a63" stroke="1.4" stroke-width="1" opacity="1"/>
+<path d="M1052,94 q10,-14 0,-28" fill="#6b6a63" stroke="1.4" stroke-width="1" opacity="1"/>
+<line x1="1012" y1="92" x2="1136" y2="142" stroke="#c0392b" stroke-width="5" opacity="1"/>
+<text x="80" y="268" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b6a63" text-anchor="start" font-weight="normal" letter-spacing="2" opacity="1">社康首诊，系统弹窗</text>
+<rect x="80" y="286" width="344" height="58" fill="#efe9da" stroke="#1f2a30" stroke-width="1.2" opacity="1" rx="6"/>
+<rect x="96" y="303" width="24" height="24" fill="none" stroke="#1f2a30" stroke-width="1.4" opacity="1" rx="3"/>
+<path d="M100,315 l7,8 l13,-15" fill="#2f6f9f" stroke="2.2" stroke-width="1" opacity="1"/>
+<text x="134" y="322" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#1f2a30" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">你吸烟吗？</text>
+<text x="404" y="322" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#2f6f9f" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">是</text>
+<rect x="80" y="356" width="344" height="58" fill="#efe9da" stroke="#1f2a30" stroke-width="1.2" opacity="1" rx="6"/>
+<rect x="96" y="373" width="24" height="24" fill="none" stroke="#1f2a30" stroke-width="1.4" opacity="1" rx="3"/>
+<path d="M100,385 l7,8 l13,-15" fill="#2f6f9f" stroke="2.2" stroke-width="1" opacity="1"/>
+<text x="134" y="392" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#1f2a30" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">一个月内打算戒烟吗？</text>
+<text x="404" y="392" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#2f6f9f" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">是</text>
+<rect x="80" y="426" width="344" height="58" fill="#efe9da" stroke="#1f2a30" stroke-width="1.2" opacity="1" rx="6"/>
+<rect x="96" y="443" width="24" height="24" fill="none" stroke="#1f2a30" stroke-width="1.4" opacity="1" rx="3"/>
+<path d="M100,455 l7,8 l13,-15" fill="#2f6f9f" stroke="2.2" stroke-width="1" opacity="1"/>
+<text x="134" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#1f2a30" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">愿意转诊到戒烟门诊吗？</text>
+<text x="404" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#2f6f9f" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">是</text>
+<line x1="100" y1="498" x2="100" y2="526" stroke="#1f2a30" stroke-width="1.4" opacity="1"/>
+<text x="112" y="522" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b6a63" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">两三分钟走完，愿意的往下转</text>
+<rect x="80" y="534" width="344" height="96" fill="none" stroke="#1f2a30" stroke-width="1.2" opacity="1" rx="6"/>
+<text x="98" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#1f2a30" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">戒烟门诊主诊医生</text>
+<text x="98" y="586" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b6a63" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">心理＋药物支持，建电子戒烟专案</text>
+<text x="98" y="614" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#c0392b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">随访：7 天／1 月／6 月／12 月</text>
+<text x="470" y="320" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#1f2a30" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">现在 265.8 万人（17.4%）</text>
+<text x="1120" y="320" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b6a63" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">2030 目标线 229.1 万（15%）</text>
+<rect x="470" y="338" width="650" height="40" fill="#2f6f9f" stroke="none" stroke-width="1" opacity="0.85" rx="0"/>
+<rect x="1030.2520692249811" y="338" width="89.74793077501886" height="40" fill="#c0392b" stroke="none" stroke-width="1" opacity="1" rx="0"/>
+<line x1="1030.2520692249811" y1="328" x2="1030.2520692249811" y2="424" stroke="#1f2a30" stroke-width="1.4" stroke-dasharray="5 4" opacity="1"/>
+<text x="750.1260346124906" y="376" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">线内的 229.1 万</text>
+<text x="1077.1260346124905" y="376" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">36.66</text>
+<text x="1030.2520692249811" y="446" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">要戒掉的 36.66 万人</text>
+<rect x="470" y="476" width="196" height="104" fill="#efe9da" stroke="#1f2a30" stroke-width="1.2" opacity="1" rx="6"/>
+<text x="484" y="518" font-family="Songti SC, STSong, Georgia, serif" font-size="32" fill="#2f6f9f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">17.4%</text>
+<text x="484" y="544" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1f2a30" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">2024 年吸烟率</text>
+<text x="484" y="566" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6a63" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">2023 年是 16.9%，往上 0.5 个点</text>
+<rect x="682" y="476" width="196" height="104" fill="#efe9da" stroke="#1f2a30" stroke-width="1.2" opacity="1" rx="6"/>
+<text x="696" y="518" font-family="Songti SC, STSong, Georgia, serif" font-size="32" fill="#2f6f9f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">25 / 933</text>
+<text x="696" y="544" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1f2a30" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">戒烟门诊／社康</text>
+<text x="696" y="566" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6a63" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">2.7% 的社康能挂到戒烟号</text>
+<rect x="894" y="476" width="196" height="104" fill="#efe9da" stroke="#1f2a30" stroke-width="1.2" opacity="1" rx="6"/>
+<text x="908" y="518" font-family="Songti SC, STSong, Georgia, serif" font-size="32" fill="#c0392b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">293 人</text>
+<text x="908" y="544" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1f2a30" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">每个工作日要戒掉</text>
+<text x="908" y="566" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6a63" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">摊到 933 家社康：78.6 人／年</text>
+<rect x="470" y="600" width="650" height="44" fill="none" stroke="#1f2a30" stroke-width="1.2" opacity="1" rx="4" stroke-dasharray="6 5"/>
+<text x="484" y="628" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#1f2a30" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">罚款：十年 875 万元，14.7 万人次 → 人均 49.6 元</text>
+<text x="1106" y="628" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#c0392b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">戒烟花了多少：没公开</text>
+<line x1="92" y1="690" x2="1108" y2="690" stroke="#1f2a30" stroke-width="1.4" opacity="1"/>
+<circle cx="92.0" cy="690" r="5.5" fill="#1f2a30"/>
+<text x="92.0" y="674" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1f2a30" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">1998.11</text>
+<text x="92.0" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6a63" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">条例 18 条</text>
+<text x="92.0" y="728" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6a63" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">罚 20 元</text>
+<circle cx="295.2" cy="690" r="5.5" fill="#1f2a30"/>
+<text x="295.2" y="674" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1f2a30" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2014.3</text>
+<text x="295.2" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6a63" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">室内全禁</text>
+<text x="295.2" y="728" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6a63" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">罚 50 元</text>
+<circle cx="498.4" cy="690" r="5.5" fill="#1f2a30"/>
+<text x="498.4" y="674" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1f2a30" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2019</text>
+<text x="498.4" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6a63" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">电子烟</text>
+<text x="498.4" y="728" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6a63" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">写进「吸烟」</text>
+<circle cx="701.6" cy="690" r="5.5" fill="#c0392b"/>
+<text x="701.6" y="674" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2025.6</text>
+<text x="701.6" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6a63" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">无烟场所</text>
+<text x="701.6" y="728" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6a63" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">地方标准</text>
+<circle cx="904.8" cy="690" r="5.5" fill="#c0392b"/>
+<text x="904.8" y="674" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2025.10</text>
+<text x="904.8" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6a63" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">社康戒烟</text>
+<text x="904.8" y="728" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6a63" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">工作方案</text>
+<circle cx="1108.0" cy="690" r="5.5" fill="#1f2a30"/>
+<text x="1108.0" y="674" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1f2a30" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2026.5</text>
+<text x="1108.0" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6a63" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">世界无烟日奖</text>
+<text x="1108.0" y="728" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6a63" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">深港口岸</text>
+<text x="80" y="766" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b6a63" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">数据：深圳市卫健委／市控烟办 2023—2026 年公开稿。266 万与 1527.5 万为本鱼按官方 36.66 万反推。</text>
+</svg>
