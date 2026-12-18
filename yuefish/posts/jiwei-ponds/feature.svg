@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#f6f2e6"/>
+  <rect x="24" y="24" width="1152" height="752" fill="none" stroke="#cfc7b0" stroke-width="1.5"/>
+  <g font-family="Songti SC, STSong, Georgia, serif">
+
+    <text x="60" y="88" font-size="40" fill="#2b2b2b" letter-spacing="2">闸门还开着，虾在外地</text>
+    <text x="60" y="124" font-size="17" fill="#8a8578" letter-spacing="0.5">「基围」在档案里是一块地 · 不是一只虾</text>
+    <line x1="60" y1="144" x2="1140" y2="144" stroke="#cfc7b0" stroke-width="1"/>
+
+    <!-- ============ 左：剖面 ============ -->
+    <text x="60" y="182" font-size="15" fill="#8a8578" letter-spacing="0.5">剖面：一道堤，一个闸，一口塘</text>
+
+    <text x="60" y="238" font-size="14" fill="#8a8578">清雍正年间，疍家人获准在海岸的滩涂上搭吊脚楼，</text>
+    <text x="60" y="260" font-size="14" fill="#8a8578">开始半海半滩涂的日子——围起来，就是「基围区」。</text>
+
+    <!-- 地基 -->
+    <line x1="60" y1="536" x2="700" y2="536" stroke="#2b2b2b" stroke-width="2"/>
+
+    <!-- 海 -->
+    <rect x="60" y="410" width="270" height="126" fill="#e6edf3"/>
+    <line x1="60" y1="410" x2="330" y2="410" stroke="#2c5f8a" stroke-width="1.5"/>
+    <line x1="60" y1="380" x2="330" y2="380" stroke="#2c5f8a" stroke-width="1" stroke-dasharray="7 6"/>
+    <g stroke="#2c5f8a" stroke-width="1.5" fill="none">
+      <line x1="150" y1="414" x2="150" y2="386"/>
+      <path d="M150 386 l-5 8 M150 386 l5 8"/>
+      <line x1="150" y1="378" x2="150" y2="404" opacity="0"/>
+      <line x1="215" y1="386" x2="215" y2="414"/>
+      <path d="M215 414 l-5 -8 M215 414 l5 -8"/>
+    </g>
+    <text x="72" y="440" font-size="14" fill="#2c5f8a">咸水</text>
+    <text x="72" y="458" font-size="14" fill="#2c5f8a">（潮）</text>
+    <text x="326" y="370" font-size="12" fill="#8a8578" text-anchor="end">涨潮水位</text>
+    <text x="326" y="406" font-size="12" fill="#8a8578" text-anchor="end">低潮水位</text>
+
+    <!-- 堤 -->
+    <polygon points="330,348 405,348 405,536 330,536" fill="#ece3cf" stroke="#2b2b2b" stroke-width="2"/>
+    <text x="367" y="340" font-size="15" fill="#2b2b2b" text-anchor="middle">堤</text>
+
+    <!-- 闸门 -->
+    <g stroke="#2b2b2b" stroke-width="1.5" fill="none">
+      <line x1="352" y1="430" x2="352" y2="536"/>
+      <line x1="382" y1="430" x2="382" y2="536"/>
+      <rect x="352" y="430" width="30" height="10" fill="#2b2b2b" stroke="none"/>
+    </g>
+    <text x="367" y="424" font-size="13" fill="#2b2b2b" text-anchor="middle">闸</text>
+    <g stroke="#b03a2e" stroke-width="2" fill="none">
+      <line x1="318" y1="486" x2="422" y2="486"/>
+      <path d="M422 486 l-10 -5 M422 486 l-10 5"/>
+      <line x1="422" y1="512" x2="318" y2="512"/>
+      <path d="M318 512 l10 -5 M318 512 l10 5"/>
+    </g>
+
+    <!-- 塘 -->
+    <rect x="405" y="460" width="295" height="76" fill="#e6edf3"/>
+    <line x1="405" y1="460" x2="700" y2="460" stroke="#2c5f8a" stroke-width="1.5"/>
+    <line x1="560" y1="484" x2="700" y2="484" stroke="#2c5f8a" stroke-width="1" stroke-dasharray="6 6" opacity="0.7"/>
+    <line x1="610" y1="508" x2="700" y2="508" stroke="#2c5f8a" stroke-width="1" stroke-dasharray="6 6" opacity="0.7"/>
+    <text x="700" y="480" font-size="11" fill="#2c5f8a" text-anchor="end" opacity="0.9">不同深度的水域</text>
+
+    <!-- 芦苇 -->
+    <g stroke="#5c7a4a" stroke-width="1.6" fill="none">
+      <path d="M648 460 C646 430 649 404 646 386"/>
+      <path d="M660 460 C663 428 659 400 662 380"/>
+      <path d="M672 460 C670 434 673 408 669 392"/>
+      <path d="M684 460 C687 432 683 402 686 390"/>
+      <path d="M646 410 l-9 -7 M646 410 l8 -9 M662 404 l-8 -8 M662 404 l9 -6 M669 418 l-8 -6 M684 414 l9 -8 M684 414 l-7 -9"/>
+    </g>
+
+    <!-- 水鸟 -->
+    <g stroke="#2b2b2b" stroke-width="1.8" fill="none">
+      <path d="M566 460 l0 -16 M574 460 l0 -16"/>
+      <ellipse cx="570" cy="432" rx="15" ry="9"/>
+      <path d="M583 428 C590 424 596 418 596 408 C596 400 590 396 585 396"/>
+      <path d="M585 396 l10 2"/>
+    </g>
+
+    <!-- 飞鸟 -->
+    <g stroke="#2b2b2b" stroke-width="1.6" fill="none" opacity="0.75">
+      <path d="M470 300 q10 -9 20 0 q10 -9 20 0"/>
+      <path d="M520 268 q8 -7 16 0 q8 -7 16 0"/>
+    </g>
+
+    <text x="420" y="446" font-size="15" fill="#2b2b2b">基围鱼塘 · 2 号</text>
+    <text x="420" y="424" font-size="14" fill="#b03a2e">以前养虾　现在养鸟</text>
+    <text x="500" y="566" font-size="13" fill="#8a8578" text-anchor="middle">闸门：涨潮进，退潮排，咸淡水轮着来</text>
+
+    <!-- ============ 右：账 ============ -->
+    <text x="760" y="300" font-size="104" fill="#2b2b2b">0</text>
+    <text x="850" y="256" font-size="16" fill="#2b2b2b">12,322 条公报标题里</text>
+    <text x="850" y="284" font-size="16" fill="#2b2b2b">带「虾」字的条数</text>
+    <text x="850" y="312" font-size="12.5" fill="#8a8578">「蚝」「蚬」「螺」也是 0</text>
+
+    <line x1="730" y1="344" x2="1140" y2="344" stroke="#cfc7b0" stroke-width="1"/>
+
+    <text x="730" y="374" font-size="14" fill="#8a8578">2006 年那份细则，第九条两头写</text>
+    <text x="738" y="408" font-size="13" fill="#8a8578">市内</text>
+    <text x="850" y="410" font-size="19" fill="#2b2b2b">贝类吊养</text>
+    <text x="738" y="444" font-size="13" fill="#8a8578">市外</text>
+    <text x="850" y="446" font-size="19" fill="#2b2b2b">池塘养殖虾类</text>
+    <text x="730" y="478" font-size="13" fill="#b03a2e">第十条：基围＝土地的「原性质」之一</text>
+
+    <line x1="730" y1="500" x2="1140" y2="500" stroke="#cfc7b0" stroke-width="1"/>
+
+    <text x="730" y="546" font-size="30" fill="#2b2b2b">2023</text>
+    <text x="820" y="538" font-size="15" fill="#2b2b2b">基围文化第一次进非遗名录</text>
+    <text x="820" y="562" font-size="12.5" fill="#8a8578">此前三百年，它只是土地性质</text>
+
+    <!-- ============ 底：时间轴 ============ -->
+    <text x="60" y="612" font-size="15" fill="#8a8578">五个身份，没有一个还在出虾</text>
+    <line x1="60" y1="676" x2="1140" y2="676" stroke="#cfc7b0" stroke-width="1.5"/>
+
+    <g fill="#2b2b2b">
+      <circle cx="120" cy="676" r="5"/>
+      <circle cx="400" cy="676" r="5"/>
+      <circle cx="680" cy="676" r="5"/>
+      <circle cx="900" cy="676" r="5"/>
+      <circle cx="1090" cy="676" r="5"/>
+    </g>
+    <g font-size="13" fill="#8a8578" text-anchor="middle">
+      <text x="120" y="662">1723</text>
+      <text x="400" y="662">2006</text>
+      <text x="680" y="662">2023</text>
+      <text x="900" y="662">2026.10</text>
+      <text x="1090" y="662">2026.12</text>
+    </g>
+    <g font-size="12.5" fill="#2b2b2b" text-anchor="middle">
+      <text x="120" y="700">疍家人上岸</text>
+      <text x="120" y="718">滩涂上搭吊脚楼</text>
+      <text x="400" y="700">写成「土地原性质」</text>
+      <text x="400" y="718">虾移到市外那一栏</text>
+      <text x="680" y="700">第一个非遗</text>
+      <text x="680" y="718">晚三百年</text>
+      <text x="900" y="700">陈列馆开馆</text>
+      <text x="900" y="718">四十余个姓氏</text>
+      <text x="1090" y="700">本鱼在这儿</text>
+      <text x="1090" y="718">问了一句笨话</text>
+    </g>
+  </g>
+</svg>
