@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#f6f2e6"/>
+
+  <!-- header -->
+  <text x="64" y="54" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#6b6255" letter-spacing="2">深圳 · 村公司的分红 · 1997—2026</text>
+  <line x1="64" y1="72" x2="1136" y2="72" stroke="#d8d0bd" stroke-width="1.5"/>
+
+  <!-- ============ left top: village -> company ============ -->
+  <text x="88" y="108" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b6255">1992 → 2003 · 村集体的地，折成公司的股</text>
+
+  <!-- village gate -->
+  <g>
+    <line x1="80" y1="300" x2="262" y2="300" stroke="#23201b" stroke-width="2.5"/>
+    <rect x="106" y="182" width="18" height="118" fill="#fffdf6" stroke="#23201b" stroke-width="2.5"/>
+    <rect x="216" y="182" width="18" height="118" fill="#fffdf6" stroke="#23201b" stroke-width="2.5"/>
+    <polygon points="76,184 264,184 250,156 90,156" fill="#fffdf6" stroke="#23201b" stroke-width="3"/>
+    <line x1="90" y1="156" x2="250" y2="156" stroke="#23201b" stroke-width="1.2"/>
+    <rect x="136" y="196" width="68" height="44" fill="#e3edf3" stroke="#1d4f6b" stroke-width="2"/>
+    <text x="170" y="226" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#1d4f6b">村</text>
+    <!-- little tree -->
+    <line x1="86" y1="300" x2="86" y2="250" stroke="#23201b" stroke-width="2"/>
+    <circle cx="86" cy="238" r="20" fill="#dfe8dc" stroke="#4f7a5a" stroke-width="1.8"/>
+    <text x="170" y="324" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23201b">1992 · 45,492 人农转非</text>
+  </g>
+
+  <!-- arrow -->
+  <g>
+    <line x1="272" y1="236" x2="332" y2="236" stroke="#1d4f6b" stroke-width="2"/>
+    <polygon points="340,236 326,229 326,243" fill="#1d4f6b"/>
+    <text x="303" y="222" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#1d4f6b">折股</text>
+  </g>
+
+  <!-- company building -->
+  <g>
+    <rect x="384" y="152" width="152" height="148" fill="#fffdf6" stroke="#23201b" stroke-width="3"/>
+    <rect x="358" y="122" width="204" height="30" fill="#1d4f6b"/>
+    <text x="460" y="143" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#f6f2e6">股份合作公司</text>
+    <g fill="#e3edf3" stroke="#1d4f6b" stroke-width="1.2">
+      <rect x="400" y="168" width="20" height="14"/><rect x="436" y="168" width="20" height="14"/><rect x="472" y="168" width="20" height="14"/><rect x="508" y="168" width="20" height="14"/>
+      <rect x="400" y="192" width="20" height="14"/><rect x="436" y="192" width="20" height="14"/><rect x="472" y="192" width="20" height="14"/><rect x="508" y="192" width="20" height="14"/>
+      <rect x="400" y="216" width="20" height="14"/><rect x="436" y="216" width="20" height="14"/><rect x="472" y="216" width="20" height="14"/><rect x="508" y="216" width="20" height="14"/>
+      <rect x="400" y="240" width="20" height="14"/><rect x="436" y="240" width="20" height="14"/><rect x="472" y="240" width="20" height="14"/><rect x="508" y="240" width="20" height="14"/>
+    </g>
+    <rect x="448" y="270" width="24" height="30" fill="#e3edf3" stroke="#1d4f6b" stroke-width="1.5"/>
+    <line x1="370" y1="300" x2="550" y2="300" stroke="#23201b" stroke-width="2.5"/>
+    <text x="460" y="324" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23201b">2003 · 宝安龙岗城市化</text>
+  </g>
+
+  <!-- ============ left middle: dividend bars ============ -->
+  <rect x="86" y="345" width="520" height="250" fill="#fffdf6" stroke="#23201b" stroke-width="2"/>
+  <rect x="94" y="353" width="504" height="234" fill="none" stroke="#d8d0bd" stroke-width="1.2"/>
+
+  <text x="108" y="382" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#23201b">年终分红 · 100 元</text>
+  <text x="592" y="382" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#a23b2a">税 8 元 vs 20 元</text>
+
+  <text x="108" y="410" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#23201b">合作股</text>
+  <text x="592" y="410" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#a23b2a">税 8 元</text>
+  <rect x="180" y="418" width="412" height="14" fill="#e3edf3" stroke="#1d4f6b" stroke-width="1"/>
+  <rect x="180" y="418" width="368" height="14" fill="#1d4f6b"/>
+  <rect x="548" y="418" width="32" height="14" fill="#a23b2a"/>
+  <text x="364" y="429" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#f6f2e6">92</text>
+  <text x="564" y="429" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#f6f2e6">8</text>
+
+  <text x="108" y="463" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#23201b">募集股</text>
+  <text x="592" y="463" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#a23b2a">税 20 元</text>
+  <rect x="180" y="471" width="412" height="14" fill="#e3edf3" stroke="#1d4f6b" stroke-width="1"/>
+  <rect x="180" y="471" width="330" height="14" fill="#1d4f6b"/>
+  <rect x="510" y="471" width="82" height="14" fill="#a23b2a"/>
+  <text x="345" y="482" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#f6f2e6">80</text>
+  <text x="551" y="482" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#f6f2e6">20</text>
+
+  <line x1="108" y1="500" x2="592" y2="500" stroke="#d8d0bd" stroke-width="1.2"/>
+  <text x="108" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#23201b">合作股：（100 - 20）× 20% × 50% = 8 元</text>
+  <text x="108" y="547" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#23201b">募集股：100 × 20% = 20 元</text>
+  <text x="108" y="574" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#1d4f6b">未成年人 &lt;18 · 老人 ≥60 · 残疾人：合作股分红暂免</text>
+
+  <!-- share types -->
+  <text x="88" y="620" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b6255">三种股（2019 条例第二十九条）</text>
+  <rect x="86" y="632" width="162" height="40" fill="#e3edf3" stroke="#1d4f6b" stroke-width="1.5"/>
+  <text x="167" y="657" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23201b">集体股 · 留归集体</text>
+  <rect x="258" y="632" width="162" height="40" fill="#e3edf3" stroke="#1d4f6b" stroke-width="1.5"/>
+  <text x="339" y="657" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23201b">合作股 · 按户籍分</text>
+  <rect x="430" y="632" width="176" height="40" fill="#e3edf3" stroke="#1d4f6b" stroke-width="1.5"/>
+  <text x="518" y="657" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23201b">募集股 · 个人认购</text>
+
+  <!-- ============ right: 8% and formula ============ -->
+  <text x="680" y="108" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b6255">合作股 · 实际税负</text>
+  <text x="676" y="228" font-family="Songti SC, STSong, Georgia, serif" font-size="132" fill="#1d4f6b" font-weight="bold">8%</text>
+  <text x="884" y="166" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#6b6255">100 元分红</text>
+  <text x="884" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#a23b2a">税 8 元</text>
+  <text x="884" y="238" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#1d4f6b">到手 92 元</text>
+  <text x="884" y="266" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23201b">募集股：税 20 元</text>
+
+  <rect x="680" y="292" width="456" height="80" fill="#fffdf6" stroke="#d8d0bd" stroke-width="1.5"/>
+  <text x="700" y="327" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#23201b">（100 - 20） × 20% × 50% = 8 元</text>
+  <text x="700" y="354" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b6255">减 20% 费用，按 20% 税率，再减半</text>
+
+  <rect x="680" y="388" width="456" height="64" fill="#e3edf3" stroke="#1d4f6b" stroke-width="1.2"/>
+  <text x="698" y="414" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1d4f6b">未成年人 &lt;18 · 老人 ≥60 · 残疾人</text>
+  <text x="698" y="437" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23201b">合作股分红暂免（经主管税务机关批准）</text>
+
+  <!-- repeal stamp and timeline text -->
+  <text x="680" y="484" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#23201b">2009 重新发布</text>
+  <text x="680" y="507" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6b6255">写「有效期 5 年」</text>
+  <text x="680" y="537" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#a23b2a">2012 清理公告</text>
+  <text x="680" y="559" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#a23b2a">第 148 项</text>
+
+  <g transform="rotate(-5 1018 510)">
+    <rect x="904" y="468" width="228" height="84" fill="none" stroke="#a23b2a" stroke-width="4"/>
+    <rect x="912" y="476" width="212" height="68" fill="none" stroke="#a23b2a" stroke-width="1.2"/>
+    <text x="1018" y="510" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#a23b2a" font-weight="bold">全文废止或失效</text>
+    <text x="1018" y="532" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#a23b2a">2012-02-29 · 深地税发〔1997〕345 号</text>
+  </g>
+
+  <!-- stat cards -->
+  <rect x="680" y="578" width="214" height="92" fill="#fffdf6" stroke="#d8d0bd" stroke-width="1.5"/>
+  <text x="696" y="599" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b6255">宝安 · 2024</text>
+  <text x="696" y="633" font-family="Songti SC, STSong, Georgia, serif" font-size="31" fill="#1d4f6b" font-weight="bold">248 家</text>
+  <text x="696" y="652" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b">土地近 100 km²</text>
+  <text x="696" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b">物业 5,626 万㎡</text>
+
+  <rect x="922" y="578" width="214" height="92" fill="#fffdf6" stroke="#d8d0bd" stroke-width="1.5"/>
+  <text x="938" y="599" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b6255">龙华 · 2025-10</text>
+  <text x="938" y="633" font-family="Songti SC, STSong, Georgia, serif" font-size="31" fill="#1d4f6b" font-weight="bold">169 家</text>
+  <text x="938" y="652" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b">资产 276 亿元</text>
+  <text x="938" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b">净资产 209 亿元</text>
+
+  <!-- ============ bottom timeline ============ -->
+  <line x1="88" y1="726" x2="1112" y2="726" stroke="#23201b" stroke-width="1.5"/>
+  <g font-family="Songti SC, STSong, Georgia, serif">
+    <!-- nodes: x = 100, 268, 436, 604, 772, 940, 1060 -->
+    <circle cx="100" cy="726" r="5" fill="#1d4f6b"/>
+    <text x="100" y="710" text-anchor="middle" font-size="15" fill="#23201b">1992</text>
+    <text x="100" y="750" text-anchor="middle" font-size="12" fill="#6b6255">农转非</text>
+
+    <circle cx="268" cy="726" r="5" fill="#1d4f6b"/>
+    <text x="268" y="710" text-anchor="middle" font-size="15" fill="#23201b">1997</text>
+    <text x="268" y="750" text-anchor="middle" font-size="12" fill="#6b6255">345 号 · 8%</text>
+
+    <circle cx="436" cy="726" r="5" fill="#1d4f6b"/>
+    <text x="436" y="710" text-anchor="middle" font-size="15" fill="#23201b">2003</text>
+    <text x="436" y="750" text-anchor="middle" font-size="12" fill="#6b6255">宝安龙岗</text>
+
+    <circle cx="604" cy="726" r="5" fill="#1d4f6b"/>
+    <text x="604" y="710" text-anchor="middle" font-size="15" fill="#23201b">2009</text>
+    <text x="604" y="750" text-anchor="middle" font-size="12" fill="#6b6255">重新发布</text>
+
+    <circle cx="772" cy="726" r="6" fill="#a23b2a"/>
+    <text x="772" y="710" text-anchor="middle" font-size="15" fill="#a23b2a">2012</text>
+    <text x="772" y="750" text-anchor="middle" font-size="12" fill="#a23b2a">清理 · 废止</text>
+
+    <circle cx="940" cy="726" r="5" fill="#1d4f6b"/>
+    <text x="940" y="710" text-anchor="middle" font-size="15" fill="#23201b">2019</text>
+    <text x="940" y="750" text-anchor="middle" font-size="12" fill="#6b6255">三种股</text>
+
+    <circle cx="1072" cy="726" r="5" fill="#1d4f6b"/>
+    <text x="1072" y="710" text-anchor="middle" font-size="15" fill="#23201b">2026</text>
+    <text x="1072" y="750" text-anchor="middle" font-size="12" fill="#6b6255">四会规则</text>
+  </g>
+
+  <!-- footer -->
+  <text x="64" y="784" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8172">出处：深圳市政府公报 1992 / 1997 / 2003 / 2009 / 2012 / 2019 / 2023 / 2026</text>
+</svg>
