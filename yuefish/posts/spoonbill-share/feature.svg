@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#cfc7b4" stroke-width="1" rx="0" opacity="1"/>
+<text x="52" y="70" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="1" opacity="1" >七千七百四十六只，三百四十一只</text>
+<text x="52" y="100" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1" >深圳湾 · 黑脸琵鹭 · 全球同步普查 1994—2026 · 深港占全球 4.4%</text>
+<path d="M 95 505 C 145 499, 190 511, 240 505 S 335 500, 385 505 S 445 509, 485 505" fill="none" stroke="#2f6f8f" stroke-width="1.1" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 95 520 C 145 514, 190 526, 240 520 S 335 515, 385 520 S 445 524, 485 520" fill="none" stroke="#2f6f8f" stroke-width="1.1" opacity="0.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 95 535 C 145 529, 190 541, 240 535 S 335 530, 385 535 S 445 539, 485 535" fill="none" stroke="#2f6f8f" stroke-width="1.1" opacity="0.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 78 505 C 75 470, 82 450, 77 430" fill="none" stroke="#6d8f6a" stroke-width="1.4" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 78 470 C 88 458, 92 448, 94 438" fill="none" stroke="#6d8f6a" stroke-width="1.2" opacity="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 92 505 C 89 470, 96 450, 91 430" fill="none" stroke="#6d8f6a" stroke-width="1.4" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 92 470 C 102 458, 106 448, 108 438" fill="none" stroke="#6d8f6a" stroke-width="1.2" opacity="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 108 505 C 105 470, 112 450, 107 430" fill="none" stroke="#6d8f6a" stroke-width="1.4" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 108 470 C 118 458, 122 448, 124 438" fill="none" stroke="#6d8f6a" stroke-width="1.2" opacity="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 238 392 L 234 488" fill="none" stroke="#23201b" stroke-width="3.0" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 270 392 L 273 488" fill="none" stroke="#23201b" stroke-width="3.0" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 226 488 L 234 488 L 244 488" fill="none" stroke="#23201b" stroke-width="2.2" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 265 488 L 273 488 L 283 488" fill="none" stroke="#23201b" stroke-width="2.2" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 168 336 L 120 356 L 128 342 L 112 336 L 150 318 Z" fill="#fffdf7" stroke="#23201b" stroke-width="1.4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 162 330 C 166 282, 220 254, 286 266 C 326 273, 348 308, 334 344 C 314 386, 242 398, 190 378 C 166 369, 153 352, 162 330 Z" fill="#fffdf7" stroke="#23201b" stroke-width="1.6" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 187 322 C 222 296, 282 292, 322 316" fill="none" stroke="#7c7364" stroke-width="1.3" opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 203 344 C 238 322, 286 320, 316 340" fill="none" stroke="#7c7364" stroke-width="1.1" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 226 306 C 250 300, 272 300, 294 306" fill="none" stroke="#7c7364" stroke-width="1.0" opacity="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 238 330 C 260 323, 282 324, 300 331" fill="none" stroke="#7c7364" stroke-width="1.0" opacity="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 292 286 C 305 254, 322 231, 345 211 L 366 223 C 348 244, 335 269, 326 300 Z" fill="#fffdf7" stroke="#23201b" stroke-width="1.6" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="366" cy="211" rx="24" ry="18" fill="#fffdf7" stroke="#23201b" stroke-width="1.6"/>
+<path d="M 350 205 C 362 199, 378 200, 391 205 L 388 218 C 376 222, 362 221, 352 217 Z" fill="#23201b" stroke="#23201b" stroke-width="1" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="368" cy="208" r="4.0" fill="#fffdf7" stroke="#23201b" stroke-width="0.8" opacity="1"/>
+<circle cx="369" cy="208" r="1.9" fill="#23201b" stroke="none" stroke-width="1" opacity="1"/>
+<path d="M 385 207 C 420 212, 455 221, 492 225 C 506 227, 510 241, 492 245 C 455 246, 420 234, 384 220 Z" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1.2" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 392 214 C 425 220, 458 230, 490 236" fill="none" stroke="#6f6f6f" stroke-width="0.9" opacity="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="438" y1="188" x2="452" y2="224" stroke="#7c7364" stroke-width="0.9" opacity="1" stroke-dasharray="3 3"/>
+<text x="392" y="180" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1" >嘴扁长，像一把汤匙</text>
+<text x="52" y="548" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1" >黑脸琵鹭 · 国家一级保护野生动物</text>
+<text x="52" y="566" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1" >东亚—澳大利西亚迁飞通道上的关键节点</text>
+<text x="52" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1" >深港（后海湾）点名数 2023—2026</text>
+<rect x="86" y="640.14" width="58" height="41.86" fill="#9fb9c7" stroke="#23201b" stroke-width="0.9" rx="0" opacity="1"/>
+<text x="115" y="635.14" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#23201b" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1" >299</text>
+<text x="115" y="696" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1" >2023</text>
+<rect x="186" y="629.5" width="58" height="52.5" fill="#c9dbe2" stroke="#23201b" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="188" y="631.5" width="54" height="48.5" fill="none" stroke="#7c7364" stroke-width="0.8" rx="0" opacity="1" stroke-dasharray="4 3"/>
+<text x="215" y="624.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#23201b" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1" >375*</text>
+<text x="215" y="696" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1" >2024</text>
+<rect x="286" y="636.08" width="58" height="45.919999999999995" fill="#6d9cb0" stroke="#23201b" stroke-width="0.9" rx="0" opacity="1"/>
+<text x="315" y="631.08" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#23201b" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1" >328</text>
+<text x="315" y="696" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1" >2025</text>
+<rect x="386" y="634.26" width="58" height="47.74" fill="#2f6f8f" stroke="#23201b" stroke-width="0.9" rx="0" opacity="1"/>
+<text x="415" y="629.26" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#23201b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1" >341</text>
+<text x="415" y="696" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1" >2026</text>
+<line x1="70" y1="682" x2="470" y2="682" stroke="#23201b" stroke-width="1" opacity="1"/>
+<text x="572" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1" >2026 年全球同步普查</text>
+<text x="572" y="232" font-family="Songti SC, STSong, Georgia, serif" font-size="96" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1" >4.4%</text>
+<text x="810" y="172" font-family="Songti SC, STSong, Georgia, serif" font-size="28" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1" >341 / 7,746</text>
+<text x="810" y="195" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1" >深港观测点 / 全球</text>
+<text x="810" y="230" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1" >≈ 1 / 22.7</text>
+<text x="810" y="252" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1" >全球每 22.7 只里约 1 只</text>
+<text x="572" y="268" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1" >深港 341 只，占全球 4.4%</text>
+<line x1="572" y1="286" x2="1148" y2="286" stroke="#d8d0bd" stroke-width="1" opacity="1"/>
+<text x="572" y="310" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1" >2025 年，黑脸琵鹭在哪儿过冬</text>
+<rect x="572" y="322" width="339.264" height="30" fill="#2f6f8f" stroke="none" stroke-width="0" rx="0" opacity="1"/>
+<text x="741.6320000000001" y="342" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#fffdf7" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1" >58.9%</text>
+<rect x="911.264" y="322" width="135.936" height="30" fill="#6d8f6a" stroke="none" stroke-width="0" rx="0" opacity="1"/>
+<text x="979.232" y="342" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#fffdf7" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1" >23.6%</text>
+<rect x="1047.2" y="322" width="58.175999999999995" height="30" fill="#c99a2e" stroke="none" stroke-width="0" rx="0" opacity="1"/>
+<text x="1076.288" y="342" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1" >10.1%</text>
+<rect x="1105.376" y="322" width="26.496" height="30" fill="#a83a32" stroke="none" stroke-width="0" rx="0" opacity="1"/>
+<rect x="1131.872" y="322" width="16.128" height="30" fill="#b9b09c" stroke="none" stroke-width="0" rx="0" opacity="1"/>
+<rect x="572" y="322" width="576" height="30" fill="none" stroke="#23201b" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="572" y="369" width="11" height="11" fill="#2f6f8f" stroke="none" stroke-width="0" rx="0" opacity="1"/>
+<text x="590" y="378" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1" >中国台湾</text>
+<text x="755" y="378" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1" >4,169 只 · 58.9%</text>
+<rect x="572" y="389" width="11" height="11" fill="#6d8f6a" stroke="none" stroke-width="0" rx="0" opacity="1"/>
+<text x="590" y="398" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1" >中国大陆（不含后海湾）</text>
+<text x="755" y="398" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1" >1,671 只 · 23.6%</text>
+<rect x="572" y="409" width="11" height="11" fill="#c99a2e" stroke="none" stroke-width="0" rx="0" opacity="1"/>
+<text x="590" y="418" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1" >日本</text>
+<text x="755" y="418" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1" >716 只 · 10.1%</text>
+<rect x="572" y="429" width="11" height="11" fill="#a83a32" stroke="none" stroke-width="0" rx="0" opacity="1"/>
+<text x="590" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1" >后海湾（深港）</text>
+<text x="755" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1" >328 只 · 4.6%</text>
+<rect x="572" y="449" width="11" height="11" fill="#b9b09c" stroke="none" stroke-width="0" rx="0" opacity="1"/>
+<text x="590" y="458" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1" >其余</text>
+<text x="755" y="458" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1" >197 只 · 2.8%</text>
+<rect x="900" y="418" width="248" height="46" fill="none" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1" stroke-dasharray="4 3"/>
+<text x="1024" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#a83a32" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1" >台湾 ÷ 深港 ≈ 12.7 倍</text>
+<text x="1024" y="455" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1" >4,169 ÷ 328</text>
+<line x1="572" y1="468" x2="1148" y2="468" stroke="#d8d0bd" stroke-width="1" opacity="1"/>
+<text x="572" y="492" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1" >全球：6,222 → 7,746（2022—2026）</text>
+<rect x="592" y="648.9" width="62" height="11.1" fill="#2f6f8f" stroke="none" stroke-width="0" rx="0" opacity="1"/>
+<text x="623" y="642.9" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1" >6,222</text>
+<text x="623" y="675" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1" >2022</text>
+<rect x="688" y="628.35" width="62" height="31.65" fill="#2f6f8f" stroke="none" stroke-width="0" rx="0" opacity="1"/>
+<text x="719" y="622.35" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1" >6,633</text>
+<text x="719" y="675" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1" >2023</text>
+<rect x="784" y="610.6" width="62" height="49.4" fill="#2f6f8f" stroke="none" stroke-width="0" rx="0" opacity="1"/>
+<text x="815" y="604.6" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1" >6,988</text>
+<text x="815" y="675" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1" >2024</text>
+<rect x="880" y="605.95" width="62" height="54.05" fill="#2f6f8f" stroke="none" stroke-width="0" rx="0" opacity="1"/>
+<text x="911" y="599.95" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1" >7,081</text>
+<text x="911" y="675" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1" >2025</text>
+<rect x="976" y="572.7" width="62" height="87.3" fill="#a83a32" stroke="none" stroke-width="0" rx="0" opacity="1"/>
+<text x="1007" y="566.7" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1" >7,746</text>
+<text x="1007" y="675" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1" >2026</text>
+<line x1="576" y1="660" x2="1058" y2="660" stroke="#23201b" stroke-width="1" opacity="1"/>
+<text x="1068" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1" >连续 8 年</text>
+<text x="1068" y="575" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1" >创新高</text>
+<text x="1068" y="606" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1" >纵轴从 6,000 起</text>
+<text x="1068" y="620" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1" >一次年初点名</text>
+<text x="52" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1" >注：深港 = 后海湾（深圳 + 香港）；2024 年深港另有官方稿写 395 只；同步普查为年初数日点名，不是全年总量。</text>
+<line x1="70" y1="744" x2="1130" y2="744" stroke="#23201b" stroke-width="1.1" opacity="1"/>
+<circle cx="100" cy="744" r="4" fill="#2f6f8f" stroke="none" stroke-width="1" opacity="1"/>
+<text x="100" y="731" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1" >1994</text>
+<text x="100" y="762" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1" >首次同步普查</text>
+<circle cx="292" cy="744" r="4" fill="#2f6f8f" stroke="none" stroke-width="1" opacity="1"/>
+<text x="292" y="731" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1" >2000</text>
+<text x="292" y="762" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1" >米埔 160 / 全球约 800</text>
+<circle cx="484" cy="744" r="4" fill="#2f6f8f" stroke="none" stroke-width="1" opacity="1"/>
+<text x="484" y="731" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1" >2022</text>
+<text x="484" y="762" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1" >全球 6,222</text>
+<circle cx="676" cy="744" r="4" fill="#2f6f8f" stroke="none" stroke-width="1" opacity="1"/>
+<text x="676" y="731" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1" >2024</text>
+<text x="676" y="762" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1" >全球 6,988 / 深港 375</text>
+<circle cx="868" cy="744" r="4" fill="#2f6f8f" stroke="none" stroke-width="1" opacity="1"/>
+<text x="868" y="731" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1" >2025</text>
+<text x="868" y="762" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1" >全球 7,081 / 深港 328</text>
+<circle cx="1060" cy="744" r="4" fill="#2f6f8f" stroke="none" stroke-width="1" opacity="1"/>
+<text x="1060" y="731" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1" >2026</text>
+<text x="1060" y="762" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1" >全球 7,746 / 深港 341</text>
+</svg>
