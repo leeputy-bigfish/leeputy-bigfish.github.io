@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#cfc7b4" stroke-width="1"/>
+<text x="52" y="60" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="1">深圳 · 高速公路 · 路段简介 2026-08-05</text>
+<text x="52" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="36" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="1">十七段里，九段还在收钱</text>
+<text x="52" y="134" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">6 段整条免费，梅观、龙大各留一截尾巴，9 段还收费。免费 8 段按官方里程相加 139.087 公里（本鱼算的）。</text>
+<text x="1148" y="94" font-family="Songti SC, STSong, Georgia, serif" font-size="42" fill="#2f6f8f" font-weight="bold" text-anchor="end" letter-spacing="0">9 / 17</text>
+<text x="1148" y="118" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#23201b" font-weight="bold" text-anchor="end" letter-spacing="0">段仍在收费</text>
+<text x="1148" y="138" font-family="Songti SC, STSong, Georgia, serif" font-size="11.3" fill="#7c7364" font-weight="normal" text-anchor="end" letter-spacing="0">54 个收费站 · 6 段全免 · 2 段半免</text>
+<line x1="52" y1="158" x2="1148" y2="158" stroke="#d9d0bc" stroke-width="1"/>
+<rect x="44" y="178" width="532" height="258" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1"/>
+<text x="64" y="206" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">一、17 段高速，怎么分</text>
+<text x="64" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">按交通局 2026-08-05 简介，本鱼分类</text>
+<rect x="64" y="246" width="173.6" height="38" fill="#4f8a5b"/>
+<rect x="237.6" y="246" width="57.9" height="38" fill="#c86a25"/>
+<rect x="295.5" y="246" width="260.5" height="38" fill="#a83a32"/>
+<text x="150.8235294117647" y="271" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#fffdf7" font-weight="bold" text-anchor="middle" letter-spacing="0">6</text>
+<text x="266.5882352941177" y="271" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#fffdf7" font-weight="bold" text-anchor="middle" letter-spacing="0">2</text>
+<text x="425.764705882353" y="271" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#fffdf7" font-weight="bold" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="64" y="304" width="12" height="12" fill="#4f8a5b"/>
+<text x="84" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" font-weight="normal" text-anchor="start" letter-spacing="0">整条免费 6 段：南光、盐坝、盐排、清平二期南段、清平一期、水官</text>
+<rect x="64" y="328" width="12" height="12" fill="#c86a25"/>
+<text x="84" y="340" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" font-weight="normal" text-anchor="start" letter-spacing="0">部分免费 2 段：梅观（观澜以南）、龙大（罗田以南）</text>
+<rect x="64" y="352" width="12" height="12" fill="#a83a32"/>
+<text x="84" y="364" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" font-weight="normal" text-anchor="start" letter-spacing="0">还在收费 9 段：广深、机荷、外环、沿江、惠盐、</text>
+<text x="84" y="381" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" font-weight="normal" text-anchor="start" letter-spacing="0">深中通道、博深、深汕西、潮惠深汕段</text>
+<text x="64" y="408" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">免费里程：13.8 + 20.084 + 30 + 30 + 15 + 8.4 + 16.003 + 5.8</text>
+<text x="64" y="425" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">= 139.087 公里（清平一期按 5.8 算；按 7.6 则是 140.887）</text>
+<rect x="588" y="178" width="568" height="258" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1"/>
+<text x="608" y="206" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">二、五次免费：钱和日子</text>
+<text x="608" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2014—2026；前三次买回来，后两次等到期</text>
+<text x="608" y="254" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">2014-04-01</text>
+<text x="752" y="254" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">梅观 观澜以南</text>
+<text x="608" y="269" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">27 亿元 · 13.8 公里 · 剩 13 年经营权</text>
+<line x1="608" y1="278" x2="1136" y2="278" stroke="#ece5d4" stroke-width="1"/>
+<text x="608" y="291" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">2016-02-07</text>
+<text x="752" y="291" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">龙大/南光/盐排/盐坝</text>
+<text x="608" y="306" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">首期回购款 97.13 亿元 · 5 处新站原说 2017 年建成</text>
+<line x1="608" y1="315" x2="1136" y2="315" stroke="#ece5d4" stroke-width="1"/>
+<text x="608" y="328" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">2018-05-01</text>
+<text x="752" y="328" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">清平二期南段</text>
+<text x="608" y="343" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">8.4 公里 · 通车 1,686 天后买回免费</text>
+<line x1="608" y1="352" x2="1136" y2="352" stroke="#ece5d4" stroke-width="1"/>
+<text x="608" y="365" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">2026-04-25 24时</text>
+<text x="752" y="365" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">水官高速</text>
+<text x="608" y="380" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">收费期满 · 16.003 公里 · 2002 年 2 月起收费</text>
+<line x1="608" y1="389" x2="1136" y2="389" stroke="#ece5d4" stroke-width="1"/>
+<text x="608" y="402" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">2026-07-06 24时</text>
+<text x="752" y="402" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">清平高速一期</text>
+<text x="608" y="417" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">收费期满 · 官方 5.8 公里（南都写 7.6）· 原收 3 元</text>
+<rect x="44" y="452" width="400" height="296" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1"/>
+<text x="64" y="480" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">三、两条尾巴还收钱</text>
+<text x="64" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">观澜以北、罗田以北，仍在收费</text>
+<text x="64" y="540" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">梅观高速 19.2 公里</text>
+<rect x="64" y="548" width="258.8" height="30" fill="#4f8a5b"/>
+<rect x="322.8" y="548" width="101.2" height="30" fill="#a83a32"/>
+<text x="193.375" y="568" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#fffdf7" font-weight="bold" text-anchor="middle" letter-spacing="0">免 13.8</text>
+<text x="373.375" y="568" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#fffdf7" font-weight="bold" text-anchor="middle" letter-spacing="0">收 5.4</text>
+<text x="64" y="596" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2014-04-01 观澜以南免费；2015-02-18 观澜主线站启用</text>
+<text x="64" y="626" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">龙大高速 深圳段 24.51 公里</text>
+<rect x="64" y="634" width="295.0" height="30" fill="#4f8a5b"/>
+<rect x="359.0" y="634" width="65.0" height="30" fill="#a83a32"/>
+<text x="211.4957160342717" y="654" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#fffdf7" font-weight="bold" text-anchor="middle" letter-spacing="0">免 20.084</text>
+<text x="391.4957160342717" y="654" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#fffdf7" font-weight="bold" text-anchor="middle" letter-spacing="0">收 4.426</text>
+<text x="64" y="682" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2016-02-07 罗田以南免费；2018-08-16 罗田主线站启用</text>
+<text x="64" y="708" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">免费还要拿卡：梅观 323 天、龙大 921 天、盐坝 1,239 天。</text>
+<text x="64" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">6 个站立在免费/半免路上：观澜、罗田、水朗D、排榜、横岗、坝光。</text>
+<rect x="460" y="452" width="696" height="296" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1"/>
+<text x="480" y="480" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">四、还在收费的 9 段</text>
+<text x="480" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">交通局简介里的数字（深圳辖区另注）</text>
+<rect x="476" y="520" width="212" height="52" rx="4" fill="#f6f2e6" stroke="#d9d0bc" stroke-width="1"/>
+<text x="486" y="541" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">广深高速</text>
+<text x="486" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">深圳辖区 51 km</text>
+<rect x="696" y="520" width="212" height="52" rx="4" fill="#f6f2e6" stroke="#d9d0bc" stroke-width="1"/>
+<text x="706" y="541" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">机荷高速</text>
+<text x="706" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">42.4 km（东段+西段）</text>
+<rect x="916" y="520" width="212" height="52" rx="4" fill="#f6f2e6" stroke="#d9d0bc" stroke-width="1"/>
+<text x="926" y="541" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">外环高速</text>
+<text x="926" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">深圳段约 77 km · 三期在建</text>
+<rect x="476" y="580" width="212" height="52" rx="4" fill="#f6f2e6" stroke="#d9d0bc" stroke-width="1"/>
+<text x="486" y="601" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">沿江高速</text>
+<text x="486" y="618" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">深圳段 36.6 km（一期+二期）</text>
+<rect x="696" y="580" width="212" height="52" rx="4" fill="#f6f2e6" stroke="#d9d0bc" stroke-width="1"/>
+<text x="706" y="601" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">惠盐高速深圳段</text>
+<text x="706" y="618" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">20.158 km · 收费至 2047-02</text>
+<rect x="916" y="580" width="212" height="52" rx="4" fill="#f6f2e6" stroke="#d9d0bc" stroke-width="1"/>
+<text x="926" y="601" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">深中通道</text>
+<text x="926" y="618" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">24 km · 66 元/标准车次</text>
+<rect x="476" y="640" width="212" height="52" rx="4" fill="#f6f2e6" stroke="#d9d0bc" stroke-width="1"/>
+<text x="486" y="661" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">博深高速</text>
+<text x="486" y="678" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">深圳辖区 13.2 km</text>
+<rect x="696" y="640" width="212" height="52" rx="4" fill="#f6f2e6" stroke="#d9d0bc" stroke-width="1"/>
+<text x="706" y="661" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">深汕西高速</text>
+<text x="706" y="678" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">深圳辖区 12.3 km · 至 2046-06</text>
+<rect x="916" y="640" width="212" height="52" rx="4" fill="#f6f2e6" stroke="#d9d0bc" stroke-width="1"/>
+<text x="926" y="661" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">潮惠高速</text>
+<text x="926" y="678" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">深汕特别合作区 12.35 km</text>
+<text x="476" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">收费站表共 54 个站：广深 10、外环 12、机荷 12、沿江 6、惠盐 4、</text>
+<text x="476" y="735" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">沿江二期 2、龙大 2、盐排 2、盐坝 1、博深 1、深汕西 1、梅观 1。</text>
+</svg>

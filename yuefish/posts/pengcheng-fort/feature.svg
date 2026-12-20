@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#cfc7b4" stroke-width="1"/>
+<text x="52" y="62" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="1">深圳 · 大鹏所城 · 1394—2026</text>
+<text x="52" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="1">地图不像鸟，深圳还是叫了鹏城</text>
+<text x="52" y="132" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">深圳别名「鹏城」来自大鹏守御千户所城，不是地图形状。1394 年开筑；编制 1,120 人，县志记实驻 223 名。</text>
+<text x="1148" y="84" font-family="Songti SC, STSong, Georgia, serif" font-size="44" fill="#a83a32" font-weight="bold" text-anchor="end" letter-spacing="0">632</text>
+<text x="1148" y="110" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7c7364" font-weight="normal" text-anchor="end" letter-spacing="0">年 · 1394 → 2026</text>
+<text x="1148" y="132" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b" font-weight="bold" text-anchor="end" letter-spacing="0">2001-06-25 国保 → 今天 9,309 天</text>
+<line x1="52" y1="150" x2="1148" y2="150" stroke="#d9d0bc" stroke-width="1"/>
+<rect x="44" y="170" width="540" height="430" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1"/>
+<text x="64" y="198" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">一、一座所城的平面</text>
+<text x="64" y="220" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">东西 345 米、南北 285 米；现存东、南、西三门，北门封堵</text>
+<polygon points="131,238 379,238 419,519 91,519" fill="none" stroke="#2f6f8f" stroke-width="1.4" stroke-dasharray="6 4" opacity="0.75"/>
+<polygon points="150,255 360,255 400,500 110,500" fill="#f1ead8" stroke="#23201b" stroke-width="2.4"/>
+<line x1="255" y1="262" x2="255" y2="493" stroke="#9b9282" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="140" y1="378" x2="385" y2="378" stroke="#9b9282" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="143" y="248" width="14" height="14" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="1.6"/>
+<rect x="353" y="248" width="14" height="14" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="1.6"/>
+<rect x="393" y="493" width="14" height="14" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="1.6"/>
+<rect x="103" y="493" width="14" height="14" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="1.6"/>
+<circle cx="192.0" cy="255.0" r="2.6" fill="#2f6f8f"/>
+<circle cx="234.0" cy="255.0" r="2.6" fill="#2f6f8f"/>
+<circle cx="276.0" cy="255.0" r="2.6" fill="#2f6f8f"/>
+<circle cx="318.0" cy="255.0" r="2.6" fill="#2f6f8f"/>
+<circle cx="368.0" cy="304.0" r="2.6" fill="#2f6f8f"/>
+<circle cx="376.0" cy="353.0" r="2.6" fill="#2f6f8f"/>
+<circle cx="384.0" cy="402.0" r="2.6" fill="#2f6f8f"/>
+<circle cx="392.0" cy="451.0" r="2.6" fill="#2f6f8f"/>
+<circle cx="342.0" cy="500.0" r="2.6" fill="#2f6f8f"/>
+<circle cx="284.0" cy="500.0" r="2.6" fill="#2f6f8f"/>
+<circle cx="226.0" cy="500.0" r="2.6" fill="#2f6f8f"/>
+<circle cx="168.0" cy="500.0" r="2.6" fill="#2f6f8f"/>
+<circle cx="118.0" cy="451.0" r="2.6" fill="#2f6f8f"/>
+<circle cx="126.0" cy="402.0" r="2.6" fill="#2f6f8f"/>
+<circle cx="134.0" cy="353.0" r="2.6" fill="#2f6f8f"/>
+<circle cx="142.0" cy="304.0" r="2.6" fill="#2f6f8f"/>
+<rect x="245" y="493" width="20" height="14" rx="2" fill="#4f8a5b"/>
+<text x="255" y="535" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#4f8a5b" font-weight="bold" text-anchor="middle" letter-spacing="0">南门</text>
+<rect x="373" y="370" width="14" height="18" rx="2" fill="#4f8a5b"/>
+<text x="420" y="385" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#4f8a5b" font-weight="bold" text-anchor="start" letter-spacing="0">东门</text>
+<rect x="118" y="370" width="14" height="18" rx="2" fill="#4f8a5b"/>
+<text x="90" y="385" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#4f8a5b" font-weight="bold" text-anchor="end" letter-spacing="0">西门</text>
+<rect x="245" y="248" width="20" height="14" rx="2" fill="#f6f2e6" stroke="#a83a32" stroke-width="1.4" stroke-dasharray="3 2"/>
+<line x1="243" y1="246" x2="267" y2="262" stroke="#a83a32" stroke-width="1.5"/>
+<line x1="267" y1="246" x2="243" y2="262" stroke="#a83a32" stroke-width="1.5"/>
+<text x="255" y="232" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#a83a32" font-weight="bold" text-anchor="middle" letter-spacing="0">北门（明嘉靖封堵）</text>
+<text x="255" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#2f6f8f" font-weight="normal" text-anchor="middle" letter-spacing="0">护城河：周回 398 丈 ≈ 1,327 米</text>
+<text x="120" y="470" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">雉堞 654</text>
+<text x="320" y="290" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">警铺 16 · 角楼 4</text>
+<text x="92" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">0 —— 100 米</text>
+<text x="448" y="262" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">1,120</text>
+<text x="448" y="277" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">编制（人）</text>
+<text x="448" y="313" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#a83a32" font-weight="bold" text-anchor="start" letter-spacing="0">223</text>
+<text x="448" y="328" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">县志驻军（名）</text>
+<text x="448" y="364" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">654</text>
+<text x="448" y="379" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">雉堞</text>
+<text x="448" y="415" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">16</text>
+<text x="448" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">警铺（另有角楼 4）</text>
+<text x="448" y="466" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">325 丈</text>
+<text x="448" y="481" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">周长 ≈ 1,083 米</text>
+<text x="448" y="517" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#4f8a5b" font-weight="bold" text-anchor="start" letter-spacing="0">3</text>
+<text x="448" y="532" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">现存城门（原 4 门楼）</text>
+<rect x="600" y="170" width="556" height="206" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1"/>
+<text x="620" y="198" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">二、编制 1,120，实驻 223</text>
+<text x="620" y="220" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">卫所制：一卫 5,600、一千户所 1,120（10 百户所 × 112）；县志实记 223 名</text>
+<text x="630" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">1,120</text>
+<text x="630" y="302" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">千户所编制</text>
+<text x="808" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#a83a32" font-weight="bold" text-anchor="start" letter-spacing="0">223</text>
+<text x="808" y="302" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">康熙县志驻军</text>
+<text x="970" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#4f8a5b" font-weight="bold" text-anchor="start" letter-spacing="0">25</text>
+<text x="970" y="302" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">5 墩 × 5 旗军</text>
+<line x1="620" y1="318" x2="1136" y2="318" stroke="#eee8d8" stroke-width="1"/>
+<text x="620" y="340" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" font-weight="normal" text-anchor="start" letter-spacing="0">清初改防守营：官兵 500 名；康熙年间改水师营：931 名</text>
+<text x="620" y="360" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">东莞城 → 所城 60 千米，单程 4 天 ≈ 15 千米/天</text>
+<rect x="600" y="392" width="556" height="208" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1"/>
+<text x="620" y="420" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">三、赖家三代五将，与一场十小时的海战</text>
+<text x="620" y="442" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">雍正九年（1731）赖氏迁居乌涌村；赖恩爵 1839 年九龙海战</text>
+<text x="620" y="472" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" font-weight="normal" text-anchor="start" letter-spacing="0">三代五将：赖世超 · 赖英扬 · 赖信扬 · 赖恩爵 · 赖恩锡</text>
+<text x="620" y="496" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" font-weight="normal" text-anchor="start" letter-spacing="0">九龙海战（道光十九年七月廿七）：持续 10 小时</text>
+<text x="620" y="518" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" font-weight="normal" text-anchor="start" letter-spacing="0">清兵：伤亡 2 · 重伤 2 · 轻伤 4</text>
+<text x="620" y="540" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" font-weight="normal" text-anchor="start" letter-spacing="0">英军：掩埋 17 具（《筹办夷务始末》引），伤者不计</text>
+<text x="620" y="566" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#a83a32" font-weight="normal" text-anchor="start" letter-spacing="0">另一口径（深圳市档案馆）：击沉双桅船 1、毙敌 30+</text>
+<text x="620" y="588" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">将军府第：地名故事 7 座 / 年鉴近 10 座清代府第</text>
+<rect x="44" y="616" width="1112" height="136" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1"/>
+<text x="64" y="642" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">四、保护时间线</text>
+<line x1="90" y1="684" x2="1110" y2="684" stroke="#d9d0bc" stroke-width="2"/>
+<circle cx="120" cy="684" r="5" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="2.2"/>
+<text x="120" y="668" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">1394</text>
+<text x="120" y="708" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" font-weight="normal" text-anchor="middle" letter-spacing="0">建城</text>
+<circle cx="282" cy="684" r="5" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="2.2"/>
+<text x="282" y="668" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">1839</text>
+<text x="282" y="708" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" font-weight="normal" text-anchor="middle" letter-spacing="0">九龙海战</text>
+<circle cx="440" cy="684" r="5" fill="#f6f2e6" stroke="#a83a32" stroke-width="2.2"/>
+<text x="440" y="668" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#a83a32" font-weight="bold" text-anchor="middle" letter-spacing="0">2001-06-25</text>
+<text x="440" y="708" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" font-weight="normal" text-anchor="middle" letter-spacing="0">国保</text>
+<circle cx="594" cy="684" r="5" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="2.2"/>
+<text x="594" y="668" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">2003-10-08</text>
+<text x="594" y="708" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" font-weight="normal" text-anchor="middle" letter-spacing="0">名村</text>
+<circle cx="748" cy="684" r="5" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="2.2"/>
+<text x="748" y="668" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">2004-06-28</text>
+<text x="748" y="708" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" font-weight="normal" text-anchor="middle" letter-spacing="0">八景之首</text>
+<circle cx="900" cy="684" r="5" fill="#f6f2e6" stroke="#a83a32" stroke-width="2.2"/>
+<text x="900" y="668" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#a83a32" font-weight="bold" text-anchor="middle" letter-spacing="0">2019-10-16</text>
+<text x="900" y="708" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" font-weight="normal" text-anchor="middle" letter-spacing="0">国保增至 2 个</text>
+<circle cx="1058" cy="684" r="5" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="2.2"/>
+<text x="1058" y="668" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">2024</text>
+<text x="1058" y="708" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" font-weight="normal" text-anchor="middle" letter-spacing="0">保护规划</text>
+<text x="64" y="732" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#a83a32" font-weight="bold" text-anchor="start" letter-spacing="0">2001-06-25 国保 → 今天 9,309 天 · 2024 保护规划：99.62 公顷，核心 11.27 公顷（城墙外扩 20 米）</text>
+</svg>

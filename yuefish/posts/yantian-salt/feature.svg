@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#cfc7b4" stroke-width="1"/>
+<text x="52" y="60" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="12.5" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">深圳 · 盐田 · 盐场 971—1999</text>
+<text x="52" y="104" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="34" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">晒了两千年盐，最后一个盐场挖成了鱼塘</text>
+<text x="52" y="132" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">971 官富盐场 → 1688 盐田墟入县志 → 1789 盐田改稻田 → 1937 台风毁百亩 → 1958 六场 225 吨 → 1999 龙岐盐池变鱼塘</text>
+<text x="1148" y="94" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="42" fill="#2f6f8f" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">1,055 年</text>
+<text x="1148" y="120" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="12.2" fill="#23201b" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">从官富盐场到龙岐关闭</text>
+<text x="1148" y="138" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">中间改过稻田，也挨过台风</text>
+<line x1="52" y1="154" x2="1148" y2="154" stroke="#d9d0bc" stroke-width="1" opacity="0.9"/>
+<rect x="44" y="170" width="540" height="300" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="200" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="15.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">一、民间分的四级：灶最小，盐场最大</text>
+<text x="64" y="220" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">《大鹏半岛地名故事》里盐灶村老人的说法</text>
+<rect x="300" y="240" width="90" height="26" rx="3" fill="#8a6b2f" stroke="#8a6b2f" stroke-width="0.8" opacity="0.16"/>
+<text x="64" y="258" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="14" fill="#8a6b2f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">灶</text>
+<text x="112" y="258" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">一两个散户的煮盐灶</text>
+<rect x="300" y="278" width="160" height="26" rx="3" fill="#7a6a4f" stroke="#7a6a4f" stroke-width="0.8" opacity="0.16"/>
+<text x="64" y="296" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="14" fill="#7a6a4f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">盐盘</text>
+<text x="112" y="296" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">灶数多一些</text>
+<rect x="300" y="316" width="250" height="26" rx="3" fill="#a83a32" stroke="#a83a32" stroke-width="0.8" opacity="0.26"/>
+<text x="64" y="334" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="14" fill="#a83a32" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">盐田</text>
+<text x="112" y="334" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.2" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">有成片晒盐池子</text>
+<rect x="300" y="354" width="360" height="26" rx="3" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.8" opacity="0.16"/>
+<text x="64" y="372" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="14" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">盐场</text>
+<text x="112" y="372" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">规模宏大</text>
+<line x1="320" y1="318" x2="320" y2="344" stroke="#a83a32" stroke-width="0.9" opacity="0.35"/>
+<line x1="352" y1="318" x2="352" y2="344" stroke="#a83a32" stroke-width="0.9" opacity="0.35"/>
+<line x1="384" y1="318" x2="384" y2="344" stroke="#a83a32" stroke-width="0.9" opacity="0.35"/>
+<line x1="416" y1="318" x2="416" y2="344" stroke="#a83a32" stroke-width="0.9" opacity="0.35"/>
+<line x1="448" y1="318" x2="448" y2="344" stroke="#a83a32" stroke-width="0.9" opacity="0.35"/>
+<line x1="480" y1="318" x2="480" y2="344" stroke="#a83a32" stroke-width="0.9" opacity="0.35"/>
+<line x1="300" y1="370" x2="300" y2="380" stroke="#d9d0bc" stroke-width="1" opacity="0.8"/>
+<text x="64" y="444" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.2" fill="#a83a32" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">「有成片晒盐池子的，叫盐田」—— 盐田这个地名，正好卡在第三级。</text>
+<text x="64" y="462" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">盐灶村的晒盐池，可溯历史不下 200 年；1958 年改成盐灶大队、1963 年归葵涌。</text>
+<rect x="612" y="170" width="536" height="300" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="632" y="200" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="15.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">二、1959 年：六个盐场一共 225 吨</text>
+<text x="632" y="220" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">《深圳市志·第一二产业卷》制盐一节；本鱼逐项相加＝225</text>
+<text x="748" y="251" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.2" fill="#23201b" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">南头后海</text>
+<rect x="760" y="238" width="186.92307692307693" height="18" rx="2" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.5" opacity="0.72"/>
+<text x="952.9230769230769" y="251" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">54</text>
+<text x="748" y="280" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.2" fill="#23201b" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">西乡</text>
+<rect x="760" y="267" width="270.0" height="18" rx="2" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.5" opacity="0.72"/>
+<text x="1036.0" y="280" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">78</text>
+<text x="748" y="309" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.2" fill="#a83a32" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">东和（盐田）</text>
+<rect x="760" y="296" width="117.6923076923077" height="18" rx="2" fill="#a83a32" stroke="#a83a32" stroke-width="0.5" opacity="0.85"/>
+<text x="883.6923076923077" y="309" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11" fill="#a83a32" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">34</text>
+<text x="748" y="338" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.2" fill="#23201b" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">盐灶</text>
+<rect x="760" y="325" width="103.84615384615384" height="18" rx="2" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.5" opacity="0.72"/>
+<text x="869.8461538461538" y="338" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">30</text>
+<text x="748" y="367" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.2" fill="#23201b" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">龙岐</text>
+<rect x="760" y="354" width="69.23076923076923" height="18" rx="2" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.5" opacity="0.72"/>
+<text x="835.2307692307693" y="367" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">20</text>
+<text x="748" y="396" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.2" fill="#23201b" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">大峰</text>
+<rect x="760" y="383" width="31.153846153846153" height="18" rx="2" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.5" opacity="0.72"/>
+<text x="797.1538461538462" y="396" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">9</text>
+<text x="632" y="428" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">东和盐场在今盐田谋光头：盐田 50 亩，当年产盐 34 吨，六个场里排第三。</text>
+<text x="632" y="448" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1953 年全县才 2 吨，1955 年 45 吨；1977 年到 1,774 吨，1978 年掉回 488 吨。</text>
+<line x1="52" y1="486" x2="1148" y2="486" stroke="#d9d0bc" stroke-width="1" opacity="0.8"/>
+<text x="52" y="512" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="15.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">三、盐没了，名字还在</text>
+<rect x="52" y="526" width="168" height="36" rx="5" fill="#fbf7ea" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="541" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.6" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">盐田区</text>
+<text x="64" y="555" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1998 挂牌</text>
+<rect x="232" y="526" width="168" height="36" rx="5" fill="#fbf7ea" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="244" y="541" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.6" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">盐田墟</text>
+<text x="244" y="555" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1688 县志</text>
+<rect x="412" y="526" width="168" height="36" rx="5" fill="#fbf7ea" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="424" y="541" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.6" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">盐田村</text>
+<text x="424" y="555" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">康熙已有</text>
+<rect x="52" y="572" width="168" height="36" rx="5" fill="#fbf7ea" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="587" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.6" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">盐村</text>
+<text x="64" y="601" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">葵涌</text>
+<rect x="232" y="572" width="168" height="36" rx="5" fill="#fbf7ea" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="244" y="587" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.6" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">盐灶村</text>
+<text x="244" y="601" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">坝光·已搬迁</text>
+<rect x="412" y="572" width="168" height="36" rx="5" fill="#fbf7ea" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="424" y="587" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.6" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">叠福 / 迭福</text>
+<text x="424" y="601" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">山、墩、隧道</text>
+<text x="52" y="628" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">盐田区 74.99 km²；2018 年 24.29 万人；37 个自然村，35 个是客家村（94.6%）。</text>
+<text x="52" y="646" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">最后一个盐场：大鹏龙岐。1986 年 180 亩，1970 年代还有 1,000 多亩。</text>
+<rect x="620" y="498" width="528" height="153" rx="8" fill="#f1f6f7" stroke="#c8d8dd" stroke-width="1" opacity="1.0"/>
+<text x="640" y="522" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="15.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">四、同一片海边，换了一本账</text>
+<text x="1130" y="580" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="40" fill="#2f6f8f" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">1,600 万</text>
+<text x="1130" y="604" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.2" fill="#23201b" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">标箱 · 盐田港区 2025 年（创历史新高）</text>
+<text x="640" y="578" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.5" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">当年晒盐的滩涂，</text>
+<text x="640" y="596" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.5" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">现在一年过这么多箱子。</text>
+<text x="640" y="620" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#a83a32" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">2026 年一季度 403.6 万标箱</text>
+<text x="640" y="638" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">46 国 · 146 港 · 每周逾百条国际航线</text>
+<line x1="60" y1="704" x2="1140" y2="704" stroke="#23201b" stroke-width="1.2" opacity="0.45"/>
+<circle cx="70" cy="704" r="4.5" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1.5" opacity="1.0"/>
+<text x="70" y="690" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.5" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">971</text>
+<text x="70" y="730" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.5" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">官富盐场</text>
+<text x="70" y="746" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.8" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">含盐田、叠福</text>
+<circle cx="246" cy="704" r="4.5" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1.5" opacity="1.0"/>
+<text x="246" y="690" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.5" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1688</text>
+<text x="246" y="730" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.5" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">盐田墟入志</text>
+<text x="246" y="746" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.8" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">《新安县志》</text>
+<circle cx="423" cy="704" r="4.5" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1.5" opacity="1.0"/>
+<text x="423" y="690" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.5" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1789</text>
+<text x="423" y="730" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.5" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">裁场，盐田</text>
+<text x="423" y="746" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.8" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">改作稻田</text>
+<circle cx="599" cy="704" r="4.5" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1.5" opacity="1.0"/>
+<text x="599" y="690" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.5" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1937</text>
+<text x="599" y="730" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.5" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">台风毁西山吓</text>
+<text x="599" y="746" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.8" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">百亩盐田</text>
+<circle cx="776" cy="704" r="4.5" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1.5" opacity="1.0"/>
+<text x="776" y="690" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.5" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1958</text>
+<text x="776" y="730" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.5" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">六个盐场</text>
+<text x="776" y="746" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.8" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">1,316 亩</text>
+<circle cx="952" cy="704" r="4.5" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1.5" opacity="1.0"/>
+<text x="952" y="690" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.5" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1986</text>
+<text x="952" y="730" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.5" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">只剩龙岐</text>
+<text x="952" y="746" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.8" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">180 亩</text>
+<circle cx="1128" cy="704" r="6" fill="#a83a32" stroke="#a83a32" stroke-width="1.5" opacity="1.0"/>
+<text x="1128" y="690" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.5" fill="#a83a32" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1999.05</text>
+<text x="1128" y="730" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.5" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">关闭，盐池</text>
+<text x="1128" y="746" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.8" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">挖成鱼塘</text>
+</svg>

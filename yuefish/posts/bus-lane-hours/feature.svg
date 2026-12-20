@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#cfc7b4" stroke-width="1"/>
+<text x="52" y="60" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="1">深圳 · 公交专用车道 · 通告 1998—2026</text>
+<text x="52" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="36" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="1">一天借你二十小时</text>
+<text x="52" y="134" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">1998 年全天只给公交；2010 年平峰放开；2011 年 9 月定下早晚各两小时。变的是例外名单：六组 → 四组 → 两组。</text>
+<text x="1148" y="94" font-family="Songti SC, STSong, Georgia, serif" font-size="42" fill="#2f6f8f" font-weight="bold" text-anchor="end" letter-spacing="0">20 / 24</text>
+<text x="1148" y="118" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#23201b" font-weight="bold" text-anchor="end" letter-spacing="0">小时归社会车辆</text>
+<text x="1148" y="138" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7c7364" font-weight="normal" text-anchor="end" letter-spacing="0">工作日 · 普通公交专用车道</text>
+<line x1="52" y1="158" x2="1148" y2="158" stroke="#d9d0bc" stroke-width="1"/>
+<rect x="44" y="178" width="556" height="252" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1"/>
+<text x="64" y="206" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">一、一天 24 小时：公交只拿 4 小时</text>
+<text x="64" y="228" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">工作日 · 普通公交专用车道 · 2026-04-17 通告</text>
+<rect x="68" y="250" width="508" height="44" fill="#e8f1e4" stroke="#d9d0bc" stroke-width="1"/>
+<rect x="226.8" y="250" width="42.3" height="44" fill="#2f6f8f"/>
+<rect x="438.4" y="250" width="42.3" height="44" fill="#2f6f8f"/>
+<text x="247.91666666666669" y="242" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">7:30—9:30</text>
+<text x="459.58333333333337" y="242" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">17:30—19:30</text>
+<text x="353.75" y="277" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#4f8a5b" font-weight="bold" text-anchor="middle" letter-spacing="0">社会车辆可通行 20 小时</text>
+<line x1="68.0" y1="296" x2="68.0" y2="303" stroke="#7c7364" stroke-width="1"/>
+<text x="68.0" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="131.5" y1="296" x2="131.5" y2="303" stroke="#7c7364" stroke-width="1"/>
+<text x="131.5" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="195.0" y1="296" x2="195.0" y2="303" stroke="#7c7364" stroke-width="1"/>
+<text x="195.0" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">6</text>
+<line x1="258.5" y1="296" x2="258.5" y2="303" stroke="#7c7364" stroke-width="1"/>
+<text x="258.5" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">9</text>
+<line x1="322.0" y1="296" x2="322.0" y2="303" stroke="#7c7364" stroke-width="1"/>
+<text x="322.0" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">12</text>
+<line x1="385.5" y1="296" x2="385.5" y2="303" stroke="#7c7364" stroke-width="1"/>
+<text x="385.5" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">15</text>
+<line x1="449.0" y1="296" x2="449.0" y2="303" stroke="#7c7364" stroke-width="1"/>
+<text x="449.0" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">18</text>
+<line x1="512.5" y1="296" x2="512.5" y2="303" stroke="#7c7364" stroke-width="1"/>
+<text x="512.5" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">21</text>
+<line x1="576.0" y1="296" x2="576.0" y2="303" stroke="#7c7364" stroke-width="1"/>
+<text x="576.0" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">24</text>
+<text x="64" y="356" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">4 小时 = 16.7% 公交独用</text>
+<text x="344" y="356" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#4f8a5b" font-weight="bold" text-anchor="start" letter-spacing="0">20 小时 = 83.3% 社会车辆</text>
+<text x="64" y="380" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">周末、法定节假日：普通车道全天开放；大梅沙一组法定节假日 9—21 时除外。</text>
+<text x="64" y="400" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">例外路段按各自时段：深南/红荔 7:30—19:30，大梅沙组节假日 9—21。</text>
+<rect x="612" y="178" width="544" height="252" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1"/>
+<text x="632" y="206" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">二、例外名单：6 组 → 4 组 → 2 组</text>
+<text x="632" y="228" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">通告正文「下列道路除外」的条数（同组多路算 1 条）</text>
+<rect x="640" y="282" width="30" height="68" rx="2" fill="#2f6f8f" opacity="0.9"/>
+<text x="655" y="276" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">4</text>
+<text x="655" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">2017-09</text>
+<rect x="708" y="282" width="30" height="68" rx="2" fill="#2f6f8f" opacity="0.9"/>
+<text x="723" y="276" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">4</text>
+<text x="723" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">2018-03</text>
+<rect x="776" y="265" width="30" height="85" rx="2" fill="#2f6f8f" opacity="0.9"/>
+<text x="791" y="259" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">5</text>
+<text x="791" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">2018-09</text>
+<rect x="844" y="265" width="30" height="85" rx="2" fill="#2f6f8f" opacity="0.9"/>
+<text x="859" y="259" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">5</text>
+<text x="859" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">2019</text>
+<text x="859" y="378" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">03/09</text>
+<rect x="912" y="248" width="30" height="102" rx="2" fill="#a83a32" opacity="0.9"/>
+<text x="927" y="242" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#a83a32" font-weight="bold" text-anchor="middle" letter-spacing="0">6</text>
+<text x="927" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">2020-09</text>
+<text x="927" y="378" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">~2022</text>
+<rect x="980" y="282" width="30" height="68" rx="2" fill="#2f6f8f" opacity="0.9"/>
+<text x="995" y="276" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">4</text>
+<text x="995" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">2023-03</text>
+<rect x="1048" y="316" width="30" height="34" rx="2" fill="#4f8a5b" opacity="0.9"/>
+<text x="1063" y="310" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#4f8a5b" font-weight="bold" text-anchor="middle" letter-spacing="0">2</text>
+<text x="1063" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">2024-03</text>
+<text x="1063" y="378" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">~2026</text>
+<line x1="630" y1="350" x2="1088" y2="350" stroke="#d9d0bc" stroke-width="1"/>
+<text x="632" y="404" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2023-03 去梅观路、坂银通道；2024-03 再去莲花路、莲塘尾一路。</text>
+<text x="632" y="421" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">都没有单独的取消通告，只是从名单里消失。</text>
+<rect x="44" y="448" width="352" height="172" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1"/>
+<text x="62" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">三、时间窗：从全天到 4 小时</text>
+<line x1="72" y1="502" x2="72" y2="591" stroke="#d9d0bc" stroke-width="2"/>
+<circle cx="72" cy="503" r="3.6" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="2"/>
+<text x="84" y="506" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">1998-03-20</text>
+<text x="156" y="506" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#23201b" font-weight="normal" text-anchor="start" letter-spacing="0">全天只给公交（深公通〔1998〕4 号）</text>
+<circle cx="72" cy="530" r="3.6" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="2"/>
+<text x="84" y="533" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">2010-11-17</text>
+<text x="156" y="533" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#23201b" font-weight="normal" text-anchor="start" letter-spacing="0">平峰放开：早 7:30—9:30 / 晚 17:00—19:30</text>
+<circle cx="72" cy="557" r="3.6" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="2"/>
+<text x="84" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">2011-03-01</text>
+<text x="156" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#23201b" font-weight="normal" text-anchor="start" letter-spacing="0">10 座以上黄牌客车全天可用</text>
+<circle cx="72" cy="584" r="3.6" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="2"/>
+<text x="84" y="587" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">2011-09-20</text>
+<text x="156" y="587" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#23201b" font-weight="normal" text-anchor="start" letter-spacing="0">下午改 17:30—19:30，至今 15 年</text>
+<rect x="424" y="448" width="352" height="172" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1"/>
+<text x="442" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">四、车道公里：2015 → 2016</text>
+<text x="442" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="23" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">882.98</text>
+<text x="556" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#7c7364" font-weight="bold" text-anchor="start" letter-spacing="0">→</text>
+<text x="584" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="23" fill="#4f8a5b" font-weight="bold" text-anchor="start" letter-spacing="0">957</text>
+<text x="442" y="544" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2015 年</text>
+<text x="584" y="544" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2016 年</text>
+<text x="442" y="572" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">两年差 +74.02 车道公里</text>
+<text x="442" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#a83a32" font-weight="normal" text-anchor="start" letter-spacing="0">年鉴说 2016 年新建「80 车道公里以上」</text>
+<text x="442" y="608" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2016 规划 18 段、85.2 车道公里</text>
+<rect x="804" y="448" width="352" height="172" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1"/>
+<text x="822" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">五、几个数</text>
+<text x="822" y="516" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">10,502 天</text>
+<text x="822" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">1998-03-20 → 2026-12-20</text>
+<text x="822" y="566" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">5,570 天</text>
+<text x="822" y="584" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2011-09-20 → 2026-12-20（15 年 3 个月）</text>
+<text x="822" y="608" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">现行通告 2026-04-21 → 2027-04-20 · 364 天</text>
+<line x1="52" y1="636" x2="1148" y2="636" stroke="#d9d0bc" stroke-width="1"/>
+<text x="52" y="656" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">来源：深圳交警 / 交通管理局历年《公交专用车道管理措施》通告 1998—2026；广东省情网《深圳年鉴》2015—2017；</text>
+<text x="52" y="674" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">《2016 年度深圳市公交专用道规划方案》；广东省统计局口径说明；深圳政府在线互动交流 2022-04-28。</text>
+<text x="52" y="694" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">未查到 2020-03—2020-09、2025-03—2025-04 的空档通告；2023/2024 年删名无单独取消通告。</text>
+<g fill="none" stroke="#2f6f8f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="982" y="656" width="132" height="46" rx="7"/>
+<path d="M992 668 h30 v14 h-30 z M1030 668 h28 v14 h-28 z M1066 668 h38 v14 h-38 z"/>
+<line x1="982" y1="690" x2="1114" y2="690"/>
+<circle cx="1004" cy="704" r="8"/>
+<circle cx="1090" cy="704" r="8"/>
+<line x1="962" y1="716" x2="1146" y2="716" stroke="#9b9282" stroke-width="1.5" stroke-dasharray="10 8"/>
+</g>
+<text x="982" y="646" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">公交</text>
+</svg>
