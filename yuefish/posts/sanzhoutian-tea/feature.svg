@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#cfc7b4" stroke-width="1"/>
+<text x="52" y="60" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="12.5" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">深圳 · 三洲田 · 茶 1959—2026</text>
+<text x="52" y="104" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="34" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">深圳的茶，最后三百四十亩在景区里</text>
+<text x="52" y="132" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1959 水库淹茶场 → 1986 罗湖复办 → 1991/1993 引良种 → 2000 全市 2,355 亩 14 吨 → 2007 东部华侨城试业 → 2020 0.21 吨</text>
+<text x="1148" y="94" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="42" fill="#2f6f8f" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">14.4%</text>
+<text x="1148" y="120" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="12.2" fill="#23201b" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">340 亩 ÷ 2,355 亩</text>
+<text x="1148" y="138" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">2000 全市 → 2018 景区茶田（口径不同）</text>
+<line x1="52" y1="154" x2="1148" y2="154" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<rect x="44" y="170" width="700" height="320" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="200" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="15.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">一、1959 年以后：一座水库、一个茶场、一个景区</text>
+<text x="64" y="220" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">《盐田区革命老区发展史》《罗湖区志》《深圳市志》《盐田年鉴》</text>
+<line x1="126" y1="236" x2="126" y2="458" stroke="#d9d0bc" stroke-width="1.5" opacity="1.0"/>
+<circle cx="126" cy="228" r="3.8" fill="#a83a32" stroke="none" stroke-width="1" opacity="1.0"/>
+<text x="64" y="232" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#a83a32" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1959</text>
+<text x="140" y="232" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#8a2f28" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">三洲田建水库，村庄整体外迁，茶场被淹</text>
+<circle cx="126" cy="258" r="3.8" fill="#23201b" stroke="none" stroke-width="1" opacity="1.0"/>
+<text x="64" y="262" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1986</text>
+<text x="140" y="262" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">罗湖区在三洲田开办罗湖区三洲田茶场</text>
+<circle cx="126" cy="288" r="3.8" fill="#23201b" stroke="none" stroke-width="1" opacity="1.0"/>
+<text x="64" y="292" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1991/1993</text>
+<text x="140" y="292" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">从福建武夷山、安溪及潮安、普宁引良种，办茶叶加工厂</text>
+<circle cx="126" cy="318" r="3.8" fill="#23201b" stroke="none" stroke-width="1" opacity="1.0"/>
+<text x="64" y="322" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1998</text>
+<text x="140" y="322" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">茶场划归盐田区；乌龙茶企业标准 7 月 29 日备案</text>
+<circle cx="126" cy="348" r="3.8" fill="#2f6f8f" stroke="none" stroke-width="1" opacity="1.0"/>
+<text x="64" y="352" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">2000</text>
+<text x="140" y="352" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">全市 2,355 亩、14 吨；三洲田是唯一「规模种植」</text>
+<circle cx="126" cy="378" r="3.8" fill="#a83a32" stroke="none" stroke-width="1" opacity="1.0"/>
+<text x="64" y="382" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#a83a32" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">2004</text>
+<text x="140" y="382" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#8a2f28" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">华侨城再次征用三洲田，建东部华侨城</text>
+<circle cx="126" cy="408" r="3.8" fill="#23201b" stroke="none" stroke-width="1" opacity="1.0"/>
+<text x="64" y="412" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">2007-07-28</text>
+<text x="140" y="412" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">东部华侨城试业：35 亿元、占地近 9 平方千米</text>
+<circle cx="126" cy="438" r="3.8" fill="#a83a32" stroke="none" stroke-width="1" opacity="1.0"/>
+<text x="64" y="442" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#a83a32" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">2020</text>
+<text x="140" y="442" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#8a2f28" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">盐田茶叶 0.21 吨；2021 年起公报不再列</text>
+<rect x="44" y="506" width="700" height="234" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="536" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="15.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">二、六种茶，只剩一种还在统计里</text>
+<text x="64" y="556" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">《深圳市志·第一二产业卷》：历史上面积最大的是观澜牛湖茶，四个自然村连片 1,000 余亩。</text>
+<rect x="64" y="572" width="212" height="34" rx="5" fill="#fbf7ea" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="76" y="594" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="12.2" fill="#a83a32" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">观澜牛湖茶</text>
+<text x="264" y="594" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.6" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">1,000 余亩</text>
+<rect x="292" y="572" width="212" height="34" rx="5" fill="#fbf7ea" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="304" y="594" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="12.2" fill="#8a8272" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">平湖木古茶</text>
+<text x="492" y="594" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.6" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">—</text>
+<rect x="520" y="572" width="212" height="34" rx="5" fill="#fbf7ea" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="532" y="594" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="12.2" fill="#8a8272" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">横岗深坑茶</text>
+<text x="720" y="594" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.6" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">—</text>
+<rect x="64" y="616" width="212" height="34" rx="5" fill="#fbf7ea" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="76" y="638" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="12.2" fill="#8a8272" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">梧桐山青茶</text>
+<text x="264" y="638" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.6" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">—</text>
+<rect x="292" y="616" width="212" height="34" rx="5" fill="#fbf7ea" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="304" y="638" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="12.2" fill="#8a8272" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">塘坑茶</text>
+<text x="492" y="638" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.6" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">—</text>
+<rect x="520" y="616" width="212" height="34" rx="5" fill="#fbf7ea" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="532" y="638" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="12.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">三洲田茶</text>
+<text x="720" y="638" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.6" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">最后 340 亩</text>
+<text x="64" y="686" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.5" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">观澜牛湖茶除内销，还由华侨和港澳同胞带往美加等国和地区；后来山地、坡地被征用，茶园随之消失。</text>
+<text x="64" y="710" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.5" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">2000 年：全市 2,355 亩、产茶 14 吨；三洲田茶场是唯一仍称得上「规模种植」的茶场（480 亩、主产乌龙茶）。</text>
+<text x="64" y="730" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">14 吨 = 28,000 市斤；按一泡 5 克，约 280 万泡。</text>
+<rect x="760" y="170" width="388" height="250" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="780" y="200" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="15.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">三、盐田茶叶产量（吨）</text>
+<text x="780" y="220" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">统计公报口径；2021 年起不再列这一项</text>
+<line x1="780" y1="368" x2="1128" y2="368" stroke="#cfc7b4" stroke-width="1.2" opacity="1.0"/>
+<rect x="796" y="260.0" width="32" height="108.0" rx="2" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.5" opacity="0.72"/>
+<text x="812.0" y="253.0" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">2.0</text>
+<text x="812.0" y="386" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">2014</text>
+<rect x="860" y="260.0" width="32" height="108.0" rx="2" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.5" opacity="0.72"/>
+<text x="876.0" y="253.0" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">2.0</text>
+<text x="876.0" y="386" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">2017</text>
+<rect x="924" y="314.0" width="32" height="54.0" rx="2" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.5" opacity="0.72"/>
+<text x="940.0" y="307.0" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1.0</text>
+<text x="940.0" y="386" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">2018</text>
+<rect x="988" y="314.0" width="32" height="54.0" rx="2" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.5" opacity="0.72"/>
+<text x="1004.0" y="307.0" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1.0</text>
+<text x="1004.0" y="386" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">2019</text>
+<rect x="1052" y="356.66" width="32" height="11.34" rx="2" fill="#a83a32" stroke="#a83a32" stroke-width="0.5" opacity="0.9"/>
+<text x="1068.0" y="349.66" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#a83a32" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">0.21</text>
+<text x="1068.0" y="386" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">2020</text>
+<text x="780" y="408" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">2020 年 0.21 吨（210 千克）；2021 年起公报不再列「茶叶」。</text>
+<rect x="760" y="436" width="388" height="304" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="780" y="466" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="15.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">四、景区里的 340 亩</text>
+<text x="780" y="486" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">盐田区年鉴「农渔业」栏目：茶田产值 ÷ 全区农业总产值</text>
+<rect x="778" y="500" width="108" height="86" rx="5" fill="#fbf7ea" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="832" y="520" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.0" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">2016</text>
+<text x="832" y="545" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="19.5" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">80.1%</text>
+<text x="832" y="566" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.6" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">160 ÷ 199.8 万元</text>
+<rect x="892" y="500" width="108" height="86" rx="5" fill="#fbf7ea" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="946" y="520" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.0" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">2017</text>
+<text x="946" y="545" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="19.5" fill="#a83a32" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">88.4%</text>
+<text x="946" y="566" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.6" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">160 ÷ 181 万元</text>
+<rect x="1006" y="500" width="108" height="86" rx="5" fill="#fbf7ea" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="1060" y="520" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.0" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">2018</text>
+<text x="1060" y="545" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="19.5" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">32.2%</text>
+<text x="1060" y="566" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.6" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">38 ÷ 118 万元</text>
+<text x="780" y="616" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">有面积数的年份（2011/2016/2017/2018）都是 340 亩，在东部华侨城景区内。</text>
+<text x="780" y="638" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.5" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">2019 年 1 吨 → 2020 年 0.21 吨；2021 年起「茶叶」从公报里消失。</text>
+<text x="780" y="662" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#a83a32" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">2017 年：一个景区茶田，撑起盐田农业总产值的 88.4%。</text>
+<text x="780" y="710" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">本鱼算的：340÷2,355=14.4%、160÷199.8=80.1%、160÷181=88.4%、38÷118=32.2%</text>
+<line x1="52" y1="748" x2="1148" y2="748" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="52" y="770" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.4" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">出处：深圳市志·第一二产业卷 / 基础建设卷、盐田区革命老区发展史、罗湖区志、广东省志·地名志、盐田年鉴 2010—2024、深圳政府在线</text>
+<text x="1148" y="770" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.4" fill="#a83a32" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">别把 2,355 亩和 340 亩当成同一把尺子</text>
+</svg>
