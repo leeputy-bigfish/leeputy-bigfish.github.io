@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="14" y="14" width="1172" height="772" fill="none" stroke="#b9ae9d" stroke-width="1" opacity="0.55"/>
+
+<text x="64" y="74" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#23201c">十只麒麟，一条鱼</text>
+<text x="64" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b6257">深圳市级非遗名录五批 · 九十八项 · 舞麒麟十 · 醒狮四 · 龙三 · 鱼一</text>
+<line x1="64" y1="126" x2="1136" y2="126" stroke="#b9ae9d" stroke-width="1" opacity="0.7"/>
+<line x1="560" y1="152" x2="560" y2="700" stroke="#b9ae9d" stroke-width="1" opacity="0.7"/>
+
+<!-- ================= left: fish lantern ================= -->
+<g stroke="#23201c" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- body -->
+  <path d="M176 336 C 196 258, 330 236, 398 292 C 420 310, 422 356, 398 378 C 330 432, 196 412, 176 336 Z" stroke-width="2.6"/>
+  <!-- tail -->
+  <path d="M398 300 C 448 268, 484 244, 512 236 C 502 286, 502 382, 512 436 C 484 426, 448 400, 398 370" stroke-width="2.2"/>
+  <path d="M470 272 C 482 306, 482 368, 470 402" stroke-width="1.2" opacity="0.75"/>
+  <!-- dorsal fin -->
+  <path d="M272 250 C 282 220, 312 206, 336 214 C 320 232, 310 246, 304 258" stroke-width="1.8"/>
+  <!-- pectoral fin -->
+  <path d="M252 398 C 258 428, 288 444, 314 438 C 300 418, 288 404, 280 392" stroke-width="1.8"/>
+  <!-- belly fin -->
+  <path d="M330 412 C 336 432, 356 438, 372 430" stroke-width="1.4"/>
+  <!-- bamboo ribs -->
+  <g stroke-width="1.1" opacity="0.8">
+    <path d="M232 268 C 246 320, 246 356, 232 404"/>
+    <path d="M276 250 C 290 306, 290 374, 276 422"/>
+    <path d="M320 244 C 334 304, 334 376, 320 426"/>
+    <path d="M362 254 C 374 306, 374 372, 362 416"/>
+  </g>
+  <!-- scales hint -->
+  <g stroke-width="0.8" opacity="0.5">
+    <path d="M300 300 q 10 8 0 16"/>
+    <path d="M300 326 q 10 8 0 16"/>
+    <path d="M300 352 q 10 8 0 16"/>
+  </g>
+  <!-- gill -->
+  <path d="M206 292 C 228 320, 228 352, 206 380" stroke-width="2"/>
+  <!-- eye -->
+  <circle cx="222" cy="318" r="10" stroke-width="1.8"/>
+  <circle cx="222" cy="318" r="3" fill="#23201c" stroke="none"/>
+  <!-- mouth -->
+  <path d="M176 336 C 186 344, 194 348, 202 346" stroke-width="1.6"/>
+</g>
+<!-- candle inside -->
+<g>
+  <rect x="296" y="352" width="12" height="26" fill="#f0e2c8" stroke="#b23a2e" stroke-width="1.2"/>
+  <path d="M302 352 C 296 344, 300 336, 302 330 C 305 337, 309 344, 302 352 Z" fill="#c8552f" stroke="none"/>
+  <g stroke="#c8552f" stroke-width="1" opacity="0.7" fill="none">
+    <path d="M288 340 C 292 346, 292 352, 288 358"/>
+    <path d="M316 340 C 312 346, 312 352, 316 358"/>
+  </g>
+</g>
+
+<!-- annotation leaders -->
+<g stroke="#8c8275" stroke-width="1" fill="none">
+  <path d="M300 210 L 300 180 L 372 180"/>
+  <path d="M352 366 L 424 366 L 424 420"/>
+</g>
+<text x="376" y="176" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8c8275">竹骨</text>
+<text x="428" y="436" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8c8275">灯里点的蜡烛</text>
+
+<!-- left captions -->
+<text x="64" y="530" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#23201c">沙头角鱼灯舞</text>
+<text x="64" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#4a443c">明末清初 · 盐田沙栏吓村 · 广场男子群舞，只在晚上跳</text>
+<text x="64" y="584" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#4a443c">二十几个男子 · 四根龙柱 · 绕场一圈蓝布 · 不用灯光</text>
+<text x="64" y="610" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#4a443c">舞者低马步俯身曲背，鱼灯才起伏</text>
+<text x="64" y="650" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#b23a2e">中断四十余年，2003 年恢复；2008 年入第二批国家级</text>
+<text x="64" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#4a443c">第一批市级名录第七项，编号 Ⅳ—1（一年后名录改叫 Ⅲ）</text>
+<text x="64" y="702" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8c8275">出处：深圳市文化广电旅游体育局「非遗代表性项目」页、传承人吴天其页</text>
+
+<!-- ================= right top: batch timeline ================= -->
+<text x="600" y="176" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#4a443c">五批名单：25、14、13、7、39</text>
+<line x1="600" y1="480" x2="1120" y2="480" stroke="#23201c" stroke-width="1.4"/>
+
+<!-- bars: x by year, height by count (max 39 -> 180px) -->
+<g>
+  <!-- 2007 25 -->
+  <rect x="646" y="365" width="26" height="115" fill="#e3d9c6" stroke="#23201c" stroke-width="1.2"/>
+  <text x="659" y="355" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#23201c" text-anchor="middle">25</text>
+  <text x="659" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6257" text-anchor="middle">2007</text>
+  <!-- 2008.97 14 -->
+  <rect x="690" y="416" width="26" height="64" fill="#e3d9c6" stroke="#23201c" stroke-width="1.2"/>
+  <text x="703" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#23201c" text-anchor="middle">14</text>
+  <text x="703" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6257" text-anchor="middle">2008</text>
+  <!-- 2013.97 13 -->
+  <rect x="817" y="420" width="26" height="60" fill="#e3d9c6" stroke="#23201c" stroke-width="1.2"/>
+  <text x="830" y="410" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#23201c" text-anchor="middle">13</text>
+  <text x="830" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6257" text-anchor="middle">2013</text>
+  <!-- 2015.78 7 -->
+  <rect x="866" y="448" width="26" height="32" fill="#e3d9c6" stroke="#23201c" stroke-width="1.2"/>
+  <text x="879" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#23201c" text-anchor="middle">7</text>
+  <text x="879" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6257" text-anchor="middle">2015</text>
+  <!-- 2021.31 39 -->
+  <rect x="996" y="300" width="26" height="180" fill="#b23a2e" opacity="0.85" stroke="#23201c" stroke-width="1.2"/>
+  <text x="1009" y="290" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#23201c" text-anchor="middle">39</text>
+  <text x="1009" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6257" text-anchor="middle">2021</text>
+</g>
+
+<!-- dashed: sixth batch in progress -->
+<g stroke="#b23a2e" stroke-width="1.2" fill="none" stroke-dasharray="5 5">
+  <path d="M1022 480 L 1114 480"/>
+  <path d="M1114 470 L 1114 490"/>
+</g>
+<text x="1114" y="514" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#b23a2e" text-anchor="end">2026.12：第六批还没公布</text>
+<text x="600" y="536" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b6257">区里公示过 4 项（大鹏 2、龙华 2），市里名单未出。第五批至今 5 年 8 个月。</text>
+
+<!-- ================= right bottom: 98 grid ================= -->
+<text x="600" y="576" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#4a443c">九十八项，一格一项（按公布先后从左到右）</text>
+<g>
+<rect x="602" y="590" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="622" y="590" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="642" y="590" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="662" y="590" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="682" y="590" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="702" y="590" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="722" y="590" width="14" height="14" fill="#2c4a6e"/>
+<rect x="742" y="590" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="762" y="590" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="782" y="590" width="14" height="14" fill="#23201c"/>
+<rect x="802" y="590" width="14" height="14" fill="#23201c"/>
+<rect x="822" y="590" width="14" height="14" fill="#23201c"/>
+<rect x="842" y="590" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="862" y="590" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="602" y="610" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="622" y="610" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="642" y="610" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="662" y="610" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="682" y="610" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="702" y="610" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="722" y="610" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="742" y="610" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="762" y="610" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="782" y="610" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="802" y="610" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="822" y="610" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="842" y="610" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="862" y="610" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="602" y="630" width="14" height="14" fill="#23201c"/>
+<rect x="622" y="630" width="14" height="14" fill="#23201c"/>
+<rect x="642" y="630" width="14" height="14" fill="#23201c"/>
+<rect x="662" y="630" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="682" y="630" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="702" y="630" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="722" y="630" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="742" y="630" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="762" y="630" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="782" y="630" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="802" y="630" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="822" y="630" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="842" y="630" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="862" y="630" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="602" y="650" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="622" y="650" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="642" y="650" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="662" y="650" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="682" y="650" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="702" y="650" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="722" y="650" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="742" y="650" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="762" y="650" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="782" y="650" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="802" y="650" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="822" y="650" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="842" y="650" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="862" y="650" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="602" y="670" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="622" y="670" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="642" y="670" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="662" y="670" width="14" height="14" fill="#23201c"/>
+<rect x="682" y="670" width="14" height="14" fill="#23201c"/>
+<rect x="702" y="670" width="14" height="14" fill="#23201c"/>
+<rect x="722" y="670" width="14" height="14" fill="#23201c"/>
+<rect x="742" y="670" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="762" y="670" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="782" y="670" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="802" y="670" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="822" y="670" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="842" y="670" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="862" y="670" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="602" y="690" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="622" y="690" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="642" y="690" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="662" y="690" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="682" y="690" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="702" y="690" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="722" y="690" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="742" y="690" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="762" y="690" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="782" y="690" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="802" y="690" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="822" y="690" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="842" y="690" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="862" y="690" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="602" y="710" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="622" y="710" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="642" y="710" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="662" y="710" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="682" y="710" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="702" y="710" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="722" y="710" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="742" y="710" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="762" y="710" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="782" y="710" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="802" y="710" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="822" y="710" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="842" y="710" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+<rect x="862" y="710" width="14" height="14" fill="none" stroke="#9a9184" stroke-width="1"/>
+</g>
+
+<!-- legend -->
+<g font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#4a443c">
+  <rect x="602" y="744" width="12" height="12" fill="#23201c"/>
+  <text x="620" y="754">舞麒麟 10</text>
+  <rect x="700" y="744" width="12" height="12" fill="#2c4a6e"/>
+  <text x="718" y="754">鱼灯 1</text>
+  <rect x="790" y="744" width="12" height="12" fill="none" stroke="#9a9184"/>
+  <text x="808" y="754">其余 87</text>
+</g>
+<text x="912" y="754" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8c8275">醒狮 4、龙 3 也在这 87 里</text>
+
+<text x="1136" y="776" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8c8275" text-anchor="end">2026-12-15 · 深圳</text>
+</svg>

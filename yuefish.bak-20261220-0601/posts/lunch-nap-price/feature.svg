@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<text x="48" y="62" font-family="Songti SC, STSong, Georgia, serif" font-size="23" fill="#2b2b2b" font-weight="bold">睡一个午觉，五块钱</text>
+<text x="48" y="88" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b665c">深圳 · 午餐午休 2018 一份意见 · 课后服务 2021 一份意见 · 同一个人一天 150 元</text>
+<line x1="48" y1="104" x2="1152" y2="104" stroke="#c9c2b2" stroke-width="1"/>
+
+<text x="48" y="142" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2b2b2b" font-weight="bold">中午到傍晚，三段时间、三本账</text>
+
+<rect x="48" y="160" width="300" height="34" fill="#d9e6ee" stroke="#7d97a8" stroke-width="1"/>
+<text x="58" y="182" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b">午饭　12:00 前后 · 家长付</text>
+<text x="360" y="182" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#9a3b2e">三家商量，无上限</text>
+
+<rect x="48" y="206" width="430" height="34" fill="#e8ddc4" stroke="#b39b62" stroke-width="1"/>
+<text x="58" y="228" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b">午睡　教室内 · 财政 150 元／人·天</text>
+<text x="490" y="228" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#9a3b2e">5 元／生·天</text>
+
+<rect x="48" y="252" width="470" height="34" fill="#dfe6d4" stroke="#8a9b6e" stroke-width="1"/>
+<text x="58" y="274" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b">课后　放学到 18:00 · 财政 1000 元／生·年</text>
+<text x="530" y="274" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#9a3b2e">5 块 2／天</text>
+
+<line x1="48" y1="306" x2="620" y2="306" stroke="#c9c2b2" stroke-width="1"/>
+
+<text x="48" y="336" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b">1—4 年级：每班配 1.5 个管理老师 × 150 元</text>
+<text x="48" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#2b2b2b" font-weight="bold">225 元</text>
+<text x="150" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b665c">一个班，一天</text>
+<text x="48" y="392" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8b8378">× 约 190 个上学日 ＝ 一个班 42,750 元／年；45 人一班，一个孩子 950 元</text>
+
+<g stroke="#2b2b2b" stroke-width="1.6" fill="none">
+  <rect x="96" y="458" width="330" height="9" rx="2"/>
+  <line x1="112" y1="467" x2="112" y2="536"/>
+  <line x1="410" y1="467" x2="410" y2="536"/>
+  <line x1="150" y1="467" x2="150" y2="490"/>
+  <line x1="372" y1="467" x2="372" y2="490"/>
+</g>
+<rect x="120" y="438" width="58" height="18" rx="4" fill="none" stroke="#2b2b2b" stroke-width="1.4"/>
+<circle cx="205" cy="446" r="11" fill="none" stroke="#2b2b2b" stroke-width="1.6"/>
+<line x1="216" y1="447" x2="330" y2="447" stroke="#2b2b2b" stroke-width="1.6"/>
+<line x1="330" y1="447" x2="368" y2="432" stroke="#2b2b2b" stroke-width="1.6"/>
+<line x1="330" y1="447" x2="366" y2="460" stroke="#2b2b2b" stroke-width="1.6"/>
+<text x="250" y="418" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8b8378">z z</text>
+<line x1="430" y1="463" x2="430" y2="500" stroke="#8b8378" stroke-width="1"/>
+<rect x="452" y="500" width="86" height="30" fill="none" stroke="#9a3b2e" stroke-width="1.3"/>
+<text x="495" y="520" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#9a3b2e" text-anchor="middle" font-weight="bold">5 元</text>
+<line x1="430" y1="500" x2="452" y2="512" stroke="#8b8378" stroke-width="1"/>
+<line x1="48" y1="574" x2="620" y2="574" stroke="#d6cfbe" stroke-width="1"/>
+<text x="48" y="602" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b">5—9 年级：每班 1.1 人 × 150 元 ＝ 165 元／班·天，一个孩子 3 块 7</text>
+<text x="48" y="626" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8b8378">同一个 150 元，课后服务那份意见说「参照」执行——两个时段，一个人的价钱</text>
+<text x="60" y="556" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8b8378">2018 年意见：「以在教室内午休为主」，鼓励配可折叠午休课桌椅</text>
+
+<line x1="636" y1="140" x2="636" y2="640" stroke="#d6cfbe" stroke-width="1"/>
+
+<text x="660" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8b8378">同一组数，隔一年又写了一遍</text>
+<text x="660" y="180" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#2b2b2b" font-weight="bold">705 所　96%　50.2 万</text>
+<text x="660" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6b665c">2019 年教育局总结 ＝ 2021 年特区报，一个数不差</text>
+<text x="660" y="224" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6b665c">而意见给 2019 年定的目标是 80%，总结写的是 90%</text>
+<line x1="660" y1="238" x2="1152" y2="238" stroke="#d6cfbe" stroke-width="1"/>
+
+<text x="660" y="262" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8b8378">进了法以后（社会建设条例 2022-08-01）</text>
+<text x="660" y="292" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b">课后服务：「应当」统筹组织开展</text>
+<text x="660" y="318" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#9a3b2e">午餐午休：「鼓励」有条件的学校提供</text>
+<text x="660" y="342" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8b8378">第十二条。午餐的食品安全，另写「应当」</text>
+<line x1="660" y1="356" x2="1152" y2="356" stroke="#d6cfbe" stroke-width="1"/>
+
+<text x="660" y="380" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8b8378">学校外面（市政府令第 323 号，2019-09-01）</text>
+<text x="660" y="404" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b">场地 ≥80 ㎡ · 人均 ≥4 ㎡ · 25 人配 2 名员工</text>
+<text x="660" y="426" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b">收费公示，没有上限；5 人以下互助不必登记</text>
+<text x="660" y="448" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8b8378">4 ㎡ ≈ 一张 1.9×0.9 的床，加一条走道</text>
+<line x1="660" y1="462" x2="1152" y2="462" stroke="#d6cfbe" stroke-width="1"/>
+
+<text x="660" y="486" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8b8378">钱按「在籍」编，人按「自愿」来</text>
+<text x="660" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b">小学 124.31 万人 × 1000 元 ＝ 12.4 亿／年</text>
+<text x="660" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b">按 73% 参与摊，落在孩子头上约 9.1 亿</text>
+<text x="660" y="556" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8b8378">中间那 3.3 亿：结余由财政收回或转下一年</text>
+<line x1="660" y1="570" x2="1152" y2="570" stroke="#d6cfbe" stroke-width="1"/>
+
+<text x="660" y="594" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8b8378">课后服务那份意见，「有效期 5 年」</text>
+<text x="660" y="622" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#9a3b2e" font-weight="bold">2026-03-04 期满</text>
+<text x="790" y="622" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#2b2b2b">公报 2023—2026 年 1,013 条标题：续期 0 条</text>
+<text x="660" y="642" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8b8378">各区 2026 年的总结、整改报告里，课后服务照旧在写</text>
+
+<line x1="48" y1="676" x2="1152" y2="676" stroke="#c9c2b2" stroke-width="1"/>
+<line x1="60" y1="716" x2="1140" y2="716" stroke="#2b2b2b" stroke-width="1.2"/>
+<g font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#2b2b2b">
+  <circle cx="60" cy="716" r="3.5" fill="#2b2b2b"/><text x="60" y="742" text-anchor="middle">2006</text><text x="60" y="704" text-anchor="middle" font-size="10" fill="#6b665c">清理午托</text>
+  <circle cx="240" cy="716" r="3.5" fill="#2b2b2b"/><text x="240" y="742" text-anchor="middle">2008</text><text x="240" y="704" text-anchor="middle" font-size="10" fill="#6b665c">令 199</text>
+  <circle cx="420" cy="716" r="3.5" fill="#2b2b2b"/><text x="420" y="742" text-anchor="middle">2018</text><text x="420" y="704" text-anchor="middle" font-size="10" fill="#6b665c">午餐午休意见</text>
+  <circle cx="600" cy="716" r="3.5" fill="#2b2b2b"/><text x="600" y="742" text-anchor="middle">2019</text><text x="600" y="704" text-anchor="middle" font-size="10" fill="#6b665c">令 323 · 350→1000</text>
+  <circle cx="780" cy="716" r="3.5" fill="#2b2b2b"/><text x="780" y="742" text-anchor="middle">2021</text><text x="780" y="704" text-anchor="middle" font-size="10" fill="#6b665c">课后服务意见</text>
+  <circle cx="960" cy="716" r="3.5" fill="#2b2b2b"/><text x="960" y="742" text-anchor="middle">2022</text><text x="960" y="704" text-anchor="middle" font-size="10" fill="#6b665c">进了法：鼓励</text>
+  <circle cx="1140" cy="716" r="4.5" fill="#9a3b2e"/><text x="1140" y="742" text-anchor="middle" fill="#9a3b2e">2026-03</text><text x="1140" y="704" text-anchor="middle" font-size="10" fill="#9a3b2e">五年期满</text>
+</g>
+</svg>

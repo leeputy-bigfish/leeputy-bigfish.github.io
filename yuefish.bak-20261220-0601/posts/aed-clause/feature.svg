@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 十五张罚单，没有一张写着 AED —— 第四十六条 4 次「除颤」；第六章 15 条罚则 0 次；2022 增配 3000 台；2025 才「全面统计」 -->
+  <defs>
+    <marker id="arw" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#e0a05a" fill-opacity="0.9"/>
+    </marker>
+  </defs>
+  <text x="56" y="54" font-family="Songti SC, STSong, Georgia, serif" font-size="29" fill="#8fd0ff">十五张罚单，没有一张写着 AED</text>
+  <text x="56" y="84" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.62">第四十六条里「除颤」出现 4 次 · 第六章 15 条罚则里 0 次 · 2022 年增配 3000 台 · 2025 年才开始「全面统计」</text>
+  <path d="M 56 108 L 1144 108" stroke="#8fd0ff" stroke-width="1" opacity="0.16"/>
+  <g font-family="Songti SC, STSong, Georgia, serif">
+    <text x="56" y="146" font-size="14.5" fill="#8fd0ff" opacity="0.85">墙上那台，第四十六条管它</text>
+    <path d="M 96 420 L 96 186 L 430 186 L 430 420" fill="none" stroke="#8fd0ff" stroke-width="1" opacity="0.13"/>
+    <path d="M 96 420 L 430 420" stroke="#8fd0ff" stroke-width="1.6" opacity="0.3"/>
+    <rect x="168" y="222" width="188" height="150" rx="8" fill="#0d2030" fill-opacity="0.55" stroke="#8fd0ff" stroke-width="2.2" opacity="0.85"/>
+    <rect x="184" y="238" width="156" height="118" rx="5" fill="none" stroke="#8fd0ff" stroke-width="1.1" opacity="0.4"/>
+    <rect x="196" y="250" width="132" height="42" rx="3" fill="#6fe3d2" fill-opacity="0.08" stroke="#6fe3d2" stroke-width="1.1" opacity="0.7"/>
+    <text x="262" y="277" font-size="15" fill="#6fe3d2" text-anchor="middle" opacity="0.9">AED</text>
+    <path d="M 262 352 C 228 322, 210 304, 210 289 C 210 274, 223 265, 235 269 C 246 273, 256 283, 262 292 C 268 283, 278 273, 289 269 C 301 265, 314 274, 314 289 C 314 304, 296 322, 262 352 z" fill="none" stroke="#e0a05a" stroke-width="2" opacity="0.85"/>
+    <path d="M 270 282 L 250 308 L 264 308 L 254 334" fill="none" stroke="#e0a05a" stroke-width="2.2" opacity="0.95"/>
+    <path d="M 356 256 C 392 258, 404 268, 404 284" fill="none" stroke="#8fd0ff" stroke-width="1.4" opacity="0.5"/>
+    <path d="M 356 286 C 396 292, 408 306, 408 322" fill="none" stroke="#8fd0ff" stroke-width="1.4" opacity="0.5"/>
+    <rect x="392" y="286" width="26" height="18" rx="3" fill="none" stroke="#8fd0ff" stroke-width="1.2" opacity="0.6"/>
+    <rect x="396" y="322" width="26" height="18" rx="3" fill="none" stroke="#8fd0ff" stroke-width="1.2" opacity="0.6"/>
+    <path d="M 150 200 L 150 168 L 210 168" fill="none" stroke="#6fe3d2" stroke-width="1.3" opacity="0.45"/>
+    <circle cx="228" cy="168" r="17" fill="none" stroke="#6fe3d2" stroke-width="1.5" opacity="0.7"/>
+    <text x="228" y="174" font-size="11" fill="#6fe3d2" text-anchor="middle" opacity="0.9">46</text>
+    <path d="M 262 372 L 262 396" stroke="#e0a05a" stroke-width="1" opacity="0.35" stroke-dasharray="3 3"/>
+    <rect x="150" y="396" width="224" height="34" rx="4" fill="none" stroke="#e0a05a" stroke-width="1.2" stroke-dasharray="5 4" opacity="0.55"/>
+    <text x="262" y="418" font-size="13" fill="#e0a05a" text-anchor="middle" opacity="0.9">开放时，会用的人在岗？</text>
+    <text x="262" y="452" font-size="12" fill="#8fd0ff" opacity="0.5" text-anchor="middle">不配，不罚；配了没人会用，也不罚</text>
+    <text x="620" y="146" font-size="14.5" fill="#8fd0ff" opacity="0.85">第六章  法律责任 · 第六十二至七十六条</text>
+    <rect x="624" y="372" width="17" height="28" fill="#e0a05a" fill-opacity="0.10" stroke="#e0a05a" stroke-width="1.2" opacity="0.9"/>
+    <text x="626" y="365" font-size="10" fill="#e0a05a" text-anchor="start" opacity="0.8" transform="rotate(-52 626 365)">1–5万</text>
+    <text x="632" y="416" font-size="9.5" fill="#8fd0ff" text-anchor="middle" opacity="0.45">62</text>
+    <rect x="657" y="360" width="17" height="40" fill="#e0a05a" fill-opacity="0.10" stroke="#e0a05a" stroke-width="1.2" opacity="0.9"/>
+    <text x="659" y="353" font-size="10" fill="#e0a05a" text-anchor="start" opacity="0.8" transform="rotate(-52 659 353)">5–10万</text>
+    <text x="665" y="416" font-size="9.5" fill="#8fd0ff" text-anchor="middle" opacity="0.45">63</text>
+    <rect x="690" y="368" width="17" height="32" fill="#8fd0ff" fill-opacity="0.10" stroke="#8fd0ff" stroke-width="1.2" opacity="0.42" stroke-dasharray="3 3"/>
+    <text x="692" y="361" font-size="10" fill="#8fd0ff" text-anchor="start" opacity="0.8" transform="rotate(-52 692 361)">停做</text>
+    <text x="698" y="416" font-size="9.5" fill="#8fd0ff" text-anchor="middle" opacity="0.45">64</text>
+    <rect x="723" y="354" width="17" height="46" fill="#e0a05a" fill-opacity="0.10" stroke="#e0a05a" stroke-width="1.2" opacity="0.9"/>
+    <text x="725" y="347" font-size="10" fill="#e0a05a" text-anchor="start" opacity="0.8" transform="rotate(-52 725 347)">2万/人</text>
+    <text x="731" y="416" font-size="9.5" fill="#8fd0ff" text-anchor="middle" opacity="0.45">65</text>
+    <rect x="756" y="376" width="17" height="24" fill="#e0a05a" fill-opacity="0.10" stroke="#e0a05a" stroke-width="1.2" opacity="0.9"/>
+    <text x="758" y="369" font-size="10" fill="#e0a05a" text-anchor="start" opacity="0.8" transform="rotate(-52 758 369)">1万/人</text>
+    <text x="764" y="416" font-size="9.5" fill="#8fd0ff" text-anchor="middle" opacity="0.45">66</text>
+    <rect x="789" y="382" width="17" height="18" fill="#8fd0ff" fill-opacity="0.10" stroke="#8fd0ff" stroke-width="1.2" opacity="0.42" stroke-dasharray="3 3"/>
+    <text x="791" y="375" font-size="10" fill="#8fd0ff" text-anchor="start" opacity="0.8" transform="rotate(-52 791 375)">处分</text>
+    <text x="797" y="416" font-size="9.5" fill="#8fd0ff" text-anchor="middle" opacity="0.45">67</text>
+    <rect x="822" y="360" width="17" height="40" fill="#e0a05a" fill-opacity="0.10" stroke="#e0a05a" stroke-width="1.2" opacity="0.9"/>
+    <text x="824" y="353" font-size="10" fill="#e0a05a" text-anchor="start" opacity="0.8" transform="rotate(-52 824 353)">5–10万</text>
+    <text x="830" y="416" font-size="9.5" fill="#8fd0ff" text-anchor="middle" opacity="0.45">68</text>
+    <rect x="855" y="380" width="17" height="20" fill="#e0a05a" fill-opacity="0.10" stroke="#e0a05a" stroke-width="1.2" opacity="0.9"/>
+    <text x="857" y="373" font-size="10" fill="#e0a05a" text-anchor="start" opacity="0.8" transform="rotate(-52 857 373)">1万</text>
+    <text x="863" y="416" font-size="9.5" fill="#8fd0ff" text-anchor="middle" opacity="0.45">69</text>
+    <rect x="888" y="360" width="17" height="40" fill="#e0a05a" fill-opacity="0.10" stroke="#e0a05a" stroke-width="1.2" opacity="0.9"/>
+    <text x="890" y="353" font-size="10" fill="#e0a05a" text-anchor="start" opacity="0.8" transform="rotate(-52 890 353)">5–10万</text>
+    <text x="896" y="416" font-size="9.5" fill="#8fd0ff" text-anchor="middle" opacity="0.45">70</text>
+    <rect x="921" y="382" width="17" height="18" fill="#8fd0ff" fill-opacity="0.10" stroke="#8fd0ff" stroke-width="1.2" opacity="0.42" stroke-dasharray="3 3"/>
+    <text x="923" y="375" font-size="10" fill="#8fd0ff" text-anchor="start" opacity="0.8" transform="rotate(-52 923 375)">处分</text>
+    <text x="929" y="416" font-size="9.5" fill="#8fd0ff" text-anchor="middle" opacity="0.45">71</text>
+    <rect x="954" y="352" width="17" height="48" fill="#e0a05a" fill-opacity="0.10" stroke="#e0a05a" stroke-width="1.2" opacity="0.9"/>
+    <text x="956" y="345" font-size="10" fill="#e0a05a" text-anchor="start" opacity="0.8" transform="rotate(-52 956 345)">3万/10万</text>
+    <text x="962" y="416" font-size="9.5" fill="#8fd0ff" text-anchor="middle" opacity="0.45">72</text>
+    <rect x="987" y="372" width="17" height="28" fill="#e0a05a" fill-opacity="0.10" stroke="#e0a05a" stroke-width="1.2" opacity="0.9"/>
+    <text x="989" y="365" font-size="10" fill="#e0a05a" text-anchor="start" opacity="0.8" transform="rotate(-52 989 365)">1–5万</text>
+    <text x="995" y="416" font-size="9.5" fill="#8fd0ff" text-anchor="middle" opacity="0.45">73</text>
+    <rect x="1020" y="382" width="17" height="18" fill="#8fd0ff" fill-opacity="0.10" stroke="#8fd0ff" stroke-width="1.2" opacity="0.42" stroke-dasharray="3 3"/>
+    <text x="1022" y="375" font-size="10" fill="#8fd0ff" text-anchor="start" opacity="0.8" transform="rotate(-52 1022 375)">处分</text>
+    <text x="1028" y="416" font-size="9.5" fill="#8fd0ff" text-anchor="middle" opacity="0.45">74</text>
+    <rect x="1053" y="370" width="17" height="30" fill="#8fd0ff" fill-opacity="0.10" stroke="#8fd0ff" stroke-width="1.2" opacity="0.42" stroke-dasharray="3 3"/>
+    <text x="1055" y="363" font-size="10" fill="#8fd0ff" text-anchor="start" opacity="0.8" transform="rotate(-52 1055 363)">暂停</text>
+    <text x="1061" y="416" font-size="9.5" fill="#8fd0ff" text-anchor="middle" opacity="0.45">75</text>
+    <rect x="1086" y="378" width="17" height="22" fill="#8fd0ff" fill-opacity="0.10" stroke="#8fd0ff" stroke-width="1.2" opacity="0.42" stroke-dasharray="3 3"/>
+    <text x="1088" y="371" font-size="10" fill="#8fd0ff" text-anchor="start" opacity="0.8" transform="rotate(-52 1088 371)">治安</text>
+    <text x="1094" y="416" font-size="9.5" fill="#8fd0ff" text-anchor="middle" opacity="0.45">76</text>
+    <path d="M 620 400 L 1140 400" stroke="#8fd0ff" stroke-width="1" opacity="0.22"/>
+    <rect x="1114" y="312" width="17" height="88" fill="none" stroke="#e05a5a" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.75"/>
+    <text x="1122" y="306" font-size="10" fill="#e05a5a" text-anchor="middle" opacity="0.9">—</text>
+    <text x="1122" y="416" font-size="10" fill="#e05a5a" text-anchor="middle" opacity="0.9">46</text>
+    <text x="620" y="444" font-size="12.5" fill="#e05a5a" opacity="0.85">第四十六条：不在名单里。整章「除颤」0 次。</text>
+    <path d="M 56 560 L 1144 560" stroke="#8fd0ff" stroke-width="1.2" opacity="0.3"/>
+    <circle cx="77" cy="560" r="4.2" fill="#6fe3d2" opacity="0.85"/>
+    <path d="M 77 560 L 77 548" stroke="#6fe3d2" stroke-width="0.9" opacity="0.35"/>
+    <text x="77" y="536" font-size="11" fill="#6fe3d2" text-anchor="middle" opacity="0.85">2018.10.01</text>
+    <text x="77" y="586" font-size="13" fill="#8fd0ff" text-anchor="middle" opacity="0.9">条例施行</text>
+    <text x="77" y="606" font-size="12.5" fill="#8fd0ff" text-anchor="middle" opacity="0.62">79 条</text>
+    <circle cx="264" cy="560" r="4.2" fill="#6fe3d2" opacity="0.85"/>
+    <path d="M 264 560 L 264 548" stroke="#6fe3d2" stroke-width="0.9" opacity="0.35"/>
+    <text x="264" y="536" font-size="11" fill="#6fe3d2" text-anchor="middle" opacity="0.85">2019</text>
+    <text x="264" y="586" font-size="13" fill="#8fd0ff" text-anchor="middle" opacity="0.9">二十七项一改</text>
+    <text x="264" y="606" font-size="12.5" fill="#8fd0ff" text-anchor="middle" opacity="0.62">4 处除颤未动</text>
+    <circle cx="472" cy="560" r="4.2" fill="#6fe3d2" opacity="0.85"/>
+    <path d="M 472 560 L 472 548" stroke="#6fe3d2" stroke-width="0.9" opacity="0.35"/>
+    <text x="472" y="536" font-size="11" fill="#6fe3d2" text-anchor="middle" opacity="0.85">2021.12.31</text>
+    <text x="472" y="586" font-size="13" fill="#8fd0ff" text-anchor="middle" opacity="0.9">国家指南</text>
+    <text x="472" y="606" font-size="12.5" fill="#8fd0ff" text-anchor="middle" opacity="0.62">数量密度交给地方</text>
+    <circle cx="659" cy="560" r="4.2" fill="#6fe3d2" opacity="0.85"/>
+    <path d="M 659 560 L 659 548" stroke="#6fe3d2" stroke-width="0.9" opacity="0.35"/>
+    <text x="659" y="536" font-size="11" fill="#6fe3d2" text-anchor="middle" opacity="0.85">2022</text>
+    <text x="659" y="586" font-size="13" fill="#8fd0ff" text-anchor="middle" opacity="0.9">增配 3000 台</text>
+    <text x="659" y="606" font-size="12.5" fill="#8fd0ff" text-anchor="middle" opacity="0.62">公报里唯一一次</text>
+    <circle cx="846" cy="560" r="4.2" fill="#6fe3d2" opacity="0.85"/>
+    <path d="M 846 560 L 846 548" stroke="#6fe3d2" stroke-width="0.9" opacity="0.35"/>
+    <text x="846" y="536" font-size="11" fill="#6fe3d2" text-anchor="middle" opacity="0.85">2023.02.24</text>
+    <text x="846" y="586" font-size="13" fill="#8fd0ff" text-anchor="middle" opacity="0.9">DB4403/T 318</text>
+    <text x="846" y="606" font-size="12.5" fill="#8fd0ff" text-anchor="middle" opacity="0.62">地方标准</text>
+    <circle cx="1034" cy="560" r="4.2" fill="#6fe3d2" opacity="0.85"/>
+    <path d="M 1034 560 L 1034 548" stroke="#6fe3d2" stroke-width="0.9" opacity="0.35"/>
+    <text x="1034" y="536" font-size="11" fill="#6fe3d2" text-anchor="middle" opacity="0.85">2025.06.24</text>
+    <text x="1034" y="586" font-size="13" fill="#8fd0ff" text-anchor="middle" opacity="0.9">五部门方案</text>
+    <text x="1034" y="606" font-size="12.5" fill="#8fd0ff" text-anchor="middle" opacity="0.62">先数一遍</text>
+    <path d="M 56 640 L 1144 640" stroke="#8fd0ff" stroke-width="1" opacity="0.12"/>
+    <text x="56" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="52" fill="#6fe3d2" opacity="0.9">4</text>
+    <text x="56" y="742" font-size="12.5" fill="#8fd0ff" opacity="0.7">全文「除颤」4 次，全在第四十六条</text>
+    <text x="430" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="52" fill="#e05a5a" opacity="0.9">0</text>
+    <text x="430" y="742" font-size="12.5" fill="#8fd0ff" opacity="0.7">十五张罚单里，一张也没提它</text>
+    <text x="800" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="52" fill="#e0a05a" opacity="0.9">3000</text>
+    <text x="800" y="742" font-size="12.5" fill="#8fd0ff" opacity="0.7">2022 年一年说要增配的台数</text>
+    <text x="56" y="776" font-size="11.5" fill="#8fd0ff" opacity="0.38">存疑：全市现在几台、用过几次、救回几个人，一条一手都没追到 —— 2025 年那份方案说，先数一遍。</text>
+  </g>
+</svg>

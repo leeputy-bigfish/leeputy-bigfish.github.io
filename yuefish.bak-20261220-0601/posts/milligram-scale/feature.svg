@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#d5cbb4" stroke-width="1.5"/>
+<g font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" fill="#26303a">
+<text x="60" y="86" font-size="31" font-weight="700">一毫克的秤，五亿元的账</text>
+<text x="60" y="114" font-size="13.5" fill="#6b6357">深圳黄金珠宝 · 计量与账 · 2003—2026</text>
+<text x="60" y="136" font-size="11.5" fill="#6b6357">2013 年那份钻石称重规定：0.1 毫克的分度值，1 毫克的允差，五年有效期；2018 年 5 月到期，公报里没有续期件</text>
+<path d="M 60 152 L 1140 152" stroke="#d5cbb4" stroke-width="1.2"/>
+
+<!-- 左：秤 -->
+<text x="60" y="188" font-size="15" font-weight="700">一枚石头，一把秤</text>
+<text x="60" y="208" font-size="10.5" fill="#6b6357">实际分度值 0.0001 克的天平，贸易结算用必须强制检定</text>
+
+<path d="M 208 300 L 392 300 L 380 314 L 220 314 Z" fill="#e6ddc9" stroke="#26303a" stroke-width="1.4"/>
+<rect x="220" y="314" width="160" height="120" rx="4" fill="#efe8d8" stroke="#26303a" stroke-width="1.8"/>
+<rect x="238" y="370" width="124" height="46" rx="3" fill="#26303a"/>
+<text x="300" y="401" font-size="22" text-anchor="middle" fill="#f6f2e6" font-family="'DejaVu Sans Mono', monospace">0.2154</text>
+<circle cx="250" cy="330" r="4.5" fill="none" stroke="#26303a" stroke-width="1.1"/>
+<circle cx="268" cy="330" r="4.5" fill="none" stroke="#26303a" stroke-width="1.1"/>
+<text x="300" y="452" font-size="10.5" text-anchor="middle" fill="#6b6357">天平</text>
+
+<path d="M 300 268 L 272 276 L 283 292 L 300 305 L 317 292 L 328 276 Z" fill="none" stroke="#26303a" stroke-width="1.6"/>
+<path d="M 272 276 L 328 276" stroke="#26303a" stroke-width="0.9"/>
+<path d="M 283 292 L 317 292" stroke="#26303a" stroke-width="0.9"/>
+
+<text x="424" y="330" font-size="11" fill="#6b6357">允差</text>
+<text x="424" y="360" font-size="24" font-weight="700" fill="#a8322b">0.001</text>
+<text x="424" y="378" font-size="11" fill="#6b6357">克 = 1 毫克</text>
+
+<path d="M 404 332 L 416 332" stroke="#a8322b" stroke-width="1.2"/>
+<path d="M 404 348 L 416 348" stroke="#a8322b" stroke-width="1.2"/>
+
+<text x="60" y="482" font-size="11" fill="#6b6357">一枚 0.2 克拉的钻石是 40 毫克。规矩允许它轻 1 毫克——2.5%。</text>
+<text x="60" y="500" font-size="11" fill="#6b6357">秤的刻度比它细 400 倍（0.0001 克），可误差还是按整毫克写。</text>
+<!-- 三颗石头 -->
+<g>
+  <path d="M 70 548 L 58 553 L 63 561 L 70 566 L 77 561 L 82 553 Z" fill="none" stroke="#26303a" stroke-width="1.2"/>
+  <text x="70" y="586" font-size="10.5" text-anchor="middle" fill="#6b6357">0.1 克拉 · 20 毫克</text>
+  <text x="70" y="606" font-size="15" text-anchor="middle" fill="#a8322b">5.0%</text>
+  <text x="70" y="622" font-size="9.5" text-anchor="middle" fill="#8a8378">只「参照执行」</text>
+</g>
+<g>
+  <path d="M 200 540 L 178 548 L 187 562 L 200 572 L 213 562 L 222 548 Z" fill="none" stroke="#26303a" stroke-width="1.5"/>
+  <text x="200" y="592" font-size="10.5" text-anchor="middle" fill="#6b6357">0.2 克拉 · 40 毫克</text>
+  <text x="200" y="612" font-size="15" text-anchor="middle" fill="#a8322b">2.5%</text>
+  <text x="200" y="628" font-size="9.5" text-anchor="middle" fill="#8a8378">门槛线</text>
+</g>
+<g>
+  <path d="M 330 528 L 288 540 L 303 564 L 330 582 L 357 564 L 372 540 Z" fill="none" stroke="#26303a" stroke-width="1.8"/>
+  <path d="M 288 540 L 372 540" stroke="#26303a" stroke-width="0.9"/>
+  <path d="M 303 564 L 357 564" stroke="#26303a" stroke-width="0.9"/>
+  <text x="330" y="602" font-size="10.5" text-anchor="middle" fill="#6b6357">1 克拉 · 200 毫克</text>
+  <text x="330" y="622" font-size="15" text-anchor="middle" fill="#a8322b">0.5%</text>
+  <text x="330" y="638" font-size="9.5" text-anchor="middle" fill="#8a8378">都是 1 毫克</text>
+</g>
+
+<path d="M 60 660 L 600 660" stroke="#d5cbb4" stroke-width="1"/>
+<text x="60" y="684" font-size="11" fill="#6b6357">同样允差 1 毫克：石头越轻，允许少给的比例越大。</text>
+<text x="60" y="702" font-size="11" fill="#6b6357">0.1 克拉那档落在「参照本规定执行」四个字里。</text>
+
+<path d="M 620 172 L 620 712" stroke="#d5cbb4" stroke-width="1"/>
+
+<!-- 右：账 -->
+<text x="652" y="188" font-size="15" font-weight="700">账的那一头</text>
+<text x="652" y="208" font-size="10.5" fill="#6b6357">罗湖，水贝所在的区。左边是秤，右边是两本账。</text>
+
+<!-- 产值柱 -->
+<text x="652" y="238" font-size="11" font-weight="700">规上工业总产值 · 工美类（亿元）</text>
+<text x="652" y="254" font-size="9.5" fill="#8a8378">全称「文教、工美、体育和娱乐用品制造业」</text>
+<rect x="668" y="423.0" width="54" height="77.0" fill="#e6ddc9" stroke="#26303a" stroke-width="1.3"/>
+<rect x="742" y="403.2" width="54" height="96.8" fill="#e6ddc9" stroke="#26303a" stroke-width="1.3"/>
+<rect x="816" y="373.6" width="54" height="126.4" fill="#e6ddc9" stroke="#26303a" stroke-width="1.3"/>
+<rect x="890" y="282.0" width="54" height="218.0" fill="#c9b98f" stroke="#26303a" stroke-width="1.3"/>
+<path d="M 660 500 L 952 500" stroke="#26303a" stroke-width="1.6"/>
+<text x="695" y="416" font-size="10.5" text-anchor="middle">384.74</text>
+<text x="769" y="396" font-size="10.5" text-anchor="middle">483.97</text>
+<text x="843" y="366" font-size="10.5" text-anchor="middle">631.85</text>
+<text x="917" y="274" font-size="11" text-anchor="middle" font-weight="700">1,090.99</text>
+<text x="695" y="516" font-size="10" text-anchor="middle" fill="#6b6357">2022</text>
+<text x="769" y="516" font-size="10" text-anchor="middle" fill="#6b6357">2023</text>
+<text x="843" y="516" font-size="10" text-anchor="middle" fill="#6b6357">2024</text>
+<text x="917" y="516" font-size="10" text-anchor="middle" fill="#6b6357">2025</text>
+<text x="952" y="300" font-size="13" fill="#a8322b" font-weight="700">×2.84</text>
+
+<!-- 增加值列表 -->
+<text x="652" y="552" font-size="11" font-weight="700">黄金珠宝产业增加值（亿元，现价）</text>
+<text x="652" y="574" font-size="10.5" fill="#6b6357">2022　91.71　+2.7%</text>
+<text x="652" y="592" font-size="10.5" fill="#6b6357">2023　92.28　+1.6%</text>
+<text x="652" y="610" font-size="10.5" fill="#6b6357">2024　88.66　+4.6%</text>
+<text x="652" y="628" font-size="10.5" fill="#6b6357">2025　87.07　+4.0%</text>
+<text x="860" y="596" font-size="17" font-weight="700" fill="#a8322b">−5.21 亿</text>
+<text x="860" y="614" font-size="9.5" fill="#8a8378">−5.6%，四年</text>
+<text x="860" y="630" font-size="9.5" fill="#8a8378">增速却年年为正</text>
+
+<path d="M 652 652 L 1140 652" stroke="#d5cbb4" stroke-width="0.8"/>
+<text x="652" y="672" font-size="10.5" fill="#6b6357">两条线反着走，方向看得清；口径不同，比例不能相减。</text>
+<text x="652" y="690" font-size="10.5" fill="#6b6357">「产值超过全国七成」只在 2012 年报告里出现过一次。</text>
+<text x="652" y="708" font-size="10.5" fill="#6b6357">年鉴 395 页里，「珠宝」「黄金」「贵金属」各 0 次。</text>
+
+<!-- 时间轴 -->
+<path d="M 90 746 L 1120 746" stroke="#26303a" stroke-width="1.4"/>
+<g font-size="10">
+  <circle cx="90" cy="746" r="3.5" fill="#26303a"/>
+  <text x="90" y="734" text-anchor="middle">2003</text>
+  <text x="90" y="766" text-anchor="middle" fill="#6b6357">计量信得过</text>
+
+  <circle cx="210" cy="746" r="3.5" fill="#26303a"/>
+  <text x="210" y="734" text-anchor="middle">2004</text>
+  <text x="210" y="766" text-anchor="middle" fill="#6b6357">入园门槛</text>
+
+  <circle cx="380" cy="746" r="3.5" fill="#26303a"/>
+  <text x="380" y="734" text-anchor="middle">2011</text>
+  <text x="380" y="766" text-anchor="middle" fill="#6b6357">SZJG 39</text>
+
+  <circle cx="500" cy="746" r="3.5" fill="#26303a"/>
+  <text x="500" y="734" text-anchor="middle">2012</text>
+  <text x="500" y="766" text-anchor="middle" fill="#6b6357">SZJG 41 · 42</text>
+
+  <circle cx="630" cy="746" r="3.5" fill="#26303a"/>
+  <text x="630" y="734" text-anchor="middle">2013</text>
+  <text x="630" y="766" text-anchor="middle" fill="#6b6357">钻石的秤</text>
+
+  <circle cx="800" cy="746" r="3.5" fill="#a8322b"/>
+  <text x="800" y="734" text-anchor="middle" fill="#a8322b">2018</text>
+  <text x="800" y="766" text-anchor="middle" fill="#a8322b">按文本到期</text>
+
+  <circle cx="1060" cy="746" r="3.5" fill="#26303a"/>
+  <text x="1060" y="734" text-anchor="middle">2025</text>
+  <text x="1060" y="766" text-anchor="middle" fill="#6b6357">抽查检定办法</text>
+</g>
+</g>
+</svg>

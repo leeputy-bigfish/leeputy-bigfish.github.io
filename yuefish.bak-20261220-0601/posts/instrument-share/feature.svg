@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#f6f2e6"/>
+  <defs>
+    <style>
+      text { font-family: "Songti SC", "STSong", Georgia, serif; fill: #22364a; }
+      .muted { fill: #6b7c8c; }
+      .blue { fill: #2e6f9e; }
+      .red { fill: #b83b2f; }
+      .line { stroke: #22364a; stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { stroke: #22364a; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .dash { stroke: #6b7c8c; stroke-width: 1.4; fill: none; stroke-dasharray: 7 5; }
+      .blue-line { stroke: #2e6f9e; stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <!-- header -->
+  <text x="60" y="52" font-size="18" class="muted">深圳 · 2025 年度绩效审计</text>
+  <text x="60" y="102" font-size="42" font-weight="bold">603 台仪器，11.22 亿元</text>
+  <text x="60" y="136" font-size="18" class="muted">单价 50 万元以上 · 2 所中外合作办学高校 + 6 家基础研究机构</text>
+
+  <!-- top right rule box -->
+  <rect x="848" y="44" width="292" height="96" rx="8" fill="#eef4f7" stroke="#2e6f9e" stroke-width="1.6" stroke-dasharray="7 5"/>
+  <text x="868" y="78" font-size="19" font-weight="bold" class="blue">财政资金投入 ≥ 50 万元</text>
+  <text x="868" y="108" font-size="15">验收后 30 个工作日内</text>
+  <text x="868" y="130" font-size="15">在市共享平台公布并开展服务</text>
+
+  <!-- left: instrument line art -->
+  <line x1="50" y1="494" x2="548" y2="494" class="line"/>
+  <line x1="86" y1="494" x2="86" y2="530" class="line"/>
+  <line x1="510" y1="494" x2="510" y2="530" class="line"/>
+
+  <!-- instrument body -->
+  <rect x="108" y="252" width="232" height="205" rx="10" class="line"/>
+  <rect x="132" y="280" width="104" height="70" rx="4" class="thin"/>
+  <path d="M146 322 L162 304 L180 316 L200 292 L220 306" class="blue-line"/>
+  <circle cx="160" cy="420" r="10" class="thin"/>
+  <circle cx="190" cy="420" r="10" class="thin"/>
+  <circle cx="220" cy="420" r="10" class="thin"/>
+  <line x1="272" y1="252" x2="272" y2="205" class="line"/>
+  <rect x="260" y="184" width="24" height="24" rx="6" class="line"/>
+  <path d="M272 208 C272 190 290 180 308 180 L350 180" class="thin"/>
+  <rect x="248" y="366" width="70" height="56" rx="5" class="thin"/>
+  <line x1="263" y1="384" x2="303" y2="384" class="thin"/>
+  <line x1="263" y1="398" x2="293" y2="398" class="thin"/>
+  <rect x="128" y="452" width="192" height="16" rx="3" class="thin" fill="#eef4f7"/>
+  <line x1="148" y1="457" x2="148" y2="463" class="thin"/>
+  <line x1="178" y1="457" x2="178" y2="463" class="thin"/>
+  <line x1="208" y1="457" x2="208" y2="463" class="thin"/>
+  <line x1="238" y1="457" x2="238" y2="463" class="thin"/>
+  <line x1="268" y1="457" x2="268" y2="463" class="thin"/>
+  <line x1="298" y1="457" x2="298" y2="463" class="thin"/>
+
+  <!-- hanging tag -->
+  <line x1="352" y1="198" x2="376" y2="228" class="thin"/>
+  <rect x="360" y="226" width="166" height="56" rx="7" fill="#eef4f7" stroke="#2e6f9e" stroke-width="1.6"/>
+  <text x="380" y="253" font-size="18" font-weight="bold" class="blue">单台 ≥ 50 万元</text>
+  <text x="380" y="273" font-size="13" class="muted">市共享平台登记</text>
+
+  <text x="78" y="562" font-size="22" font-weight="bold">大型科研仪器</text>
+  <text x="78" y="588" font-size="15" class="muted">用于科学研究和技术开发</text>
+  <text x="78" y="611" font-size="14" class="muted">深府办规〔2022〕3 号 第四条</text>
+
+  <!-- right: big number -->
+  <text x="614" y="258" font-size="118" font-weight="bold" class="blue">0.14%</text>
+  <text x="622" y="296" font-size="21" class="muted">最低共享时长占比</text>
+  <text x="958" y="236" font-size="34" font-weight="bold" class="red">1/714</text>
+  <text x="960" y="264" font-size="14" class="muted">总时长每 714 份</text>
+  <text x="960" y="286" font-size="14" class="muted">只有 1 份对外</text>
+
+  <!-- number line 0 to 7% -->
+  <text x="618" y="346" font-size="16">5 家机构：共享时长占比全部 &lt; 7%</text>
+  <line x1="618" y1="376" x2="1068" y2="376" class="thin"/>
+  <line x1="618" y1="366" x2="618" y2="386" class="thin"/>
+  <line x1="1068" y1="366" x2="1068" y2="386" class="thin"/>
+  <text x="606" y="404" font-size="14" class="muted">0%</text>
+  <text x="1050" y="404" font-size="14" class="muted">7%</text>
+  <circle cx="622" cy="376" r="4.5" fill="#b83b2f"/>
+  <path d="M622 376 C632 404 655 418 688 422" fill="none" stroke="#b83b2f" stroke-width="1.6"/>
+  <text x="698" y="428" font-size="14" class="red">最低 0.14%</text>
+
+  <!-- stats left column -->
+  <text x="618" y="486" font-size="34" font-weight="bold">164 / 165 台</text>
+  <text x="620" y="512" font-size="15" class="muted">超期登记，平均晚 307.96 天，最长约 4 年</text>
+  <text x="618" y="562" font-size="34" font-weight="bold">1,556 天</text>
+  <text x="620" y="588" font-size="15" class="muted">10 台设备最长闲置，原值 2,308.41 万元</text>
+  <text x="618" y="638" font-size="34" font-weight="bold">6 项 → 完成 3</text>
+  <text x="620" y="664" font-size="15" class="muted">截至 2026-04-15，大型科研仪器整改</text>
+
+  <!-- stats right cards -->
+  <rect x="918" y="466" width="222" height="54" rx="7" fill="#fbf8ee" stroke="#6b7c8c" stroke-width="1.2"/>
+  <text x="932" y="490" font-size="22" font-weight="bold" class="red">98%+</text>
+  <text x="1008" y="482" font-size="12" class="muted">个别机构</text>
+  <text x="1008" y="500" font-size="12" class="muted">仪器未共享</text>
+
+  <rect x="918" y="530" width="222" height="54" rx="7" fill="#fbf8ee" stroke="#6b7c8c" stroke-width="1.2"/>
+  <text x="932" y="554" font-size="22" font-weight="bold">61.83%</text>
+  <text x="1012" y="546" font-size="12" class="muted">某高校使用</text>
+  <text x="1012" y="564" font-size="12" class="muted">低于定额机时</text>
+
+  <rect x="918" y="594" width="222" height="54" rx="7" fill="#fbf8ee" stroke="#6b7c8c" stroke-width="1.2"/>
+  <text x="932" y="618" font-size="22" font-weight="bold">9.67%</text>
+  <text x="1002" y="610" font-size="12" class="muted">某高校闲置</text>
+  <text x="1002" y="628" font-size="12" class="muted">设备数量占比</text>
+
+  <!-- timeline -->
+  <line x1="70" y1="724" x2="1130" y2="724" class="line"/>
+  <g font-size="15" font-weight="bold">
+    <text x="112" y="696" text-anchor="middle">2016-11</text>
+    <text x="357" y="696" text-anchor="middle">2022-12</text>
+    <text x="602" y="696" text-anchor="middle">2023</text>
+    <text x="847" y="696" text-anchor="middle">2025-12</text>
+    <text x="1092" y="696" text-anchor="middle">2026-04</text>
+  </g>
+  <g fill="#22364a">
+    <circle cx="112" cy="724" r="5"/>
+    <circle cx="357" cy="724" r="5"/>
+    <circle cx="602" cy="724" r="5"/>
+    <circle cx="847" cy="724" r="5"/>
+    <circle cx="1092" cy="724" r="5"/>
+  </g>
+  <g font-size="12.5" class="muted" text-anchor="middle">
+    <text x="112" y="750">暂行办法：50 万元以上</text>
+    <text x="112" y="768">联合评议，有效期 3 年</text>
+
+    <text x="357" y="750">深府办规〔2022〕3 号</text>
+    <text x="357" y="768">50 万元以上上平台，30 个工作日</text>
+
+    <text x="602" y="750">4 号考核资助 · 5 号购置评议</text>
+    <text x="602" y="768">150 万/家 · 100 万/家</text>
+
+    <text x="847" y="750">绩效审计：603 台</text>
+    <text x="847" y="768">原值 11.22 亿元</text>
+
+    <text x="1092" y="750">整改：6 项完成 3</text>
+    <text x="1092" y="768">走访 48 家企事业单位</text>
+  </g>
+</svg>

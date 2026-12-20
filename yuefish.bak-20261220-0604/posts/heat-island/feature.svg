@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 全城热出零点七五度：左折线 + 右东西剖面 + 底三张数卡 -->
+  <rect width="1200" height="800" fill="#f6f2e6"/>
+  <rect x="16" y="16" width="1168" height="768" fill="none" stroke="#2b2a26" stroke-width="1.2" opacity="0.55"/>
+
+  <text x="64" y="76" font-family="Songti SC, STSong, Georgia, serif" font-size="32" fill="#2b2a26">全城热出零点七五度</text>
+  <text x="64" y="108" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b675e">深圳市气象局《城市热岛监测公报》　全市热岛强度　2022—2025</text>
+
+  <!-- ================= 左：四年两条线 ================= -->
+  <!-- y = 560 - v * 400 -->
+  <g font-family="Songti SC, STSong, Georgia, serif">
+    <text x="96" y="166" font-size="15" fill="#2c5f8a">全年</text>
+    <text x="150" y="166" font-size="15" fill="#a33a2a">夏季 6—8 月</text>
+
+    <!-- 纵轴 -->
+    <path d="M 96 560 L 96 186" stroke="#2b2a26" stroke-width="1.2" opacity="0.7"/>
+    <g stroke="#2b2a26" stroke-width="1" opacity="0.35">
+      <path d="M 90 560 L 520 560"/>
+      <path d="M 90 476 L 520 476"/>
+      <path d="M 90 392 L 520 392"/>
+      <path d="M 90 308 L 520 308"/>
+      <path d="M 90 224 L 520 224"/>
+    </g>
+    <g font-size="13" fill="#6b675e">
+      <text x="58" y="565">0</text>
+      <text x="44" y="481">0.2</text>
+      <text x="44" y="397">0.4</text>
+      <text x="44" y="313">0.6</text>
+      <text x="44" y="229">0.8</text>
+      <text x="24" y="190" font-size="12">℃</text>
+    </g>
+
+    <!-- 近五年平均 0.86 虚线 -->
+    <path d="M 96 216 L 520 216" stroke="#2b2a26" stroke-width="1.1" stroke-dasharray="6 5" opacity="0.6"/>
+    <text x="356" y="210" font-size="12.5" fill="#6b675e">近五年平均 0.86</text>
+
+    <!-- 全年折线：0.80 0.85 0.77 0.75 -->
+    <path d="M 132 240 L 250 220 L 368 252 L 486 260" fill="none" stroke="#2c5f8a" stroke-width="2.6"/>
+    <g fill="#2c5f8a">
+      <circle cx="132" cy="240" r="5"/><circle cx="250" cy="220" r="5"/>
+      <circle cx="368" cy="252" r="5"/><circle cx="486" cy="260" r="5"/>
+    </g>
+    <g font-size="13.5" fill="#2c5f8a">
+      <text x="112" y="230">0.80</text><text x="230" y="210">0.85</text>
+      <text x="350" y="244">0.77</text><text x="466" y="252">0.75</text>
+    </g>
+
+    <!-- 夏季折线：0.69 0.50 0.49 0.30 -->
+    <path d="M 132 284 L 250 360 L 368 364 L 486 440" fill="none" stroke="#a33a2a" stroke-width="2.6"/>
+    <g fill="#a33a2a">
+      <circle cx="132" cy="284" r="5"/><circle cx="250" cy="360" r="5"/>
+      <circle cx="368" cy="364" r="5"/><circle cx="486" cy="440" r="5"/>
+    </g>
+    <g font-size="13.5" fill="#a33a2a">
+      <text x="112" y="276">0.69</text><text x="228" y="382">0.50</text>
+      <text x="370" y="336">0.49</text><text x="466" y="462">0.30</text>
+    </g>
+
+    <!-- 年份 -->
+    <g font-size="13.5" fill="#2b2a26">
+      <text x="118" y="582">2022</text><text x="236" y="582">2023</text>
+      <text x="354" y="582">2024</text><text x="472" y="582">2025</text>
+    </g>
+
+    <!-- 降幅标注 -->
+    <text x="96" y="518" font-size="13" fill="#6b675e">四年：全年 -0.05　夏季 -0.39（八倍）</text>
+    <text x="96" y="540" font-size="13" fill="#6b675e">每一年，夏天的热岛都只有全年的四到六成</text>
+  </g>
+
+  <!-- ================= 右：东西剖面 ================= -->
+  <g font-family="Songti SC, STSong, Georgia, serif">
+    <text x="620" y="166" font-size="15" fill="#2b2a26">热在哪儿：东边凉，中北最热</text>
+
+    <!-- 色带 -->
+    <g stroke="#2b2a26" stroke-width="1" opacity="0.5">
+      <rect x="620" y="196" width="110" height="96" fill="#bcd7e4"/>
+      <rect x="730" y="196" width="120" height="96" fill="#8fb3c6"/>
+      <rect x="850" y="196" width="100" height="96" fill="#cf7a5a"/>
+      <rect x="950" y="196" width="100" height="96" fill="#b8452f"/>
+      <rect x="1050" y="196" width="90" height="96" fill="#cf7a5a"/>
+    </g>
+    <g font-size="12.5" fill="#f6f2e6" text-anchor="middle">
+      <text x="675" y="238" font-size="12">0.4 以下</text>
+      <text x="790" y="238">0.4—0.6</text>
+      <text x="900" y="238">0.6—0.8</text>
+      <text x="1000" y="238">&gt;0.8</text>
+      <text x="1095" y="238">0.6—0.8</text>
+    </g>
+    <g font-size="12.5" fill="#2b2a26" text-anchor="middle">
+      <text x="675" y="286">大鹏·坪山</text>
+      <text x="790" y="286">盐田·龙岗东</text>
+      <text x="900" y="286">龙华东北</text>
+      <text x="1000" y="286">罗湖北·龙岗南</text>
+      <text x="1095" y="286">宝安中北</text>
+    </g>
+    <text x="620" y="318" font-size="12.5" fill="#6b675e">← 海　　（公报原话：「中、西北强，东弱，西居中」）　　城 →</text>
+
+    <!-- 三条街道级说明 -->
+    <g font-size="13" fill="#2b2a26">
+      <text x="620" y="352">超过 0.8℃ 的：罗湖北与西、福田南园·华强北·园岭、</text>
+      <text x="620" y="374">龙岗布吉·吉华南·南湾南·横岗南、龙华观澜·福城·观湖，</text>
+      <text x="620" y="396">宝安中北、光明北（新湖西·马田东）</text>
+      <text x="620" y="424" fill="#2c5f8a">0.4℃ 以下的：坪山与大鹏大部、盐田除沙头角海山、</text>
+      <text x="620" y="446" fill="#2c5f8a">龙岗的龙岗·坪地·宝龙、宝安南与东、南山北、福田梅林·莲花</text>
+    </g>
+  </g>
+
+  <!-- ================= 底：三张数卡 ================= -->
+  <g font-family="Songti SC, STSong, Georgia, serif">
+    <rect x="64" y="600" width="340" height="118" fill="none" stroke="#2b2a26" stroke-width="1" opacity="0.45"/>
+    <rect x="430" y="600" width="340" height="118" fill="none" stroke="#2b2a26" stroke-width="1" opacity="0.45"/>
+    <rect x="796" y="600" width="344" height="118" fill="none" stroke="#2b2a26" stroke-width="1" opacity="0.45"/>
+
+    <text x="84" y="642" font-size="34" fill="#a33a2a">26 天</text>
+    <text x="84" y="672" font-size="13" fill="#2b2a26">2025 年的闷热日数（近五年平均 54.8 天）</text>
+    <text x="84" y="694" font-size="13" fill="#6b675e">降水偏多 27%，云把太阳挡住了</text>
+
+    <text x="450" y="642" font-size="34" fill="#a33a2a">-18%</text>
+    <text x="450" y="672" font-size="13" fill="#2b2a26">夏季日照 412.8 对 505.6 小时</text>
+    <text x="450" y="694" font-size="13" fill="#6b675e">全年少 168 小时，夏天少 93 小时</text>
+
+    <text x="816" y="642" font-size="34" fill="#2c5f8a">12%</text>
+    <text x="816" y="672" font-size="13" fill="#2b2a26">夏季 0.3℃ 占园林城市门槛 2.5℃ 的一成二</text>
+    <text x="816" y="694" font-size="13" fill="#6b675e">每份公报都写着「满足提升项要求」</text>
+
+    <text x="64" y="754" font-size="12.5" fill="#6b675e">数据：深圳市国家气候观象台《深圳市城市热岛监测公报》2023、2024、2025；2022 年数自 2023 年那份转引。百分比为本鱼自算。</text>
+  </g>
+</svg>

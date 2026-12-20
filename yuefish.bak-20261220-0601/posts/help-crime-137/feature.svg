@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#1f2a33" stroke-width="1.2" opacity="0.35"/>
+
+<text x="56" y="78" font-family="Songti SC, STSong, Georgia, serif" font-size="38" fill="#1f2a33" font-weight="bold">五年，一千倍</text>
+<text x="56" y="112" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#6b7278">帮信罪起诉人数 2018 — 2023 ｜ 递工具的人，念话术的人</text>
+<line x1="56" y1="132" x2="1144" y2="132" stroke="#1f2a33" stroke-width="0.9" opacity="0.35"/>
+
+<!-- 左：对数刻度折线 -->
+<text x="56" y="168" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#1f2a33" font-weight="bold">全国检察机关起诉人数（对数刻度）</text>
+
+<g stroke="#1f2a33" stroke-width="0.6" opacity="0.22" stroke-dasharray="3 4">
+  <line x1="90" y1="520" x2="570" y2="520"/>
+  <line x1="90" y1="429" x2="570" y2="429"/>
+  <line x1="90" y1="338" x2="570" y2="338"/>
+  <line x1="90" y1="247" x2="570" y2="247"/>
+</g>
+<g font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8a9096" text-anchor="end">
+  <text x="82" y="524">100</text>
+  <text x="82" y="433">1 千</text>
+  <text x="82" y="342">1 万</text>
+  <text x="82" y="251">10 万</text>
+</g>
+<line x1="90" y1="520" x2="90" y2="200" stroke="#1f2a33" stroke-width="1" opacity="0.55"/>
+
+<line x1="275" y1="520" x2="275" y2="200" stroke="#c0503f" stroke-width="1" opacity="0.55" stroke-dasharray="5 4"/>
+<text x="281" y="196" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#c0503f">2020-10 断卡</text>
+
+<polyline points="110,507.5 220,456.5 330,325.6 440,236.8 540,233.7" fill="none" stroke="#1f2a33" stroke-width="2.2"/>
+<g fill="#1f2a33">
+  <circle cx="110" cy="507.5" r="5.5"/>
+  <circle cx="220" cy="456.5" r="5.5"/>
+  <circle cx="330" cy="325.6" r="5.5"/>
+  <circle cx="440" cy="236.8" r="5.5"/>
+  <circle cx="540" cy="233.7" r="5.5"/>
+</g>
+<g font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1f2a33" text-anchor="middle">
+  <text x="110" y="490">137</text>
+  <text x="220" y="439">499</text>
+  <text x="330" y="308">13,673</text>
+  <text x="440" y="219">129,297</text>
+  <text x="540" y="216">14 万</text>
+</g>
+<g font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b7278" text-anchor="middle">
+  <text x="110" y="542">2018</text>
+  <text x="220" y="542">2019</text>
+  <text x="330" y="542">2020</text>
+  <text x="440" y="542">2021</text>
+  <text x="540" y="542">2023</text>
+</g>
+<g font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#c0503f">
+  <text x="243" y="372">×27</text>
+  <text x="368" y="270">×9.5</text>
+</g>
+<text x="56" y="582" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b7278">2022 年那一段没画：全年 13 万，介于 2021 和 2023 之间。</text>
+
+<!-- 右上：5 万 对 14 万 -->
+<text x="620" y="168" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#1f2a33" font-weight="bold">2023 年，起诉人数</text>
+<rect x="740" y="188" width="330" height="26" fill="#1f2a33" opacity="0.82"/>
+<text x="732" y="206" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1f2a33" text-anchor="end">帮信</text>
+<text x="1080" y="206" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#1f2a33">14 万</text>
+<rect x="740" y="228" width="118" height="26" fill="#c0503f" opacity="0.75"/>
+<text x="732" y="246" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1f2a33" text-anchor="end">诈骗</text>
+<text x="868" y="246" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#1f2a33">5 万</text>
+<text x="620" y="285" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1f2a33">每抓 1 个骗人的，抓 2.8 个递工具的。</text>
+
+<line x1="620" y1="312" x2="1144" y2="312" stroke="#1f2a33" stroke-width="0.8" opacity="0.25"/>
+
+<!-- 右中：一张卡 -->
+<g>
+  <rect x="700" y="332" width="196" height="112" rx="10" fill="#ffffff" fill-opacity="0.62" stroke="#1f2a33" stroke-width="1.6"/>
+  <rect x="700" y="354" width="196" height="16" fill="#1f2a33" opacity="0.16"/>
+  <rect x="716" y="382" width="28" height="21" rx="3" fill="#c0503f" fill-opacity="0.55" stroke="#1f2a33" stroke-width="1"/>
+  <line x1="730" y1="382" x2="730" y2="403" stroke="#1f2a33" stroke-width="0.8" opacity="0.6"/>
+  <line x1="716" y1="392" x2="744" y2="392" stroke="#1f2a33" stroke-width="0.8" opacity="0.6"/>
+  <rect x="716" y="418" width="120" height="6" rx="3" fill="#1f2a33" opacity="0.18"/>
+  <rect x="716" y="430" width="76" height="6" rx="3" fill="#1f2a33" opacity="0.18"/>
+  <text x="760" y="410" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b7278">银行卡</text>
+</g>
+<g>
+  <rect x="906" y="340" width="88" height="34" rx="4" fill="#c0503f" fill-opacity="0.12" stroke="#c0503f" stroke-width="1.2"/>
+  <text x="950" y="364" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#c0503f" text-anchor="middle" font-weight="bold">600 元</text>
+  <line x1="880" y1="372" x2="904" y2="365" stroke="#c0503f" stroke-width="1" opacity="0.7"/>
+</g>
+<g font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1f2a33">
+  <text x="620" y="472">卖一张卡：600 元。</text>
+  <text x="620" y="496">判：十个月，缓一年二个月，罚金 1,000 元。</text>
+</g>
+<text x="906" y="472" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8a9096">湖南，2021 年 6 月</text>
+
+<line x1="620" y1="518" x2="1144" y2="518" stroke="#1f2a33" stroke-width="0.8" opacity="0.25"/>
+
+<!-- 右下：2025 门槛 -->
+<text x="620" y="546" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1f2a33" font-weight="bold">2025-07 新意见：情节严重的门槛</text>
+<g stroke="#1f2a33" stroke-width="1.2" fill="#ffffff" fill-opacity="0.5">
+  <rect x="620" y="560" width="150" height="42" rx="4"/>
+  <rect x="786" y="560" width="170" height="42" rx="4"/>
+  <rect x="972" y="560" width="140" height="42" rx="4"/>
+</g>
+<g font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#1f2a33" text-anchor="middle">
+  <text x="695" y="587">3 个账户</text>
+  <text x="871" y="587">30 万流水</text>
+  <text x="1042" y="587">20 张卡</text>
+</g>
+<text x="620" y="626" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b7278">对未成年人、在校学生、链条末端：从宽。</text>
+
+<!-- 底：时间轴 -->
+<line x1="56" y1="700" x2="1144" y2="700" stroke="#1f2a33" stroke-width="1" opacity="0.5"/>
+<g fill="#1f2a33">
+  <circle cx="90" cy="700" r="4.5"/>
+  <circle cx="300" cy="700" r="4.5"/>
+  <circle cx="520" cy="700" r="4.5"/>
+  <circle cx="760" cy="700" r="4.5"/>
+  <circle cx="1000" cy="700" r="4.5"/>
+</g>
+<g font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1f2a33" text-anchor="middle">
+  <text x="90" y="686">2018</text>
+  <text x="300" y="686">2020-10</text>
+  <text x="520" y="686">2023</text>
+  <text x="760" y="686">2025-07</text>
+  <text x="1000" y="686">2026</text>
+</g>
+<g font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6b7278" text-anchor="middle">
+  <text x="90" y="724">137 人</text>
+  <text x="300" y="724">断卡</text>
+  <text x="520" y="724">14 万</text>
+  <text x="760" y="724">三个账户</text>
+  <text x="1000" y="724">现金·黄金</text>
+</g>
+<g>
+  <rect x="876" y="736" width="34" height="20" rx="2" fill="none" stroke="#c0503f" stroke-width="1.2"/>
+  <path d="M876 736 L893 727 L910 736" fill="none" stroke="#c0503f" stroke-width="1.2"/>
+  <line x1="893" y1="727" x2="893" y2="736" stroke="#c0503f" stroke-width="1.2"/>
+</g>
+<text x="1144" y="752" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#c0503f" text-anchor="end">钱从屏幕上下来，装箱、寄快递</text>
+
+<text x="56" y="752" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b7278">抓的是递工具的，不是收钱的。收钱的那头，在境外。</text>
+</svg>

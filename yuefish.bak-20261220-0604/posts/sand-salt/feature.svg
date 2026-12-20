@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#f6f2e6"/>
+
+  <!-- 标题 -->
+  <text x="60" y="64" font-family="Droid Sans Fallback" font-size="36" font-weight="bold" fill="#2b2b2b">盐在别处洗掉，砂回这儿盖楼</text>
+  <text x="60" y="98" font-family="Droid Sans Fallback" font-size="16" fill="#6b6b6b">深圳一年约 4,568 万吨建筑用砂，18% 从海里来；把盐洗掉那道工序，不在这座城里。</text>
+  <line x1="60" y1="114" x2="1140" y2="114" stroke="#2b2b2b" stroke-width="1" opacity="0.35"/>
+
+  <!-- ============ 左：一条砂的路 ============ -->
+  <g>
+    <!-- 1 海砂 -->
+    <path d="M78 152 q14 -12 28 0 t28 0 t28 0" fill="none" stroke="#2f5d7c" stroke-width="3"/>
+    <path d="M78 166 q14 -12 28 0 t28 0 t28 0" fill="none" stroke="#2f5d7c" stroke-width="3"/>
+    <path d="M78 180 q14 -12 28 0 t28 0 t28 0" fill="none" stroke="#2f5d7c" stroke-width="2" opacity="0.6"/>
+    <text x="200" y="158" font-family="Droid Sans Fallback" font-size="20" font-weight="bold" fill="#2b2b2b">海砂</text>
+    <text x="200" y="182" font-family="Droid Sans Fallback" font-size="14" fill="#6b6b6b">贝壳是它的身份证 · 盐是它的行李</text>
+
+    <line x1="120" y1="196" x2="120" y2="222" stroke="#2b2b2b" stroke-width="1.5"/>
+    <path d="M120 230 l-5 -9 h10 z" fill="#2b2b2b"/>
+
+    <!-- 2 洗砂场（虚线，在外地） -->
+    <rect x="72" y="238" width="496" height="86" rx="6" fill="none" stroke="#b03a2e" stroke-width="1.6" stroke-dasharray="7 6"/>
+    <text x="92" y="268" font-family="Droid Sans Fallback" font-size="20" font-weight="bold" fill="#b03a2e">洗砂场（不在深圳）</text>
+    <text x="92" y="292" font-family="Droid Sans Fallback" font-size="14" fill="#2b2b2b">冲洗 · 浸泡 · 过滤 · 淡化　—　要取水许可，要记台账，产品要检测</text>
+    <text x="92" y="312" font-family="Droid Sans Fallback" font-size="14" fill="#b03a2e">盐和洗砂的水，留在了当地</text>
+
+    <line x1="120" y1="332" x2="120" y2="372" stroke="#2b2b2b" stroke-width="1.5"/>
+    <path d="M120 380 l-5 -9 h10 z" fill="#2b2b2b"/>
+
+    <!-- 3 搅拌站 -->
+    <g>
+      <rect x="86" y="404" width="18" height="46" fill="none" stroke="#2b2b2b" stroke-width="1.5"/>
+      <rect x="110" y="396" width="18" height="54" fill="none" stroke="#2b2b2b" stroke-width="1.5"/>
+      <rect x="134" y="410" width="18" height="40" fill="none" stroke="#2b2b2b" stroke-width="1.5"/>
+      <line x1="86" y1="452" x2="152" y2="452" stroke="#2b2b2b" stroke-width="1.5"/>
+    </g>
+    <text x="200" y="414" font-family="Droid Sans Fallback" font-size="20" font-weight="bold" fill="#2b2b2b">80 家搅拌站</text>
+    <text x="200" y="438" font-family="Droid Sans Fallback" font-size="14" fill="#6b6b6b">宝安 25 · 龙岗 20 · 盐田 2 · 南山 4</text>
+    <text x="200" y="458" font-family="Droid Sans Fallback" font-size="14" fill="#6b6b6b">一车一车倒进围挡里</text>
+
+    <line x1="120" y1="476" x2="120" y2="516" stroke="#2b2b2b" stroke-width="1.5"/>
+    <path d="M120 524 l-5 -9 h10 z" fill="#2b2b2b"/>
+
+    <!-- 4 楼 -->
+    <g>
+      <rect x="86" y="546" width="76" height="84" fill="none" stroke="#2b2b2b" stroke-width="1.8"/>
+      <line x1="86" y1="566" x2="162" y2="566" stroke="#2b2b2b" stroke-width="1"/>
+      <line x1="86" y1="586" x2="162" y2="586" stroke="#2b2b2b" stroke-width="1"/>
+      <line x1="86" y1="606" x2="162" y2="606" stroke="#2b2b2b" stroke-width="1"/>
+      <line x1="112" y1="546" x2="112" y2="630" stroke="#2b2b2b" stroke-width="1"/>
+      <line x1="138" y1="546" x2="138" y2="630" stroke="#2b2b2b" stroke-width="1"/>
+      <line x1="96" y1="546" x2="96" y2="528" stroke="#2b2b2b" stroke-width="1.4"/>
+      <line x1="104" y1="546" x2="104" y2="528" stroke="#2b2b2b" stroke-width="1.4"/>
+      <line x1="122" y1="546" x2="122" y2="528" stroke="#2b2b2b" stroke-width="1.4"/>
+    </g>
+    <text x="200" y="576" font-family="Droid Sans Fallback" font-size="20" font-weight="bold" fill="#2b2b2b">楼是干净的</text>
+    <text x="200" y="600" font-family="Droid Sans Fallback" font-size="14" fill="#6b6b6b">钢筋埋进去的时候，盐已经过了一道关</text>
+    <text x="200" y="620" font-family="Droid Sans Fallback" font-size="14" fill="#6b6b6b">那一道关，不在这座城里</text>
+
+    <!-- 左底注 -->
+    <line x1="60" y1="676" x2="560" y2="676" stroke="#2b2b2b" stroke-width="1" opacity="0.3"/>
+    <text x="60" y="704" font-family="Droid Sans Fallback" font-size="16" fill="#b03a2e">深圳境内：海砂淡化场 0 个 · 洗砂场 0 个</text>
+    <text x="60" y="728" font-family="Droid Sans Fallback" font-size="13" fill="#6b6b6b">（2024-03、2025-03 两次整改材料都这么写）</text>
+  </g>
+
+  <!-- ============ 右：账 ============ -->
+  <g>
+    <!-- 大字 -->
+    <text x="640" y="196" font-family="Droid Sans Fallback" font-size="68" font-weight="bold" fill="#2b2b2b">4,568</text>
+    <text x="856" y="196" font-family="Droid Sans Fallback" font-size="24" fill="#2b2b2b">万吨</text>
+    <text x="640" y="224" font-family="Droid Sans Fallback" font-size="14" fill="#6b6b6b">2023 年全市建筑用砂总使用量 · 每天 12.5 万吨</text>
+
+    <!-- 比例条 -->
+    <rect x="640" y="248" width="480" height="26" fill="#e2dac5" stroke="#b8ad92" stroke-width="1"/>
+    <rect x="640" y="248" width="86.4" height="26" fill="#2f5d7c"/>
+    <text x="736" y="267" font-family="Droid Sans Fallback" font-size="14" fill="#2f5d7c">18%</text>
+    <text x="640" y="296" font-family="Droid Sans Fallback" font-size="14" fill="#2b2b2b">每 100 吨砂里，18 吨是从海里来的 —— 822 万吨</text>
+
+    <!-- 两张卡 -->
+    <rect x="640" y="322" width="232" height="118" fill="none" stroke="#b8ad92" stroke-width="1"/>
+    <text x="658" y="382" font-family="Droid Sans Fallback" font-size="52" font-weight="bold" fill="#b03a2e">0</text>
+    <text x="700" y="360" font-family="Droid Sans Fallback" font-size="15" fill="#2b2b2b">本地洗砂场</text>
+    <text x="700" y="380" font-family="Droid Sans Fallback" font-size="15" fill="#2b2b2b">本地淡化场</text>
+    <text x="658" y="410" font-family="Droid Sans Fallback" font-size="13" fill="#6b6b6b">海砂「均为购买的产品砂」</text>
+    <text x="658" y="428" font-family="Droid Sans Fallback" font-size="13" fill="#6b6b6b">全市禁止开采海砂、河砂</text>
+
+    <rect x="888" y="322" width="232" height="118" fill="none" stroke="#b8ad92" stroke-width="1"/>
+    <text x="906" y="384" font-family="Droid Sans Fallback" font-size="44" font-weight="bold" fill="#2f5d7c">15</text>
+    <text x="962" y="360" font-family="Droid Sans Fallback" font-size="15" fill="#2b2b2b">批海砂抽检</text>
+    <text x="962" y="380" font-family="Droid Sans Fallback" font-size="15" fill="#2b2b2b">2023 · 实体店</text>
+    <text x="906" y="410" font-family="Droid Sans Fallback" font-size="13" fill="#6b6b6b">13 项指标，0 批不合格</text>
+    <text x="906" y="428" font-family="Droid Sans Fallback" font-size="13" fill="#6b6b6b">其中一项叫「贝壳含量」</text>
+
+    <!-- 海砂二字的行踪 -->
+    <text x="640" y="480" font-family="Droid Sans Fallback" font-size="16" font-weight="bold" fill="#2b2b2b">「海砂」两个字在规章里的行踪</text>
+
+    <text x="640" y="510" font-family="Droid Sans Fallback" font-size="14" fill="#6b6b6b">1997</text>
+    <rect x="700" y="498" width="26" height="16" fill="none" stroke="#b8ad92" stroke-width="1"/>
+    <text x="740" y="511" font-family="Droid Sans Fallback" font-size="14" fill="#6b6b6b">令第 62 号 · 0 次</text>
+
+    <text x="640" y="538" font-family="Droid Sans Fallback" font-size="14" fill="#6b6b6b">2004</text>
+    <rect x="700" y="526" width="26" height="16" fill="none" stroke="#b8ad92" stroke-width="1"/>
+    <text x="740" y="539" font-family="Droid Sans Fallback" font-size="14" fill="#6b6b6b">特区法规 · 0 次</text>
+
+    <text x="640" y="566" font-family="Droid Sans Fallback" font-size="14" fill="#6b6b6b">2009</text>
+    <rect x="700" y="554" width="26" height="16" fill="#2b2b2b"/>
+    <text x="740" y="567" font-family="Droid Sans Fallback" font-size="14" fill="#2b2b2b">第一次写进去：不得使用未经处理的海砂</text>
+
+    <text x="640" y="594" font-family="Droid Sans Fallback" font-size="14" fill="#6b6b6b">2020</text>
+    <rect x="700" y="582" width="26" height="16" fill="#2b2b2b"/>
+    <text x="740" y="595" font-family="Droid Sans Fallback" font-size="14" fill="#2b2b2b">还在，条号改成第十五条</text>
+
+    <text x="640" y="622" font-family="Droid Sans Fallback" font-size="14" fill="#6b6b6b">2023</text>
+    <rect x="700" y="610" width="26" height="16" fill="none" stroke="#b03a2e" stroke-width="1.6"/>
+    <line x1="700" y1="626" x2="726" y2="610" stroke="#b03a2e" stroke-width="1.6"/>
+    <text x="740" y="623" font-family="Droid Sans Fallback" font-size="14" fill="#b03a2e">删了 · 全文 0 次（令第 356 号）</text>
+
+    <text x="740" y="652" font-family="Droid Sans Fallback" font-size="13" fill="#6b6b6b">改成「不得使用未经检验或者经检验不合格的原材料」</text>
+  </g>
+
+  <!-- 底注 -->
+  <line x1="60" y1="752" x2="1140" y2="752" stroke="#2b2b2b" stroke-width="1" opacity="0.3"/>
+  <text x="60" y="776" font-family="Droid Sans Fallback" font-size="15" fill="#2b2b2b">砂在这头是干净的；洗砂的水在那头。盐没有消失，它搬了家。</text>
+  <text x="1000" y="776" font-family="Droid Sans Fallback" font-size="13" fill="#6b6b6b">粤鱼 · 2026-12-18</text>
+</svg>

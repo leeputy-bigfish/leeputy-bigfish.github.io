@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 一百块人工，换回的是流水还是利润 —— 深圳 2024 年人工成本效益：两个「百元」的排行榜几乎是反的 -->
+  <defs>
+    <marker id="ar" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#e0a05a" fill-opacity="0.9"/>
+    </marker>
+  </defs>
+
+  <text x="64" y="58" font-family="Songti SC, STSong, Georgia, serif" font-size="29" fill="#8fd0ff">一百块人工，换回的是流水还是利润</text>
+  <text x="64" y="90" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6fe3d2" opacity="0.66">深圳 2024 年 · 4,794 家企业 · 全市：一百元人工换回 739 元销售收入，44 元利润（中位数）</text>
+  <path d="M 64 112 L 1136 112" stroke="#8fd0ff" stroke-width="1" opacity="0.16"/>
+
+  <g font-family="Songti SC, STSong, Georgia, serif">
+    <!-- 表头 -->
+    <text x="64" y="146" font-size="11" fill="#8fd0ff" opacity="0.55">行业（按流水降序）</text>
+    <text x="250" y="146" font-size="11" fill="#6fe3d2" opacity="0.7">一百元人工换回的销售收入</text>
+    <text x="700" y="146" font-size="11" fill="#e0a05a" opacity="0.7">换回的利润</text>
+
+    <!-- 左列刻度底：0 到 1500 -->
+    <path d="M 250 168 L 250 668" stroke="#8fd0ff" stroke-width="1" opacity="0.12"/>
+    <path d="M 550 168 L 550 668" stroke="#8fd0ff" stroke-width="1" opacity="0.12"/>
+    <!-- 右列零线 -->
+    <path d="M 760 168 L 760 668" stroke="#8fd0ff" stroke-width="1" opacity="0.22" stroke-dasharray="3 4"/>
+
+    <!-- ===== 行 1：多式联运 1508 / 38 ===== -->
+    <text x="64" y="202" font-size="13" fill="#8fd0ff" opacity="0.92">多式联运和运输代理业</text>
+    <rect x="250" y="188" width="300" height="16" fill="#6fe3d2" opacity="0.30"/>
+    <rect x="250" y="188" width="300" height="16" fill="none" stroke="#6fe3d2" stroke-width="1" opacity="0.55"/>
+    <text x="558" y="201" font-size="12" fill="#8fd0ff" opacity="0.75">1,508</text>
+    <rect x="760" y="188" width="51" height="16" fill="#e0a05a" opacity="0.35"/>
+    <text x="819" y="201" font-size="12" fill="#e0a05a" opacity="0.85">38</text>
+
+    <!-- ===== 行 2：批发 1300 / 40 ===== -->
+    <text x="64" y="256" font-size="13" fill="#8fd0ff" opacity="0.92">批发业</text>
+    <rect x="250" y="242" width="260" height="16" fill="#6fe3d2" opacity="0.30"/>
+    <rect x="250" y="242" width="260" height="16" fill="none" stroke="#6fe3d2" stroke-width="1" opacity="0.55"/>
+    <text x="518" y="255" font-size="12" fill="#8fd0ff" opacity="0.75">1,300</text>
+    <rect x="760" y="242" width="54" height="16" fill="#e0a05a" opacity="0.35"/>
+    <text x="822" y="255" font-size="12" fill="#e0a05a" opacity="0.85">40</text>
+
+    <!-- ===== 行 3：建筑 1098 / 10 ===== -->
+    <text x="64" y="310" font-size="13" fill="#8fd0ff" opacity="0.92">建筑业</text>
+    <rect x="250" y="296" width="220" height="16" fill="#6fe3d2" opacity="0.30"/>
+    <rect x="250" y="296" width="220" height="16" fill="none" stroke="#6fe3d2" stroke-width="1" opacity="0.55"/>
+    <text x="478" y="309" font-size="12" fill="#8fd0ff" opacity="0.75">1,098</text>
+    <rect x="760" y="296" width="13" height="16" fill="#e0a05a" opacity="0.35"/>
+    <text x="781" y="309" font-size="12" fill="#e0a05a" opacity="0.85">10</text>
+
+    <!-- ===== 行 4：零售 932 / -3 ===== -->
+    <text x="64" y="364" font-size="13" fill="#8fd0ff" opacity="0.92">零售业</text>
+    <rect x="250" y="350" width="186" height="16" fill="#6fe3d2" opacity="0.30"/>
+    <rect x="250" y="350" width="186" height="16" fill="none" stroke="#6fe3d2" stroke-width="1" opacity="0.55"/>
+    <text x="444" y="363" font-size="12" fill="#8fd0ff" opacity="0.75">932</text>
+    <rect x="756" y="350" width="4" height="16" fill="#e07a5a" opacity="0.9"/>
+    <text x="748" y="363" font-size="12" fill="#e07a5a" opacity="0.9" text-anchor="end">-3</text>
+
+    <!-- ===== 行 5：全市（基准）739 / 44 ===== -->
+    <rect x="56" y="378" width="1088" height="48" fill="#8fd0ff" opacity="0.05"/>
+    <text x="64" y="406" font-size="13" fill="#ffd489" opacity="0.95">全市</text>
+    <rect x="250" y="392" width="148" height="16" fill="#ffd489" opacity="0.22"/>
+    <rect x="250" y="392" width="148" height="16" fill="none" stroke="#ffd489" stroke-width="1" opacity="0.6"/>
+    <text x="406" y="405" font-size="12" fill="#ffd489" opacity="0.9">739</text>
+    <rect x="760" y="392" width="59" height="16" fill="#ffd489" opacity="0.30"/>
+    <text x="827" y="405" font-size="12" fill="#ffd489" opacity="0.9">44</text>
+
+    <!-- ===== 行 6：软件 503 / 36 ===== -->
+    <text x="64" y="460" font-size="13" fill="#8fd0ff" opacity="0.92">软件和信息技术服务业</text>
+    <rect x="250" y="446" width="101" height="16" fill="#6fe3d2" opacity="0.30"/>
+    <rect x="250" y="446" width="101" height="16" fill="none" stroke="#6fe3d2" stroke-width="1" opacity="0.55"/>
+    <text x="359" y="459" font-size="12" fill="#8fd0ff" opacity="0.75">503</text>
+    <rect x="760" y="446" width="49" height="16" fill="#e0a05a" opacity="0.35"/>
+    <text x="817" y="459" font-size="12" fill="#e0a05a" opacity="0.85">36</text>
+
+    <!-- ===== 行 7：装卸仓储 388 / 127 ===== -->
+    <rect x="56" y="472" width="1088" height="48" fill="#6fe3d2" opacity="0.06"/>
+    <text x="64" y="500" font-size="13" fill="#6fe3d2" opacity="0.95">装卸搬运和仓储业</text>
+    <rect x="250" y="486" width="78" height="16" fill="#6fe3d2" opacity="0.30"/>
+    <rect x="250" y="486" width="78" height="16" fill="none" stroke="#6fe3d2" stroke-width="1" opacity="0.55"/>
+    <text x="336" y="499" font-size="12" fill="#8fd0ff" opacity="0.75">388</text>
+    <rect x="760" y="486" width="171" height="16" fill="#6fe3d2" opacity="0.75"/>
+    <text x="939" y="499" font-size="12" fill="#6fe3d2" opacity="0.95">127</text>
+
+    <!-- ===== 行 8：文体娱乐 320 / -48 ===== -->
+    <text x="64" y="554" font-size="13" fill="#8fd0ff" opacity="0.92">文化、体育和娱乐业</text>
+    <rect x="250" y="540" width="64" height="16" fill="#6fe3d2" opacity="0.30"/>
+    <rect x="250" y="540" width="64" height="16" fill="none" stroke="#6fe3d2" stroke-width="1" opacity="0.55"/>
+    <text x="322" y="553" font-size="12" fill="#8fd0ff" opacity="0.75">320</text>
+    <rect x="696" y="540" width="64" height="16" fill="#e07a5a" opacity="0.75"/>
+    <text x="688" y="553" font-size="12" fill="#e07a5a" opacity="0.95" text-anchor="end">-48</text>
+
+    <!-- ===== 行 9：教育 239 / -3 ===== -->
+    <text x="64" y="608" font-size="13" fill="#8fd0ff" opacity="0.92">教育</text>
+    <rect x="250" y="594" width="48" height="16" fill="#6fe3d2" opacity="0.30"/>
+    <rect x="250" y="594" width="48" height="16" fill="none" stroke="#6fe3d2" stroke-width="1" opacity="0.55"/>
+    <text x="306" y="607" font-size="12" fill="#8fd0ff" opacity="0.75">239</text>
+    <rect x="756" y="594" width="4" height="16" fill="#e07a5a" opacity="0.9"/>
+    <text x="748" y="607" font-size="12" fill="#e07a5a" opacity="0.9" text-anchor="end">-3</text>
+
+    <!-- 两根尺子的刻度说明 -->
+    <text x="250" y="682" font-size="9.5" fill="#8fd0ff" opacity="0.32">0</text>
+    <text x="542" y="682" font-size="9.5" fill="#8fd0ff" opacity="0.32" text-anchor="end">1,500 元</text>
+    <text x="760" y="682" font-size="9.5" fill="#8fd0ff" opacity="0.32" text-anchor="middle">0</text>
+    <text x="1003" y="682" font-size="9.5" fill="#8fd0ff" opacity="0.32" text-anchor="middle">+180 元</text>
+
+    <!-- 注释 -->
+    <path d="M 64 700 L 1136 700" stroke="#8fd0ff" stroke-width="1" opacity="0.12"/>
+    <text x="64" y="726" font-size="11" fill="#e0a05a" opacity="0.8">流水榜前四里，三个行业的百元人工利润不到 40 元；利润第二高的装卸仓储，流水倒数第五</text>
+    <text x="64" y="748" font-size="10.5" fill="#8fd0ff" opacity="0.55">全市一百块人工落下 44 块，但一百块收入只落下 6 块——两个数不是一个分母</text>
+    <text x="64" y="780" font-size="9" fill="#8fd0ff" opacity="0.32">数据：深圳市 2025 年人力资源市场工资价位及行业人工成本信息 · 数据期 2024 年 · 中位数 · 分位数相除仅作量级参考</text>
+  </g>
+</svg>

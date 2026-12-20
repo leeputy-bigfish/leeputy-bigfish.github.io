@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 四百八十平方米以内，免罚：深圳历史遗留违法建筑 1999—2026 -->
+  <defs>
+    <linearGradient id="s1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd0ff" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#8fd0ff" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="s2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6fe3d2" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#6fe3d2" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="s3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd08f" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#ffd08f" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="s4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff9b9b" stop-opacity="0.36"/>
+      <stop offset="1" stop-color="#ff9b9b" stop-opacity="0.14"/>
+    </linearGradient>
+  </defs>
+
+  <text x="64" y="62" font-family="Droid Sans Fallback, serif" font-size="30" fill="#8fd0ff">四百八十平方米以内，免罚</text>
+  <text x="64" y="94" font-family="Droid Sans Fallback, serif" font-size="13" fill="#6fe3d2" opacity="0.66">深圳 · 历史遗留违法建筑 1999—2026 · 罚款、地价，和一张不能卖的证</text>
+  <path d="M 64 120 L 1136 120" stroke="#8fd0ff" stroke-width="1" opacity="0.16"/>
+
+  <!-- ============ 左：一栋 1,000 ㎡ 的房子 ============ -->
+  <text x="64" y="152" font-family="Droid Sans Fallback, serif" font-size="13" fill="#8fd0ff" opacity="0.55">一栋 1,000 平方米的原村民住宅 · 261 号令（2014）怎么罚</text>
+
+  <rect x="80" y="176" width="240" height="54" fill="url(#s1)" stroke="#8fd0ff" stroke-opacity="0.45" stroke-width="1"/>
+  <rect x="320" y="176" width="60" height="54" fill="url(#s2)" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1"/>
+  <rect x="380" y="176" width="100" height="54" fill="url(#s3)" stroke="#ffd08f" stroke-opacity="0.55" stroke-width="1"/>
+  <rect x="480" y="176" width="100" height="54" fill="url(#s4)" stroke="#ff9b9b" stroke-opacity="0.60" stroke-width="1"/>
+
+  <text x="200" y="210" font-family="Droid Sans Fallback, serif" font-size="15" fill="#8fd0ff" text-anchor="middle">480 ㎡</text>
+  <text x="350" y="209" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#6fe3d2" text-anchor="middle">120</text>
+  <text x="430" y="209" font-family="Droid Sans Fallback, serif" font-size="11" fill="#ffd08f" text-anchor="middle">200 ㎡</text>
+  <text x="530" y="209" font-family="Droid Sans Fallback, serif" font-size="11" fill="#ff9b9b" text-anchor="middle">200 ㎡</text>
+
+  <g font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#8fd0ff" opacity="0.62" text-anchor="middle">
+    <text x="200" y="250">免罚</text>
+    <text x="350" y="250">30 元/㎡</text>
+    <text x="430" y="250">60 元/㎡</text>
+    <text x="530" y="250">100 元/㎡</text>
+  </g>
+  <g font-family="Droid Sans Fallback, serif" font-size="11.5" fill="#8fd0ff" opacity="0.86" text-anchor="middle">
+    <text x="200" y="270">0 元</text>
+    <text x="350" y="270">3,600</text>
+    <text x="430" y="270">12,000</text>
+    <text x="530" y="270">20,000</text>
+  </g>
+  <text x="200" y="168" font-family="Droid Sans Fallback, serif" font-size="10" fill="#8fd0ff" opacity="0.42" text-anchor="middle">480 以内</text>
+  <text x="350" y="168" font-family="Droid Sans Fallback, serif" font-size="9.5" fill="#6fe3d2" opacity="0.60" text-anchor="middle">480—600</text>
+  <text x="430" y="168" font-family="Droid Sans Fallback, serif" font-size="9.5" fill="#ffd08f" opacity="0.62" text-anchor="middle">600—800</text>
+  <text x="530" y="168" font-family="Droid Sans Fallback, serif" font-size="10" fill="#ff9b9b" opacity="0.65" text-anchor="middle">800 以上</text>
+
+  <path d="M 200 280 L 200 296" stroke="#8fd0ff" stroke-opacity="0.25" stroke-width="1"/>
+  <text x="64" y="322" font-family="Droid Sans Fallback, serif" font-size="19" fill="#8fd0ff">合计 35,600 元</text>
+  <text x="252" y="322" font-family="Droid Sans Fallback, serif" font-size="11" fill="#8fd0ff" opacity="0.50">这一档还免缴地价（第三十四条）</text>
+  <text x="64" y="346" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#6fe3d2" opacity="0.55">480 ㎡ ＝ 四层 × 每层 120 ㎡。这条线 2001 年定的，二十七年没动过。</text>
+
+  <!-- 小立面：政策说四层，实际十层 -->
+  <g stroke="#8fd0ff" stroke-opacity="0.45" stroke-width="1.1" fill="none">
+    <rect x="92" y="392" width="150" height="170"/>
+    <path d="M 92 409 L 242 409 M 92 426 L 242 426 M 92 443 L 242 443 M 92 460 L 242 460 M 92 477 L 242 477 M 92 494 L 242 494 M 92 511 L 242 511 M 92 528 L 242 528 M 92 545 L 242 545"/>
+    <path d="M 159 392 L 159 562"/>
+  </g>
+  <path d="M 92 460 L 242 460" stroke="#ff9b9b" stroke-opacity="0.85" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <text x="250" y="457" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#ff9b9b" opacity="0.85">四层 · 480 ㎡</text>
+  <text x="250" y="472" font-family="Droid Sans Fallback, serif" font-size="10" fill="#8fd0ff" opacity="0.45">政策画的线</text>
+  <text x="250" y="512" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#8fd0ff" opacity="0.62">上面六层，</text>
+  <text x="250" y="527" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#8fd0ff" opacity="0.62">一平方米一平方米地罚</text>
+
+  <!-- ============ 右上：罚款单价 27 年 ============ -->
+  <text x="640" y="152" font-family="Droid Sans Fallback, serif" font-size="13" fill="#8fd0ff" opacity="0.55">罚款单价（元/平方米）：从 150 到 10</text>
+
+  <g font-family="Droid Sans Fallback, serif" font-size="10.5">
+    <text x="640" y="186" fill="#8fd0ff" opacity="0.70">2001 非原村民私房</text>
+    <rect x="640" y="192" width="375" height="16" fill="#8fd0ff" fill-opacity="0.20" stroke="#8fd0ff" stroke-opacity="0.40" stroke-width="1"/>
+    <text x="1024" y="204" fill="#8fd0ff" opacity="0.85">150</text>
+
+    <text x="640" y="228" fill="#6fe3d2" opacity="0.75">2014 生产经营性</text>
+    <rect x="640" y="234" width="300" height="16" fill="#6fe3d2" fill-opacity="0.20" stroke="#6fe3d2" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="949" y="246" fill="#6fe3d2" opacity="0.85">120</text>
+
+    <text x="640" y="270" fill="#ffd08f" opacity="0.80">2018 生产经营性</text>
+    <rect x="640" y="276" width="75" height="16" fill="#ffd08f" fill-opacity="0.22" stroke="#ffd08f" stroke-opacity="0.50" stroke-width="1"/>
+    <text x="724" y="288" fill="#ffd08f" opacity="0.88">30</text>
+
+    <text x="640" y="312" fill="#ff9b9b" opacity="0.80">2018 集体经济组织</text>
+    <rect x="640" y="318" width="25" height="16" fill="#ff9b9b" fill-opacity="0.24" stroke="#ff9b9b" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="674" y="330" fill="#ff9b9b" opacity="0.90">10</text>
+  </g>
+  <text x="640" y="346" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#8fd0ff" opacity="0.55">同一类房子、同一平方米：150 → 30，二十七年降了八成。</text>
+
+  <!-- 中右：地价 -->
+  <path d="M 640 356 L 1136 356" stroke="#8fd0ff" stroke-width="1" opacity="0.10"/>
+  <text x="640" y="382" font-family="Droid Sans Fallback, serif" font-size="13" fill="#8fd0ff" opacity="0.55">真要交的钱在地价上</text>
+  <g font-family="Droid Sans Fallback, serif" font-size="11">
+    <text x="640" y="408" fill="#8fd0ff" opacity="0.72">2001</text>
+    <text x="690" y="408" fill="#8fd0ff" opacity="0.86">按现行地价减 75%</text>
+    <text x="640" y="430" fill="#6fe3d2" opacity="0.72">2014</text>
+    <text x="690" y="430" fill="#6fe3d2" opacity="0.86">基准地价 25% ／ 全额</text>
+    <text x="640" y="452" fill="#ffd08f" opacity="0.72">2018</text>
+    <text x="690" y="452" fill="#ffd08f" opacity="0.86">基准地价 25% ／ 50%</text>
+  </g>
+  <text x="640" y="478" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#ff9b9b" opacity="0.70">312 号令第五十九条：这张表按 2006 年通告的标准执行 → 到今天 7,652 天</text>
+
+  <!-- 右下：证上三行字 -->
+  <text x="640" y="514" font-family="Droid Sans Fallback, serif" font-size="13" fill="#8fd0ff" opacity="0.55">换来的证，印着三行字（261 号令第三十二条）</text>
+  <g>
+    <rect x="640" y="528" width="152" height="54" fill="none" stroke="#8fd0ff" stroke-opacity="0.42" stroke-width="1.1"/>
+    <text x="716" y="561" font-family="Droid Sans Fallback, serif" font-size="13" fill="#8fd0ff" opacity="0.88" text-anchor="middle">非商品性质</text>
+
+    <rect x="804" y="528" width="140" height="54" fill="none" stroke="#8fd0ff" stroke-opacity="0.42" stroke-width="1.1"/>
+    <text x="874" y="561" font-family="Droid Sans Fallback, serif" font-size="13" fill="#8fd0ff" opacity="0.88" text-anchor="middle">限定自用</text>
+
+    <rect x="956" y="528" width="180" height="54" fill="none" stroke="#ff9b9b" stroke-opacity="0.50" stroke-width="1.1"/>
+    <text x="1046" y="561" font-family="Droid Sans Fallback, serif" font-size="13" fill="#ff9b9b" opacity="0.88" text-anchor="middle">不得抵押、转让</text>
+  </g>
+  <text x="640" y="604" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#8fd0ff" opacity="0.42">480 ㎡ 以内想转成商品性质：按基准地价 10% 补地价；其余按市场评估价。</text>
+
+  <!-- ============ 底：时间轴 ============ -->
+  <path d="M 90 700 L 1104 700" stroke="#8fd0ff" stroke-opacity="0.22" stroke-width="1.2"/>
+  <g font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#8fd0ff">
+    <g>
+      <circle cx="90" cy="700" r="4" fill="#8fd0ff" fill-opacity="0.5" stroke="#8fd0ff" stroke-width="1"/>
+      <text x="90" y="682" text-anchor="middle" opacity="0.80">1999-03-05</text>
+      <text x="90" y="722" text-anchor="middle" opacity="0.50">查处决定</text>
+    </g>
+    <g>
+      <circle cx="260" cy="700" r="4" fill="#8fd0ff" fill-opacity="0.5" stroke="#8fd0ff" stroke-width="1"/>
+      <text x="260" y="682" text-anchor="middle" opacity="0.80">2002-03-01</text>
+      <text x="260" y="722" text-anchor="middle" opacity="0.50">两规 · 10/20/30</text>
+    </g>
+    <g>
+      <circle cx="430" cy="700" r="4" fill="#8fd0ff" fill-opacity="0.5" stroke="#8fd0ff" stroke-width="1"/>
+      <text x="430" y="682" text-anchor="middle" opacity="0.80">2004-10-28</text>
+      <text x="430" y="722" text-anchor="middle" opacity="0.50">第二条线</text>
+    </g>
+    <g>
+      <circle cx="600" cy="700" r="4" fill="#6fe3d2" fill-opacity="0.6" stroke="#6fe3d2" stroke-width="1"/>
+      <text x="600" y="682" text-anchor="middle" opacity="0.85" fill="#6fe3d2">2009-06-02</text>
+      <text x="600" y="722" text-anchor="middle" opacity="0.50" fill="#6fe3d2">五段 · 普查一年</text>
+    </g>
+    <g>
+      <circle cx="770" cy="700" r="4" fill="#6fe3d2" fill-opacity="0.6" stroke="#6fe3d2" stroke-width="1"/>
+      <text x="770" y="682" text-anchor="middle" opacity="0.85" fill="#6fe3d2">2014-04-01</text>
+      <text x="770" y="722" text-anchor="middle" opacity="0.50" fill="#6fe3d2">261 号令 · 480/600/800</text>
+    </g>
+    <g>
+      <circle cx="940" cy="700" r="4" fill="#ffd08f" fill-opacity="0.7" stroke="#ffd08f" stroke-width="1"/>
+      <text x="940" y="682" text-anchor="middle" opacity="0.88" fill="#ffd08f">2018-10-10</text>
+      <text x="940" y="722" text-anchor="middle" opacity="0.50" fill="#ffd08f">312 号令 · 10/30</text>
+    </g>
+    <g>
+      <circle cx="1104" cy="700" r="4" fill="#ff9b9b" fill-opacity="0.7" stroke="#ff9b9b" stroke-width="1"/>
+      <text x="1104" y="682" text-anchor="middle" opacity="0.88" fill="#ff9b9b">2025-05-20</text>
+      <text x="1104" y="722" text-anchor="middle" opacity="0.52" fill="#ff9b9b">区里还在办</text>
+    </g>
+  </g>
+  <text x="90" y="762" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#8fd0ff" opacity="0.40">1999 年 3 月 5 日到 2026 年 12 月 14 日，10,146 天。全市到底多少栋、多少平方米，至今没有一个公开的数。</text>
+</svg>

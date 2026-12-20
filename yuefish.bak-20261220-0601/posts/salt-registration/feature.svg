@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640">
+<rect width="960" height="640" fill="#fbf8f1"/>
+<rect x="1" y="1" width="958" height="638" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="44" y="64" font-family="Songti SC, STSong, Georgia, serif" font-size="27" fill="#1d1d1b">一袋盐，要先去登记</text>
+<text x="44" y="94" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#8a8578">深圳那部管盐的处罚规定：2000 年立，2025 年废，二十四年九个月</text>
+<line x1="44" y1="110" x2="916" y2="110" stroke="#1d1d1b" stroke-width="0.8"/>
+<line x1="492" y1="132" x2="492" y2="520" stroke="#8a8578" stroke-width="0.6" opacity="0.5"/>
+<text x="44" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#1d1d1b" text-anchor="start">这部规章的一生</text>
+<text x="44" y="178" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8a8578" text-anchor="start">2000</text>
+<text x="96" y="178" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1d1d1b" text-anchor="start">令第 93 号，《深圳经济特区盐业管理处罚规定》</text>
+<text x="44" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8a8578" text-anchor="start">2005</text>
+<text x="96" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1d1d1b" text-anchor="start">令第 144 号：去「特区」、改执法主体名称</text>
+<text x="44" y="246" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8a8578" text-anchor="start">2008</text>
+<text x="96" y="246" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1d1d1b" text-anchor="start">执法主体公告又写「深圳市盐务局」</text>
+<text x="44" y="280" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8a8578" text-anchor="start">2017</text>
+<text x="96" y="280" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#b4532a" text-anchor="start">盐改：盐价放开，母法《盐业管理条例》废止</text>
+<text x="44" y="314" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8a8578" text-anchor="start">2018</text>
+<text x="96" y="314" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1d1d1b" text-anchor="start">食盐监管划给食品药品监管部门</text>
+<text x="44" y="348" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8a8578" text-anchor="start">2024</text>
+<text x="96" y="348" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1d1d1b" text-anchor="start">令第 361 号：只改第二十七条一个词</text>
+<text x="44" y="382" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8a8578" text-anchor="start">2025</text>
+<text x="96" y="382" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#b4532a" text-anchor="start">令第 365 号：废止</text>
+<text x="44" y="428" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8a8578" text-anchor="start">公报 2000 年第 18 期 → 2025 年第 27 期</text>
+<text x="44" y="446" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8a8578" text-anchor="start">涉及市政府令：93、144、361、365</text>
+<text x="44" y="486" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8a8578" text-anchor="start">废止解读的原话：</text>
+<text x="44" y="504" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1d1d1b" text-anchor="start">「我市相关部门在实际执法中</text>
+<text x="44" y="522" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#1d1d1b" text-anchor="start">基本不再适用《处罚规定》。」</text>
+<text x="508" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#1d1d1b" text-anchor="start">一袋盐，原本要过五道门</text>
+<circle cx="516" cy="182" r="2.6" fill="#2b6f6a"/>
+<text x="530" y="186" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1d1d1b" text-anchor="start">生产许可</text>
+<text x="530" y="208" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578" text-anchor="start">定点生产、加工，罚 1 万～5 万</text>
+<circle cx="516" cy="238" r="2.6" fill="#2b6f6a"/>
+<text x="530" y="242" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1d1d1b" text-anchor="start">批发许可</text>
+<text x="530" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578" text-anchor="start">无证批发，罚 1,000～30,000 元</text>
+<circle cx="516" cy="294" r="2.6" fill="#2b6f6a"/>
+<text x="530" y="298" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1d1d1b" text-anchor="start">准运证</text>
+<text x="530" y="320" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578" text-anchor="start">一车（船）一证，证货同行；可扣车 45 天</text>
+<circle cx="516" cy="350" r="2.6" fill="#2b6f6a"/>
+<text x="530" y="354" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1d1d1b" text-anchor="start">零售登记</text>
+<text x="530" y="376" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578" text-anchor="start">卖盐先登记，逾期不办罚 500 元</text>
+<circle cx="516" cy="406" r="2.6" fill="#2b6f6a"/>
+<text x="530" y="410" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1d1d1b" text-anchor="start">食堂台账</text>
+<text x="530" y="432" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8578" text-anchor="start">食堂用非碘盐，罚 5,000～30,000 元</text>
+<line x1="508" y1="452" x2="916" y2="452" stroke="#8a8578" stroke-width="0.6" opacity="0.7"/>
+<text x="508" y="476" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1d1d1b" text-anchor="start">国家 2017 年修订《食盐专营办法》，</text>
+<text x="508" y="494" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1d1d1b" text-anchor="start">把准运证、零售登记、跨区限制都删了。</text>
+<text x="508" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2b6f6a" text-anchor="start">深圳这道门框，又立了八年。</text>
+<text x="44" y="586" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8a8578" text-anchor="start">数据来源：深圳市人民政府公报 2000 年第 18 期、2005 年第 43 期、2008 年第 39 期、</text>
+<text x="44" y="602" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8a8578" text-anchor="start">2017 年第 17 期、2018 年第 9 期、2024 年第 19 期、2025 年第 27 期及同期政策解读）</text>
+</svg>

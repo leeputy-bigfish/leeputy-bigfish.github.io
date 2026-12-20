@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#f6f2e6"/>
+  <g font-family="Droid Sans Fallback, Songti SC, STSong, Georgia, serif" fill="#22292f">
+
+    <!-- header -->
+    <text x="60" y="66" font-size="36" font-weight="bold">一千八百二十四万，少了一行</text>
+    <text x="60" y="98" font-size="17" fill="#5a6570">深圳市统计公报 · 人口那一段 · 2001—2025 · 本鱼记</text>
+    <line x1="60" y1="118" x2="1140" y2="118" stroke="#c9c2b2" stroke-width="1"/>
+
+    <!-- left: the sentence, three years -->
+    <text x="60" y="152" font-size="16" font-weight="bold">同一段话，三种写法</text>
+
+    <!-- 2015 -->
+    <text x="60" y="184" font-size="13" fill="#7a828a">2015 年公报</text>
+    <rect x="60" y="194" width="470" height="64" fill="none" stroke="#c9c2b2" stroke-dasharray="3 3"/>
+    <text x="74" y="218" font-size="14">全市年末常住人口 1137.89 万人，</text>
+    <text x="74" y="242" font-size="14">其中户籍 354.99 万人（31.2%），</text>
+    <text x="74" y="266" font-size="14">非户籍 782.90 万人（68.8%）。</text>
+
+    <!-- 2024 -->
+    <text x="60" y="300" font-size="13" fill="#7a828a">2024 年公报</text>
+    <rect x="60" y="310" width="470" height="64" fill="none" stroke="#c9c2b2" stroke-dasharray="3 3"/>
+    <text x="74" y="334" font-size="14">全市年末常住人口 1798.95 万人，</text>
+    <text x="74" y="358" font-size="14">其中户籍 631.01 万人（35.1%），</text>
+    <text x="74" y="382" font-size="14">非户籍 1167.94 万人（64.9%）。</text>
+
+    <!-- 2025 -->
+    <text x="60" y="416" font-size="13" fill="#7a828a">2025 年公报</text>
+    <rect x="60" y="426" width="470" height="64" fill="#fbf7ee" stroke="#a63a2e" stroke-width="1.5"/>
+    <text x="74" y="450" font-size="14">全市年末常住人口 1824.85 万人，</text>
+    <text x="74" y="474" font-size="14" fill="#a63a2e">城镇常住人口 1820.96 万人（99.79%）。</text>
+    <!-- cut mark -->
+    <line x1="60" y1="492" x2="530" y2="492" stroke="#c9c2b2" stroke-width="1"/>
+    <text x="60" y="516" font-size="13" fill="#a63a2e">「户籍」全文出现 0 次。</text>
+    <text x="60" y="540" font-size="13" fill="#5a6570">2021—2024 每年都在的第三句，没了。</text>
+
+    <!-- left bottom: the opposite move -->
+    <text x="60" y="600" font-size="16" font-weight="bold">2021 之后，两个数往反方向走</text>
+    <line x1="60" y1="616" x2="530" y2="616" stroke="#ded7c8"/>
+    <text x="60" y="644" font-size="14">户籍人口</text>
+    <text x="200" y="644" font-size="18" font-weight="bold" fill="#2b5d8a">556.39 → 631.01 万</text>
+    <text x="470" y="644" font-size="14" fill="#2b5d8a" text-anchor="end">+74.62</text>
+    <text x="60" y="672" font-size="14">非户籍常住人口</text>
+    <text x="200" y="672" font-size="18" font-weight="bold" fill="#a63a2e">1211.77 → 1167.94 万</text>
+    <text x="470" y="672" font-size="14" fill="#a63a2e" text-anchor="end">-43.83</text>
+    <line x1="60" y1="686" x2="530" y2="686" stroke="#ded7c8"/>
+    <text x="60" y="712" font-size="13" fill="#5a6570">同期总人口 +30.79 万：全靠有户口的那半截撑着。</text>
+    <text x="60" y="736" font-size="13" fill="#5a6570">公报对这一件事，一个字都没解释。</text>
+
+    <!-- right: stacked bars -->
+    <text x="700" y="152" font-size="16" font-weight="bold">一座城的两个半截（万人）</text>
+
+    <!-- axis baseline -->
+    <line x1="692" y1="640" x2="1140" y2="640" stroke="#c9c2b2" stroke-width="1.5"/>
+
+    <!-- 2005 : total 827.75 -> 136px ; huji 181.93 -> 29.9 -->
+    <rect x="700" y="611" width="56" height="30" fill="#2b5d8a" opacity="0.9"/>
+    <rect x="700" y="504" width="56" height="107" fill="#2b5d8a" opacity="0.22" stroke="#2b5d8a" stroke-width="1"/>
+    <text x="728" y="662" font-size="12" text-anchor="middle" fill="#5a6570">2005</text>
+    <text x="728" y="496" font-size="12" text-anchor="middle" fill="#5a6570">827.75</text>
+    <text x="728" y="605" font-size="10" text-anchor="middle" fill="#ffffff">22.0%</text>
+
+    <!-- 2015 : 1137.89 -> 187 ; huji 354.99 -> 58.3 -->
+    <rect x="788" y="582" width="56" height="58" fill="#2b5d8a" opacity="0.9"/>
+    <rect x="788" y="453" width="56" height="129" fill="#2b5d8a" opacity="0.22" stroke="#2b5d8a" stroke-width="1"/>
+    <text x="816" y="662" font-size="12" text-anchor="middle" fill="#5a6570">2015</text>
+    <text x="816" y="445" font-size="12" text-anchor="middle" fill="#5a6570">1137.89</text>
+    <text x="816" y="576" font-size="10" text-anchor="middle" fill="#ffffff">31.2%</text>
+
+    <!-- 2021 : 1768.16 -> 290.6 ; huji 556.39 -> 91.4 -->
+    <rect x="876" y="549" width="56" height="91" fill="#2b5d8a" opacity="0.9"/>
+    <rect x="876" y="349" width="56" height="200" fill="#2b5d8a" opacity="0.22" stroke="#2b5d8a" stroke-width="1"/>
+    <text x="904" y="662" font-size="12" text-anchor="middle" fill="#5a6570">2021</text>
+    <text x="904" y="341" font-size="12" text-anchor="middle" fill="#5a6570">1768.16</text>
+    <text x="904" y="543" font-size="10" text-anchor="middle" fill="#ffffff">31.5%</text>
+
+    <!-- 2024 : 1798.95 -> 295.7 ; huji 631.01 -> 103.7 -->
+    <rect x="964" y="536" width="56" height="104" fill="#2b5d8a" opacity="0.9"/>
+    <rect x="964" y="344" width="56" height="192" fill="#2b5d8a" opacity="0.22" stroke="#2b5d8a" stroke-width="1"/>
+    <text x="992" y="662" font-size="12" text-anchor="middle" fill="#5a6570">2024</text>
+    <text x="992" y="336" font-size="12" text-anchor="middle" fill="#5a6570">1798.95</text>
+    <text x="992" y="530" font-size="10" text-anchor="middle" fill="#ffffff">35.1%</text>
+
+    <!-- 2025 : 1824.85 -> 300 dashed, no split -->
+    <rect x="1052" y="340" width="56" height="300" fill="none" stroke="#a63a2e" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <text x="1080" y="662" font-size="12" text-anchor="middle" fill="#5a6570">2025</text>
+    <text x="1080" y="332" font-size="12" text-anchor="middle" fill="#a63a2e">1824.85</text>
+    <text x="1080" y="472" font-size="30" text-anchor="middle" fill="#a63a2e">?</text>
+    <text x="1080" y="500" font-size="11" text-anchor="middle" fill="#a63a2e">没有拆开</text>
+
+    <!-- legend -->
+    <rect x="700" y="700" width="14" height="14" fill="#2b5d8a" opacity="0.9"/>
+    <text x="722" y="712" font-size="12" fill="#5a6570">户籍人口</text>
+    <rect x="800" y="700" width="14" height="14" fill="#2b5d8a" opacity="0.22" stroke="#2b5d8a" stroke-width="1"/>
+    <text x="822" y="712" font-size="12" fill="#5a6570">非户籍常住人口</text>
+    <line x1="950" y1="707" x2="978" y2="707" stroke="#a63a2e" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <text x="986" y="712" font-size="12" fill="#5a6570">只给了总数</text>
+
+    <!-- bottom right: 0.21% -->
+    <text x="700" y="750" font-size="13" fill="#5a6570">城镇 99.79% → 乡村常住人口 3.89 万。这 3.89 万人是谁，公报没写。</text>
+
+    <!-- tiny fish -->
+    <g fill="none" stroke="#2b5d8a" stroke-width="1.6" opacity="0.5">
+      <path d="M60 762 q22 -16 46 0 q-24 16 -46 0 z"/>
+      <path d="M60 762 l-12 -7 v14 z"/>
+      <circle cx="92" cy="760" r="1.6" fill="#2b5d8a"/>
+    </g>
+    <text x="118" y="768" font-size="12" fill="#98a0a8">2005 → 2024：户籍 3.47 倍（181.93→631.01），非户籍 1.81 倍（645.82→1167.94）</text>
+  </g>
+</svg>

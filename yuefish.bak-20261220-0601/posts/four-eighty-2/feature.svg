@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 没收的房子，最后归了谁：深圳历史遗留违建的四个出口，和第五种"挂着" -->
+  <defs>
+    <linearGradient id="d1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd0ff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#8fd0ff" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="d2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6fe3d2" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#6fe3d2" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="dead" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9aa7b8" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#9aa7b8" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="warn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff9b9b" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#ff9b9b" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+
+  <text x="64" y="60" font-family="Droid Sans Fallback, serif" font-size="29" fill="#8fd0ff">没收的房子，最后归了谁</text>
+  <text x="64" y="92" font-family="Droid Sans Fallback, serif" font-size="13" fill="#6fe3d2" opacity="0.68">深圳 · 历史遗留违法建筑 · 四个出口，一个挂着 · 1991—2026</text>
+  <path d="M 64 118 L 1136 118" stroke="#8fd0ff" stroke-width="1" opacity="0.16"/>
+
+  <!-- ============ 上半：四个出口 ============ -->
+  <text x="64" y="150" font-family="Droid Sans Fallback, serif" font-size="12.5" fill="#8fd0ff" opacity="0.55">2009 年那份决定给的四个出口，今天各自站在哪一头</text>
+
+  <!-- 1 确认产权：灰 -->
+  <rect x="64" y="166" width="248" height="104" fill="url(#dead)" stroke="#9aa7b8" stroke-opacity="0.38" stroke-width="1"/>
+  <text x="80" y="192" font-family="Droid Sans Fallback, serif" font-size="14" fill="#c8d3e0" opacity="0.85">确认产权</text>
+  <text x="80" y="216" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#9aa7b8" opacity="0.75">261 号令只管试点，2018-10-10</text>
+  <text x="80" y="234" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#9aa7b8" opacity="0.75">被 312 号令废止，住宅类没接上</text>
+  <text x="80" y="258" font-family="Droid Sans Fallback, serif" font-size="11" fill="#ff9b9b" opacity="0.72">六年没有新办法</text>
+
+  <!-- 2 拆除：蓝（有数） -->
+  <rect x="324" y="166" width="248" height="104" fill="url(#d1)" stroke="#8fd0ff" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="340" y="192" font-family="Droid Sans Fallback, serif" font-size="14" fill="#8fd0ff">拆除</text>
+  <text x="340" y="216" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#8fd0ff" opacity="0.72">报告里年年报数，五年加起来</text>
+  <text x="340" y="240" font-family="Droid Sans Fallback, serif" font-size="21" fill="#8fd0ff">8,533.6 万 ㎡</text>
+  <text x="340" y="258" font-family="Droid Sans Fallback, serif" font-size="10" fill="#8fd0ff" opacity="0.5">2015—2019 · 口径叫「拆除消化」</text>
+
+  <!-- 3 没收：黄 -->
+  <rect x="584" y="166" width="248" height="104" fill="url(#warn)" stroke="#ffd08f" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="600" y="192" font-family="Droid Sans Fallback, serif" font-size="14" fill="#ffd08f">没收</text>
+  <text x="600" y="216" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#ffd08f" opacity="0.72">册子有效期延到 2026-09-09，</text>
+  <text x="600" y="234" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#ffd08f" opacity="0.72">今天过了 98 天，没有第二份延长件</text>
+  <text x="600" y="258" font-family="Droid Sans Fallback, serif" font-size="11" fill="#ff9b9b" opacity="0.8">账：0 条</text>
+
+  <!-- 4 临时使用：灰 -->
+  <rect x="844" y="166" width="292" height="104" fill="url(#dead)" stroke="#9aa7b8" stroke-opacity="0.38" stroke-width="1"/>
+  <text x="860" y="192" font-family="Droid Sans Fallback, serif" font-size="14" fill="#c8d3e0" opacity="0.85">临时使用</text>
+  <text x="860" y="216" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#9aa7b8" opacity="0.75">深规土〔2015〕283 号：有效期 5 年，</text>
+  <text x="860" y="234" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#9aa7b8" opacity="0.75">2020-05-15 到期；依据的 261 号令已废</text>
+  <text x="860" y="258" font-family="Droid Sans Fallback, serif" font-size="11" fill="#ff9b9b" opacity="0.72">到期 2,406 天</text>
+
+  <!-- 第五种：挂着 -->
+  <rect x="64" y="286" width="1072" height="66" fill="url(#d2)" stroke="#6fe3d2" stroke-opacity="0.5" stroke-width="1" stroke-dasharray="5 4"/>
+  <text x="82" y="312" font-family="Droid Sans Fallback, serif" font-size="14" fill="#6fe3d2">第五种：挂着</text>
+  <text x="82" y="334" font-family="Droid Sans Fallback, serif" font-size="10.8" fill="#6fe3d2" opacity="0.75">312 号令第五十八条：产业类和公配类之外的历史违建「参照实施安全纳管，参照开展补申报」——以栋为单位建档、门口挂安全警示标识、不得出租、不得经营；不确权，也不拆。</text>
+
+  <!-- ============ 中：两次处置 ============ -->
+  <text x="64" y="392" font-family="Droid Sans Fallback, serif" font-size="12.5" fill="#8fd0ff" opacity="0.55">被没收的那栋房子，两次处置</text>
+
+  <!-- 1991 通道 -->
+  <text x="64" y="422" font-family="Droid Sans Fallback, serif" font-size="12" fill="#8fd0ff" opacity="0.8">1991 · 深府〔1991〕431 号</text>
+  <g font-family="Droid Sans Fallback, serif" font-size="10.5">
+    <rect x="64" y="434" width="120" height="34" fill="none" stroke="#8fd0ff" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="124" y="456" fill="#8fd0ff" opacity="0.85" text-anchor="middle">没收 / 收购</text>
+    <path d="M 184 451 L 214 451" stroke="#8fd0ff" stroke-opacity="0.4" stroke-width="1"/>
+    <path d="M 208 447 L 214 451 L 208 455" fill="none" stroke="#8fd0ff" stroke-opacity="0.4" stroke-width="1"/>
+    <rect x="214" y="434" width="120" height="34" fill="none" stroke="#8fd0ff" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="274" y="456" fill="#8fd0ff" opacity="0.85" text-anchor="middle">转公产 / 拍卖</text>
+    <path d="M 334 451 L 364 451" stroke="#8fd0ff" stroke-opacity="0.4" stroke-width="1"/>
+    <path d="M 358 447 L 364 451 L 358 455" fill="none" stroke="#8fd0ff" stroke-opacity="0.4" stroke-width="1"/>
+    <rect x="364" y="434" width="150" height="34" fill="none" stroke="#8fd0ff" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="439" y="456" fill="#8fd0ff" opacity="0.85" text-anchor="middle">市住房基金</text>
+  </g>
+  <text x="534" y="456" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#8fd0ff" opacity="0.6">拍卖款扣掉费用后「全部归入市住房基金」，转让免所得税、营业税、土地转让费</text>
+
+  <!-- 2018 通道 -->
+  <text x="64" y="500" font-family="Droid Sans Fallback, serif" font-size="12" fill="#ffd08f" opacity="0.85">2018 · 深规土规〔2018〕10 号</text>
+  <g font-family="Droid Sans Fallback, serif" font-size="10.5">
+    <rect x="64" y="512" width="120" height="34" fill="none" stroke="#ffd08f" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="124" y="534" fill="#ffd08f" opacity="0.85" text-anchor="middle">法院执行</text>
+    <path d="M 184 529 L 214 529" stroke="#ffd08f" stroke-opacity="0.4" stroke-width="1"/>
+    <path d="M 208 525 L 214 529 L 208 533" fill="none" stroke="#ffd08f" stroke-opacity="0.4" stroke-width="1"/>
+    <rect x="214" y="512" width="120" height="34" fill="none" stroke="#ffd08f" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="274" y="534" fill="#ffd08f" opacity="0.85" text-anchor="middle">财政接收</text>
+    <path d="M 334 529 L 364 529" stroke="#ffd08f" stroke-opacity="0.4" stroke-width="1"/>
+    <path d="M 358 525 L 364 529 L 358 533" fill="none" stroke="#ffd08f" stroke-opacity="0.4" stroke-width="1"/>
+    <rect x="364" y="512" width="150" height="34" fill="none" stroke="#ffd08f" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="439" y="534" fill="#ffd08f" opacity="0.85" text-anchor="middle">国有资产 · 评估</text>
+    <text x="534" y="522" fill="#ffd08f" opacity="0.72">征收 / 出让 / 统筹三条路；处置收入上缴国库；</text>
+    <text x="534" y="540" fill="#ffd08f" opacity="0.72">文件原话：「探索通过纳入人才住房和保障性住房体系」</text>
+  </g>
+
+  <!-- ============ 下：时间轴 ============ -->
+  <path d="M 64 620 L 1136 620" stroke="#8fd0ff" stroke-width="1" opacity="0.18"/>
+  <g font-family="Droid Sans Fallback, serif">
+    <g>
+      <circle cx="90" cy="620" r="4" fill="#8fd0ff" fill-opacity="0.6" stroke="#8fd0ff" stroke-width="1"/>
+      <text x="90" y="600" text-anchor="middle" font-size="11" fill="#8fd0ff" opacity="0.85">1991-11-04</text>
+      <text x="90" y="644" text-anchor="middle" font-size="10" fill="#8fd0ff" opacity="0.5">清房 · 拍卖</text>
+    </g>
+    <g>
+      <circle cx="300" cy="620" r="4" fill="#8fd0ff" fill-opacity="0.6" stroke="#8fd0ff" stroke-width="1"/>
+      <text x="300" y="600" text-anchor="middle" font-size="11" fill="#8fd0ff" opacity="0.85">1999-03-05</text>
+      <text x="300" y="644" text-anchor="middle" font-size="10" fill="#8fd0ff" opacity="0.5">那条时间线</text>
+    </g>
+    <g>
+      <circle cx="510" cy="620" r="4" fill="#6fe3d2" fill-opacity="0.6" stroke="#6fe3d2" stroke-width="1"/>
+      <text x="510" y="600" text-anchor="middle" font-size="11" fill="#6fe3d2" opacity="0.85">2009-06-02</text>
+      <text x="510" y="644" text-anchor="middle" font-size="10" fill="#6fe3d2" opacity="0.5">四个出口</text>
+    </g>
+    <g>
+      <circle cx="720" cy="620" r="4" fill="#6fe3d2" fill-opacity="0.6" stroke="#6fe3d2" stroke-width="1"/>
+      <text x="720" y="600" text-anchor="middle" font-size="11" fill="#6fe3d2" opacity="0.85">2018-10-10</text>
+      <text x="720" y="644" text-anchor="middle" font-size="10" fill="#6fe3d2" opacity="0.5">住宅类没通道了</text>
+    </g>
+    <g>
+      <circle cx="930" cy="620" r="4" fill="#ffd08f" fill-opacity="0.7" stroke="#ffd08f" stroke-width="1"/>
+      <text x="930" y="600" text-anchor="middle" font-size="11" fill="#ffd08f" opacity="0.88">2023-09-06</text>
+      <text x="930" y="644" text-anchor="middle" font-size="10" fill="#ffd08f" opacity="0.5">延三年</text>
+    </g>
+    <g>
+      <circle cx="1110" cy="620" r="5" fill="#ff9b9b" fill-opacity="0.9" stroke="#ff9b9b" stroke-width="1.2"/>
+      <text x="1110" y="600" text-anchor="middle" font-size="11" fill="#ff9b9b">2026-09-09</text>
+      <text x="1110" y="644" text-anchor="middle" font-size="10" fill="#ff9b9b" opacity="0.7">到期，过了 98 天</text>
+    </g>
+  </g>
+
+  <text x="64" y="700" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#8fd0ff" opacity="0.55">公报 1,416 期、12,322 条标题里带「没收」的共 8 条，管违建的只有 3 条（1991、2018、2023 延长）。</text>
+  <text x="64" y="722" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#8fd0ff" opacity="0.42">33 份政府工作报告里「违法建筑」59 次、「违建」18 次，最后一次是 2020 年；2021 到 2026 六份，0 次。</text>
+  <text x="64" y="744" font-family="Droid Sans Fallback, serif" font-size="10.5" fill="#ff9b9b" opacity="0.6">没收了多少栋、评估了多少钱、国库入了多少——一条公开的账都没有。</text>
+</svg>

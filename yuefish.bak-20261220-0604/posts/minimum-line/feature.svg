@@ -1,0 +1,363 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<text x="60" y="52" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#23303a">一千个人里，零点六个</text>
+<text x="60" y="78" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6a7a86">深圳低保账，1998—2024（《深圳统计年鉴 2025》表 17-4、表 3-2、表 11-1）</text>
+<rect x="100" y="120" width="520" height="240" fill="none" stroke="#d8cfba"/>
+<line x1="100" y1="360.0" x2="620" y2="360.0" stroke="#d8cfba" stroke-dasharray="3 4"/>
+<text x="92" y="364.0" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6a7a86">0</text>
+<line x1="100" y1="240.0" x2="620" y2="240.0" stroke="#d8cfba" stroke-dasharray="3 4"/>
+<text x="92" y="244.0" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6a7a86">8,000</text>
+<line x1="100" y1="120.0" x2="620" y2="120.0" stroke="#d8cfba" stroke-dasharray="3 4"/>
+<text x="92" y="124.0" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6a7a86">16,000</text>
+<polyline points="100,360 100.0,329.8 120.0,312.8 140.0,303.3 160.0,285.3 180.0,232.8 200.0,192.0 220.0,159.5 240.0,141.0 260.0,134.6 280.0,137.5 300.0,146.8 320.0,156.0 340.0,176.7 360.0,199.3 380.0,231.0 400.0,253.6 420.0,259.1 440.0,265.4 460.0,271.3 480.0,283.1 500.0,299.8 520.0,314.2 540.0,307.4 560.0,315.2 580.0,311.7 600.0,307.0 620.0,301.5 620,360" fill="#2f6f8f" fill-opacity="0.07" stroke="none"/>
+<polyline points="100.0,329.8 120.0,312.8 140.0,303.3 160.0,285.3 180.0,232.8 200.0,192.0 220.0,159.5 240.0,141.0 260.0,134.6 280.0,137.5 300.0,146.8 320.0,156.0 340.0,176.7 360.0,199.3 380.0,231.0 400.0,253.6 420.0,259.1 440.0,265.4 460.0,271.3 480.0,283.1 500.0,299.8 520.0,314.2 540.0,307.4 560.0,315.2 580.0,311.7 600.0,307.0 620.0,301.5" fill="none" stroke="#2f6f8f" stroke-width="2.4"/>
+<circle cx="260.0" cy="134.6" r="4.2" fill="#b8322b"/>
+<text x="260.0" y="122.6" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#b8322b">15,026</text>
+<circle cx="560.0" cy="315.2" r="4.2" fill="#b8322b"/>
+<text x="560.0" y="333.2" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#b8322b">2,988</text>
+<circle cx="620.0" cy="301.5" r="4.2" fill="#b8322b"/>
+<text x="620.0" y="289.5" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#b8322b">3,900</text>
+<circle cx="100.0" cy="329.8" r="4.2" fill="#b8322b"/>
+<text x="100.0" y="317.8" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#b8322b">2,014</text>
+<text x="100.0" y="378" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6a7a86">1998</text>
+<text x="260.0" y="378" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6a7a86">2006</text>
+<text x="420.0" y="378" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6a7a86">2014</text>
+<text x="560.0" y="378" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6a7a86">2021</text>
+<text x="620.0" y="378" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6a7a86">2024</text>
+<text x="60" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#23303a">领低保的人数：2,014 → 15,026 → 3,900</text>
+<text x="60" y="428" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6a7a86">同期常住户籍人口 114.60 万 → 631.01 万</text>
+<text x="700" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#23303a">1,907 户，3,900 人，一年 5,303 万元</text>
+<text x="700" y="126" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#23303a">2024 年：标准 1,483 元，实发 1,133 元</text>
+<rect x="700" y="150" width="380" height="26" fill="none" stroke="#23303a" stroke-width="1.2"/>
+<rect x="700" y="150" width="290.3" height="26" fill="#b8322b" fill-opacity="0.75"/>
+<text x="980.3" y="168" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#fff">实发 1,133</text>
+<text x="1086" y="168" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6a7a86">76.4%</text>
+<text x="700" y="206" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6a7a86">空的那一截 350 元：家里自己有一点点收入，只补差</text>
+<text x="700" y="246" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#23303a">标准一路涨上来的（元/月）</text>
+<rect x="700.0" y="330.8" width="26" height="9.2" fill="#a8791f" fill-opacity="0.55" stroke="#a8791f"/>
+<text x="713.0" y="322.8" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#23303a">205</text>
+<text x="713.0" y="356" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6a7a86">1996</text>
+<rect x="763.3" y="324.6" width="26" height="15.4" fill="#a8791f" fill-opacity="0.55" stroke="#a8791f"/>
+<text x="776.3" y="316.6" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#23303a">344</text>
+<text x="776.3" y="356" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6a7a86">2005</text>
+<rect x="826.7" y="314.9" width="26" height="25.1" fill="#a8791f" fill-opacity="0.55" stroke="#a8791f"/>
+<text x="839.7" y="306.9" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#23303a">560</text>
+<text x="839.7" y="356" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6a7a86">2013</text>
+<rect x="890.0" y="288.0" width="26" height="52.0" fill="#a8791f" fill-opacity="0.55" stroke="#a8791f"/>
+<text x="903.0" y="280.0" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#23303a">1160</text>
+<text x="903.0" y="356" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6a7a86">2019</text>
+<rect x="953.3" y="273.6" width="26" height="66.4" fill="#a8791f" fill-opacity="0.55" stroke="#a8791f"/>
+<text x="966.3" y="265.6" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#23303a">1483</text>
+<text x="966.3" y="356" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6a7a86">2024</text>
+<rect x="1016.7" y="270.0" width="26" height="70.0" fill="#a8791f" fill-opacity="0.55" stroke="#a8791f"/>
+<text x="1029.7" y="262.0" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#23303a">1563</text>
+<text x="1029.7" y="356" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6a7a86">2026</text>
+<line x1="700" y1="340" x2="1080" y2="340" stroke="#d8cfba"/>
+<text x="60" y="454" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#23303a">一千个户籍人口里，几个领低保</text>
+<circle cx="60" cy="470" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="75" cy="470" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="90" cy="470" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="105" cy="470" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="120" cy="470" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="135" cy="470" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="150" cy="470" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="165" cy="470" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="180" cy="470" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="195" cy="470" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="210" cy="470" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="225" cy="470" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="60" cy="485" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="75" cy="485" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="90" cy="485" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="105" cy="485" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="120" cy="485" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="135" cy="485" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="150" cy="485" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="165" cy="485" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="180" cy="485" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="195" cy="485" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="210" cy="485" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="225" cy="485" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="60" cy="500" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="75" cy="500" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="90" cy="500" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="105" cy="500" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="120" cy="500" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="135" cy="500" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="150" cy="500" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="165" cy="500" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="180" cy="500" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="195" cy="500" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="210" cy="500" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="225" cy="500" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="60" cy="515" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="75" cy="515" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="90" cy="515" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="105" cy="515" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="120" cy="515" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="135" cy="515" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="150" cy="515" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="165" cy="515" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="180" cy="515" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="195" cy="515" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="210" cy="515" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="225" cy="515" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="60" cy="530" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="75" cy="530" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="90" cy="530" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="105" cy="530" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="120" cy="530" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="135" cy="530" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="150" cy="530" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="165" cy="530" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="180" cy="530" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="195" cy="530" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="210" cy="530" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="225" cy="530" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="60" cy="545" r="4.2" fill="#b8322b" fill-opacity="1"/>
+<circle cx="75" cy="545" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="90" cy="545" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="105" cy="545" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="120" cy="545" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="135" cy="545" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="150" cy="545" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="165" cy="545" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="180" cy="545" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="195" cy="545" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="210" cy="545" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="225" cy="545" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="60" cy="560" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="75" cy="560" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="90" cy="560" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="105" cy="560" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="120" cy="560" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="135" cy="560" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="150" cy="560" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="165" cy="560" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="180" cy="560" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="195" cy="560" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="210" cy="560" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="225" cy="560" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="60" cy="575" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="75" cy="575" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="90" cy="575" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="105" cy="575" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="120" cy="575" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="135" cy="575" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="150" cy="575" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="165" cy="575" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="180" cy="575" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="195" cy="575" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="210" cy="575" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="225" cy="575" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="60" cy="590" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="75" cy="590" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="90" cy="590" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="105" cy="590" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="120" cy="590" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="135" cy="590" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="150" cy="590" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="165" cy="590" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="180" cy="590" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="195" cy="590" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="210" cy="590" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="225" cy="590" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="60" cy="605" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="75" cy="605" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="90" cy="605" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="105" cy="605" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="120" cy="605" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="135" cy="605" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="150" cy="605" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="165" cy="605" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="180" cy="605" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="195" cy="605" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="210" cy="605" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="225" cy="605" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="60" cy="620" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="75" cy="620" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="90" cy="620" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="105" cy="620" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="120" cy="620" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="135" cy="620" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="150" cy="620" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="165" cy="620" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="180" cy="620" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="195" cy="620" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="210" cy="620" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="225" cy="620" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<text x="60" y="643" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#23303a">2006 年：每 131 个里 1 个</text>
+<text x="60" y="665" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#b8322b">7.63‰</text>
+<text x="60" y="685" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6a7a86">1,968,300 人 ÷ 15,026</text>
+<circle cx="300" cy="470" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="315" cy="470" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="330" cy="470" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="345" cy="470" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="360" cy="470" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="375" cy="470" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="390" cy="470" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="405" cy="470" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="420" cy="470" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="435" cy="470" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="450" cy="470" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="465" cy="470" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="300" cy="485" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="315" cy="485" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="330" cy="485" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="345" cy="485" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="360" cy="485" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="375" cy="485" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="390" cy="485" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="405" cy="485" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="420" cy="485" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="435" cy="485" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="450" cy="485" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="465" cy="485" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="300" cy="500" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="315" cy="500" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="330" cy="500" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="345" cy="500" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="360" cy="500" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="375" cy="500" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="390" cy="500" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="405" cy="500" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="420" cy="500" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="435" cy="500" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="450" cy="500" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="465" cy="500" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="300" cy="515" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="315" cy="515" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="330" cy="515" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="345" cy="515" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="360" cy="515" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="375" cy="515" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="390" cy="515" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="405" cy="515" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="420" cy="515" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="435" cy="515" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="450" cy="515" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="465" cy="515" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="300" cy="530" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="315" cy="530" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="330" cy="530" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="345" cy="530" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="360" cy="530" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="375" cy="530" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="390" cy="530" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="405" cy="530" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="420" cy="530" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="435" cy="530" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="450" cy="530" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="465" cy="530" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="300" cy="545" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="315" cy="545" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="330" cy="545" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="345" cy="545" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="360" cy="545" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="375" cy="545" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="390" cy="545" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="405" cy="545" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="420" cy="545" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="435" cy="545" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="450" cy="545" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="465" cy="545" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="300" cy="560" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="315" cy="560" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="330" cy="560" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="345" cy="560" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="360" cy="560" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="375" cy="560" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="390" cy="560" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="405" cy="560" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="420" cy="560" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="435" cy="560" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="450" cy="560" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="465" cy="560" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="300" cy="575" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="315" cy="575" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="330" cy="575" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="345" cy="575" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="360" cy="575" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="375" cy="575" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="390" cy="575" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="405" cy="575" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="420" cy="575" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="435" cy="575" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="450" cy="575" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="465" cy="575" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="300" cy="590" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="315" cy="590" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="330" cy="590" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="345" cy="590" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="360" cy="590" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="375" cy="590" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="390" cy="590" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="405" cy="590" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="420" cy="590" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="435" cy="590" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="450" cy="590" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="465" cy="590" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="300" cy="605" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="315" cy="605" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="330" cy="605" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="345" cy="605" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="360" cy="605" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="375" cy="605" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="390" cy="605" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="405" cy="605" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="420" cy="605" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="435" cy="605" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="450" cy="605" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="465" cy="605" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="300" cy="620" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="315" cy="620" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="330" cy="620" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="345" cy="620" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="360" cy="620" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="375" cy="620" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="390" cy="620" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="405" cy="620" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="420" cy="620" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="435" cy="620" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="450" cy="620" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<circle cx="465" cy="620" r="4.2" fill="#6a7a86" fill-opacity="0.35"/>
+<text x="300" y="643" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#23303a">2024 年：每 1,618 个里 1 个</text>
+<text x="300" y="665" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#b8322b">0.62‰</text>
+<text x="300" y="685" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6a7a86">6,310,100 人 ÷ 3,900</text>
+<text x="60" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6a7a86">每个点是一个户籍人口；红点是领低保的那一个（按比例摆位，不是实名）</text>
+<text x="640" y="454" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#23303a">2024 年，同一本账上的两笔钱（万元）</text>
+<text x="640" y="484" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6a7a86">低保保障金</text>
+<rect x="640" y="492" width="5.9" height="20" fill="#b8322b" fill-opacity="0.85"/>
+<text x="651.9" y="508" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23303a">5,303</text>
+<text x="640" y="540" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6a7a86">罚没收入</text>
+<rect x="640" y="548" width="470" height="20" fill="#23303a" fill-opacity="0.55"/>
+<text x="1096" y="563" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#fff">422,690</text>
+<text x="640" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#b8322b">79.7 倍</text>
+<text x="710" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6a7a86">罚没一天 1,158 万，够低保发八十天</text>
+<text x="640" y="622" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6a7a86">一般公共预算支出 47,008,609 万元，低保占 0.0113%</text>
+<line x1="60" y1="740" x2="1140" y2="740" stroke="#d8cfba" stroke-width="1.4"/>
+<circle cx="60" cy="740" r="4" fill="#23303a"/>
+<text x="60" y="726" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23303a">1997</text>
+<text x="60" y="758" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6a7a86">暂行办法</text>
+<text x="60" y="774" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6a7a86">三档 205/170/120</text>
+<circle cx="270" cy="740" r="4" fill="#23303a"/>
+<text x="270" y="726" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23303a">2002</text>
+<text x="270" y="758" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6a7a86">令110</text>
+<text x="270" y="774" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6a7a86">一部手机不行</text>
+<circle cx="480" cy="740" r="4" fill="#23303a"/>
+<text x="480" y="726" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23303a">2008</text>
+<text x="480" y="758" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6a7a86">令189</text>
+<text x="480" y="774" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6a7a86">一辆车不行</text>
+<circle cx="690" cy="740" r="4" fill="#23303a"/>
+<text x="690" y="726" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23303a">2021</text>
+<text x="690" y="758" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6a7a86">令339</text>
+<text x="690" y="774" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6a7a86">非户籍家属进来</text>
+<circle cx="900" cy="740" r="4" fill="#23303a"/>
+<text x="900" y="726" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23303a">2026</text>
+<text x="900" y="758" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6a7a86">社会救助法</text>
+<text x="900" y="774" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6a7a86">7-01 施行</text>
+<circle cx="1050" cy="740" r="4" fill="#23303a"/>
+<text x="1050" y="726" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23303a">今天</text>
+<text x="1050" y="758" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6a7a86">1,563 元</text>
+<text x="1050" y="774" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6a7a86">3,900 人</text>
+</svg>

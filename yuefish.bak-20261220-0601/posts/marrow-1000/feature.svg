@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#1f2a33" stroke-width="1.2" opacity="0.35"/>
+<text x="56" y="74" font-family="Songti SC, STSong, Georgia, serif" font-size="40" fill="#1f2a33" text-anchor="start" font-weight="bold" opacity="1">一千例，二十四年七个月</text>
+<text x="56" y="108" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#6b7278" text-anchor="start" font-weight="normal" opacity="1">深圳非血缘造血干细胞捐献 2001-2026 ｜ 累计例数</text>
+<line x1="88" y1="520.0" x2="672" y2="520.0" stroke="#1f2a33" stroke-width="0.8" opacity="0.45"/>
+<text x="76" y="525.0" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b7278" text-anchor="end" font-weight="normal" opacity="1">0</text>
+<line x1="88" y1="432.5" x2="672" y2="432.5" stroke="#1f2a33" stroke-width="0.8" opacity="0.18"/>
+<text x="76" y="437.5" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b7278" text-anchor="end" font-weight="normal" opacity="1">250</text>
+<line x1="88" y1="345.0" x2="672" y2="345.0" stroke="#1f2a33" stroke-width="0.8" opacity="0.18"/>
+<text x="76" y="350.0" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b7278" text-anchor="end" font-weight="normal" opacity="1">500</text>
+<line x1="88" y1="257.5" x2="672" y2="257.5" stroke="#1f2a33" stroke-width="0.8" opacity="0.18"/>
+<text x="76" y="262.5" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b7278" text-anchor="end" font-weight="normal" opacity="1">750</text>
+<line x1="88" y1="170.0" x2="672" y2="170.0" stroke="#1f2a33" stroke-width="0.8" opacity="0.18"/>
+<text x="76" y="175.0" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b7278" text-anchor="end" font-weight="normal" opacity="1">1000</text>
+<line x1="88.0" y1="520" x2="88.0" y2="525" stroke="#1f2a33" stroke-width="1" opacity="0.4"/>
+<text x="88.0" y="544" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b7278" text-anchor="middle" font-weight="normal" opacity="1">2001</text>
+<line x1="179.25000000000034" y1="520" x2="179.25000000000034" y2="525" stroke="#1f2a33" stroke-width="1" opacity="0.4"/>
+<text x="179.25000000000034" y="544" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b7278" text-anchor="middle" font-weight="normal" opacity="1">2005</text>
+<line x1="293.31250000000074" y1="520" x2="293.31250000000074" y2="525" stroke="#1f2a33" stroke-width="1" opacity="0.4"/>
+<text x="293.31250000000074" y="544" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b7278" text-anchor="middle" font-weight="normal" opacity="1">2010</text>
+<line x1="407.3750000000012" y1="520" x2="407.3750000000012" y2="525" stroke="#1f2a33" stroke-width="1" opacity="0.4"/>
+<text x="407.3750000000012" y="544" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b7278" text-anchor="middle" font-weight="normal" opacity="1">2015</text>
+<line x1="521.4375000000016" y1="520" x2="521.4375000000016" y2="525" stroke="#1f2a33" stroke-width="1" opacity="0.4"/>
+<text x="521.4375000000016" y="544" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b7278" text-anchor="middle" font-weight="normal" opacity="1">2020</text>
+<line x1="658.312500000002" y1="520" x2="658.312500000002" y2="525" stroke="#1f2a33" stroke-width="1" opacity="0.4"/>
+<text x="658.312500000002" y="544" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b7278" text-anchor="middle" font-weight="normal" opacity="1">2026</text>
+<text x="76" y="156" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b7278" text-anchor="end" font-weight="normal" opacity="1">例</text>
+<polyline points="102.8,519.6 315.7,485.0 554.5,374.8 586.0,324.0 599.0,305.5 605.8,295.6 664.7,170.0" fill="none" stroke="#2c6e9b" stroke-width="3.2" stroke-linejoin="round"/>
+<polygon points="102.8,519.6 315.7,485.0 554.5,374.8 586.0,324.0 599.0,305.5 605.8,295.6 664.7,170.0 664.7,520.0 102.8,520.0" fill="#2c6e9b" opacity="0.08"/>
+<circle cx="554.5" cy="374.8" r="4.5" fill="#2c6e9b"/>
+<text x="542.5156250000027" y="364.75" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b7278" text-anchor="end" font-weight="normal" opacity="1">415 例</text>
+<circle cx="586.0" cy="324.0" r="4.5" fill="#2c6e9b"/>
+<text x="575.996875" y="314.0" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b7278" text-anchor="end" font-weight="normal" opacity="1">560</text>
+<circle cx="605.8" cy="295.6" r="4.5" fill="#2c6e9b"/>
+<text x="595.8437500000028" y="285.65" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b7278" text-anchor="end" font-weight="normal" opacity="1">641</text>
+<circle cx="102.8" cy="519.6" r="6" fill="#b5432f"/>
+<text x="112.82812500000213" y="497.65" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#b5432f" text-anchor="start" font-weight="normal" opacity="1">第 1 例</text>
+<circle cx="315.7" cy="485.0" r="5.5" fill="#b5432f"/>
+<text x="327.66875000000124" y="505.0" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#b5432f" text-anchor="start" font-weight="normal" opacity="1">第 100 例 · 2010-12</text>
+<circle cx="664.7" cy="170.0" r="6.5" fill="#b5432f"/>
+<text x="658.7000000000014" y="154.0" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#b5432f" text-anchor="end" font-weight="normal" opacity="1">第 1000 例 · 2026-04-11</text>
+<text x="608" y="452" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#b5432f" text-anchor="end" font-weight="normal" opacity="1">最后 100 例</text>
+<text x="608" y="470" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#b5432f" text-anchor="end" font-weight="normal" opacity="1">7 个月</text>
+<text x="88" y="572" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#1f2a33" text-anchor="start" font-weight="bold" opacity="1">前 100 例：9 年 4 个月</text>
+<text x="88" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b7278" text-anchor="start" font-weight="normal" opacity="1">平均 34 天出一例</text>
+<text x="392" y="572" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#b5432f" text-anchor="start" font-weight="bold" opacity="1">最后 100 例：7 个月</text>
+<text x="392" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b7278" text-anchor="start" font-weight="normal" opacity="1">平均 2.1 天出一例，快 16 倍</text>
+<text x="88" y="640" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#6b7278" text-anchor="start" font-weight="normal" opacity="1">全程 8,993 天，平均 9 天出一例</text>
+<line x1="716" y1="150" x2="716" y2="600" stroke="#1f2a33" stroke-width="1" opacity="0.25"/>
+<text x="744" y="190" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#1f2a33" text-anchor="start" font-weight="bold" opacity="1">库容使用率</text>
+<text x="744" y="216" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b7278" text-anchor="start" font-weight="normal" opacity="1">入库的人里，最后真的躺上采集床的比例</text>
+<rect x="744" y="258" width="250" height="26" fill="#e6dfcf"/>
+<rect x="744" y="258" width="92.2" height="26" fill="#6b7278"/>
+<text x="744" y="250" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b7278" text-anchor="start" font-weight="normal" opacity="1">全国</text>
+<text x="846.1875" y="277" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#6b7278" text-anchor="start" font-weight="bold" opacity="1">0.59%</text>
+<rect x="744" y="318" width="250" height="26" fill="#e6dfcf"/>
+<rect x="744" y="318" width="226.6" height="26" fill="#2c6e9b"/>
+<text x="744" y="310" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b7278" text-anchor="start" font-weight="normal" opacity="1">深圳</text>
+<text x="980.5625" y="337" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#2c6e9b" text-anchor="start" font-weight="bold" opacity="1">1.45%</text>
+<text x="744" y="382" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#b5432f" text-anchor="start" font-weight="bold" opacity="1">2.45 倍</text>
+<text x="840" y="381" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b7278" text-anchor="start" font-weight="normal" opacity="1">同样的库容，深圳多挖出一倍半</text>
+<text x="744" y="442" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#1f2a33" text-anchor="start" font-weight="bold" opacity="1">每多少人里出一例</text>
+<text x="744" y="486" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#2c6e9b" text-anchor="start" font-weight="bold" opacity="1">1.82 万</text>
+<text x="862" y="485" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#6b7278" text-anchor="start" font-weight="normal" opacity="1">深圳</text>
+<text x="744" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#6b7278" text-anchor="start" font-weight="bold" opacity="1">5.70 万</text>
+<text x="872" y="523" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b7278" text-anchor="start" font-weight="normal" opacity="1">全国（按 14 亿粗算）</text>
+<text x="744" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b7278" text-anchor="start" font-weight="normal" opacity="1">深圳的密度是全国的 3.1 倍</text>
+<line x1="80" y1="716" x2="1120" y2="716" stroke="#1f2a33" stroke-width="1.2" opacity="0.5"/>
+<circle cx="106.4" cy="716" r="5" fill="#1f2a33"/>
+<text x="106.40625000000378" y="702" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b7278" text-anchor="middle" font-weight="normal" opacity="1">2001-08-27</text>
+<text x="106.40625000000378" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1f2a33" text-anchor="middle" font-weight="normal" opacity="1">第 1 例</text>
+<circle cx="485.4" cy="716" r="5" fill="#1f2a33"/>
+<text x="485.43750000000216" y="702" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b7278" text-anchor="middle" font-weight="normal" opacity="1">2010-12</text>
+<text x="485.43750000000216" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1f2a33" text-anchor="middle" font-weight="normal" opacity="1">第 100 例</text>
+<circle cx="966.8" cy="716" r="5" fill="#1f2a33"/>
+<text x="966.8437500000001" y="702" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b7278" text-anchor="middle" font-weight="normal" opacity="1">2022-11</text>
+<text x="966.8437500000001" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1f2a33" text-anchor="middle" font-weight="normal" opacity="1">年度破百</text>
+<circle cx="1107.0" cy="716" r="5" fill="#1f2a33"/>
+<text x="1107.0000000000025" y="702" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b7278" text-anchor="middle" font-weight="normal" opacity="1">2026-04-11</text>
+<text x="1107.0000000000025" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1f2a33" text-anchor="middle" font-weight="normal" opacity="1">第 1000 例</text>
+<text x="60" y="770" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b7278" text-anchor="start" font-weight="normal" opacity="1">数据：深圳市卫健委、深圳特区报、中华骨髓库（截至 2026-11-30 全国 24,558 例）</text>
+</svg>

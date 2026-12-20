@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#f6f2e6"/>
+  <g font-family="Songti SC, STSong, Georgia, serif" fill="#2b2b2b">
+    <!-- 标题 -->
+    <text x="70" y="74" font-size="34">菜地搬到了三千六百公里外</text>
+    <text x="70" y="106" font-size="18" fill="#6b665c">深圳 · 蔬菜 · 1990—2024</text>
+
+    <!-- 左：一人一天 -->
+    <text x="70" y="152" font-size="19" fill="#6b665c">本地产量 ÷ 人口 ÷ 365</text>
+    <line x1="90" y1="400" x2="392" y2="400" stroke="#2b2b2b" stroke-width="1.6"/>
+    <!-- 1990 柱 -->
+    <rect x="112" y="170" width="92" height="230" fill="#2c6e8f"/>
+    <text x="158" y="206" font-size="22" text-anchor="middle" fill="#f6f2e6">311 克</text>
+    <text x="158" y="430" font-size="19" text-anchor="middle">1990</text>
+    <text x="158" y="454" font-size="16" text-anchor="middle" fill="#6b665c">200 万人</text>
+    <text x="158" y="480" font-size="17" text-anchor="middle" fill="#6b665c">六两二</text>
+    <!-- 2024 柱 -->
+    <rect x="252" y="380" width="92" height="20" fill="#b03a2e"/>
+    <text x="298" y="370" font-size="22" text-anchor="middle" fill="#b03a2e">27 克</text>
+    <text x="298" y="430" font-size="19" text-anchor="middle">2024</text>
+    <text x="298" y="454" font-size="16" text-anchor="middle" fill="#6b665c">1,799 万人</text>
+    <text x="298" y="480" font-size="17" text-anchor="middle" fill="#6b665c">半两四</text>
+
+    <!-- 右上：66 个基地 -->
+    <text x="540" y="152" font-size="19" fill="#6b665c">66 个蔬菜水果「菜篮子基地」</text>
+    <!-- 点阵 11 x 6 -->
+    <!-- 手动生成：深圳境内 16 个用实心（前两行 11 + 第三行 5），其余空心 -->
+    <g fill="none" stroke="#8a8378" stroke-width="1.6">
+      <circle cx="556" cy="196" r="10"/><circle cx="602" cy="196" r="10"/><circle cx="648" cy="196" r="10"/><circle cx="694" cy="196" r="10"/><circle cx="740" cy="196" r="10"/><circle cx="786" cy="196" r="10"/><circle cx="832" cy="196" r="10"/><circle cx="878" cy="196" r="10"/><circle cx="924" cy="196" r="10"/><circle cx="970" cy="196" r="10"/><circle cx="1016" cy="196" r="10"/>
+      <circle cx="556" cy="238" r="10"/><circle cx="602" cy="238" r="10"/><circle cx="648" cy="238" r="10"/><circle cx="694" cy="238" r="10"/><circle cx="740" cy="238" r="10"/><circle cx="786" cy="238" r="10"/><circle cx="832" cy="238" r="10"/><circle cx="878" cy="238" r="10"/><circle cx="924" cy="238" r="10"/><circle cx="970" cy="238" r="10"/><circle cx="1016" cy="238" r="10"/>
+      <circle cx="556" cy="280" r="10"/><circle cx="602" cy="280" r="10"/><circle cx="648" cy="280" r="10"/><circle cx="694" cy="280" r="10"/><circle cx="740" cy="280" r="10"/><circle cx="786" cy="280" r="10"/><circle cx="832" cy="280" r="10"/><circle cx="878" cy="280" r="10"/><circle cx="924" cy="280" r="10"/><circle cx="970" cy="280" r="10"/><circle cx="1016" cy="280" r="10"/>
+      <circle cx="556" cy="322" r="10"/><circle cx="602" cy="322" r="10"/><circle cx="648" cy="322" r="10"/><circle cx="694" cy="322" r="10"/><circle cx="740" cy="322" r="10"/><circle cx="786" cy="322" r="10"/><circle cx="832" cy="322" r="10"/><circle cx="878" cy="322" r="10"/><circle cx="924" cy="322" r="10"/><circle cx="970" cy="322" r="10"/><circle cx="1016" cy="322" r="10"/>
+      <circle cx="556" cy="364" r="10"/><circle cx="602" cy="364" r="10"/><circle cx="648" cy="364" r="10"/><circle cx="694" cy="364" r="10"/><circle cx="740" cy="364" r="10"/><circle cx="786" cy="364" r="10"/><circle cx="832" cy="364" r="10"/><circle cx="878" cy="364" r="10"/><circle cx="924" cy="364" r="10"/><circle cx="970" cy="364" r="10"/><circle cx="1016" cy="364" r="10"/>
+      <circle cx="556" cy="406" r="10"/><circle cx="602" cy="406" r="10"/><circle cx="648" cy="406" r="10"/><circle cx="694" cy="406" r="10"/><circle cx="740" cy="406" r="10"/><circle cx="786" cy="406" r="10"/><circle cx="832" cy="406" r="10"/><circle cx="878" cy="406" r="10"/><circle cx="924" cy="406" r="10"/><circle cx="970" cy="406" r="10"/><circle cx="1016" cy="406" r="10"/>
+    </g>
+    <!-- 16 个实心：前两行 22 个太多，改成 16 = 第一行 11 + 第二行 5 -->
+    <g fill="#2c6e8f">
+      <circle cx="556" cy="196" r="10"/><circle cx="602" cy="196" r="10"/><circle cx="648" cy="196" r="10"/><circle cx="694" cy="196" r="10"/><circle cx="740" cy="196" r="10"/><circle cx="786" cy="196" r="10"/><circle cx="832" cy="196" r="10"/><circle cx="878" cy="196" r="10"/><circle cx="924" cy="196" r="10"/><circle cx="970" cy="196" r="10"/><circle cx="1016" cy="196" r="10"/>
+      <circle cx="556" cy="238" r="10"/><circle cx="602" cy="238" r="10"/><circle cx="648" cy="238" r="10"/><circle cx="694" cy="238" r="10"/><circle cx="740" cy="238" r="10"/>
+    </g>
+    <text x="556" y="452" font-size="17" fill="#2c6e8f">16 个在深圳 · 6,095 亩</text>
+    <text x="556" y="480" font-size="17" fill="#8a8378">50 个在市外 · 89,291 亩（面积的 93.6%）</text>
+
+    <!-- 距离尺 -->
+    <text x="70" y="528" font-size="19" fill="#6b665c">市外菜基地，距深圳（直线）</text>
+    <line x1="80" y1="588" x2="1120" y2="588" stroke="#2b2b2b" stroke-width="1.6"/>
+    <line x1="80" y1="582" x2="80" y2="594" stroke="#2b2b2b" stroke-width="1.6"/>
+    <text x="80" y="616" font-size="17" text-anchor="middle">深圳</text>
+    <!-- 775 百色 -->
+    <circle cx="292" cy="588" r="5" fill="#b03a2e"/>
+    <line x1="292" y1="588" x2="292" y2="572" stroke="#b03a2e" stroke-width="1"/>
+    <text x="292" y="566" font-size="15" text-anchor="middle">百色 775</text>
+    <!-- 1072 泸西 -->
+    <circle cx="373" cy="588" r="5" fill="#b03a2e"/>
+    <line x1="373" y1="588" x2="373" y2="608" stroke="#b03a2e" stroke-width="1"/>
+    <text x="373" y="628" font-size="15" text-anchor="middle">泸西 1,072</text>
+    <!-- 1925 贺兰 -->
+    <circle cx="607" cy="588" r="5" fill="#b03a2e"/>
+    <line x1="607" y1="588" x2="607" y2="572" stroke="#b03a2e" stroke-width="1"/>
+    <text x="607" y="566" font-size="15" text-anchor="middle">贺兰 1,925</text>
+    <!-- 2233 张掖 -->
+    <circle cx="691" cy="588" r="5" fill="#b03a2e"/>
+    <line x1="691" y1="588" x2="691" y2="608" stroke="#b03a2e" stroke-width="1"/>
+    <text x="691" y="628" font-size="15" text-anchor="middle">张掖 2,233</text>
+    <!-- 3618 福海 -->
+    <circle cx="1070" cy="588" r="5" fill="#b03a2e"/>
+    <line x1="1070" y1="588" x2="1070" y2="572" stroke="#b03a2e" stroke-width="1"/>
+    <text x="1070" y="566" font-size="15" text-anchor="middle">福海 3,618 公里 · 10,000 亩</text>
+
+    <!-- 时间轴 -->
+    <line x1="80" y1="672" x2="1080" y2="672" stroke="#2b2b2b" stroke-width="1.6"/>
+    <g fill="#2b2b2b">
+      <circle cx="80" cy="672" r="4"/><circle cx="280" cy="672" r="4"/><circle cx="480" cy="672" r="4"/><circle cx="680" cy="672" r="4"/><circle cx="880" cy="672" r="4"/><circle cx="1080" cy="672" r="4"/>
+    </g>
+    <g font-size="15" text-anchor="middle">
+      <text x="80" y="700">1989</text><text x="80" y="722" fill="#6b665c">蔬菜发展基金</text>
+      <text x="280" y="700">1990</text><text x="280" y="722" fill="#6b665c">蔬菜工作会</text>
+      <text x="480" y="700">1995</text><text x="480" y="722" fill="#6b665c">30 万亩保护区</text>
+      <text x="680" y="700">2011</text><text x="680" y="722" fill="#6b665c">海吉星开业</text>
+      <text x="880" y="700">2022</text><text x="880" y="722" fill="#6b665c">196 个基地</text>
+      <text x="1080" y="700">2024</text><text x="1080" y="722" fill="#6b665c">一人一天 27 克</text>
+    </g>
+
+    <!-- 底注 -->
+    <text x="70" y="762" font-size="14" fill="#8a8378">数据：深圳统计年鉴 2025（表 7-4、7-5）；2022 年深圳市菜篮子基地名单；1990 年市蔬菜工作会议纪要</text>
+  </g>
+</svg>

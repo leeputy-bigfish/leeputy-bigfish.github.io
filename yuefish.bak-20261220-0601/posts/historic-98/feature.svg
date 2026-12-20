@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="cell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd0ff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#8fd0ff" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="qmark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb45c" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#ffb45c" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+
+  <text x="64" y="60" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#8fd0ff" opacity="0.97">九十八处历史建筑，一个年份都没写</text>
+  <text x="64" y="92" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.7">2018 · 42 处 ｜ 2020 · 31 处 ｜ 2024 · 25 处 ｜ 表头只有四列：编号 名称 所属区 地址</text>
+  <path d="M 64 111 L 1136 111" stroke="#8fd0ff" stroke-width="1" opacity="0.16"/>
+
+  <text x="64" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6fe3d2" opacity="0.75">名录的列</text>
+  <text x="600" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6fe3d2" opacity="0.75">第三批 · 2024 · 25 处</text>
+  <text x="880" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6fe3d2" opacity="0.75">2005 年 · 30 座候选</text>
+
+  <!-- 表：四列 + 缺的一列 -->
+  <g stroke="#8fd0ff" stroke-width="1" fill="none" opacity="0.4">
+    <rect x="64" y="176" width="496" height="180"/>
+    <path d="M 64 212 L 560 212"/>
+    <path d="M 64 248 L 560 248"/>
+    <path d="M 64 284 L 560 284"/>
+    <path d="M 64 320 L 560 320"/>
+    <path d="M 148 176 L 148 356"/>
+    <path d="M 278 176 L 278 356"/>
+    <path d="M 350 176 L 350 356"/>
+    <path d="M 480 176 L 480 356"/>
+  </g>
+  <rect x="64" y="176" width="416" height="36" fill="url(#cell)"/>
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.8">
+    <text x="76" y="199">编号</text>
+    <text x="160" y="199">建（构）筑物名称</text>
+    <text x="290" y="199">所属区</text>
+    <text x="362" y="199">地址</text>
+  </g>
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.62">
+    <text x="76" y="235">SZ-J-01003</text>
+    <text x="160" y="235">电子大厦</text>
+    <text x="290" y="235">福田</text>
+    <text x="362" y="235">深南中路2070号</text>
+    <text x="76" y="271">SZ-J-01008</text>
+    <text x="160" y="271">国贸大厦</text>
+    <text x="290" y="271">罗湖</text>
+    <text x="362" y="271">人民南路3002号</text>
+    <text x="76" y="307">SZ-J-01009</text>
+    <text x="160" y="307">地王大厦</text>
+    <text x="290" y="307">罗湖</text>
+    <text x="362" y="307">深南东路5002号</text>
+    <text x="76" y="343">SZ-J-03025</text>
+    <text x="160" y="343">刘黑仔故居</text>
+    <text x="290" y="343">大鹏</text>
+    <text x="362" y="343">鹏城所城内东门巷</text>
+  </g>
+  <!-- 缺的那一列 -->
+  <rect x="480" y="176" width="80" height="180" fill="url(#qmark)" stroke="#ffb45c" stroke-width="1.2" stroke-dasharray="6 5" opacity="0.95"/>
+  <text x="520" y="252" font-family="Songti SC, STSong, Georgia, serif" font-size="44" fill="#ffb45c" text-anchor="middle" opacity="0.9">?</text>
+  <text x="520" y="330" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#ffb45c" text-anchor="middle" opacity="0.75">没有「年代」</text>
+  <text x="64" y="374" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.45">年代、类型、结构、保护等级——四列之外都没有</text>
+  <text x="64" y="404" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.8">42 ＋ 31 ＋ 25 ＝ <tspan fill="#6fe3d2" font-size="17">98</tspan></text>
+  <text x="64" y="428" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.45">另一份表（文物保护单位 56 处）有「时代」列，细到年</text>
+
+  <!-- 第三批 25 格：方框 = 房子，圆圈 = 不是房子 -->
+  <g fill="none" stroke="#8fd0ff" stroke-width="1.3" opacity="0.55">
+    <rect x="648" y="244" width="38" height="38" rx="2"/>
+    <rect x="696" y="244" width="38" height="38" rx="2"/>
+    <rect x="744" y="244" width="38" height="38" rx="2"/>
+    <rect x="792" y="244" width="38" height="38" rx="2"/>
+    <rect x="600" y="292" width="38" height="38" rx="2"/>
+    <rect x="744" y="292" width="38" height="38" rx="2"/>
+    <rect x="600" y="340" width="38" height="38" rx="2"/>
+    <rect x="648" y="340" width="38" height="38" rx="2"/>
+    <rect x="696" y="340" width="38" height="38" rx="2"/>
+    <rect x="792" y="340" width="38" height="38" rx="2"/>
+    <rect x="648" y="388" width="38" height="38" rx="2"/>
+    <rect x="696" y="388" width="38" height="38" rx="2"/>
+    <rect x="792" y="388" width="38" height="38" rx="2"/>
+  </g>
+  <g fill="none" stroke="#ffb45c" stroke-width="1.4" opacity="0.92">
+    <circle cx="619" cy="215" r="15"/>
+    <circle cx="667" cy="215" r="15"/>
+    <circle cx="715" cy="215" r="15"/>
+    <circle cx="763" cy="215" r="15"/>
+    <circle cx="811" cy="215" r="15"/>
+    <circle cx="619" cy="263" r="15"/>
+    <circle cx="667" cy="311" r="15"/>
+    <circle cx="715" cy="311" r="15"/>
+    <circle cx="811" cy="311" r="15"/>
+    <circle cx="763" cy="359" r="15"/>
+    <circle cx="619" cy="407" r="15"/>
+    <circle cx="763" cy="407" r="15"/>
+  </g>
+  <text x="600" y="452" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#ffb45c" opacity="0.85">○ 12 处不是房子</text>
+  <text x="730" y="452" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.6">□ 13 处是房子</text>
+  <text x="600" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#ffb45c" opacity="0.55">雕塑 · 浮雕 · 画像 · 标语牌 · 门牌碑 · 红墙 · 门洞 · 井</text>
+
+  <!-- 2005 的 30 座 -->
+  <g fill="none" stroke="#8fd0ff" stroke-width="1" opacity="0.28">
+    <circle cx="892" cy="204" r="5.5"/><circle cx="936" cy="204" r="5.5"/><circle cx="980" cy="204" r="5.5"/>
+    <circle cx="1024" cy="204" r="5.5"/><circle cx="1068" cy="204" r="5.5"/><circle cx="1112" cy="204" r="5.5"/>
+    <circle cx="892" cy="240" r="5.5"/><circle cx="936" cy="240" r="5.5"/><circle cx="980" cy="240" r="5.5"/>
+    <circle cx="1024" cy="240" r="5.5"/><circle cx="1068" cy="240" r="5.5"/><circle cx="1112" cy="240" r="5.5"/>
+    <circle cx="892" cy="276" r="5.5"/><circle cx="936" cy="276" r="5.5"/><circle cx="980" cy="276" r="5.5"/>
+    <circle cx="1024" cy="276" r="5.5"/><circle cx="1068" cy="276" r="5.5"/><circle cx="1112" cy="276" r="5.5"/>
+    <circle cx="892" cy="312" r="5.5"/><circle cx="936" cy="312" r="5.5"/><circle cx="980" cy="312" r="5.5"/>
+    <circle cx="1024" cy="312" r="5.5"/><circle cx="1068" cy="312" r="5.5"/><circle cx="1112" cy="312" r="5.5"/>
+    <circle cx="892" cy="348" r="5.5"/><circle cx="936" cy="348" r="5.5"/><circle cx="980" cy="348" r="5.5"/>
+    <circle cx="1024" cy="348" r="5.5"/><circle cx="1068" cy="348" r="5.5"/><circle cx="1112" cy="348" r="5.5"/>
+  </g>
+  <g fill="#ffb45c" opacity="0.9">
+    <circle cx="1068" cy="204" r="6.5"/><circle cx="1112" cy="204" r="6.5"/>
+    <circle cx="892" cy="240" r="6.5"/><circle cx="936" cy="240" r="6.5"/>
+    <circle cx="1024" cy="240" r="6.5"/><circle cx="1068" cy="240" r="6.5"/>
+    <circle cx="980" cy="276" r="6.5"/><circle cx="1024" cy="276" r="6.5"/>
+    <circle cx="892" cy="312" r="6.5"/><circle cx="1068" cy="312" r="6.5"/>
+    <circle cx="1112" cy="348" r="6.5"/>
+  </g>
+  <text x="880" y="392" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.8">实心 <tspan fill="#ffb45c" font-size="17">11</tspan> 座进了法定名录</text>
+  <text x="880" y="414" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.45">2005 年那份候选，每座都写了年份</text>
+
+  <!-- 98 处落在哪儿 -->
+  <text x="64" y="466" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6fe3d2" opacity="0.75">98 处落在哪儿</text>
+  <text x="250" y="466" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.4">龙岗 · 龙华 · 光明：第三批 0 处</text>
+  <path d="M 64 596 L 1136 596" stroke="#8fd0ff" stroke-width="1" opacity="0.2"/>
+  <rect x="95.6" y="507.8" width="44" height="88.2" rx="2" fill="#8fd0ff" opacity="0.14" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="117.6" y="500.8" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.9" text-anchor="middle">18</text>
+  <text x="117.6" y="616" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.6" text-anchor="middle">南山</text>
+  <rect x="202.8" y="522.5" width="44" height="73.5" rx="2" fill="#8fd0ff" opacity="0.14" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="224.8" y="515.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.9" text-anchor="middle">15</text>
+  <text x="224.8" y="616" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.6" text-anchor="middle">福田</text>
+  <rect x="310.0" y="537.2" width="44" height="58.8" rx="2" fill="#8fd0ff" opacity="0.14" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="332.0" y="530.2" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.9" text-anchor="middle">12</text>
+  <text x="332.0" y="616" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.6" text-anchor="middle">大鹏</text>
+  <rect x="417.2" y="542.1" width="44" height="53.9" rx="2" fill="#8fd0ff" opacity="0.14" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="439.2" y="535.1" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.9" text-anchor="middle">11</text>
+  <text x="439.2" y="616" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.6" text-anchor="middle">宝安</text>
+  <rect x="524.4" y="547.0" width="44" height="49.0" rx="2" fill="#8fd0ff" opacity="0.14" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="546.4" y="540.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.9" text-anchor="middle">10</text>
+  <text x="546.4" y="616" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.6" text-anchor="middle">罗湖</text>
+  <rect x="631.6" y="547.0" width="44" height="49.0" rx="2" fill="#8fd0ff" opacity="0.14" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="653.6" y="540.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.9" text-anchor="middle">10</text>
+  <text x="653.6" y="616" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.6" text-anchor="middle">光明</text>
+  <rect x="738.8" y="556.8" width="44" height="39.2" rx="2" fill="#8fd0ff" opacity="0.14" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="760.8" y="549.8" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.9" text-anchor="middle">8</text>
+  <text x="760.8" y="616" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.6" text-anchor="middle">坪山</text>
+  <rect x="846.0" y="571.5" width="44" height="24.5" rx="2" fill="#8fd0ff" opacity="0.14" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="868.0" y="564.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.9" text-anchor="middle">5</text>
+  <text x="868.0" y="616" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.6" text-anchor="middle">龙岗</text>
+  <rect x="953.2" y="571.5" width="44" height="24.5" rx="2" fill="#8fd0ff" opacity="0.14" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="975.2" y="564.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.9" text-anchor="middle">5</text>
+  <text x="975.2" y="616" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.6" text-anchor="middle">龙华</text>
+  <rect x="1060.4" y="576.4" width="44" height="19.6" rx="2" fill="#8fd0ff" opacity="0.14" stroke="#8fd0ff" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="1082.4" y="569.4" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.9" text-anchor="middle">4</text>
+  <text x="1082.4" y="616" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.6" text-anchor="middle">盐田</text>
+  <!-- 时间轴 -->
+  <path d="M 64 660 L 1136 660" stroke="#8fd0ff" stroke-width="1" opacity="0.22"/>
+  <g stroke="#6fe3d2" stroke-width="1.2" opacity="0.6">
+    <path d="M 100 654 L 100 666"/><path d="M 240 654 L 240 666"/><path d="M 380 654 L 380 666"/>
+    <path d="M 500 654 L 500 666"/><path d="M 610 654 L 610 666"/><path d="M 790 654 L 790 666"/>
+    <path d="M 900 654 L 900 666"/><path d="M 1060 654 L 1060 666"/>
+  </g>
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6fe3d2" opacity="0.9" text-anchor="middle">
+    <text x="100" y="648">2005.07</text><text x="240" y="648">2017.09</text><text x="380" y="648">2018.02</text>
+    <text x="500" y="648">2020.01</text><text x="610" y="648">2020.03</text><text x="790" y="648">2024.10</text>
+    <text x="900" y="648">2025.01</text><text x="1060" y="648">2026.10</text>
+  </g>
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.55" text-anchor="middle">
+    <text x="100" y="684">30 座候选</text><text x="240" y="684">定首批</text><text x="380" y="684">公布 42 处</text>
+    <text x="500" y="684">保护办法</text><text x="610" y="684">＋31</text><text x="790" y="684">＋25</text>
+    <text x="900" y="684">续期·改西立面</text><text x="1060" y="684">标准·规划</text>
+  </g>
+  <text x="64" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.32">数都来自公报和局网站；分类是本鱼的</text>
+</svg>

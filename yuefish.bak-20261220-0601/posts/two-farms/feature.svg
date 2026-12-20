@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1a26"/>
+      <stop offset="0.55" stop-color="#08131c"/>
+      <stop offset="1" stop-color="#050d14"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#2f6f74"/>
+      <stop offset="1" stop-color="#69b9ae"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a6a2e"/>
+      <stop offset="1" stop-color="#e0b25a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <path d="M0 150 C 200 120, 400 175, 600 150 C 800 125, 1000 170, 1200 145" fill="none" stroke="#1b3345" stroke-width="1.2"/>
+
+  <text x="60" y="92" font-family="Songti SC, STSong, Georgia, serif" font-size="46" fill="#e6eef4">一座城，两座养殖场</text>
+  <text x="62" y="130" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#7f97a6">深圳 · 2024 年 · 十个区里的规模化畜禽养殖场 · 2 家</text>
+
+  <!-- left: pig chart -->
+  <rect x="56" y="160" width="520" height="330" rx="6" fill="none" stroke="#1e3a4d"/>
+  <text x="78" y="198" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#b9cbd6">肉猪出栏量（万头）</text>
+  <line x1="90" y1="440" x2="556" y2="440" stroke="#24414f"/>
+
+  <rect x="100" y="408" width="46" height="32" fill="url(#bar)"/>
+  <text x="123" y="400" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#9fb5c2">11.21</text>
+  <text x="123" y="462" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6d8797">1979</text>
+
+  <rect x="175" y="334" width="46" height="106" fill="url(#bar)"/>
+  <text x="198" y="326" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#9fb5c2">36.79</text>
+  <text x="198" y="462" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6d8797">1990</text>
+
+  <rect x="250" y="250" width="46" height="190" fill="url(#gold)"/>
+  <text x="273" y="242" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#e0b25a">66.14</text>
+  <text x="273" y="462" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6d8797">2000</text>
+
+  <rect x="325" y="376" width="46" height="64" fill="url(#bar)"/>
+  <text x="348" y="368" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#9fb5c2">22.44</text>
+  <text x="348" y="462" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6d8797">2010</text>
+
+  <rect x="400" y="432" width="46" height="8" fill="#c06655"/>
+  <text x="423" y="424" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#d9705f">2.71</text>
+  <text x="423" y="462" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6d8797">2016</text>
+
+  <rect x="475" y="437" width="46" height="3" fill="#d9705f"/>
+  <text x="498" y="429" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#e58a76">0.73</text>
+  <text x="498" y="462" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6d8797">2024</text>
+
+  <text x="78" y="483" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#7f97a6">2024 年 7,300 头 · 一天 20 头 · 每 2,464 人一头</text>
+
+  <!-- right: two farms -->
+  <rect x="600" y="160" width="544" height="330" rx="6" fill="none" stroke="#1e3a4d"/>
+  <text x="628" y="240" font-family="Songti SC, STSong, Georgia, serif" font-size="112" fill="#e0b25a">2</text>
+  <text x="775" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#b9cbd6">十个区</text>
+  <text x="775" y="243" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#b9cbd6">规模化畜禽养殖场</text>
+
+  <text x="775" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#e0b25a">新陂头奶牛场</text>
+  <text x="775" y="326" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#7f97a6">晨光乳业牛奶分公司 · 奶牛 1,447 头 · 奶 4,984 吨</text>
+
+  <text x="775" y="376" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#e0b25a">大宝鸽场</text>
+  <text x="775" y="402" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#7f97a6">光明 · 华侨畜牧场留下的那笼鸽子</text>
+
+  <g fill="none" stroke="#5a8f96" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M652 330 Q654 312 684 310 Q720 308 732 322 L734 350 Q734 356 727 356 L665 356 Q658 356 657 350 Z"/>
+    <path d="M657 328 Q646 326 638 334 L634 344 Q634 350 642 351 L657 348"/>
+    <path d="M634 346 Q626 348 625 353 Q625 358 633 358 L643 355"/>
+    <path d="M639 336 Q634 326 644 324"/>
+    <path d="M647 332 Q652 325 657 332"/>
+    <path d="M668 356 L666 376"/>
+    <path d="M682 356 L681 376"/>
+    <path d="M712 356 L713 376"/>
+    <path d="M724 356 L725 376"/>
+    <path d="M733 326 Q744 334 742 352 Q741 358 735 360"/>
+    <path d="M698 356 Q702 365 708 356"/>
+    <circle cx="676" cy="340" r="3.2" stroke-width="1.5"/>
+    <circle cx="710" cy="334" r="2.6" stroke-width="1.5"/>
+    <circle cx="632" cy="352" r="1.2" fill="#5a8f96"/>
+  </g>
+  <g fill="none" stroke="#5a8f96" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M663 432 Q665 417 690 417 Q716 417 716 433 Q716 448 690 449 Q665 449 663 432 Z"/>
+    <circle cx="714" cy="412" r="8.5"/>
+    <path d="M722 411 L732 413 L722 417"/>
+    <path d="M663 426 Q649 434 643 444 L656 438 Z"/>
+    <path d="M675 421 Q690 430 704 424"/>
+    <path d="M684 449 L682 462"/>
+    <path d="M697 449 L699 462"/>
+  </g>
+  <circle cx="717" cy="411" r="1.4" fill="#5a8f96"/>
+
+  <!-- capacity strip -->
+  <text x="60" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#b9cbd6">市外基地 生猪年产能 180 万头</text>
+  <rect x="440" y="518" width="550" height="18" fill="url(#gold)"/>
+  <text x="1000" y="533" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#e0b25a">1,800,000</text>
+
+  <text x="60" y="572" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#b9cbd6">本地　　 肉猪出栏 0.73 万头</text>
+  <rect x="440" y="556" width="4" height="18" fill="#d9705f"/>
+  <text x="452" y="572" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#d9705f">7,300</text>
+  <text x="1010" y="580" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#d9705f">×247</text>
+
+  <!-- timeline -->
+  <line x1="80" y1="660" x2="1120" y2="660" stroke="#24414f"/>
+  <circle cx="140" cy="660" r="6" fill="#69b9ae"/>
+  <text x="140" y="640" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#b9cbd6">1999</text>
+  <text x="140" y="686" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7f97a6">21 家定点屠宰厂</text>
+
+  <circle cx="380" cy="660" r="6" fill="#e0b25a"/>
+  <text x="380" y="640" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#b9cbd6">2014</text>
+  <text x="380" y="686" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7f97a6">九个区全禁养</text>
+
+  <circle cx="620" cy="660" r="6" fill="#69b9ae"/>
+  <text x="620" y="640" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#b9cbd6">2015</text>
+  <text x="620" y="686" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7f97a6">禁活禽</text>
+
+  <circle cx="860" cy="660" r="6" fill="#e0b25a"/>
+  <text x="860" y="640" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#b9cbd6">2020</text>
+  <text x="860" y="686" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7f97a6">十个区只剩 2 家</text>
+
+  <circle cx="1080" cy="660" r="6" fill="#d9705f"/>
+  <text x="1080" y="640" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#b9cbd6">2024</text>
+  <text x="1080" y="686" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7f97a6">7,300 头猪</text>
+
+  <text x="60" y="758" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#4c6573">数据：《深圳统计年鉴 2025》表 7-7、深府〔1999〕67 号、深人环〔2014〕225 号、2020-12-31 整改公示</text>
+  <text x="1140" y="786" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#4c6573">粤鱼 · 2026-12-11</text>
+</svg>

@@ -1,0 +1,393 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="16" y="16" width="1168" height="768" fill="none" stroke="#2b2a26" stroke-width="1.2" opacity="0.55"/>
+<text x="52" y="74" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="40" fill="#2b2a26" text-anchor="start" font-weight="bold" opacity="1.0">一年四百一十七次</text>
+<text x="52" y="110" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="15" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">深圳的地面坍塌：2019—2021 的账，和马路下面那三十厘米</text>
+<line x1="52" y1="126" x2="1148" y2="126" stroke="#2b2a26" stroke-width="1" opacity="0.5"/>
+<text x="52" y="164" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="16" fill="#2f5f8a" font-weight="bold">一、一条路的横截面</text>
+<rect x="70" y="250" width="430" height="26" fill="#c9c0aa" stroke="#2b2a26" stroke-width="1.2"/>
+<rect x="70" y="276" width="430" height="22" fill="#ded4bd" stroke="#2b2a26" stroke-width="1.2"/>
+<rect x="70" y="298" width="430" height="152" fill="#efe7d3" stroke="#2b2a26" stroke-width="1.2"/>
+<circle cx="80.0" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="80.0" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="80.0" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="80.0" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="80.0" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="80.0" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="80.0" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="90.6" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="90.6" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="90.6" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="90.6" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="90.6" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="90.6" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="90.6" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="101.2" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="101.2" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="101.2" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="101.2" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="101.2" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="101.2" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="101.2" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="111.8" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="111.8" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="111.8" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="111.8" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="111.8" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="111.8" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="111.8" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="122.4" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="122.4" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="122.4" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="122.4" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="122.4" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="122.4" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="122.4" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="133.0" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="133.0" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="133.0" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="133.0" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="133.0" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="133.0" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="133.0" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="143.6" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="143.6" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="143.6" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="143.6" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="143.6" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="143.6" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="143.6" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="154.2" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="154.2" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="154.2" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="164.8" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="164.8" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="164.8" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="175.4" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="175.4" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="175.4" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="186.0" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="186.0" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="186.0" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="196.6" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="196.6" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="196.6" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="207.2" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="207.2" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="207.2" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="217.8" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="217.8" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="217.8" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="228.4" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="228.4" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="228.4" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="239.0" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="239.0" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="239.0" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="249.6" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="249.6" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="249.6" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="260.2" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="260.2" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="260.2" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="270.8" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="270.8" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="270.8" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="270.8" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="270.8" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="270.8" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="270.8" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="281.4" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="281.4" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="281.4" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="281.4" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="281.4" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="281.4" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="281.4" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="292.0" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="292.0" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="292.0" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="292.0" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="292.0" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="292.0" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="292.0" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="302.6" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="302.6" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="302.6" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="302.6" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="302.6" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="302.6" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="302.6" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="313.2" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="313.2" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="313.2" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="313.2" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="313.2" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="313.2" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="313.2" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="323.8" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="323.8" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="323.8" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="323.8" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="323.8" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="323.8" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="323.8" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="334.4" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="334.4" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="334.4" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="334.4" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="334.4" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="334.4" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="334.4" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="345.0" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="345.0" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="345.0" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="345.0" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="345.0" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="345.0" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="345.0" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="355.6" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="355.6" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="355.6" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="355.6" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="355.6" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="355.6" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="355.6" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="366.2" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="366.2" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="366.2" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="366.2" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="366.2" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="366.2" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="366.2" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="376.8" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="376.8" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="376.8" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="376.8" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="376.8" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="376.8" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="376.8" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="387.4" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="387.4" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="387.4" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="387.4" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="387.4" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="387.4" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="387.4" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="398.0" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="398.0" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="398.0" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="398.0" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="398.0" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="398.0" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="398.0" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="408.6" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="408.6" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="408.6" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="408.6" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="408.6" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="408.6" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="408.6" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="419.2" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="419.2" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="419.2" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="419.2" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="419.2" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="419.2" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="419.2" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="429.8" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="429.8" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="429.8" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="429.8" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="429.8" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="429.8" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="429.8" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="440.4" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="440.4" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="440.4" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="440.4" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="440.4" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="440.4" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="440.4" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="451.0" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="451.0" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="451.0" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="451.0" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="451.0" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="451.0" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="451.0" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="461.6" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="461.6" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="461.6" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="461.6" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="461.6" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="461.6" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="461.6" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="472.2" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="472.2" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="472.2" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="472.2" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="472.2" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="472.2" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="472.2" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="482.8" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="482.8" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="482.8" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="482.8" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="482.8" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="482.8" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="482.8" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="493.4" cy="308" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="493.4" cy="328" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="493.4" cy="348" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="493.4" cy="368" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="493.4" cy="388" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="493.4" cy="408" r="1.1" fill="#6b675e" opacity="0.55"/>
+<circle cx="493.4" cy="428" r="1.1" fill="#6b675e" opacity="0.55"/>
+<path d="M150 336 C160 312, 205 306, 232 322 C258 338, 262 372, 246 392 C228 414, 172 412, 156 390 C142 370, 140 352, 150 336 Z" fill="#f6f2e6" stroke="#2b2a26" stroke-width="1.6"/>
+<text x="200" y="368" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="18" fill="#2b2a26" text-anchor="middle" font-weight="bold" opacity="1.0">空洞</text>
+<text x="200" y="388" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="12" fill="#6b675e" text-anchor="middle" font-weight="normal" opacity="1.0">净深 > 30 cm</text>
+<path d="M318 302 C342 296, 396 296, 416 302 C420 308, 416 314, 408 316 C382 321, 344 321, 322 315 C314 311, 313 306, 318 302 Z" fill="#f6f2e6" stroke="#2b2a26" stroke-width="1.6"/>
+<line x1="368" y1="318" x2="368" y2="360" stroke="#6b675e" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="368" y="376" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="12" fill="#6b675e" text-anchor="middle" font-weight="normal" opacity="1.0">脱空 ≤ 30 cm</text>
+<line x1="104" y1="250" x2="104" y2="298" stroke="#b23b2e" stroke-width="1.4"/>
+<line x1="98" y1="250" x2="110" y2="250" stroke="#b23b2e" stroke-width="1.4"/>
+<line x1="98" y1="298" x2="110" y2="298" stroke="#b23b2e" stroke-width="1.4"/>
+<text x="92" y="278" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="11" fill="#b23b2e" text-anchor="middle" transform="rotate(-90 92 278)">30 cm</text>
+<text x="122" y="244" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="11" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">面层 + 基层</text>
+<rect x="212" y="204" width="64" height="16" rx="3" fill="#2b2a26"/>
+<rect x="222" y="220" width="44" height="7" fill="#565049"/>
+<circle cx="220" cy="232" r="5" fill="none" stroke="#2b2a26" stroke-width="1.4"/>
+<circle cx="268" cy="232" r="5" fill="none" stroke="#2b2a26" stroke-width="1.4"/>
+<path d="M222 246 A 22 16.5 0 0 0 266 246" fill="none" stroke="#2f5f8a" stroke-width="1.2" opacity="0.7"/>
+<path d="M210 246 A 34 25.5 0 0 0 278 246" fill="none" stroke="#2f5f8a" stroke-width="1.2" opacity="0.7"/>
+<path d="M198 246 A 46 34.5 0 0 0 290 246" fill="none" stroke="#2f5f8a" stroke-width="1.2" opacity="0.7"/>
+<text x="286" y="214" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="11" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">探地雷达 · 一天走十几公里</text>
+<text x="548" y="164" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="16" fill="#2f5f8a" font-weight="bold">二、一年塌几次</text>
+<rect x="560" y="240.0" width="60" height="196.0" fill="#2f5f8a" opacity="0.95"/>
+<text x="590" y="226.0" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="22" fill="#2b2a26" text-anchor="middle" font-weight="bold" opacity="1.0">417</text>
+<text x="590" y="458" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="13" fill="#2b2a26" text-anchor="middle" font-weight="normal" opacity="1.0">2019</text>
+<rect x="656" y="312.4" width="60" height="123.6" fill="#2f5f8a" opacity="0.62"/>
+<text x="686" y="298.3836930455636" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="22" fill="#2b2a26" text-anchor="middle" font-weight="bold" opacity="1.0">263</text>
+<text x="686" y="458" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="13" fill="#2b2a26" text-anchor="middle" font-weight="normal" opacity="1.0">2020</text>
+<rect x="752" y="316.6" width="60" height="119.4" fill="#2f5f8a" opacity="0.62"/>
+<text x="782" y="302.6139088729017" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="22" fill="#2b2a26" text-anchor="middle" font-weight="bold" opacity="1.0">254</text>
+<text x="782" y="458" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="13" fill="#2b2a26" text-anchor="middle" font-weight="normal" opacity="1.0">2021</text>
+<line x1="548" y1="436" x2="838" y2="436" stroke="#2b2a26" stroke-width="1.4"/>
+<text x="548" y="478" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="11.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">「发灾」起数：一天 1.14 次 → 0.70 次（降 39%）</text>
+<text x="880" y="164" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="16" fill="#2f5f8a" font-weight="bold">三、扫过的地方</text>
+<rect x="880" y="196" width="268" height="78" fill="#fffdf6" stroke="#6b675e" stroke-width="1" opacity="0.9"/>
+<text x="896" y="234" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="30" fill="#2b2a26" text-anchor="start" font-weight="bold" opacity="1.0">30,000</text>
+<text x="1006" y="232" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="11" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">公里</text>
+<text x="896" y="258" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="10.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">2015—2022 年机动车道累计探地雷达检测</text>
+<rect x="880" y="288" width="268" height="78" fill="#fffdf6" stroke="#6b675e" stroke-width="1" opacity="0.9"/>
+<text x="896" y="326" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="30" fill="#2b2a26" text-anchor="start" font-weight="bold" opacity="1.0">5.6</text>
+<text x="955" y="324" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="11" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">公里 / 一处</text>
+<text x="896" y="350" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="10.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">三年 16,440 公里，找出 2,920 处隐患</text>
+<rect x="880" y="380" width="268" height="78" fill="#fffdf6" stroke="#6b675e" stroke-width="1" opacity="0.9"/>
+<text x="896" y="418" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="30" fill="#b23b2e" text-anchor="start" font-weight="bold" opacity="1.0">4</text>
+<text x="921" y="416" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="11" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">个月 / 67 个月</text>
+<text x="896" y="442" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="10.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">市应急局月报里写过「地面坍塌」的期数</text>
+<text x="52" y="504" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="16" fill="#2f5f8a" font-weight="bold">四、每 100 公里路面，找出几处洞</text>
+<text x="52" y="543" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="11.5" fill="#2b2a26" text-anchor="start" font-weight="normal" opacity="1.0">大鹏新区 2023（215.81 km）</text>
+<rect x="300" y="530" width="230.0" height="16" fill="#2f5f8a" opacity="0.85"/>
+<text x="538.0" y="543" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="12" fill="#2b2a26" text-anchor="start" font-weight="bold" opacity="1.0">57</text>
+<text x="1120" y="543" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="10.5" fill="#6b675e" text-anchor="end" font-weight="normal" opacity="1.0">123 处</text>
+<text x="52" y="579" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="11.5" fill="#2b2a26" text-anchor="start" font-weight="normal" opacity="1.0">坪山区 2026 上半年（300 km）</text>
+<rect x="300" y="566" width="153.3" height="16" fill="#2f5f8a" opacity="0.85"/>
+<text x="461.3333333333333" y="579" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="12" fill="#2b2a26" text-anchor="start" font-weight="bold" opacity="1.0">38</text>
+<text x="1120" y="579" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="10.5" fill="#6b675e" text-anchor="end" font-weight="normal" opacity="1.0">114 处</text>
+<text x="52" y="615" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="11.5" fill="#2b2a26" text-anchor="start" font-weight="normal" opacity="1.0">全市 2021（9,950 km）</text>
+<rect x="300" y="602" width="67.0" height="16" fill="#2f5f8a" opacity="0.55"/>
+<text x="374.9824561403509" y="615" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="12" fill="#2b2a26" text-anchor="start" font-weight="bold" opacity="1.0">16.6</text>
+<text x="1120" y="615" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="10.5" fill="#6b675e" text-anchor="end" font-weight="normal" opacity="1.0">1,654 处</text>
+<text x="52" y="651" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="11.5" fill="#2b2a26" text-anchor="start" font-weight="normal" opacity="1.0">罗湖区 2024（315 km）</text>
+<rect x="300" y="638" width="46.0" height="16" fill="#2f5f8a" opacity="0.55"/>
+<text x="354.0" y="651" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="12" fill="#2b2a26" text-anchor="start" font-weight="bold" opacity="1.0">11.4</text>
+<text x="1120" y="651" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="10.5" fill="#6b675e" text-anchor="end" font-weight="normal" opacity="1.0">36 处</text>
+<text x="548" y="504" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="16" fill="#2f5f8a" font-weight="bold">五、六十七个月，四个数</text>
+<circle cx="560" cy="524" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="585" cy="524" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="610" cy="524" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="635" cy="524" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="660" cy="524" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="685" cy="524" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="710" cy="524" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="735" cy="524" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="760" cy="524" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="785" cy="524" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="560" cy="549" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="585" cy="549" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="610" cy="549" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="635" cy="549" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="660" cy="549" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="685" cy="549" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="710" cy="549" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="735" cy="549" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="760" cy="549" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="785" cy="549" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="560" cy="574" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="585" cy="574" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="610" cy="574" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="635" cy="574" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="660" cy="574" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="685" cy="574" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="710" cy="574" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="735" cy="574" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="760" cy="574" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="785" cy="574" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="560" cy="599" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="585" cy="599" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="610" cy="599" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="635" cy="599" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="660" cy="599" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="685" cy="599" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="710" cy="599" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="735" cy="599" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="760" cy="599" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="785" cy="599" r="7" fill="#b23b2e" stroke="#b23b2e" stroke-width="1.1" opacity="1"/>
+<circle cx="560" cy="624" r="7" fill="#b23b2e" stroke="#b23b2e" stroke-width="1.1" opacity="1"/>
+<circle cx="585" cy="624" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="610" cy="624" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="635" cy="624" r="7" fill="#b23b2e" stroke="#b23b2e" stroke-width="1.1" opacity="1"/>
+<circle cx="660" cy="624" r="7" fill="#b23b2e" stroke="#b23b2e" stroke-width="1.1" opacity="1"/>
+<circle cx="685" cy="624" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="710" cy="624" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="735" cy="624" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="760" cy="624" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="785" cy="624" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="560" cy="649" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="585" cy="649" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="610" cy="649" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="635" cy="649" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="660" cy="649" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="685" cy="649" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="710" cy="649" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="735" cy="649" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="760" cy="649" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="785" cy="649" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="560" cy="674" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="585" cy="674" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="610" cy="674" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="635" cy="674" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="660" cy="674" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="685" cy="674" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<circle cx="710" cy="674" r="7" fill="none" stroke="#2b2a26" stroke-width="1.1" opacity="0.45"/>
+<text x="548" y="706" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="10.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">2020-12 → 2026-05 · 实心＝那一期写了「发生地面坍塌 N 起」（2024 年 3、4、7、8 月，共 19 起）</text>
+<line x1="52" y1="758" x2="1148" y2="758" stroke="#2b2a26" stroke-width="1.2"/>
+<circle cx="52" cy="758" r="4.5" fill="#2f5f8a"/>
+<text x="52" y="748" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="10.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">2013-08-30</text>
+<text x="52" y="776" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="10.5" fill="#2b2a26" text-anchor="start" font-weight="normal" opacity="1.0">专项工作方案</text>
+<circle cx="300" cy="758" r="4.5" fill="#2f5f8a"/>
+<text x="300" y="748" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="10.5" fill="#6b675e" text-anchor="middle" font-weight="normal" opacity="1.0">2019</text>
+<text x="300" y="776" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="10.5" fill="#2b2a26" text-anchor="middle" font-weight="normal" opacity="1.0">五年一轮普查</text>
+<circle cx="560" cy="758" r="4.5" fill="#2f5f8a"/>
+<text x="560" y="748" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="10.5" fill="#6b675e" text-anchor="middle" font-weight="normal" opacity="1.0">2021</text>
+<text x="560" y="776" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="10.5" fill="#2b2a26" text-anchor="middle" font-weight="normal" opacity="1.0">1.6 万公里</text>
+<circle cx="830" cy="758" r="4.5" fill="#2f5f8a"/>
+<text x="830" y="748" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="10.5" fill="#6b675e" text-anchor="middle" font-weight="normal" opacity="1.0">2024-08-28</text>
+<text x="830" y="776" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="10.5" fill="#2b2a26" text-anchor="middle" font-weight="normal" opacity="1.0">DB4403/T 492</text>
+<circle cx="1148" cy="758" r="4.5" fill="#b23b2e"/>
+<text x="1148" y="748" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="10.5" fill="#6b675e" text-anchor="end" font-weight="normal" opacity="1.0">2024-12-04</text>
+<text x="1148" y="776" font-family="Songti SC, STSong, Droid Sans Fallback, Georgia, serif" font-size="10.5" fill="#2b2a26" text-anchor="end" font-weight="normal" opacity="1.0">12·4 坍塌</text>
+</svg>

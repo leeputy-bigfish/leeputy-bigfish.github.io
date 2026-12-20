@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#f6f2e6"/>
+  <g font-family="Songti SC, STSong, Georgia, serif" fill="#2f2a24">
+
+    <!-- 标题 -->
+    <text x="72" y="92" font-size="42" font-weight="bold" letter-spacing="2">一平方，三块九</text>
+    <text x="72" y="128" font-size="17" fill="#6b6257">2007 年 11 月 1 日起执行 · 有效期 2 年 · 到 2026 年还在用</text>
+    <line x1="72" y1="146" x2="1128" y2="146" stroke="#c9c0ae" stroke-width="1"/>
+
+    <!-- 高层柱 -->
+    <text x="72" y="176" font-size="16" fill="#4a4238">高层住宅　合计（元/平方米·月）</text>
+    <g>
+      <rect x="76" y="190" width="46" height="240" fill="#1d4e89"/>
+      <rect x="138" y="233" width="46" height="197" fill="#1d4e89" opacity="0.85"/>
+      <rect x="200" y="265" width="46" height="165" fill="#1d4e89" opacity="0.7"/>
+      <rect x="262" y="290" width="46" height="140" fill="#1d4e89" opacity="0.55"/>
+      <rect x="324" y="313" width="46" height="117" fill="#1d4e89" opacity="0.4"/>
+      <text x="99" y="216" font-size="16" text-anchor="middle" fill="#f6f2e6" font-weight="bold">3.90</text>
+      <text x="161" y="225" font-size="15" text-anchor="middle" fill="#1d4e89">3.20</text>
+      <text x="223" y="257" font-size="15" text-anchor="middle" fill="#1d4e89">2.69</text>
+      <text x="285" y="282" font-size="15" text-anchor="middle" fill="#1d4e89">2.27</text>
+      <text x="347" y="305" font-size="15" text-anchor="middle" fill="#1d4e89">1.90</text>
+      <text x="76" y="452" font-size="13" fill="#6b6257">一级</text>
+      <text x="138" y="452" font-size="13" fill="#6b6257">二级</text>
+      <text x="200" y="452" font-size="13" fill="#6b6257">三级</text>
+      <text x="262" y="452" font-size="13" fill="#6b6257">四级</text>
+      <text x="324" y="452" font-size="13" fill="#6b6257">五级</text>
+    </g>
+
+    <!-- 多层柱 -->
+    <text x="430" y="176" font-size="16" fill="#4a4238">多层住宅</text>
+    <g>
+      <rect x="430" y="350" width="36" height="80" fill="#8a7f6e"/>
+      <rect x="478" y="362" width="36" height="68" fill="#8a7f6e" opacity="0.85"/>
+      <rect x="526" y="378" width="36" height="52" fill="#8a7f6e" opacity="0.7"/>
+      <rect x="574" y="386" width="36" height="44" fill="#8a7f6e" opacity="0.55"/>
+      <rect x="622" y="393" width="36" height="37" fill="#8a7f6e" opacity="0.4"/>
+      <text x="448" y="342" font-size="15" text-anchor="middle" fill="#5c5345" font-weight="bold">1.30</text>
+      <text x="496" y="354" font-size="15" text-anchor="middle" fill="#5c5345">1.10</text>
+      <text x="544" y="370" font-size="15" text-anchor="middle" fill="#5c5345">0.85</text>
+      <text x="592" y="378" font-size="15" text-anchor="middle" fill="#5c5345">0.72</text>
+      <text x="640" y="385" font-size="15" text-anchor="middle" fill="#5c5345">0.60</text>
+      <text x="430" y="452" font-size="13" fill="#6b6257">一级</text>
+      <text x="478" y="452" font-size="13" fill="#6b6257">二级</text>
+      <text x="526" y="452" font-size="13" fill="#6b6257">三级</text>
+      <text x="574" y="452" font-size="13" fill="#6b6257">四级</text>
+      <text x="622" y="452" font-size="13" fill="#6b6257">五级</text>
+    </g>
+
+    <!-- 小字注 -->
+    <text x="72" y="482" font-size="14" fill="#6b6257">一级是五样相加：1.32 管理 ＋ 1.15 设施 ＋ 0.36 清洁 ＋ 0.25 绿化 ＋ 0.82 秩序 = 3.90</text>
+    <text x="72" y="502" font-size="14" fill="#6b6257">正好等于文件第四条写的上限。多层一级相加 = 1.30。</text>
+
+    <!-- 人均面积 -->
+    <text x="72" y="540" font-size="16" fill="#4a4238">每一档底下压着一个数：一个人管多少平方米</text>
+    <text x="72" y="562" font-size="13" fill="#8a7f6e">深色＝一级（3.90 元）　　红色刻度＝五级（1.90 元）</text>
+
+    <!-- row1 -->
+    <text x="76" y="600" font-size="15">保安人员</text>
+    <rect x="215" y="588" width="75" height="15" fill="#1d4e89"/>
+    <text x="252" y="600" font-size="13" text-anchor="middle" fill="#f6f2e6">3,000</text>
+    <line x1="340" y1="583" x2="340" y2="608" stroke="#b03a2e" stroke-width="2"/>
+    <text x="349" y="600" font-size="14" fill="#b03a2e">5,000 ㎡</text>
+
+    <!-- row2 -->
+    <text x="76" y="633" font-size="15">工程人员</text>
+    <rect x="215" y="621" width="200" height="15" fill="#1d4e89"/>
+    <text x="315" y="633" font-size="13" text-anchor="middle" fill="#f6f2e6">8,000</text>
+    <line x1="515" y1="616" x2="515" y2="641" stroke="#b03a2e" stroke-width="2"/>
+    <text x="524" y="633" font-size="14" fill="#b03a2e">12,000 ㎡</text>
+
+    <!-- row3 -->
+    <text x="76" y="666" font-size="15">清洁卫生</text>
+    <rect x="215" y="654" width="125" height="15" fill="#1d4e89"/>
+    <text x="277" y="666" font-size="13" text-anchor="middle" fill="#f6f2e6">5,000</text>
+    <line x1="465" y1="649" x2="465" y2="674" stroke="#b03a2e" stroke-width="2"/>
+    <text x="474" y="666" font-size="14" fill="#b03a2e">10,000 ㎡</text>
+
+    <!-- 右下 卡片 -->
+    <rect x="700" y="160" width="428" height="150" fill="#fffdf6" stroke="#d8d0c0"/>
+    <text x="726" y="196" font-size="15" fill="#6b6257">十万平方米的小区，一个班要多少人</text>
+    <text x="726" y="258" font-size="52" font-weight="bold" fill="#1d4e89">66</text>
+    <text x="784" y="258" font-size="18" fill="#1d4e89">人（一级）</text>
+    <text x="920" y="258" font-size="52" font-weight="bold" fill="#8a7f6e">38</text>
+    <text x="976" y="258" font-size="18" fill="#8a7f6e">人（五级）</text>
+    <text x="726" y="292" font-size="14" fill="#6b6257">价钱差 2.05 倍，人数差 42%</text>
+
+    <rect x="700" y="330" width="428" height="150" fill="#fffdf6" stroke="#d8d0c0"/>
+    <text x="726" y="366" font-size="15" fill="#6b6257">一套 100 平方米，按一级、按 2007 年的上限</text>
+    <text x="726" y="412" font-size="30" fill="#2f2a24">390 元/月　·　4,680 元/年</text>
+    <text x="726" y="452" font-size="16" fill="#b03a2e">是 2024 年居民人均可支配收入 81,123 元的 5.8%</text>
+
+    <!-- 时间轴 -->
+    <line x1="90" y1="726" x2="1120" y2="726" stroke="#c9c0ae" stroke-width="1"/>
+    <g font-size="14" fill="#2f2a24">
+      <circle cx="110" cy="726" r="4" fill="#1d4e89"/>
+      <text x="110" y="712" text-anchor="middle" font-size="15" font-weight="bold">2007.11</text>
+      <text x="110" y="750" text-anchor="middle">实施，有效期 2 年</text>
+
+      <circle cx="340" cy="726" r="4" fill="#b03a2e"/>
+      <text x="340" y="712" text-anchor="middle" font-size="15" font-weight="bold">2009.10</text>
+      <text x="340" y="750" text-anchor="middle">到期</text>
+
+      <circle cx="570" cy="726" r="4" fill="#b03a2e"/>
+      <text x="570" y="712" text-anchor="middle" font-size="15" font-weight="bold">2009.11</text>
+      <text x="570" y="750" text-anchor="middle">延长：「方案尚未确定」</text>
+
+      <circle cx="830" cy="726" r="4" fill="#1d4e89"/>
+      <text x="830" y="712" text-anchor="middle" font-size="15" font-weight="bold">2024.08</text>
+      <text x="830" y="750" text-anchor="middle">官方回答：还是 3.9</text>
+
+      <circle cx="1080" cy="726" r="4" fill="#2f2a24"/>
+      <text x="1080" y="712" text-anchor="middle" font-size="15" font-weight="bold">2026.12</text>
+      <text x="1080" y="750" text-anchor="middle">第 229 个月</text>
+    </g>
+    <text x="455" y="700" font-size="12" fill="#b03a2e">到期后 23 天</text>
+
+    <text x="72" y="788" font-size="12" fill="#8a7f6e">出处：深价规〔2007〕1 号（政府公报 2007 年第 571 期）／深发改〔2009〕2112 号／市发展和改革委员会 2024-08-01 问答</text>
+  </g>
+</svg>

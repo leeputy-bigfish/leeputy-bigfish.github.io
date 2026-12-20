@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#d5cbb4" stroke-width="1.5"/>
+<g font-family="Noto Sans CJK SC, 'Songti SC', 'Droid Sans Fallback', sans-serif" fill="#26303a">
+
+<text x="60" y="84" font-size="31" font-weight="700">停工比红灯早四个小时</text>
+<text x="60" y="112" font-size="13" fill="#6b6357">深圳「五停」· 三份动员令 · 2013—2026</text>
+<text x="60" y="134" font-size="11" fill="#6b6357">2025 年 9 月 23 日：上午 9 时 30 分挂出动员令，14 时停工，18 时才挂上台风红色预警</text>
+<path d="M 60 150 L 1140 150" stroke="#d5cbb4" stroke-width="1.2"/>
+
+<!-- 时间轴标题 -->
+<text x="60" y="180" font-size="14.5" font-weight="700">一张纸上的三个时刻</text>
+<text x="1140" y="180" font-size="10" fill="#8a8378" text-anchor="end">横轴：9 月 22 日 18 时 — 9 月 24 日 20 时（50 小时）</text>
+
+<!-- 刻度 -->
+<g stroke="#d5cbb4" stroke-width="1" stroke-dasharray="3 4">
+  <path d="M 214 196 L 214 300"/>
+  <path d="M 461 196 L 461 300"/>
+  <path d="M 708 196 L 708 300"/>
+  <path d="M 955 196 L 955 300"/>
+</g>
+<g font-size="9.5" fill="#8a8378" text-anchor="middle">
+  <text x="214" y="314">23 日 0 时</text>
+  <text x="461" y="314">23 日 12 时</text>
+  <text x="708" y="314">24 日 0 时</text>
+  <text x="955" y="314">24 日 12 时</text>
+</g>
+
+<!-- 主轴 -->
+<path d="M 90 280 L 1120 280" stroke="#26303a" stroke-width="1.8"/>
+<path d="M 90 274 L 90 286" stroke="#26303a" stroke-width="1.4"/>
+<path d="M 1120 274 L 1120 286" stroke="#26303a" stroke-width="1.4"/>
+
+
+<!-- 停课：22 日晚（时点未写，虚线） -->
+<path d="M 131 268 L 131 292" stroke="#2f5d7c" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="131" cy="280" r="4" fill="#f6f2e6" stroke="#2f5d7c" stroke-width="1.8"/>
+<text x="86" y="232" font-size="11" fill="#2f5d7c" font-weight="700">22 日晚</text>
+<text x="86" y="218" font-size="10.5" fill="#2f5d7c">停课</text>
+<path d="M 104 222 L 131 254" stroke="#2f5d7c" stroke-width="0.8" stroke-dasharray="2 2"/>
+
+<!-- 09:30 动员令挂网 -->
+<path d="M 409 280 L 409 246" stroke="#26303a" stroke-width="1.2"/>
+<circle cx="409" cy="280" r="3.4" fill="#26303a"/>
+<text x="409" y="240" font-size="10.5" fill="#26303a" text-anchor="middle">9:30 动员令挂网</text>
+
+<!-- 14:00 停工（主角） -->
+<path d="M 502 280 L 502 214" stroke="#26303a" stroke-width="1.4"/>
+<circle cx="502" cy="280" r="5.6" fill="#26303a"/>
+<circle cx="502" cy="280" r="9.5" fill="none" stroke="#26303a" stroke-width="1"/>
+<text x="502" y="196" font-size="11.5" font-weight="700" text-anchor="middle">14 时 停工</text>
+<text x="502" y="208" font-size="9.5" text-anchor="middle" fill="#6b6357">停业 · 停市</text>
+
+<!-- 18:00 红色预警 + 一级响应 -->
+<path d="M 584 280 L 584 262" stroke="#a8322b" stroke-width="1.2"/>
+<text x="584" y="256" font-size="10.5" font-weight="700" fill="#a8322b" text-anchor="middle">18 时 红灯</text>
+<text x="584" y="244" font-size="9.5" fill="#a8322b" text-anchor="middle">一级响应</text>
+<path d="M 584 292 L 584 332" stroke="#a8322b" stroke-width="1.4" stroke-dasharray="5 4"/>
+
+<!-- 20:00 停运 -->
+<path d="M 626 280 L 626 246" stroke="#26303a" stroke-width="1.2"/>
+<circle cx="626" cy="280" r="3.4" fill="#f6f2e6" stroke="#26303a" stroke-width="1.5"/>
+<text x="640" y="240" font-size="10.5" text-anchor="start">20 时 停运</text>
+
+<!-- 24 日 16:00 解除 -->
+<path d="M 1038 280 L 1038 246" stroke="#26303a" stroke-width="1.4"/>
+<circle cx="1038" cy="280" r="5" fill="#26303a"/>
+<text x="1038" y="244" font-size="11" font-weight="700" text-anchor="middle">24 日 16 时 解除「五停」</text>
+<text x="1130" y="222" font-size="9.5" text-anchor="end" fill="#6b6357">16 时起地铁有序恢复</text>
+
+<!-- 24 日 17:40 降蓝 -->
+<path d="M 1072 280 L 1072 296" stroke="#8a8378" stroke-width="1"/>
+<text x="1072" y="310" font-size="9" fill="#8a8378" text-anchor="middle">17:40 降蓝</text>
+
+<!-- 停工括号 -->
+<path d="M 502 330 L 502 340 M 502 335 L 1038 335 M 1038 330 L 1038 340" stroke="#26303a" stroke-width="1.2" fill="none"/>
+<text x="770" y="328" font-size="11.5" font-weight="700" text-anchor="middle">停工 26 小时</text>
+
+<!-- 停课括号 -->
+<path d="M 131 368 L 131 374 M 131 371 L 1038 371 M 1038 364 L 1038 378" stroke="#2f5d7c" stroke-width="1.1" stroke-dasharray="4 3" fill="none"/>
+<text x="560" y="364" font-size="10.5" fill="#2f5d7c" text-anchor="middle">停课 ≈ 44 小时（22 日晚起算）</text>
+
+<!-- 红灯注 -->
+<path d="M 592 348 L 598 348" stroke="#a8322b" stroke-width="1"/>
+<text x="602" y="400" font-size="11" fill="#a8322b" font-weight="700">停工的四个小时之后，红灯才亮</text>
+
+<!-- ============ 左下：措辞三代 ============ -->
+<path d="M 60 420 L 560 420" stroke="#d5cbb4" stroke-width="1"/>
+<text x="60" y="444" font-size="14.5" font-weight="700">红灯底下那句停工，改过三次</text>
+<text x="60" y="462" font-size="10" fill="#6b6357">同一件事，四个动词：建议 · 安排 · 适时 · 宣布</text>
+
+<g font-size="10.5">
+  <rect x="60" y="478" width="52" height="20" fill="none" stroke="#8a8378" stroke-width="0.9"/>
+  <text x="72" y="492" font-size="10" fill="#6b6357">2013</text>
+  <text x="124" y="492">「考虑到员工的安全，<tspan font-weight="700">建议</tspan>用人单位停工」</text>
+  <text x="124" y="508" font-size="9.5" fill="#8a8378">公众防御指引（试行）· 台风黄、橙两级都这么写</text>
+
+  <rect x="60" y="522" width="52" height="20" fill="none" stroke="#8a8378" stroke-width="0.9"/>
+  <text x="72" y="536" font-size="10" fill="#6b6357">2015</text>
+  <text x="124" y="536">「用人单位……<tspan font-weight="700">安排</tspan>工作人员推迟上班、提前下班或者停工」</text>
+  <text x="124" y="552" font-size="9.5" fill="#8a8378">市政府令第 275 号 · 从句首删掉「建议」，改成三选一</text>
+
+  <rect x="60" y="566" width="52" height="20" fill="none" stroke="#8a8378" stroke-width="0.9"/>
+  <text x="72" y="580" font-size="10" fill="#6b6357">2020</text>
+  <text x="124" y="580">「用人单位（特殊行业除外）<tspan font-weight="700" fill="#a8322b">适时停工</tspan>」</text>
+  <text x="124" y="596" font-size="9.5" fill="#8a8378">令第 334 号附件 · 只有红色一级这么写，前面仍是「安排」</text>
+
+  <rect x="60" y="610" width="52" height="20" fill="#a8322b" stroke="#a8322b" stroke-width="0.9"/>
+  <text x="72" y="624" font-size="10" fill="#f6f2e6">2023</text>
+  <text x="124" y="624">「<tspan font-weight="700">宣布</tspan>采取停课、停工、停产、停运、停业等一项或者多项必要措施」</text>
+  <text x="124" y="640" font-size="9.5" fill="#8a8378">《深圳经济特区自然灾害防治条例》第四十五条 · 11 月 1 日施行</text>
+</g>
+
+<text x="60" y="664" font-size="10" fill="#6b6357">「停课」那一栏，三个版本一个字都没改：托儿所、幼儿园和中小学停课。</text>
+<text x="60" y="680" font-size="10" fill="#6b6357">同一张纸上，孩子是命令，大人是选择。</text>
+
+<!-- ============ 右下：五样对照 ============ -->
+<path d="M 620 420 L 1140 420" stroke="#d5cbb4" stroke-width="1"/>
+<text x="620" y="444" font-size="14.5" font-weight="700">法里五样，纸上五样</text>
+<text x="620" y="462" font-size="10" fill="#6b6357">条例第四十五条 对 动员令（2025年1号）</text>
+
+<g font-size="11.5">
+  <text x="620" y="490" font-size="10" fill="#8a8378">法 · 市、区人民政府「宣布」</text>
+  <text x="880" y="490" font-size="10" fill="#8a8378">纸 · 市三防指挥部「实行」</text>
+
+  <text x="620" y="514">1　停课</text>
+  <text x="880" y="514">1　停课</text>
+  <text x="620" y="540">2　停工</text>
+  <text x="880" y="540">2　停工</text>
+  <text x="620" y="566" fill="#a8322b" font-weight="700">3　停产</text>
+  <text x="880" y="566" fill="#a8322b" font-weight="700">3　停市</text>
+  <text x="620" y="592">4　停运</text>
+  <text x="880" y="592">4　停运</text>
+  <text x="620" y="618">5　停业</text>
+  <text x="880" y="618">5　停业</text>
+
+  <path d="M 700 562 L 862 562" stroke="#a8322b" stroke-width="1" stroke-dasharray="3 3"/>
+</g>
+<text x="620" y="642" font-size="10" fill="#a8322b">五样一样不少，就换了一个词：法里停产，纸上停市。</text>
+
+<!-- 三份纸 -->
+<path d="M 620 660 L 1140 660" stroke="#d5cbb4" stroke-width="1"/>
+<g font-size="10.5">
+  <text x="620" y="680" fill="#8a8378">三份同名公文</text>
+  <text x="620" y="698">2017-08-23　正文页空　<tspan fill="#8a8378">只有标题、日期、发布单位</tspan></text>
+  <text x="620" y="716">2023-09-01　16 时停工　<tspan fill="#8a8378">16:18 才挂上网，晚了 18 分钟　→ 16 小时 15 分</tspan></text>
+  <text x="620" y="734">2025-09-23　14 时停工　<tspan fill="#8a8378">9:30 挂网，留 4.5 小时　→ 26 小时</tspan></text>
+</g>
+
+<!-- 底注 -->
+<path d="M 60 748 L 1140 748" stroke="#d5cbb4" stroke-width="1"/>
+<text x="60" y="766" font-size="10" fill="#6b6357">有气象预警以来，深圳只发过五次台风红色预警；同名动员令只查到三份。2026 年到十二月是零份——但七月「红霞」那次，深汕自己开了「五停」。</text>
+</g>
+</svg>

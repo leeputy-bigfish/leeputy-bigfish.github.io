@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="bark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd0ff" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#8fd0ff" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="groundL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8fd0ff" stop-opacity="0.0"/>
+      <stop offset="0.5" stop-color="#8fd0ff" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#8fd0ff" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="waterR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6fe3d2" stop-opacity="0.0"/>
+      <stop offset="0.5" stop-color="#6fe3d2" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#6fe3d2" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+
+  <text x="64" y="70" font-family="Songti SC, STSong, Georgia, serif" font-size="31" fill="#8fd0ff" opacity="0.96">两棵市树，一棵不是一种树</text>
+  <text x="64" y="102" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6fe3d2" opacity="0.62">深圳：荔枝树（早已是）＋ 红树（2007-07-24「增加」）　｜　公报 1,416 期 12,322 条标题里，「市树」真提到 1 次，「市花」0 次</text>
+  <path d="M 64 124 L 1136 124" stroke="#8fd0ff" stroke-width="1" opacity="0.16"/>
+
+  <!-- 荔枝：一棵具体的树 -->
+  <path d="M 70 400 L 552 400" stroke="url(#groundL)" stroke-width="1.4"/>
+  <path d="M 284 400 C 283 364, 281 332, 289 300 L 311 300 C 319 332, 316 364, 315 400 Z" fill="url(#bark)" stroke="#8fd0ff" stroke-width="1.2" opacity="0.92"/>
+  <path d="M 294 330 C 276 316, 262 306, 252 296" fill="none" stroke="#8fd0ff" stroke-width="1.1" opacity="0.44"/>
+  <path d="M 306 322 C 326 308, 340 298, 350 288" fill="none" stroke="#8fd0ff" stroke-width="1.1" opacity="0.44"/>
+  <path d="M 300 306 C 300 288, 300 274, 300 258" fill="none" stroke="#8fd0ff" stroke-width="1.2" opacity="0.5"/>
+  <ellipse cx="300" cy="238" rx="118" ry="76" fill="none" stroke="#8fd0ff" stroke-width="1" opacity="0.16"/>
+  <ellipse cx="252" cy="252" rx="66" ry="46" fill="none" stroke="#8fd0ff" stroke-width="1" opacity="0.14"/>
+  <ellipse cx="352" cy="252" rx="66" ry="46" fill="none" stroke="#8fd0ff" stroke-width="1" opacity="0.14"/>
+  <ellipse cx="300" cy="196" rx="72" ry="44" fill="none" stroke="#8fd0ff" stroke-width="1" opacity="0.13"/>
+  <ellipse cx="216" cy="286" rx="46" ry="32" fill="none" stroke="#8fd0ff" stroke-width="0.9" opacity="0.11"/>
+  <ellipse cx="386" cy="286" rx="46" ry="32" fill="none" stroke="#8fd0ff" stroke-width="0.9" opacity="0.11"/>
+  <g fill="#8fd0ff" opacity="0.13">
+    <ellipse cx="196" cy="236" rx="17" ry="7" transform="rotate(-18 196 236)"/>
+    <ellipse cx="212" cy="204" rx="17" ry="7" transform="rotate(-32 212 204)"/>
+    <ellipse cx="248" cy="180" rx="17" ry="7" transform="rotate(-46 248 180)"/>
+    <ellipse cx="300" cy="166" rx="17" ry="7" transform="rotate(-90 300 166)"/>
+    <ellipse cx="352" cy="180" rx="17" ry="7" transform="rotate(46 352 180)"/>
+    <ellipse cx="388" cy="204" rx="17" ry="7" transform="rotate(32 388 204)"/>
+    <ellipse cx="404" cy="236" rx="17" ry="7" transform="rotate(18 404 236)"/>
+    <ellipse cx="376" cy="292" rx="17" ry="7" transform="rotate(8 376 292)"/>
+    <ellipse cx="224" cy="292" rx="17" ry="7" transform="rotate(-8 224 292)"/>
+    <ellipse cx="300" cy="310" rx="17" ry="7" transform="rotate(0 300 310)"/>
+  </g>
+  <path d="M 300 238 C 268 236, 244 244, 226 258" fill="none" stroke="#8fd0ff" stroke-width="0.9" opacity="0.22"/>
+  <path d="M 300 238 C 332 236, 356 244, 374 258" fill="none" stroke="#8fd0ff" stroke-width="0.9" opacity="0.22"/>
+  <path d="M 300 204 C 282 190, 268 182, 254 178" fill="none" stroke="#8fd0ff" stroke-width="0.9" opacity="0.22"/>
+  <path d="M 300 204 C 318 190, 332 182, 346 178" fill="none" stroke="#8fd0ff" stroke-width="0.9" opacity="0.22"/>
+  <g fill="#ffb86b" opacity="0.62">
+    <circle cx="238" cy="262" r="5.2"/><circle cx="252" cy="272" r="4.6"/><circle cx="244" cy="279" r="4.2"/>
+    <circle cx="360" cy="266" r="5.2"/><circle cx="372" cy="276" r="4.6"/><circle cx="358" cy="280" r="4.2"/>
+    <circle cx="298" cy="180" r="5" /><circle cx="312" cy="190" r="4.4"/><circle cx="288" cy="192" r="4.2"/>
+    <circle cx="212" cy="298" r="4.4"/><circle cx="392" cy="298" r="4.4"/>
+  </g>
+  <text x="300" y="436" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#8fd0ff" opacity="0.92">荔枝树</text>
+  <text x="300" y="460" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6fe3d2" opacity="0.6">一个物种 · 2007 年那份决定说「保留」</text>
+  <text x="300" y="478" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.40">它是哪年当上市树的，公报里没有</text>
+
+  <!-- 红树：一类长在潮水里的植物 -->
+  <path d="M 640 400 L 1160 400" stroke="url(#waterR)" stroke-width="1.4"/>
+  <path d="M 872 400 C 870 372, 868 350, 876 330 L 898 330 C 906 350, 904 372, 902 400 Z" fill="url(#bark)" stroke="#6fe3d2" stroke-width="1.2" opacity="0.88"/>
+  <path d="M 880 386 C 846 392, 826 404, 816 420" fill="none" stroke="#6fe3d2" stroke-width="1.3" opacity="0.46"/>
+  <path d="M 884 380 C 862 386, 846 396, 838 416" fill="none" stroke="#6fe3d2" stroke-width="1.3" opacity="0.36"/>
+  <path d="M 888 376 C 878 382, 872 392, 870 414" fill="none" stroke="#6fe3d2" stroke-width="1.2" opacity="0.28"/>
+  <path d="M 878 392 C 832 400, 808 414, 796 434" fill="none" stroke="#6fe3d2" stroke-width="1.5" opacity="0.5"/>
+  <path d="M 896 392 C 942 400, 966 414, 978 434" fill="none" stroke="#6fe3d2" stroke-width="1.5" opacity="0.5"/>
+  <path d="M 894 386 C 928 392, 948 404, 958 420" fill="none" stroke="#6fe3d2" stroke-width="1.3" opacity="0.46"/>
+  <path d="M 890 380 C 912 386, 928 396, 936 416" fill="none" stroke="#6fe3d2" stroke-width="1.3" opacity="0.36"/>
+  <path d="M 886 376 C 896 382, 902 392, 904 414" fill="none" stroke="#6fe3d2" stroke-width="1.2" opacity="0.28"/>
+  <ellipse cx="886" cy="292" rx="112" ry="56" fill="none" stroke="#6fe3d2" stroke-width="1" opacity="0.16"/>
+  <ellipse cx="846" cy="302" rx="58" ry="40" fill="none" stroke="#6fe3d2" stroke-width="1" opacity="0.13"/>
+  <ellipse cx="926" cy="302" rx="58" ry="40" fill="none" stroke="#6fe3d2" stroke-width="1" opacity="0.13"/>
+  <ellipse cx="886" cy="250" rx="62" ry="36" fill="none" stroke="#6fe3d2" stroke-width="1" opacity="0.12"/>
+  <g fill="#6fe3d2" opacity="0.15">
+    <ellipse cx="782" cy="286" rx="16" ry="6.5" transform="rotate(-14 782 286)"/>
+    <ellipse cx="798" cy="258" rx="16" ry="6.5" transform="rotate(-28 798 258)"/>
+    <ellipse cx="834" cy="240" rx="16" ry="6.5" transform="rotate(-44 834 240)"/>
+    <ellipse cx="886" cy="232" rx="16" ry="6.5" transform="rotate(-90 886 232)"/>
+    <ellipse cx="938" cy="240" rx="16" ry="6.5" transform="rotate(44 938 240)"/>
+    <ellipse cx="974" cy="258" rx="16" ry="6.5" transform="rotate(28 974 258)"/>
+    <ellipse cx="990" cy="286" rx="16" ry="6.5" transform="rotate(14 990 286)"/>
+    <ellipse cx="960" cy="328" rx="16" ry="6.5" transform="rotate(6 960 328)"/>
+    <ellipse cx="812" cy="328" rx="16" ry="6.5" transform="rotate(-6 812 328)"/>
+  </g>
+  <path d="M 886 330 C 862 322, 846 314, 836 304" fill="none" stroke="#6fe3d2" stroke-width="1" opacity="0.28"/>
+  <path d="M 886 330 C 910 322, 926 314, 936 304" fill="none" stroke="#6fe3d2" stroke-width="1" opacity="0.28"/>
+  <path d="M 890 318 C 900 302, 908 292, 916 284" fill="none" stroke="#6fe3d2" stroke-width="1" opacity="0.24"/>
+  <path d="M 882 318 C 872 302, 864 292, 856 284" fill="none" stroke="#6fe3d2" stroke-width="1" opacity="0.24"/>
+  <g stroke="#6fe3d2" stroke-width="1.6" opacity="0.34">
+    <path d="M 760 406 L 760 392"/><path d="M 786 408 L 786 396"/><path d="M 812 406 L 812 394"/>
+    <path d="M 964 408 L 964 395"/><path d="M 992 406 L 992 393"/><path d="M 1020 408 L 1020 397"/>
+  </g>
+  <path d="M 660 416 Q 700 410 740 416 T 820 416" fill="none" stroke="#6fe3d2" stroke-width="0.9" opacity="0.18"/>
+  <path d="M 840 424 Q 880 418 920 424 T 1000 424" fill="none" stroke="#6fe3d2" stroke-width="0.9" opacity="0.16"/>
+  <path d="M 960 432 Q 1000 426 1040 432 T 1120 432" fill="none" stroke="#6fe3d2" stroke-width="0.9" opacity="0.14"/>
+  <text x="900" y="436" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#6fe3d2" opacity="0.92">红树</text>
+  <text x="900" y="460" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.6">一类植物 · 2007 年 7 月 24 日「增加」为市树</text>
+  <text x="900" y="478" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.40">2026 年那部法规从头到尾只写「红树植物」，没指定一个种</text>
+
+  <!-- 账 -->
+  <text x="70" y="516" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.56">同一座城市里，一种市树的账在缩，果子的账在涨</text>
+  <text x="70" y="570" text-anchor="start" font-family="Songti SC, STSong, Georgia, serif" font-size="36" fill="#8fd0ff" opacity="0.94">9.8 万亩</text>
+  <text x="70" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.46">1994 年 荔枝园（97,613 亩）</text>
+  <path d="M 258 560 L 300 560" stroke="#8fd0ff" stroke-width="1" opacity="0.3"/>
+  <path d="M 294 556 L 300 560 L 294 564" fill="none" stroke="#8fd0ff" stroke-width="1" opacity="0.3"/>
+  <text x="330" y="570" font-family="Songti SC, STSong, Georgia, serif" font-size="36" fill="#6fe3d2" opacity="0.94">3.2 万亩</text>
+  <text x="330" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.46">2024 年（31,741 亩）· 少了 67.5%</text>
+  <text x="640" y="570" font-family="Songti SC, STSong, Georgia, serif" font-size="36" fill="#ffb86b" opacity="0.90">4,886 → 5,285</text>
+  <text x="640" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.46">荔枝产量（吨）· 1994 → 2024 · 多了 8.2%</text>
+  <text x="70" y="630" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.52">表 7-4 / 7-5 / 7-6 三张表对得上：5,285,000 公斤 ÷ 31,741 亩 ＝ 166.5 公斤／亩，和表里的单产一模一样。</text>
+  <text x="70" y="652" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.38">但这本账自己在跳：2006→2007 少 57,767 亩，2015→2016 多 26,783 亩，2017→2018 少 28,488 亩。年鉴一句解释都没有。</text>
+
+  <!-- 时间轴 -->
+  <path d="M 90 720 L 1120 720" stroke="#8fd0ff" stroke-width="1" opacity="0.18"/>
+  <g fill="#8fd0ff">
+    <circle cx="90" cy="720" r="3.4" opacity="0.55"/>
+    <circle cx="608" cy="720" r="4.2" opacity="0.9"/>
+    <circle cx="1120" cy="720" r="3.4" opacity="0.55"/>
+  </g>
+  <text x="90" y="746" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.74">1989</text>
+  <text x="90" y="764" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.42">公报第 1 期（总第 1 期）</text>
+  <text x="608" y="700" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.9">2007-07-24</text>
+  <text x="608" y="746" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.42">人大常委会第十三次会议：一句话</text>
+  <text x="1120" y="746" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.74">2026-11-05</text>
+  <text x="1120" y="764" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.42">《红树林湿地保护若干规定》施行：二十四条</text>
+  <text x="860" y="700" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.34">十九年，从一句话到二十四条</text>
+</svg>

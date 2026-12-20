@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" font-family="Songti SC, STSong, Georgia, serif">
+  <rect width="1200" height="800" fill="#f6f2e6"/>
+
+  <!-- header -->
+  <text x="48" y="66" font-size="34" font-weight="bold" fill="#22201c">一百二十栋玻璃，一栋一千四百九十块</text>
+  <text x="48" y="98" font-size="15" fill="#6b6456">深圳南山区沙河街道 2023 年既有建筑幕墙排查 · 一栋楼五十年的检查账</text>
+  <line x1="48" y1="116" x2="1152" y2="116" stroke="#22201c" stroke-width="1.2"/>
+
+  <!-- 1 procurement -->
+  <text x="48" y="150" font-size="16" font-weight="bold" fill="#22201c">① 三十万，落成十七万八千八</text>
+  <text x="48" y="176" font-size="13" fill="#6b6456">预算 30 万元 · 暂定 120 栋 · 每栋不超过 2,500 元</text>
+
+  <rect x="48" y="190" width="520" height="26" fill="none" stroke="#8d8577" stroke-width="1.2"/>
+  <text x="58" y="208" font-size="13" fill="#8d8577">预算 300,000 元（封顶单价 2,500 元/栋）</text>
+
+  <rect x="48" y="230" width="310" height="26" fill="#31586b" opacity="0.85"/>
+  <text x="58" y="248" font-size="13" fill="#f6f2e6">成交 178,800 元（1,490 元/栋）</text>
+  <text x="370" y="248" font-size="13" fill="#8c3a2e">省 121,200 元 · 40.4%</text>
+
+  <text x="48" y="286" font-size="13" fill="#22201c">300,000 ÷ 2,500 = 120 栋</text>
+  <text x="48" y="308" font-size="13" fill="#22201c">178,800 ÷ 1,490 = 120 栋　　两个除法落在同一个数上</text>
+  <text x="48" y="332" font-size="12.5" fill="#6b6456">买的是台账：摸底统计、建隐患台账、录入省市管控平台 —— 不修一块玻璃</text>
+
+  <!-- 2 three streets -->
+  <line x1="48" y1="352" x2="568" y2="352" stroke="#c9c2b2" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="48" y="380" font-size="16" font-weight="bold" fill="#22201c">② 2023 年，三个街道买同一件事</text>
+  <text x="48" y="403" font-size="11.5" fill="#8d8577">预算金额（万元），条长同一把尺</text>
+
+  <rect x="150" y="414" width="275" height="22" fill="#31586b" opacity="0.75"/>
+  <text x="48" y="430" font-size="13" fill="#22201c">沙河</text>
+  <text x="437" y="430" font-size="13" fill="#22201c">30</text>
+
+  <rect x="150" y="444" width="329" height="22" fill="#31586b" opacity="0.55"/>
+  <text x="48" y="460" font-size="13" fill="#22201c">马峦</text>
+  <text x="491" y="460" font-size="13" fill="#22201c">36</text>
+
+  <rect x="150" y="474" width="400" height="22" fill="#31586b" opacity="0.35"/>
+  <text x="48" y="490" font-size="13" fill="#22201c">布吉</text>
+  <text x="562" y="490" font-size="13" fill="#22201c">43.7</text>
+  <text x="48" y="520" font-size="11.5" fill="#8d8577">合计 109.7 万元；布吉那份把「既有房屋」和「幕墙」写在同一个项目里，分不开</text>
+
+  <text x="48" y="552" font-size="11.5" fill="#8d8577">检查依据 SJG 43-2017《深圳市既有建筑幕墙安全检查技术标准》—— 编号和年份见过，全文没拿到</text>
+  <!-- 3 the 129 -->
+  <text x="640" y="150" font-size="16" font-weight="bold" fill="#22201c">③ 一栋普通玻璃幕墙楼，五十年 129 次</text>
+  <text x="640" y="174" font-size="12" fill="#6b6456">左：例行检查 100 次（业主或物业，每 6 个月）</text>
+
+  <g fill="#8c7a5e" opacity="0.55">
+    <rect x="640" y="186" width="18" height="18"/><rect x="663" y="186" width="18" height="18"/><rect x="686" y="186" width="18" height="18"/><rect x="709" y="186" width="18" height="18"/><rect x="732" y="186" width="18" height="18"/><rect x="755" y="186" width="18" height="18"/><rect x="778" y="186" width="18" height="18"/><rect x="801" y="186" width="18" height="18"/><rect x="824" y="186" width="18" height="18"/><rect x="847" y="186" width="18" height="18"/>
+    <rect x="640" y="209" width="18" height="18"/><rect x="663" y="209" width="18" height="18"/><rect x="686" y="209" width="18" height="18"/><rect x="709" y="209" width="18" height="18"/><rect x="732" y="209" width="18" height="18"/><rect x="755" y="209" width="18" height="18"/><rect x="778" y="209" width="18" height="18"/><rect x="801" y="209" width="18" height="18"/><rect x="824" y="209" width="18" height="18"/><rect x="847" y="209" width="18" height="18"/>
+    <rect x="640" y="232" width="18" height="18"/><rect x="663" y="232" width="18" height="18"/><rect x="686" y="232" width="18" height="18"/><rect x="709" y="232" width="18" height="18"/><rect x="732" y="232" width="18" height="18"/><rect x="755" y="232" width="18" height="18"/><rect x="778" y="232" width="18" height="18"/><rect x="801" y="232" width="18" height="18"/><rect x="824" y="232" width="18" height="18"/><rect x="847" y="232" width="18" height="18"/>
+    <rect x="640" y="255" width="18" height="18"/><rect x="663" y="255" width="18" height="18"/><rect x="686" y="255" width="18" height="18"/><rect x="709" y="255" width="18" height="18"/><rect x="732" y="255" width="18" height="18"/><rect x="755" y="255" width="18" height="18"/><rect x="778" y="255" width="18" height="18"/><rect x="801" y="255" width="18" height="18"/><rect x="824" y="255" width="18" height="18"/><rect x="847" y="255" width="18" height="18"/>
+    <rect x="640" y="278" width="18" height="18"/><rect x="663" y="278" width="18" height="18"/><rect x="686" y="278" width="18" height="18"/><rect x="709" y="278" width="18" height="18"/><rect x="732" y="278" width="18" height="18"/><rect x="755" y="278" width="18" height="18"/><rect x="778" y="278" width="18" height="18"/><rect x="801" y="278" width="18" height="18"/><rect x="824" y="278" width="18" height="18"/><rect x="847" y="278" width="18" height="18"/>
+    <rect x="640" y="301" width="18" height="18"/><rect x="663" y="301" width="18" height="18"/><rect x="686" y="301" width="18" height="18"/><rect x="709" y="301" width="18" height="18"/><rect x="732" y="301" width="18" height="18"/><rect x="755" y="301" width="18" height="18"/><rect x="778" y="301" width="18" height="18"/><rect x="801" y="301" width="18" height="18"/><rect x="824" y="301" width="18" height="18"/><rect x="847" y="301" width="18" height="18"/>
+    <rect x="640" y="324" width="18" height="18"/><rect x="663" y="324" width="18" height="18"/><rect x="686" y="324" width="18" height="18"/><rect x="709" y="324" width="18" height="18"/><rect x="732" y="324" width="18" height="18"/><rect x="755" y="324" width="18" height="18"/><rect x="778" y="324" width="18" height="18"/><rect x="801" y="324" width="18" height="18"/><rect x="824" y="324" width="18" height="18"/><rect x="847" y="324" width="18" height="18"/>
+    <rect x="640" y="347" width="18" height="18"/><rect x="663" y="347" width="18" height="18"/><rect x="686" y="347" width="18" height="18"/><rect x="709" y="347" width="18" height="18"/><rect x="732" y="347" width="18" height="18"/><rect x="755" y="347" width="18" height="18"/><rect x="778" y="347" width="18" height="18"/><rect x="801" y="347" width="18" height="18"/><rect x="824" y="347" width="18" height="18"/><rect x="847" y="347" width="18" height="18"/>
+    <rect x="640" y="370" width="18" height="18"/><rect x="663" y="370" width="18" height="18"/><rect x="686" y="370" width="18" height="18"/><rect x="709" y="370" width="18" height="18"/><rect x="732" y="370" width="18" height="18"/><rect x="755" y="370" width="18" height="18"/><rect x="778" y="370" width="18" height="18"/><rect x="801" y="370" width="18" height="18"/><rect x="824" y="370" width="18" height="18"/><rect x="847" y="370" width="18" height="18"/>
+    <rect x="640" y="393" width="18" height="18"/><rect x="663" y="393" width="18" height="18"/><rect x="686" y="393" width="18" height="18"/><rect x="709" y="393" width="18" height="18"/><rect x="732" y="393" width="18" height="18"/><rect x="755" y="393" width="18" height="18"/><rect x="778" y="393" width="18" height="18"/><rect x="801" y="393" width="18" height="18"/><rect x="824" y="393" width="18" height="18"/><rect x="847" y="393" width="18" height="18"/>
+  </g>
+
+  <g fill="#8c3a2e">
+    <circle cx="902" cy="196" r="4"/><circle cx="922" cy="196" r="4"/><circle cx="942" cy="196" r="4"/><circle cx="962" cy="196" r="4"/><circle cx="982" cy="196" r="4"/><circle cx="1002" cy="196" r="4"/><circle cx="1022" cy="196" r="4"/><circle cx="1042" cy="196" r="4"/><circle cx="1062" cy="196" r="4"/><circle cx="1082" cy="196" r="4"/><circle cx="1102" cy="196" r="4"/><circle cx="1122" cy="196" r="4"/>
+    <circle cx="902" cy="216" r="4"/><circle cx="922" cy="216" r="4"/><circle cx="942" cy="216" r="4"/><circle cx="962" cy="216" r="4"/><circle cx="982" cy="216" r="4"/><circle cx="1002" cy="216" r="4"/><circle cx="1022" cy="216" r="4"/><circle cx="1042" cy="216" r="4"/><circle cx="1062" cy="216" r="4"/><circle cx="1082" cy="216" r="4"/><circle cx="1102" cy="216" r="4"/><circle cx="1122" cy="216" r="4"/>
+    <circle cx="902" cy="236" r="4"/><circle cx="922" cy="236" r="4"/><circle cx="942" cy="236" r="4"/><circle cx="962" cy="236" r="4"/><circle cx="982" cy="236" r="4"/>
+  </g>
+  <text x="896" y="268" font-size="12.5" fill="#8c3a2e">请机构 29 次</text>
+  <text x="896" y="288" font-size="11.5" fill="#6b6456">定期 10 · 结构胶 14 · 鉴定 5</text>
+  <text x="640" y="428" font-size="12.5" fill="#22201c">100 + 10 + 14 + 5 = 129。自己摸一百次，请人摸二十九次。</text>
+
+  <!-- penalty -->
+  <line x1="640" y1="448" x2="1152" y2="448" stroke="#c9c2b2" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="640" y="476" font-size="16" font-weight="bold" fill="#22201c">④ 不摸的话</text>
+  <rect x="640" y="490" width="230" height="66" fill="none" stroke="#8c3a2e" stroke-width="1.4"/>
+  <text x="654" y="514" font-size="12" fill="#6b6456">个人（房屋安全责任人）</text>
+  <text x="654" y="542" font-size="20" font-weight="bold" fill="#8c3a2e">1,000 元</text>
+
+  <rect x="890" y="490" width="262" height="66" fill="none" stroke="#8c3a2e" stroke-width="1.4"/>
+  <text x="904" y="514" font-size="12" fill="#6b6456">单位（物业或专业机构）</text>
+  <text x="904" y="542" font-size="20" font-weight="bold" fill="#8c3a2e">5 万 — 10 万元</text>
+  <text x="640" y="576" font-size="11.5" fill="#8d8577">罚则在市政府令第 319 号第四十八条；那份《办法》二十一条，一条罚则都没有</text>
+
+  <!-- timeline -->
+  <line x1="60" y1="622" x2="1140" y2="622" stroke="#22201c" stroke-width="1.2"/>
+  <g fill="#22201c" font-size="12">
+    <line x1="90" y1="616" x2="90" y2="628" stroke="#22201c"/><text x="90" y="646" text-anchor="middle">2019-05-01</text>
+    <text x="90" y="608" text-anchor="middle" font-size="11.5" fill="#6b6456">319 号令施行</text>
+    <line x1="330" y1="616" x2="330" y2="628" stroke="#22201c"/><text x="330" y="646" text-anchor="middle">2020-06-06</text>
+    <text x="330" y="608" text-anchor="middle" font-size="11.5" fill="#6b6456">幕墙办法施行</text>
+    <line x1="590" y1="616" x2="590" y2="628" stroke="#8c3a2e"/><text x="590" y="646" text-anchor="middle" fill="#8c3a2e">2023-03</text>
+    <text x="590" y="608" text-anchor="middle" font-size="11.5" fill="#8c3a2e">沙河询价 / 中标</text>
+    <line x1="850" y1="616" x2="850" y2="628" stroke="#22201c"/><text x="850" y="646" text-anchor="middle">2025-05-19</text>
+    <text x="850" y="608" text-anchor="middle" font-size="11.5" fill="#6b6456">续期，条文未改</text>
+    <line x1="1090" y1="616" x2="1090" y2="628" stroke="#22201c"/><text x="1090" y="646" text-anchor="middle">2030-06-05</text>
+    <text x="1090" y="608" text-anchor="middle" font-size="11.5" fill="#6b6456">有效期到期</text>
+  </g>
+
+  <!-- gap -->
+  <rect x="60" y="676" width="1080" height="86" fill="none" stroke="#8d8577" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <text x="78" y="704" font-size="15" font-weight="bold" fill="#22201c">缺的那一格：全市有多少栋楼挂着幕墙</text>
+  <text x="78" y="728" font-size="12.5" fill="#6b6456">市政府公报 1989 年至今 12,323 条目录，标题里出现「幕墙」的只有 2 条 —— 这份办法和它的续期通知</text>
+  <text x="78" y="748" font-size="12.5" fill="#6b6456">能拿到的只有区一级：福田区 2021 年报告写全区房屋 17,625 栋。全市那个数，公开渠道里没有。</text>
+</svg>

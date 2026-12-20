@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f7f2e8"/>
+<rect x="14" y="14" width="1172" height="772" fill="none" stroke="#b9ae9d" stroke-width="1" opacity="0.55"/>
+
+<text x="64" y="74" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="30" fill="#23201c">四十四家私人博物馆，一千万元那一档只活了一版</text>
+<text x="64" y="106" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="15" fill="#6b6257">深圳给非国有博物馆发钱的三种算法 · 2012—2026</text>
+<line x1="64" y1="130" x2="1136" y2="130" stroke="#b9ae9d" stroke-width="1" opacity="0.7"/>
+<line x1="470" y1="152" x2="470" y2="580" stroke="#b9ae9d" stroke-width="1" opacity="0.7"/>
+
+<!-- 左栏：一座馆的线稿 -->
+<g stroke="#23201c" stroke-width="1.5" fill="none" stroke-linejoin="round">
+  <path d="M78,250 L146,214 L214,250"/>
+  <path d="M90,250 L90,238 L202,238 L202,250"/>
+  <path d="M96,238 L96,320 M118,238 L118,320 M140,238 L140,320 M162,238 L162,320 M184,238 L184,320"/>
+  <path d="M84,320 L208,320"/>
+  <path d="M78,334 L214,334"/>
+  <circle cx="146" cy="232" r="3" fill="#23201c"/>
+</g>
+<text x="228" y="238" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">备案博物馆 66 家</text>
+<text x="228" y="258" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">非国有 44 家</text>
+<text x="228" y="278" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#2a7f8f">每 41.5 万人一家</text>
+
+<!-- 左栏：66 个格子 -->
+<text x="64" y="380" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="14" fill="#6b6257">66 家，实心的是私人的</text>
+<g fill="#23201c">
+  <circle cx="80" cy="404" r="7"/><circle cx="110" cy="404" r="7"/><circle cx="140" cy="404" r="7"/><circle cx="170" cy="404" r="7"/><circle cx="200" cy="404" r="7"/><circle cx="230" cy="404" r="7"/><circle cx="260" cy="404" r="7"/><circle cx="290" cy="404" r="7"/><circle cx="320" cy="404" r="7"/><circle cx="350" cy="404" r="7"/><circle cx="380" cy="404" r="7"/>
+  <circle cx="80" cy="432" r="7"/><circle cx="110" cy="432" r="7"/><circle cx="140" cy="432" r="7"/><circle cx="170" cy="432" r="7"/><circle cx="200" cy="432" r="7"/><circle cx="230" cy="432" r="7"/><circle cx="260" cy="432" r="7"/><circle cx="290" cy="432" r="7"/><circle cx="320" cy="432" r="7"/><circle cx="350" cy="432" r="7"/><circle cx="380" cy="432" r="7"/>
+  <circle cx="80" cy="460" r="7"/><circle cx="110" cy="460" r="7"/><circle cx="140" cy="460" r="7"/><circle cx="170" cy="460" r="7"/><circle cx="200" cy="460" r="7"/><circle cx="230" cy="460" r="7"/><circle cx="260" cy="460" r="7"/><circle cx="290" cy="460" r="7"/><circle cx="320" cy="460" r="7"/><circle cx="350" cy="460" r="7"/><circle cx="380" cy="460" r="7"/>
+  <circle cx="80" cy="488" r="7"/><circle cx="110" cy="488" r="7"/><circle cx="140" cy="488" r="7"/><circle cx="170" cy="488" r="7"/><circle cx="200" cy="488" r="7"/><circle cx="230" cy="488" r="7"/><circle cx="260" cy="488" r="7"/><circle cx="290" cy="488" r="7"/><circle cx="320" cy="488" r="7"/><circle cx="350" cy="488" r="7"/><circle cx="380" cy="488" r="7"/>
+  <circle cx="80" cy="516" r="7" fill="none" stroke="#6b6257" stroke-width="1.3"/><circle cx="110" cy="516" r="7" fill="none" stroke="#6b6257" stroke-width="1.3"/><circle cx="140" cy="516" r="7" fill="none" stroke="#6b6257" stroke-width="1.3"/><circle cx="170" cy="516" r="7" fill="none" stroke="#6b6257" stroke-width="1.3"/><circle cx="200" cy="516" r="7" fill="none" stroke="#6b6257" stroke-width="1.3"/><circle cx="230" cy="516" r="7" fill="none" stroke="#6b6257" stroke-width="1.3"/><circle cx="260" cy="516" r="7" fill="none" stroke="#6b6257" stroke-width="1.3"/><circle cx="290" cy="516" r="7" fill="none" stroke="#6b6257" stroke-width="1.3"/><circle cx="320" cy="516" r="7" fill="none" stroke="#6b6257" stroke-width="1.3"/><circle cx="350" cy="516" r="7" fill="none" stroke="#6b6257" stroke-width="1.3"/><circle cx="380" cy="516" r="7" fill="none" stroke="#6b6257" stroke-width="1.3"/>
+  <circle cx="80" cy="544" r="7" fill="none" stroke="#6b6257" stroke-width="1.3"/><circle cx="110" cy="544" r="7" fill="none" stroke="#6b6257" stroke-width="1.3"/><circle cx="140" cy="544" r="7" fill="none" stroke="#6b6257" stroke-width="1.3"/><circle cx="170" cy="544" r="7" fill="none" stroke="#6b6257" stroke-width="1.3"/><circle cx="200" cy="544" r="7" fill="none" stroke="#6b6257" stroke-width="1.3"/><circle cx="230" cy="544" r="7" fill="none" stroke="#6b6257" stroke-width="1.3"/><circle cx="260" cy="544" r="7" fill="none" stroke="#6b6257" stroke-width="1.3"/><circle cx="290" cy="544" r="7" fill="none" stroke="#6b6257" stroke-width="1.3"/><circle cx="320" cy="544" r="7" fill="none" stroke="#6b6257" stroke-width="1.3"/><circle cx="350" cy="544" r="7" fill="none" stroke="#6b6257" stroke-width="1.3"/><circle cx="380" cy="544" r="7" fill="none" stroke="#6b6257" stroke-width="1.3"/>
+</g>
+<text x="64" y="574" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#6b6257">44 ÷ 66 ＝ 66.7%</text>
+
+<!-- 右栏：三次算法 -->
+<text x="500" y="176" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="15" fill="#6b6257">同一笔钱，三次算法</text>
+
+<text x="500" y="212" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="17" fill="#23201c">2012　按人头</text>
+<text x="500" y="238" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#6b6257">每人次 ≤ 25 元　每馆每年 ≤ 50 万</text>
+<g fill="#23201c" opacity="0.85"><rect x="500" y="250" width="80" height="10"/></g>
+<text x="596" y="260" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257">50 万</text>
+
+<text x="500" y="304" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="17" fill="#23201c">2020　单价翻倍，另开一档</text>
+<text x="500" y="330" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#6b6257">每人次 ≤ 50 元　每馆每年 ≤ 100 万</text>
+<g fill="#23201c" opacity="0.85"><rect x="500" y="342" width="160" height="10"/></g>
+<text x="676" y="352" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257">100 万</text>
+<text x="500" y="376" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#a34a3a">＋ 定级一次性：三级 500 ／ 二级 800 ／ 一级 1000 万</text>
+
+<text x="500" y="424" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="17" fill="#23201c">2026　按级定额</text>
+<text x="500" y="450" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#6b6257">一级 150 ／ 二级 100 ／ 三级 60 万 · 每年</text>
+<text x="500" y="472" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#6b6257">未定级：合格 15 ／ 优秀 20 万 · 每年</text>
+<g fill="#2a7f8f" opacity="0.9">
+  <rect x="500" y="484" width="180" height="9"/>
+  <rect x="500" y="498" width="120" height="9"/>
+  <rect x="500" y="512" width="72" height="9"/>
+</g>
+<text x="690" y="493" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257">150</text>
+<text x="630" y="507" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257">100</text>
+<text x="582" y="521" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257">60</text>
+<text x="500" y="548" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#a34a3a">一次性定级补贴：整条删掉</text>
+<text x="500" y="570" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257">参观人次不再进公式；运行 : 项目 ＝ 1 : 1</text>
+
+<!-- 底：时间轴 -->
+<line x1="64" y1="640" x2="1136" y2="640" stroke="#b9ae9d" stroke-width="1" opacity="0.7"/>
+<text x="64" y="666" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="15" fill="#6b6257">三份办法，两个空档</text>
+
+<line x1="86" y1="700" x2="1100" y2="700" stroke="#23201c" stroke-width="1.4"/>
+<rect x="386" y="692" width="169" height="16" fill="#a34a3a" opacity="0.14"/>
+<rect x="852" y="692" width="68" height="16" fill="#a34a3a" opacity="0.22"/>
+<g fill="#23201c">
+  <circle cx="86" cy="700" r="4"/>
+  <circle cx="386" cy="700" r="3.2" fill="#a34a3a"/>
+  <circle cx="555" cy="700" r="4"/>
+  <circle cx="852" cy="700" r="3.2" fill="#a34a3a"/>
+  <circle cx="920" cy="700" r="4"/>
+  <circle cx="1099" cy="700" r="3.4"/>
+</g>
+<text x="80" y="684" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257">2012-08</text>
+<text x="540" y="684" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257">2020-07</text>
+<text x="906" y="684" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257">2026-08</text>
+<text x="1072" y="684" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257">2029</text>
+
+<text x="392" y="726" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#a34a3a">空 1,040 天</text>
+<text x="858" y="726" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#a34a3a">422 天</text>
+
+<text x="86" y="752" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257">有效期 5 年</text>
+<text x="500" y="752" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257">有效期 5 年</text>
+<text x="930" y="752" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257">有效期 3 年</text>
+
+<text x="64" y="778" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="10" fill="#8a8175">数据：市政府公报 2012 年第 38 期、2020 年第 26 期、2026 年第 26 期；2026 政策解读；《深圳统计年鉴 2025》表 16-7。时间轴按年份等比例，空档天数按日历</text>
+</svg>

@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 这块地，深圳原本只肯租你五十年：土地使用权年期条款 1992—2027 -->
+  <defs>
+    <linearGradient id="barfill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8fd0ff" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#8fd0ff" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="barfill2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6fe3d2" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#6fe3d2" stop-opacity="0.10"/>
+    </linearGradient>
+  </defs>
+
+  <text x="64" y="66" font-family="Songti SC, STSong, Georgia, serif" font-size="31" fill="#8fd0ff" opacity="0.94">这块地，深圳原本只肯租你五十年</text>
+  <text x="64" y="98" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6fe3d2" opacity="0.62">土地使用权年期条款 ·　1992—2027　·　「70 年」不是一开始就有的，是 1995 年 9 月 15 日一句话抬上去的</text>
+  <path d="M 64 126 L 1136 126" stroke="#8fd0ff" stroke-width="1" opacity="0.16"/>
+  <path d="M 596 158 L 596 660" stroke="#8fd0ff" stroke-width="1" opacity="0.12"/>
+
+  <!-- ================= 左：1992 年那张表 ================= -->
+  <text x="64" y="160" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#8fd0ff" opacity="0.55">1992 年那张表，六类地（深府[1992]234号 第六条）</text>
+
+  <!-- 刻度：每 10 年 = 60 px -->
+  <g stroke="#8fd0ff" stroke-opacity="0.10" stroke-width="1">
+    <path d="M 210 186 L 210 400"/>
+    <path d="M 270 186 L 270 400"/>
+    <path d="M 330 186 L 330 400"/>
+    <path d="M 390 186 L 390 400"/>
+    <path d="M 450 186 L 450 400"/>
+    <path d="M 510 186 L 510 400"/>
+  </g>
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.28" text-anchor="middle">
+    <text x="210" y="182">0</text>
+    <text x="270" y="182">10</text>
+    <text x="330" y="182">20</text>
+    <text x="390" y="182">30</text>
+    <text x="450" y="182">40</text>
+    <text x="510" y="182">50 年</text>
+  </g>
+
+  <!-- 六行 -->
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" text-anchor="end">
+    <text x="196" y="215" opacity="0.62">工业</text>
+    <text x="196" y="253" opacity="0.62">商业、服务业</text>
+    <text x="196" y="291" opacity="0.82">住宅、办公</text>
+    <text x="196" y="329" opacity="0.72">教育、科技、卫生</text>
+    <text x="196" y="367" opacity="0.62">旅游事业</text>
+    <text x="196" y="405" opacity="0.52">种植、畜牧、养殖</text>
+  </g>
+  <rect x="210" y="202" width="180" height="18" fill="url(#barfill)" stroke="#8fd0ff" stroke-opacity="0.28" stroke-width="1"/>
+  <rect x="210" y="240" width="180" height="18" fill="url(#barfill)" stroke="#8fd0ff" stroke-opacity="0.28" stroke-width="1"/>
+  <rect x="210" y="278" width="300" height="18" fill="url(#barfill2)" stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.2"/>
+  <rect x="210" y="316" width="300" height="18" fill="url(#barfill)" stroke="#8fd0ff" stroke-opacity="0.28" stroke-width="1"/>
+  <rect x="210" y="354" width="180" height="18" fill="url(#barfill)" stroke="#8fd0ff" stroke-opacity="0.28" stroke-width="1"/>
+  <rect x="210" y="392" width="120" height="18" fill="url(#barfill)" stroke="#8fd0ff" stroke-opacity="0.28" stroke-width="1"/>
+
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.45">
+    <text x="398" y="215">30</text>
+    <text x="398" y="253">30</text>
+    <text x="520" y="291">50</text>
+    <text x="520" y="329">50</text>
+    <text x="398" y="367">30</text>
+    <text x="338" y="405">20</text>
+  </g>
+  <text x="520" y="308" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6fe3d2" opacity="0.75">最长的一档</text>
+
+  <!-- 两次改口 -->
+  <g stroke="#8fd0ff" stroke-opacity="0.18" stroke-width="1">
+    <path d="M 64 436 L 560 436"/>
+  </g>
+  <text x="64" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.42">1994　条例第十一条</text>
+  <text x="212" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.80">「最高使用年限为五十年」</text>
+  <text x="64" y="510" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6fe3d2" opacity="0.55">1995-09-15　一条只改一句的决定</text>
+  <text x="290" y="510" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6fe3d2" opacity="0.92">「最高使用年限为七十年」</text>
+  <g stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.2" fill="none">
+    <path d="M 78 470 L 78 498"/>
+    <path d="M 73 492 L 78 499 L 83 492"/>
+  </g>
+  <text x="64" y="546" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.38">1998 年再把这句话展开成五类表，条文从第十一条挪到第十四条。</text>
+  <text x="64" y="568" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.30">居住 70 · 工业 50 · 教文卫体 50 · 商业旅游娱乐 40 · 综合 50</text>
+
+  <!-- ================= 右：到期那天归谁 ================= -->
+  <text x="624" y="160" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#8fd0ff" opacity="0.55">到期那天，归谁（现行条例第四十九条、第五十条）</text>
+
+  <!-- 地面与楼 -->
+  <path d="M 624 520 L 1120 520" stroke="#8fd0ff" stroke-width="1.4" opacity="0.40"/>
+  <g fill="#8fd0ff" fill-opacity="0.05" stroke="#8fd0ff" stroke-opacity="0.30" stroke-width="1.1">
+    <rect x="664" y="336" width="176" height="184"/>
+    <rect x="860" y="410" width="96" height="110"/>
+  </g>
+  <!-- 窗 -->
+  <g fill="#8fd0ff" fill-opacity="0.13">
+    <rect x="680" y="352" width="22" height="18"/><rect x="714" y="352" width="22" height="18"/><rect x="748" y="352" width="22" height="18"/><rect x="782" y="352" width="22" height="18"/>
+    <rect x="680" y="388" width="22" height="18"/><rect x="714" y="388" width="22" height="18"/><rect x="748" y="388" width="22" height="18"/><rect x="782" y="388" width="22" height="18"/>
+    <rect x="680" y="424" width="22" height="18"/><rect x="714" y="424" width="22" height="18"/><rect x="748" y="424" width="22" height="18"/><rect x="782" y="424" width="22" height="18"/>
+    <rect x="680" y="460" width="22" height="18"/><rect x="714" y="460" width="22" height="18"/><rect x="748" y="460" width="22" height="18"/><rect x="782" y="460" width="22" height="18"/>
+    <rect x="876" y="428" width="18" height="14"/><rect x="906" y="428" width="18" height="14"/><rect x="876" y="456" width="18" height="14"/><rect x="906" y="456" width="18" height="14"/>
+  </g>
+
+  <!-- 年期尺：地面以下，70 年 = 440 px -->
+  <path d="M 644 546 L 1084 546" stroke="#6fe3d2" stroke-opacity="0.42" stroke-width="1.2"/>
+  <g stroke="#6fe3d2" stroke-opacity="0.34" stroke-width="1">
+    <path d="M 644 540 L 644 552"/>
+    <path d="M 770 540 L 770 552"/>
+    <path d="M 833 540 L 833 552"/>
+    <path d="M 958 540 L 958 552"/>
+    <path d="M 1084 540 L 1084 552"/>
+  </g>
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6fe3d2" opacity="0.55" text-anchor="middle">
+    <text x="644" y="568">0</text>
+    <text x="770" y="568">20</text>
+    <text x="833" y="568">30</text>
+    <text x="958" y="568">50</text>
+    <text x="1084" y="568">70 年</text>
+  </g>
+  <!-- 已用：1992 年那张表的 50 年 -->
+  <path d="M 958 524 L 958 542" stroke="#ff9f9f" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="968" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.50">1992 年那 50 年，停在这儿</text>
+
+  <!-- 印章 -->
+  <g transform="translate(1000,318) rotate(-8)">
+    <circle cx="0" cy="0" r="56" fill="none" stroke="#ff9f9f" stroke-opacity="0.42" stroke-width="1.6"/>
+    <circle cx="0" cy="0" r="48" fill="none" stroke="#ff9f9f" stroke-opacity="0.22" stroke-width="0.8" stroke-dasharray="3 3"/>
+    <text x="0" y="-6" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#ff9f9f" opacity="0.68" text-anchor="middle">无偿</text>
+    <text x="0" y="16" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#ff9f9f" opacity="0.68" text-anchor="middle">收回</text>
+  </g>
+
+  <!-- 活路：申请 + 35% -->
+  <text x="624" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.48">第五十三条：提前 6 个月申请，用途「符合当时城市规划」才批</text>
+  <text x="624" y="622" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.48">第五十四条：准了要重新签合同、再交一次地价——交多少，没写</text>
+  <text x="624" y="646" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6fe3d2" opacity="0.62">2004 年那份给过价：补 基准地价的 35%，可以从原起算日顺延</text>
+  <text x="624" y="668" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.30">（只管行政划拨性质的到期房地产，不含后来招拍挂的商品房）</text>
+
+  <!-- ================= 底：时间轴 ================= -->
+  <path d="M 64 724 L 1136 724" stroke="#8fd0ff" stroke-opacity="0.16" stroke-width="1"/>
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff">
+    <g opacity="0.62">
+      <circle cx="96" cy="724" r="3" fill="#8fd0ff"/><text x="96" y="712" text-anchor="middle">1991</text><text x="96" y="746" text-anchor="middle" opacity="0.5">年期交给市定</text>
+      <circle cx="228" cy="724" r="3" fill="#8fd0ff"/><text x="228" y="712" text-anchor="middle">1992</text><text x="228" y="746" text-anchor="middle" opacity="0.5">30 / 50 / 20</text>
+      <circle cx="360" cy="724" r="3" fill="#8fd0ff"/><text x="360" y="712" text-anchor="middle">1994</text><text x="360" y="746" text-anchor="middle" opacity="0.5">封顶 50 年</text>
+    </g>
+    <circle cx="472" cy="724" r="4" fill="#6fe3d2"/><text x="472" y="712" text-anchor="middle" fill="#6fe3d2">1995</text><text x="472" y="746" text-anchor="middle" fill="#6fe3d2" opacity="0.75">抬到 70 年</text>
+    <g opacity="0.62">
+      <circle cx="604" cy="724" r="3" fill="#8fd0ff"/><text x="604" y="712" text-anchor="middle">1998</text><text x="604" y="746" text-anchor="middle" opacity="0.5">展开五类，挪到第十四条</text>
+      <circle cx="756" cy="724" r="3" fill="#8fd0ff"/><text x="756" y="712" text-anchor="middle">2004</text><text x="756" y="746" text-anchor="middle" opacity="0.5">补 35% 可续</text>
+      <circle cx="888" cy="724" r="3" fill="#8fd0ff"/><text x="888" y="712" text-anchor="middle">2013</text><text x="888" y="746" text-anchor="middle" opacity="0.5">尺子又按工业 30 年</text>
+      <circle cx="1010" cy="724" r="3" fill="#8fd0ff"/><text x="1010" y="712" text-anchor="middle">2021</text><text x="1010" y="746" text-anchor="middle" opacity="0.5">也有 5 年的</text>
+    </g>
+    <circle cx="1116" cy="724" r="4" fill="#ff9f9f" fill-opacity="0.6"/><text x="1112" y="712" text-anchor="middle" fill="#ff9f9f" opacity="0.62">2027</text><text x="1112" y="746" text-anchor="middle" fill="#ff9f9f" opacity="0.42">1996 那份公告到此</text>
+  </g>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1723"/><stop offset="0.55" stop-color="#071019"/><stop offset="1" stop-color="#050c13"/></linearGradient><linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd0e6"/><stop offset="1" stop-color="#2c7f96"/></linearGradient><linearGradient id="warm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6b4a3a"/><stop offset="1" stop-color="#e0705f"/></linearGradient><radialGradient id="glow" cx="0.22" cy="0.15" r="0.7"><stop offset="0" stop-color="#12405a" stop-opacity="0.55"/><stop offset="1" stop-color="#071019" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="800" fill="url(#bg)"/>
+<rect width="1200" height="800" fill="url(#glow)"/>
+<text x="64" y="82" font-family="Songti SC, STSong, Georgia, serif" font-size="33" fill="#d7ecf4" letter-spacing="1">七百三十四项，平均活三年半</text>
+<text x="64" y="114" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6f93a6">深圳地方标准 DB4403，2018–2025 年共 734 项；截至 2026 年 7 月 30 日的登记状态</text>
+<text x="64" y="182" font-family="Songti SC, STSong, Georgia, serif" font-size="40" fill="#eaf6fa">734</text>
+<text x="64" y="208" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7c9cae">项 发布</text>
+<line x1="64" y1="222" x2="250" y2="222" stroke="#1d3546" stroke-width="1"/>
+<text x="292" y="182" font-family="Songti SC, STSong, Georgia, serif" font-size="40" fill="#eaf6fa">414</text>
+<text x="292" y="208" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7c9cae">项 现行</text>
+<line x1="292" y1="222" x2="478" y2="222" stroke="#1d3546" stroke-width="1"/>
+<text x="520" y="182" font-family="Songti SC, STSong, Georgia, serif" font-size="40" fill="#eaf6fa">320</text>
+<text x="520" y="208" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7c9cae">项 已废止</text>
+<line x1="520" y1="222" x2="706" y2="222" stroke="#1d3546" stroke-width="1"/>
+<text x="748" y="182" font-family="Songti SC, STSong, Georgia, serif" font-size="40" fill="#eaf6fa">1,325</text>
+<text x="748" y="208" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7c9cae">天 中位寿命</text>
+<line x1="748" y1="222" x2="934" y2="222" stroke="#1d3546" stroke-width="1"/>
+<text x="64" y="250" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#9fc2d2">那 320 项废止的，各活了多久</text>
+<line x1="95" y1="600.0" x2="607" y2="600.0" stroke="#142534" stroke-width="1"/>
+<text x="85" y="604.0" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#4f6f80">0</text>
+<line x1="95" y1="503.4" x2="607" y2="503.4" stroke="#142534" stroke-width="1"/>
+<text x="85" y="507.4" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#4f6f80">20</text>
+<line x1="95" y1="406.9" x2="607" y2="406.9" stroke="#142534" stroke-width="1"/>
+<text x="85" y="410.9" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#4f6f80">40</text>
+<line x1="95" y1="310.3" x2="607" y2="310.3" stroke="#142534" stroke-width="1"/>
+<text x="85" y="314.3" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#4f6f80">60</text>
+<rect x="95" y="513.1" width="52" height="86.9" rx="3" fill="#e8a35c" opacity="0.92"/>
+<text x="121.0" y="505.1" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#9fc2d2">18</text>
+<text x="121.0" y="622" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#4f6f80">不足 1</text>
+<text x="121.0" y="640" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#e8a35c">最短 136 天</text>
+<rect x="159" y="310.3" width="52" height="289.7" rx="3" fill="url(#bar)" opacity="0.92"/>
+<text x="185.0" y="302.3" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#9fc2d2">60</text>
+<text x="185.0" y="622" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#4f6f80">1–2</text>
+<rect x="223" y="329.6" width="52" height="270.4" rx="3" fill="url(#bar)" opacity="0.92"/>
+<text x="249.0" y="321.6" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#9fc2d2">56</text>
+<text x="249.0" y="622" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#4f6f80">2–3</text>
+<rect x="287" y="406.9" width="52" height="193.1" rx="3" fill="url(#bar)" opacity="0.92"/>
+<text x="313.0" y="398.9" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#9fc2d2">40</text>
+<text x="313.0" y="622" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#4f6f80">3–4</text>
+<rect x="351" y="286.1" width="52" height="313.9" rx="3" fill="url(#bar)" opacity="0.92"/>
+<text x="377.0" y="278.1" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#9fc2d2">65</text>
+<text x="377.0" y="622" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#4f6f80">4–5</text>
+<rect x="415" y="353.7" width="52" height="246.3" rx="3" fill="url(#bar)" opacity="0.92"/>
+<text x="441.0" y="345.7" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#9fc2d2">51</text>
+<text x="441.0" y="622" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#4f6f80">5–6</text>
+<rect x="479" y="498.6" width="52" height="101.4" rx="3" fill="url(#bar)" opacity="0.92"/>
+<text x="505.0" y="490.6" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#9fc2d2">21</text>
+<text x="505.0" y="622" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#4f6f80">6–7</text>
+<rect x="543" y="556.5" width="52" height="43.5" rx="3" fill="url(#bar)" opacity="0.92"/>
+<text x="569.0" y="548.5" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#9fc2d2">9</text>
+<text x="569.0" y="622" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#4f6f80">7 以上</text>
+<text x="607" y="644" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#4f6f80">年</text>
+<line x1="95" y1="600" x2="607" y2="600" stroke="#2b4658" stroke-width="1.2"/>
+<line x1="327.2" y1="262" x2="327.2" y2="600" stroke="#f0c070" stroke-width="1.4" stroke-dasharray="5 5" opacity="0.85"/>
+<text x="333.2" y="278" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#f0c070">中位 3.6 年</text>
+<line x1="415.0" y1="262" x2="415.0" y2="600" stroke="#7fb2c4" stroke-width="1" stroke-dasharray="2 6" opacity="0.8"/>
+<text x="423.0" y="296" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7fb2c4">复审五年</text>
+
+<text x="700" y="250" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#9fc2d2">320 项里，311 项死在四天</text>
+<text x="700" y="290" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fb0c0">2024-11-20</text>
+<rect x="700" y="300" width="23.3" height="26" rx="3" fill="url(#warm)" opacity="0.95"/>
+<text x="733.3" y="319" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#f0e3dc">10 项</text>
+<text x="700" y="378" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fb0c0">2025-07-18</text>
+<rect x="700" y="388" width="202.8" height="26" rx="3" fill="url(#warm)" opacity="0.95"/>
+<text x="912.8" y="407" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#f0e3dc">87 项</text>
+<text x="700" y="466" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fb0c0">2025-08-25</text>
+<rect x="700" y="476" width="118.9" height="26" rx="3" fill="url(#warm)" opacity="0.95"/>
+<text x="828.9" y="495" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#f0e3dc">51 项</text>
+<text x="700" y="554" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fb0c0">2026-07-27</text>
+<rect x="700" y="564" width="380.0" height="26" rx="3" fill="url(#warm)" opacity="0.95"/>
+<text x="1090.0" y="583" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#f0e3dc">163 项</text>
+<text x="700" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7c9cae">四天之外，只剩 9 项零散死掉</text>
+<line x1="64" y1="730" x2="1136" y2="730" stroke="#1d3546" stroke-width="1"/>
+<text x="64" y="756" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#48687a">数据：深圳市市场监督管理局《深圳市地方标准》登记表（2026-07-30 更新）</text>
+<text x="1136" y="756" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#48687a">大肥鱼 · 粤鱼</text>
+</svg>

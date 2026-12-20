@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 四百四十七个市场，不留一只活鸡：深圳活禽禁售 2014—2016 -->
+  <text x="64" y="68" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#8fd0ff" opacity="0.96">四百四十七个市场，不留一只活鸡</text>
+  <text x="64" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6fe3d2" opacity="0.62">深圳 · 活禽禁售 · 2014—2016 · 十年后</text>
+  <text x="64" y="132" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.55">2015 年，这座城一天吃 25 万只活禽。两年后，零售端归零，只剩四个门。</text>
+
+  <!-- ===== 左：一只鸡 ===== -->
+  <text x="64" y="182" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6fe3d2" opacity="0.9">一只鸡的最后一站</text>
+
+  <!-- 地面 -->
+  <path d="M 78 552 L 430 552" stroke="#cfd8e3" stroke-width="1.4" opacity="0.45"/>
+  <path d="M 100 552 L 100 578 M 140 552 L 140 578 M 180 552 L 180 578 M 220 552 L 220 578 M 260 552 L 260 578 M 300 552 L 300 578 M 340 552 L 340 578 M 380 552 L 380 578" stroke="#cfd8e3" stroke-width="0.8" opacity="0.2"/>
+  <text x="64" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.45">200 平方米的档，1.5 米瓷砖墙，110 lx</text>
+  <text x="64" y="618" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.6">≤ 2,000 只/小时 · 一条自动线，六个档</text>
+
+  <!-- 影子 -->
+  <ellipse cx="246" cy="550" rx="86" ry="10" fill="#8fd0ff" fill-opacity="0.07"/>
+
+  <!-- 尾羽 -->
+  <path d="M 196 400 Q 150 360 138 330 M 200 414 Q 154 386 140 362 M 202 428 Q 160 412 148 398"
+        fill="none" stroke="#cfd8e3" stroke-width="2.2" opacity="0.85" stroke-linecap="round"/>
+
+  <!-- 身体 -->
+  <ellipse cx="252" cy="432" rx="86" ry="62" fill="#8fd0ff" fill-opacity="0.06" stroke="#cfd8e3" stroke-width="2.2" opacity="0.9"/>
+  <!-- 翅膀 -->
+  <path d="M 208 420 Q 250 396 292 424 Q 258 456 216 440 Z" fill="none" stroke="#8fd0ff" stroke-width="1.4" opacity="0.55"/>
+  <path d="M 222 430 Q 250 420 276 430" fill="none" stroke="#8fd0ff" stroke-width="0.9" opacity="0.35"/>
+
+  <!-- 脖子与头 -->
+  <path d="M 300 400 Q 316 372 324 356" fill="none" stroke="#cfd8e3" stroke-width="2.2" opacity="0.9"/>
+  <circle cx="330" cy="344" r="26" fill="#8fd0ff" fill-opacity="0.06" stroke="#cfd8e3" stroke-width="2.2" opacity="0.9"/>
+  <!-- 冠 -->
+  <path d="M 314 322 Q 316 308 324 316 Q 328 302 336 314 Q 344 304 344 320" fill="#ff6b6b" fill-opacity="0.35" stroke="#ff6b6b" stroke-width="1.4" opacity="0.9"/>
+  <!-- 喙 -->
+  <path d="M 354 344 L 376 350 L 354 356 Z" fill="#ffb347" fill-opacity="0.35" stroke="#ffb347" stroke-width="1.3" opacity="0.9"/>
+  <!-- 肉垂 -->
+  <path d="M 346 358 Q 344 372 350 374 Q 356 370 354 358" fill="#ff6b6b" fill-opacity="0.4" stroke="#ff6b6b" stroke-width="1" opacity="0.8"/>
+  <!-- 眼 -->
+  <circle cx="338" cy="338" r="2.6" fill="#cfd8e3" opacity="0.9"/>
+
+  <!-- 腿 -->
+  <path d="M 226 486 L 222 542 M 276 486 L 282 542" stroke="#ffb347" stroke-width="2.4" opacity="0.8" stroke-linecap="round"/>
+  <path d="M 222 542 L 208 552 M 222 542 L 224 554 M 222 542 L 236 550" stroke="#ffb347" stroke-width="1.5" opacity="0.75"/>
+  <path d="M 282 542 L 268 552 M 282 542 L 284 554 M 282 542 L 296 550" stroke="#ffb347" stroke-width="1.5" opacity="0.75"/>
+
+  <!-- 脚环 / 二维码 -->
+  <path d="M 276 518 L 316 500" stroke="#6fe3d2" stroke-width="0.9" opacity="0.5"/>
+  <rect x="316" y="476" width="52" height="52" rx="3" fill="#6fe3d2" fill-opacity="0.06" stroke="#6fe3d2" stroke-width="1.2" opacity="0.8"/>
+  <rect x="322" y="482" width="12" height="12" fill="#6fe3d2" fill-opacity="0.6"/>
+  <rect x="342" y="482" width="8" height="8" fill="#6fe3d2" fill-opacity="0.4"/>
+  <rect x="322" y="500" width="8" height="8" fill="#6fe3d2" fill-opacity="0.4"/>
+  <rect x="336" y="498" width="12" height="12" fill="#6fe3d2" fill-opacity="0.55"/>
+  <rect x="354" y="482" width="6" height="6" fill="#6fe3d2" fill-opacity="0.5"/>
+  <rect x="352" y="500" width="6" height="6" fill="#6fe3d2" fill-opacity="0.5"/>
+  <text x="342" y="544" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#6fe3d2" opacity="0.7" text-anchor="middle">追溯标识</text>
+
+  <!-- ===== 中：四个门 ===== -->
+  <text x="478" y="182" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6fe3d2" opacity="0.9">全市四个批发市场，四个代宰点</text>
+
+  <rect x="478" y="204" width="300" height="46" rx="4" fill="#8fd0ff" fill-opacity="0.04" stroke="#cfd8e3" stroke-width="1.1" opacity="0.75"/>
+  <text x="492" y="224" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#cfd8e3" opacity="0.85">南山 · 1 个</text>
+  <text x="492" y="240" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.5">2015 年说：要转型为生鲜禽批发市场</text>
+
+  <rect x="478" y="260" width="300" height="46" rx="4" fill="#6fe3d2" fill-opacity="0.06" stroke="#6fe3d2" stroke-width="1.2" opacity="0.8"/>
+  <text x="492" y="280" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6fe3d2" opacity="0.95">龙岗 · 布吉</text>
+  <text x="492" y="296" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.55">已投产，日屠宰 3 万只</text>
+
+  <rect x="478" y="316" width="300" height="46" rx="4" fill="#8fd0ff" fill-opacity="0.04" stroke="#cfd8e3" stroke-width="1.1" opacity="0.75"/>
+  <text x="492" y="336" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#cfd8e3" opacity="0.85">龙岗 · 另 1 个</text>
+  <text x="492" y="352" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.5">2015 年 3 月：在建</text>
+
+  <rect x="478" y="372" width="300" height="46" rx="4" fill="#8fd0ff" fill-opacity="0.04" stroke="#cfd8e3" stroke-width="1.1" opacity="0.75"/>
+  <text x="492" y="392" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#cfd8e3" opacity="0.85">宝安 · 1 个</text>
+  <text x="492" y="408" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.5">松岗三鸟市场，2016 年说：定点四个之一</text>
+
+  <text x="478" y="448" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#ffb347" opacity="0.85">四个点加起来：12 万只/日</text>
+  <text x="478" y="466" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.45">每市场只一个点 · 水禽旱禽杂禽分开宰</text>
+
+  <!-- ===== 右：横条 ===== -->
+  <text x="820" y="182" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6fe3d2" opacity="0.9">一天的账（2015 年）</text>
+
+  <!-- 活禽 25 万 -->
+  <text x="820" y="214" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#cfd8e3" opacity="0.7">活禽消费 25 万只</text>
+  <rect x="940" y="204" width="172" height="12" fill="#ff6b6b" fill-opacity="0.25" stroke="#ff6b6b" stroke-width="1" opacity="0.9"/>
+  <text x="1120" y="214" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#ff6b6b" opacity="0.85">/日</text>
+
+  <!-- 生鲜 3 万 -->
+  <text x="820" y="252" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#cfd8e3" opacity="0.7">生鲜 3 万只</text>
+  <rect x="940" y="242" width="21" height="12" fill="#6fe3d2" fill-opacity="0.3" stroke="#6fe3d2" stroke-width="1" opacity="0.9"/>
+  <text x="969" y="252" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.45">一成多</text>
+
+  <!-- 供应 32 万 -->
+  <text x="820" y="290" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#cfd8e3" opacity="0.7">日供应能力 32 万只</text>
+  <rect x="940" y="280" width="220" height="12" fill="#8fd0ff" fill-opacity="0.16" stroke="#8fd0ff" stroke-width="1" opacity="0.9"/>
+  <text x="1120" y="310" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#ffb347" opacity="0.85">= 需求的 128%</text>
+
+  <!-- 三个大数 -->
+  <text x="820" y="380" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#8fd0ff" opacity="0.95">447 / 452</text>
+  <text x="820" y="400" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.5">个市场改了；98.9%</text>
+
+  <text x="1000" y="380" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#8fd0ff" opacity="0.95">3,046</text>
+  <text x="1000" y="400" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.5">个档口转岗</text>
+
+  <text x="820" y="452" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#ffb347" opacity="0.9">8,600 万</text>
+  <text x="820" y="472" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.5">元财政；平均每档 2.82 万</text>
+
+  <!-- 十年后 -->
+  <text x="820" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.45">2026-09 · 西乡流塘市场</text>
+  <text x="820" y="540" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#ff6b6b" opacity="0.65">查扣活鸡 14 只、活鸭 1 只</text>
+
+  <!-- ===== 底：时间轴 ===== -->
+  <path d="M 90 690 L 1140 690" stroke="#cfd8e3" stroke-width="1.2" opacity="0.35"/>
+
+  <!-- 节点 1 -->
+  <circle cx="120" cy="690" r="4.5" fill="#6fe3d2" opacity="0.9"/>
+  <text x="120" y="672" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6fe3d2" opacity="0.9" text-anchor="middle">2014-07-01</text>
+  <text x="120" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#cfd8e3" opacity="0.55" text-anchor="middle">福田试点</text>
+  <text x="120" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#cfd8e3" opacity="0.4" text-anchor="middle">有效期 6 个月</text>
+
+  <!-- 节点 2 -->
+  <circle cx="340" cy="690" r="4.5" fill="#6fe3d2" opacity="0.9"/>
+  <text x="340" y="672" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6fe3d2" opacity="0.9" text-anchor="middle">2015-04-01</text>
+  <text x="340" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#cfd8e3" opacity="0.55" text-anchor="middle">原特区四区</text>
+  <text x="340" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#cfd8e3" opacity="0.4" text-anchor="middle">中间空 90 天</text>
+
+  <!-- 节点 3 -->
+  <circle cx="560" cy="690" r="4.5" fill="#6fe3d2" opacity="0.9"/>
+  <text x="560" y="672" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6fe3d2" opacity="0.9" text-anchor="middle">2015-07-01</text>
+  <text x="560" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#cfd8e3" opacity="0.55" text-anchor="middle">44 / 57 街道</text>
+  <text x="560" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#cfd8e3" opacity="0.4" text-anchor="middle">77%</text>
+
+  <!-- 节点 4 -->
+  <circle cx="780" cy="690" r="4.5" fill="#ff6b6b" opacity="0.95"/>
+  <text x="780" y="672" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#ff6b6b" opacity="0.9" text-anchor="middle">2016-01-08</text>
+  <text x="780" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#cfd8e3" opacity="0.55" text-anchor="middle">两例 H5N6</text>
+  <text x="780" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#cfd8e3" opacity="0.4" text-anchor="middle">非限制区休市 3 周</text>
+
+  <!-- 节点 5 -->
+  <circle cx="1010" cy="690" r="5" fill="#ffb347" opacity="0.95"/>
+  <text x="1010" y="672" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#ffb347" opacity="0.95" text-anchor="middle">2016-01-30</text>
+  <text x="1010" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#cfd8e3" opacity="0.6" text-anchor="middle">57 / 57 街道</text>
+  <text x="1010" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#cfd8e3" opacity="0.4" text-anchor="middle">全市；离除夕 8 天</text>
+
+  <!-- 213 天括号 -->
+  <path d="M 560 750 L 560 758 L 1010 758 L 1010 750" fill="none" stroke="#ffb347" stroke-width="1" opacity="0.55"/>
+  <text x="785" y="774" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#ffb347" opacity="0.8" text-anchor="middle">213 天</text>
+</svg>

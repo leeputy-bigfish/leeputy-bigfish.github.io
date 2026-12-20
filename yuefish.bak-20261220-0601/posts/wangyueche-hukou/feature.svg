@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#fbf8f1"/>
+<rect x="14" y="14" width="1172" height="772" fill="none" stroke="#1d1d1b" stroke-width="0.8" opacity="0.18"/>
+<text x="44" y="58" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="30" fill="#1d1d1b" font-weight="bold" letter-spacing="0.5">删掉「本市户籍」，删了两次</text>
+<text x="46" y="86" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="12.5" fill="#2b6f6a">深圳市网约车办法（令第 291/324/342/371 号）· 四个版本 · 2016—2026</text>
+<text x="46" y="106" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="11.5" fill="#6b6b63">车：纯电动、轴距 2,650 毫米、注册不满 2 年——快十年没动。人：先删条件，再删字段。</text>
+<line x1="40" y1="120" x2="1160" y2="120" stroke="#1d1d1b" stroke-width="0.8" opacity="0.25"/>
+<text x="44" y="152" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="16" fill="#1d1d1b" font-weight="bold">车</text>
+<text x="76" y="152" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="11" fill="#6b6b63">第十四条 · 三条硬杠没动</text>
+<path d="M 92 306 L 92 286 L 108 272 L 150 266 L 190 214 L 330 214 L 382 264 L 486 272 L 510 288 L 510 306 Z" fill="none" stroke="#1d1d1b" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M 160 264 L 196 222 L 258 222 L 258 264 Z" fill="none" stroke="#1d1d1b" stroke-width="1.5"/>
+<path d="M 268 264 L 268 222 L 324 222 L 360 264 Z" fill="none" stroke="#1d1d1b" stroke-width="1.5"/>
+<line x1="263" y1="222" x2="263" y2="264" stroke="#1d1d1b" stroke-width="1.5"/>
+<circle cx="166" cy="306" r="27" fill="#fbf8f1" stroke="#1d1d1b" stroke-width="2.2"/>
+<circle cx="166" cy="306" r="11" fill="none" stroke="#1d1d1b" stroke-width="1.4"/>
+<circle cx="438" cy="306" r="27" fill="#fbf8f1" stroke="#1d1d1b" stroke-width="2.2"/>
+<circle cx="438" cy="306" r="11" fill="none" stroke="#1d1d1b" stroke-width="1.4"/>
+<path d="M 500 280 q 8 2 8 8" fill="none" stroke="#1d1d1b" stroke-width="1.4"/>
+<line x1="92" y1="282" x2="104" y2="282" stroke="#1d1d1b" stroke-width="1.4"/>
+<path d="M 98 184 l 18 0 l 0 8 l -4 0 l 0 8 l -10 0 l 0 -8 l -4 0 z" fill="none" stroke="#2b6f6a" stroke-width="1.3"/>
+<text x="124" y="196" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="11" fill="#2b6f6a">纯电动</text>
+<line x1="139" y1="360" x2="465" y2="360" stroke="#b4532a" stroke-width="1.2"/>
+<line x1="139" y1="352" x2="139" y2="368" stroke="#b4532a" stroke-width="1.2"/>
+<line x1="465" y1="352" x2="465" y2="368" stroke="#b4532a" stroke-width="1.2"/>
+<rect x="252" y="348" width="100" height="24" fill="#fbf8f1"/>
+<text x="302" y="365" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="14" fill="#b4532a" text-anchor="middle">2,650 mm</text>
+<text x="302" y="392" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="10.5" fill="#6b6b63" text-anchor="middle">轴距（示意，不是比例尺）</text>
+<rect x="60" y="420" width="42.599999999999994" height="27" rx="13" fill="none" stroke="#2b6f6a" stroke-width="1.2"/>
+<text x="81.3" y="438" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="11" fill="#2b6f6a" text-anchor="middle">纯电动</text>
+<rect x="114.6" y="420" width="124.6" height="27" rx="13" fill="none" stroke="#2b6f6a" stroke-width="1.2"/>
+<text x="176.89999999999998" y="438" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="11" fill="#2b6f6a" text-anchor="middle">轴距 ≥ 2,650 mm</text>
+<rect x="251.2" y="420" width="108.19999999999999" height="27" rx="13" fill="none" stroke="#2b6f6a" stroke-width="1.2"/>
+<text x="305.29999999999995" y="438" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="11" fill="#2b6f6a" text-anchor="middle">注册 &lt; 2 年</text>
+<text x="60" y="480" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="11.5" fill="#6b6b63">运输证到「注册之日满 8 年」；行驶 60 万公里强制报废。</text>
+<text x="60" y="502" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="11.5" fill="#6b6b63">2016 版还给燃油车留过一道门：轴距 2,700 mm、排量 1,750 ml，</text>
+<text x="60" y="522" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="11.5" fill="#6b6b63">开到 2020-12-31。2019 版整段删了，提前 396 天。</text>
+<text x="620" y="152" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="16" fill="#1d1d1b" font-weight="bold">人</text>
+<text x="652" y="152" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="11" fill="#6b6b63">一张审核表，删了两次</text>
+<rect x="620" y="170" width="528" height="300" fill="#fffdf7" stroke="#1d1d1b" stroke-width="1" opacity="0.95"/>
+<rect x="620" y="170" width="528" height="34" fill="#1d1d1b" opacity="0.06"/>
+<text x="638" y="192" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="11.5" fill="#1d1d1b" font-weight="bold">申请《网络预约出租汽车驾驶员证》· 审核表（示意）</text>
+<line x1="620" y1="204" x2="1148" y2="204" stroke="#1d1d1b" stroke-width="0.6" opacity="0.3"/>
+<rect x="640" y="218" width="14" height="14" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="668" y="232" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="15" fill="#6b6b63">① 具有本市户籍或居住证</text>
+<line x1="668" y1="227" x2="840.5" y2="227" stroke="#a63a2b" stroke-width="1.6" opacity="0.85"/>
+<text x="1128" y="232" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="10.5" fill="#b4532a" text-anchor="end">2022-03-03 删条件</text>
+<line x1="632" y1="256" x2="1136" y2="256" stroke="#1d1d1b" stroke-width="0.5" opacity="0.12"/>
+<rect x="640" y="280" width="14" height="14" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="668" y="294" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="15" fill="#6b6b63">② 户籍和本市居住证信息</text>
+<line x1="668" y1="289" x2="840.5" y2="289" stroke="#a63a2b" stroke-width="1.6" opacity="0.85"/>
+<text x="1128" y="294" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="10.5" fill="#b4532a" text-anchor="end">2026-09-10 删字段</text>
+<line x1="632" y1="318" x2="1136" y2="318" stroke="#1d1d1b" stroke-width="0.5" opacity="0.12"/>
+<rect x="640" y="342" width="14" height="14" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<path d="M 643 349 l 4 5 l 8 -9" fill="none" stroke="#2b6f6a" stroke-width="1.8"/>
+<text x="668" y="356" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="15" fill="#1d1d1b">身份信息</text>
+<text x="1128" y="356" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="10.5" fill="#2b6f6a" text-anchor="end">保留</text>
+<text x="640" y="436" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="11" fill="#a63a2b">政策解读：「此外……个别文字表述进行修改完善。」</text>
+<text x="640" y="456" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="10.5" fill="#6b6b63">特区条例第二十六条本来就无户籍一条，另有「年龄未超过 65 周岁」。</text>
+<text x="44" y="560" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="13" fill="#1d1d1b" font-weight="bold">四个版本</text>
+<line x1="90" y1="610" x2="1110" y2="610" stroke="#1d1d1b" stroke-width="1" opacity="0.5"/>
+<circle cx="136.7" cy="610" r="5" fill="#fbf8f1" stroke="#1d1d1b" stroke-width="1.6"/>
+<text x="136.7" y="592" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="11" fill="#1d1d1b" text-anchor="middle" font-weight="bold">令 291</text>
+<text x="136.7" y="632" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="10.5" fill="#6b6b63" text-anchor="middle">2016-12-28</text>
+<text x="136.7" y="650" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="10.5" fill="#b4532a" text-anchor="middle">立规矩</text>
+<circle cx="416.0" cy="610" r="5" fill="#fbf8f1" stroke="#1d1d1b" stroke-width="1.6"/>
+<text x="416.0" y="592" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="11" fill="#1d1d1b" text-anchor="middle" font-weight="bold">令 324</text>
+<text x="416.0" y="632" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="10.5" fill="#6b6b63" text-anchor="middle">2019-12-01</text>
+<text x="416.0" y="650" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="10.5" fill="#b4532a" text-anchor="middle">删燃油过渡</text>
+<circle cx="630.5" cy="610" r="5" fill="#fbf8f1" stroke="#1d1d1b" stroke-width="1.6"/>
+<text x="630.5" y="592" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="11" fill="#1d1d1b" text-anchor="middle" font-weight="bold">令 342</text>
+<text x="630.5" y="632" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="10.5" fill="#6b6b63" text-anchor="middle">2022-03-03</text>
+<text x="630.5" y="650" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="10.5" fill="#b4532a" text-anchor="middle">删户籍条件</text>
+<circle cx="1061.4" cy="610" r="5" fill="#fbf8f1" stroke="#1d1d1b" stroke-width="1.6"/>
+<text x="1061.4" y="592" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="11" fill="#1d1d1b" text-anchor="middle" font-weight="bold">令 371</text>
+<text x="1061.4" y="632" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="10.5" fill="#6b6b63" text-anchor="middle">2026-09-10</text>
+<text x="1061.4" y="650" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="10.5" fill="#b4532a" text-anchor="middle">删罚则</text>
+<rect x="416.0" y="604" width="214.5" height="12" fill="#b4532a" opacity="0.10"/>
+<line x1="40" y1="672" x2="1160" y2="672" stroke="#1d1d1b" stroke-width="0.6" opacity="0.2"/>
+<text x="44" y="700" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="10.5" fill="#6b6b63">罚则条款</text>
+<text x="44" y="726" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="16" fill="#1d1d1b" font-weight="bold">9 条 → 4 条</text>
+<text x="44" y="745" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="9.8" fill="#9a9486">2019 版 48—56；2026 版 47—50</text>
+<text x="420" y="700" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="10.5" fill="#6b6b63">平台无证经营</text>
+<text x="420" y="726" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="16" fill="#1d1d1b" font-weight="bold">1—3 万 → 3—10 万</text>
+<text x="420" y="745" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="9.8" fill="#9a9486">下限 3 倍，还没收违法所得</text>
+<text x="796" y="700" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="10.5" fill="#6b6b63">个人无证开车</text>
+<text x="796" y="726" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="16" fill="#1d1d1b" font-weight="bold">1—3 万 → 1,000—3,000</text>
+<text x="796" y="745" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="9.8" fill="#9a9486">钱从开车的人挪到派单的公司</text>
+<text x="46" y="782" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="10" fill="#9a9486">资料来源：深圳市政府公报 2017 年第 4 期、2019 年第 43 期、2022 年第 18 期、2026 年第 27 期；《深圳经济特区出租汽车管理条例》；2025 年统计公报</text>
+<path d="M 1084 712 q 18 -20 40 -8 q 14 8 16 8 q -2 0 -16 8 q -22 12 -40 -8 z" fill="none" stroke="#2b6f6a" stroke-width="1.6"/>
+<path d="M 1080 712 l -10 -9 l 0 18 z" fill="none" stroke="#2b6f6a" stroke-width="1.4"/>
+<circle cx="1120" cy="710" r="1.8" fill="#2b6f6a"/>
+</svg>

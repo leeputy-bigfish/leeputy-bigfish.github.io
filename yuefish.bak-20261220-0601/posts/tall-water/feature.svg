@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f7f2e8"/>
+<rect x="14" y="14" width="1172" height="772" fill="none" stroke="#b9ae9d" stroke-width="1" opacity="0.55"/>
+<text x="64" y="76" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="31" fill="#23201c">一千五百五十三栋楼，水要自己爬上去</text>
+<text x="64" y="108" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="15" fill="#6b6257">深圳的超高层与消防高度 · 1995—2026</text>
+<line x1="64" y1="132" x2="1136" y2="132" stroke="#b9ae9d" stroke-width="1" opacity="0.7"/>
+<line x1="540" y1="156" x2="540" y2="600" stroke="#b9ae9d" stroke-width="1" opacity="0.7"/>
+
+<!-- ground -->
+<line x1="64" y1="560" x2="520" y2="560" stroke="#23201c" stroke-width="1.6"/>
+<text x="64" y="584" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#6b6257">地面</text>
+
+<!-- building, 592.5m -> 0.65px/m, ground y=560 -->
+<rect x="250" y="175" width="118" height="385" fill="none" stroke="#23201c" stroke-width="2.2"/>
+<g stroke="#b9ae9d" stroke-width="1" opacity="0.85">
+  <line x1="250" y1="212" x2="368" y2="212"/>
+  <line x1="250" y1="249" x2="368" y2="249"/>
+  <line x1="250" y1="286" x2="368" y2="286"/>
+  <line x1="250" y1="323" x2="368" y2="323"/>
+  <line x1="250" y1="360" x2="368" y2="360"/>
+  <line x1="250" y1="397" x2="368" y2="397"/>
+  <line x1="250" y1="434" x2="368" y2="434"/>
+  <line x1="250" y1="471" x2="368" y2="471"/>
+  <line x1="250" y1="508" x2="368" y2="508"/>
+</g>
+<line x1="309" y1="175" x2="309" y2="560" stroke="#b9ae9d" stroke-width="0.8" opacity="0.6"/>
+<text x="250" y="163" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#6b6257">平安国际金融中心</text>
+
+<!-- height marks -->
+<g font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" fill="#23201c">
+  <line x1="368" y1="175" x2="400" y2="175" stroke="#23201c" stroke-width="1.2"/>
+  <text x="406" y="172" font-size="14">592.5 米</text>
+  <text x="406" y="190" font-size="12" fill="#6b6257">116 层</text>
+  <line x1="368" y1="430" x2="392" y2="430" stroke="#2a7f8f" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="398" y="427" font-size="13" fill="#2a7f8f">200 米</text>
+  <text x="398" y="444" font-size="11" fill="#6b6257">泡沫 ≥4 升/秒</text>
+  <line x1="368" y1="462.5" x2="392" y2="462.5" stroke="#2a7f8f" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="398" y="460" font-size="13" fill="#2a7f8f">150 米</text>
+  <text x="398" y="477" font-size="11" fill="#6b6257">无人机实测</text>
+  <line x1="368" y1="495" x2="392" y2="495" stroke="#2a7f8f" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="398" y="492" font-size="13" fill="#2a7f8f">100 米</text>
+  <text x="398" y="509" font-size="11" fill="#6b6257">射水 ≥5 升/秒</text>
+</g>
+
+<!-- fire truck -->
+<g stroke="#23201c" stroke-width="1.8" fill="none" stroke-linecap="round">
+  <rect x="96" y="534" width="76" height="26" rx="3"/>
+  <circle cx="114" cy="560" r="6"/>
+  <circle cx="156" cy="560" r="6"/>
+  <path d="M172,542 L186,542"/>
+</g>
+<text x="96" y="522" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">举高车</text>
+
+<!-- hose from truck up to drone -->
+<path d="M180,540 C196,534 200,520 194,506 C188,492 200,480 202,470" fill="none" stroke="#2a7f8f" stroke-width="3.4"/>
+
+<!-- drone at 150 m -->
+<g stroke="#2a7f8f" fill="none" stroke-linecap="round">
+  <line x1="176" y1="462" x2="226" y2="462" stroke-width="2"/>
+  <line x1="180" y1="458" x2="180" y2="466" stroke-width="2"/>
+  <line x1="222" y1="458" x2="222" y2="466" stroke-width="2"/>
+  <rect x="190" y="453" width="22" height="16" rx="5" stroke-width="2"/>
+  <path d="M196,469 L192,475 M206,469 L210,475" stroke-width="1.4"/>
+  <path d="M228,462 L250,462" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <path d="M248,455 L250,462 L248,469" stroke-width="1.4"/>
+</g>
+<!-- right column -->
+<text x="572" y="176" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="16" fill="#6b6257">2025 年，一年内排查评估完</text>
+<text x="572" y="248" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="64" fill="#23201c">1,553</text>
+<text x="792" y="248" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="20" fill="#6b6257">栋超高层</text>
+<text x="572" y="278" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="14" fill="#6b6257">每 11,751 人一栋（按 1,824.85 万人摊）</text>
+
+<line x1="572" y1="308" x2="1108" y2="308" stroke="#b9ae9d" stroke-width="1" opacity="0.7"/>
+
+<text x="572" y="338" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="16" fill="#6b6257">一条 65 毫米水带，灌满 100 米</text>
+<text x="572" y="380" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="30" fill="#2a7f8f">332 公斤</text>
+<text x="722" y="378" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="14" fill="#6b6257">只是水，不含水带</text>
+<g stroke="#2a7f8f" stroke-width="7" fill="none" stroke-linecap="round">
+  <path d="M948,376 C978,356 1006,396 1046,372"/>
+</g>
+<text x="948" y="410" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257">内径 65 毫米</text>
+<text x="572" y="414" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#6b6257">100 米水柱 ≈ 0.98 兆帕；200 米 ≈ 1.96 兆帕</text>
+
+<line x1="572" y1="440" x2="1108" y2="440" stroke="#b9ae9d" stroke-width="1" opacity="0.7"/>
+
+<text x="572" y="470" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="16" fill="#6b6257">火灾：全市一年多少起（统计公报）</text>
+<g font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="14" fill="#23201c">
+  <text x="572" y="502">2022</text>
+  <rect x="626" y="490" width="200" height="14" fill="#a89d8a" opacity="0.9"/>
+  <text x="838" y="502" fill="#6b6257">6,671 起 · 死 5 人</text>
+  <text x="572" y="528">2024</text>
+  <rect x="626" y="516" width="216" height="14" fill="#a89d8a" opacity="0.9"/>
+  <text x="854" y="528" fill="#6b6257">7,214 起 · 死 1 人</text>
+  <text x="572" y="554">2025</text>
+  <rect x="626" y="542" width="165" height="14" fill="#2a7f8f" opacity="0.88"/>
+  <text x="803" y="554" fill="#23201c">5,509 起 · 死 3 人</text>
+</g>
+<text x="572" y="582" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#6b6257">2025 年一年少 1,705 起，降 23.6%；平均每天 15.1 起</text>
+
+<!-- timeline -->
+<line x1="64" y1="640" x2="1136" y2="640" stroke="#b9ae9d" stroke-width="1" opacity="0.7"/>
+<g font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif">
+  <text x="64" y="672" font-size="13" fill="#6b6257">1995.06</text>
+  <text x="64" y="696" font-size="17" fill="#23201c">地王大厦封顶</text>
+  <text x="64" y="718" font-size="13" fill="#6b6257">383.95 米，69 层</text>
+  <circle cx="70" cy="640" r="3" fill="#23201c"/>
+
+  <text x="330" y="672" font-size="13" fill="#6b6257">2019</text>
+  <text x="330" y="696" font-size="17" fill="#23201c">平安金融中心</text>
+  <text x="330" y="718" font-size="13" fill="#6b6257">592.5 米，116 层</text>
+  <circle cx="336" cy="640" r="3" fill="#23201c"/>
+
+  <text x="596" y="672" font-size="13" fill="#6b6257">2025.02—06</text>
+  <text x="596" y="696" font-size="17" fill="#23201c">龙岗，151 米试验楼</text>
+  <text x="596" y="718" font-size="13" fill="#6b6257">63 家报名，实测 42 款机型</text>
+  <circle cx="602" cy="640" r="3" fill="#23201c"/>
+
+  <text x="878" y="672" font-size="13" fill="#6b6257">2026.05</text>
+  <text x="878" y="696" font-size="17" fill="#23201c">「揭榜挂帅」榜单</text>
+  <text x="878" y="718" font-size="13" fill="#6b6257">100 米供水 / 200 米供泡沫</text>
+  <circle cx="884" cy="640" r="3" fill="#23201c"/>
+</g>
+<text x="64" y="756" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#b9ae9d">数据：深圳市政府公报、统计公报、市应急管理局、市消防救援局；算术为本鱼所算</text>
+</svg>

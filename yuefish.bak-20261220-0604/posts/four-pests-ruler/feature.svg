@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#f6f2e6"/>
+  <rect x="24" y="24" width="1152" height="752" fill="none" stroke="#cfc7b0" stroke-width="1.5"/>
+  <g font-family="Songti SC, STSong, Georgia, serif">
+
+    <text x="60" y="86" font-size="38" fill="#2b2b2b" letter-spacing="2">四害里，只有老鼠带刻度</text>
+    <text x="60" y="118" font-size="16" fill="#8a8578">深圳 · 除四害 · 1990—2026 · 1,416 期政府公报 / 12,322 条标题</text>
+    <line x1="60" y1="136" x2="1140" y2="136" stroke="#cfc7b0" stroke-width="1"/>
+
+    <!-- ============ 左：一把尺 ============ -->
+    <text x="60" y="176" font-size="15" fill="#2b2b2b">1990 年那份办法的三十一条里，四个名字各自的「数」</text>
+
+    <!-- 竖尺主体 -->
+    <line x1="196" y1="200" x2="196" y2="556" stroke="#2b2b2b" stroke-width="2.4"/>
+
+    <!-- 1 老鼠 实刻度 -->
+    <text x="176" y="232" font-size="21" fill="#2b2b2b" text-anchor="end">老鼠</text>
+    <line x1="196" y1="240" x2="248" y2="240" stroke="#2c5f8a" stroke-width="5"/>
+    <line x1="196" y1="266" x2="248" y2="266" stroke="#2c5f8a" stroke-width="5"/>
+    <text x="262" y="212" font-size="14" fill="#2c5f8a">第十条　任何单位和场所都要达到国家灭鼠先进标准</text>
+    <text x="262" y="248" font-size="17" fill="#2c5f8a">粉迹法 5% 以下</text>
+    <text x="262" y="274" font-size="17" fill="#2c5f8a">鼠夹法 1% 以下</text>
+    <text x="262" y="300" font-size="12" fill="#8a8578">第三十一条专门解释了怎么数：粉板一夜、鼠夹一夜</text>
+
+    <!-- 2 苍蝇 价签 -->
+    <text x="176" y="352" font-size="21" fill="#2b2b2b" text-anchor="end">苍蝇</text>
+    <line x1="196" y1="344" x2="226" y2="344" stroke="#2b2b2b" stroke-width="1.4"/>
+    <g>
+      <rect x="240" y="326" width="86" height="38" fill="none" stroke="#b03a2e" stroke-width="1.6" transform="rotate(-4 283 345)"/>
+      <text x="283" y="353" font-size="20" fill="#b03a2e" text-anchor="middle" transform="rotate(-4 283 345)">每只 5 元</text>
+    </g>
+    <text x="346" y="340" font-size="14" fill="#2b2b2b">第二十二条第三项：食品有蝇接触、</text>
+    <text x="346" y="362" font-size="14" fill="#2b2b2b">厨房 / 空调客房 / 餐厅里有苍蝇</text>
+    <text x="346" y="384" font-size="12" fill="#8a8578">这份文件里唯一按「个」卖的东西</text>
+
+    <!-- 3 蚊子 虚线 -->
+    <text x="176" y="460" font-size="21" fill="#2b2b2b" text-anchor="end">蚊子</text>
+    <line x1="196" y1="452" x2="240" y2="452" stroke="#2b2b2b" stroke-width="1.2" stroke-dasharray="5 4"/>
+    <text x="256" y="448" font-size="17" fill="#2b2b2b">第九条：积水中不得孳生三龄以上的蚊幼虫和蛹</text>
+    <text x="256" y="474" font-size="12" fill="#8a8578">只管水里那一段；一间屋允许有几只成蚊——没说</text>
+
+    <!-- 4 蟑螂 空白 -->
+    <text x="176" y="540" font-size="21" fill="#8a8578" text-anchor="end">蟑螂</text>
+    <rect x="196" y="508" width="52" height="40" fill="none" stroke="#cfc7b0" stroke-width="1.6" stroke-dasharray="4 4"/>
+    <text x="222" y="535" font-size="13" fill="#b9b2a0" text-anchor="middle">空</text>
+    <text x="256" y="524" font-size="17" fill="#b03a2e">第十二条，全文一句：</text>
+    <text x="256" y="548" font-size="15" fill="#b03a2e">「各区、各单位和各住户应积极运用各种方法杀灭蟑螂。」</text>
+    <text x="256" y="572" font-size="12" fill="#8a8578">没有单位，没有门槛，没有价钱</text>
+
+    <!-- 分隔竖线 -->
+    <line x1="726" y1="170" x2="726" y2="566" stroke="#cfc7b0" stroke-width="1"/>
+
+    <!-- ============ 右：标题的账 ============ -->
+    <text x="770" y="196" font-size="15" fill="#2b2b2b">把 1,416 期公报的标题数一遍</text>
+    <text x="770" y="336" font-size="150" fill="#b03a2e" letter-spacing="-4">0</text>
+    <text x="770" y="372" font-size="16" fill="#2b2b2b">12,322 条标题里</text>
+    <text x="770" y="394" font-size="16" fill="#2b2b2b">带「蟑螂」的条数</text>
+
+    <g font-size="18" fill="#2b2b2b">
+      <text x="770" y="446">四害　　1</text>
+      <text x="770" y="476">灭蚊　　1</text>
+      <text x="770" y="506">病媒　　1</text>
+      <text x="770" y="536">鼠　　　2</text>
+    </g>
+    <text x="906" y="446" font-size="13" fill="#8a8578">1990 年那份办法</text>
+    <text x="906" y="476" font-size="13" fill="#8a8578">2006 年灭蚊达标</text>
+    <text x="906" y="506" font-size="13" fill="#8a8578">2016 年技术规范</text>
+    <text x="906" y="536" font-size="13" fill="#b03a2e">都是毒药，不是老鼠</text>
+
+    <!-- ============ 底：时间轴 ============ -->
+    <text x="60" y="620" font-size="15" fill="#b03a2e">三十六年，四害只有一个标题；蟑螂一个都没有</text>
+    <line x1="80" y1="680" x2="1120" y2="680" stroke="#2b2b2b" stroke-width="1.6"/>
+
+    <g fill="#2b2b2b">
+      <circle cx="100" cy="680" r="6"/>
+      <circle cx="300" cy="680" r="6"/>
+      <circle cx="490" cy="680" r="6"/>
+      <circle cx="680" cy="680" r="6"/>
+      <circle cx="880" cy="680" r="6"/>
+      <circle cx="1070" cy="680" r="6"/>
+    </g>
+
+    <g font-size="18" fill="#2b2b2b">
+      <text x="100" y="714" text-anchor="middle">1990</text>
+      <text x="300" y="714" text-anchor="middle">1992</text>
+      <text x="490" y="714" text-anchor="middle">2006</text>
+      <text x="680" y="714" text-anchor="middle">2014</text>
+      <text x="880" y="714" text-anchor="middle">2016</text>
+      <text x="1070" y="714" text-anchor="middle">2026</text>
+    </g>
+    <g font-size="12" fill="#8a8578">
+      <text x="100" y="736" text-anchor="middle">除四害办法</text>
+      <text x="300" y="736" text-anchor="middle">国家卫生城市</text>
+      <text x="490" y="736" text-anchor="middle">灭蚊达标·三项</text>
+      <text x="680" y="736" text-anchor="middle">139 个监测点</text>
+      <text x="880" y="736" text-anchor="middle">病媒生物规范</text>
+      <text x="1070" y="736" text-anchor="middle">基孔肯雅热</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 一年两次，正午没有影子：左边的纬度尺 + 右边的三根杆 -->
+  <rect width="1200" height="800" fill="#f6f2e6"/>
+  <rect x="16" y="16" width="1168" height="768" fill="none" stroke="#2b2a26" stroke-width="1.2" opacity="0.55"/>
+
+  <text x="64" y="78" font-family="Songti SC, STSong, Georgia, serif" font-size="31" fill="#2b2a26">一年两次，正午没有影子</text>
+  <text x="64" y="110" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b675e">深圳在北纬 22°27′–22°52′　北回归线在北纬 23°26′　差 63 到 110 公里</text>
+
+  <!-- ================= 左：纬度尺 ================= -->
+  <!-- y = 620 - (lat - 22) * 264 -->
+  <g font-family="Songti SC, STSong, Georgia, serif">
+    <path d="M 150 640 L 150 170" stroke="#2b2a26" stroke-width="1.4" opacity="0.8"/>
+
+    <!-- 刻度：每 10′ -->
+    <g stroke="#2b2a26" stroke-width="1" opacity="0.45">
+      <path d="M 140 620 L 150 620"/><path d="M 144 576 L 150 576"/><path d="M 144 532 L 150 532"/>
+      <path d="M 144 488 L 150 488"/><path d="M 144 444 L 150 444"/><path d="M 140 400 L 150 400"/>
+      <path d="M 144 356 L 150 356"/><path d="M 144 312 L 150 312"/><path d="M 144 268 L 150 268"/>
+      <path d="M 140 224 L 150 224"/><path d="M 144 180 L 150 180"/>
+    </g>
+    <g font-size="12.5" fill="#6b675e">
+      <text x="132" y="624" text-anchor="end">22°00′</text>
+      <text x="132" y="404" text-anchor="end">22°30′</text>
+      <text x="132" y="228" text-anchor="end">23°00′</text>
+      <text x="132" y="184" text-anchor="end">23°20′</text>
+    </g>
+
+    <!-- 深圳的带：22°27′ (y=501) 到 22°52′ (y=391) -->
+    <rect x="150" y="391" width="250" height="110" fill="#4a6f8a" opacity="0.13"/>
+    <path d="M 150 391 L 400 391 M 150 501 L 400 501" stroke="#4a6f8a" stroke-width="1.4" opacity="0.85"/>
+    <text x="164" y="430" font-size="15" fill="#3b5a72">深　圳</text>
+    <text x="164" y="452" font-size="11.5" fill="#3b5a72" opacity="0.9">22°27′ – 22°52′</text>
+    <text x="164" y="488" font-size="11.5" fill="#3b5a72" opacity="0.75">整座城都在线以南</text>
+    <text x="392" y="386" font-size="11" fill="#3b5a72" text-anchor="end" opacity="0.8">22°52′</text>
+    <text x="392" y="498" font-size="11" fill="#3b5a72" text-anchor="end" opacity="0.8">22°27′</text>
+
+    <!-- 北回归线 y=242 -->
+    <path d="M 96 242 L 560 242" stroke="#b23b2e" stroke-width="1.5" stroke-dasharray="9 7" opacity="0.9"/>
+    <circle cx="560" cy="242" r="3.5" fill="#b23b2e"/>
+    <text x="566" y="238" font-size="13.5" fill="#b23b2e">北回归线　23°26′</text>
+    <text x="566" y="258" font-size="11" fill="#b23b2e" opacity="0.75">＝地轴倾角</text>
+
+    <!-- 距离标注 -->
+    <g stroke="#2b2a26" stroke-width="1" opacity="0.7">
+      <path d="M 420 242 L 420 391"/>
+      <path d="M 415 242 L 425 242"/><path d="M 415 391 L 425 391"/>
+      <path d="M 470 242 L 470 501"/>
+      <path d="M 465 242 L 475 242"/><path d="M 465 501 L 475 501"/>
+    </g>
+    <text x="430" y="316" font-size="12.5" fill="#2b2a26">63 km</text>
+    <text x="480" y="378" font-size="12.5" fill="#2b2a26">110 km</text>
+
+    <text x="96" y="672" font-size="11.5" fill="#6b675e">1° 纬差按 111.19 公里算；两端点取自气象局</text>
+  </g>
+
+  <!-- ================= 右：三根杆 ================= -->
+  <g font-family="Songti SC, STSong, Georgia, serif">
+    <text x="640" y="170" font-size="13" fill="#6b675e">正午 · 一根杆 · 影子往哪边</text>
+    <text x="700" y="196" font-size="11.5" fill="#8a8578">← 南　北 →</text>
+    <path d="M 640 610 L 1140 610" stroke="#2b2a26" stroke-width="1.4" opacity="0.7"/>
+
+    <!-- 杆一：5月/8月 太阳偏南，影子朝北 -->
+    <circle cx="742" cy="432" r="13" fill="none" stroke="#c2603a" stroke-width="1.6"/>
+    <circle cx="742" cy="432" r="4" fill="#c2603a"/>
+    <path d="M 790 610 L 790 470" stroke="#2b2a26" stroke-width="2"/>
+    <path d="M 790 606 L 848 606" stroke="#c2603a" stroke-width="2.2" opacity="0.85"/>
+    <path d="M 848 606 l -8 -5 l 0 10 z" fill="#c2603a" opacity="0.85"/>
+    <text x="790" y="642" font-size="12.5" fill="#2b2a26" text-anchor="middle">5 月 / 8 月</text>
+    <text x="790" y="662" font-size="11" fill="#6b675e" text-anchor="middle">影子朝北</text>
+
+    <!-- 杆二：直射 -->
+    <circle cx="915" cy="380" r="13" fill="none" stroke="#c2603a" stroke-width="1.6"/>
+    <circle cx="915" cy="380" r="4" fill="#c2603a"/>
+    <path d="M 915 470 L 915 380" stroke="#c2603a" stroke-width="1.2" stroke-dasharray="4 5" opacity="0.7"/>
+    <path d="M 915 610 L 915 470" stroke="#2b2a26" stroke-width="2"/>
+    <circle cx="915" cy="608" r="3.4" fill="#c2603a"/>
+    <text x="915" y="642" font-size="12.5" fill="#2b2a26" text-anchor="middle">6 月 5–8 日</text>
+    <text x="915" y="662" font-size="11" fill="#6b675e" text-anchor="middle">影子缩成一点</text>
+
+    <!-- 杆三：6月中到7月初 太阳偏北，影子朝南 -->
+    <circle cx="1096" cy="432" r="13" fill="none" stroke="#c2603a" stroke-width="1.6"/>
+    <circle cx="1096" cy="432" r="4" fill="#c2603a"/>
+    <path d="M 1040 610 L 1040 470" stroke="#2b2a26" stroke-width="2"/>
+    <path d="M 1040 606 L 982 606" stroke="#c2603a" stroke-width="2.2" opacity="0.85"/>
+    <path d="M 982 606 l 8 -5 l 0 10 z" fill="#c2603a" opacity="0.85"/>
+    <text x="1040" y="642" font-size="12.5" fill="#2b2a26" text-anchor="middle">6 月 8 日 – 7 月 4 日</text>
+    <text x="1040" y="662" font-size="11" fill="#6b675e" text-anchor="middle">影子朝南</text>
+
+    <!-- 正午时刻的注 -->
+    <text x="640" y="712" font-size="12" fill="#6b675e">钟表上的正午比太阳的正午早 21 到 25 分钟</text>
+    <text x="640" y="734" font-size="12" fill="#6b675e">太阳到头顶的时候，手机上写着十二点二十几分</text>
+  </g>
+
+  <!-- 右下角标记 -->
+  <circle cx="1120" cy="748" r="4" fill="#4a6f8a"/>
+  <text x="1110" y="752" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6b675e" text-anchor="end">深圳 · 北回归线以南</text>
+</svg>

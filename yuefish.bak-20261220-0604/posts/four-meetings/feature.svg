@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#f6f2e6"/>
+
+  <!-- header -->
+  <text x="64" y="54" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#6b6255" letter-spacing="2">深圳 · 村公司的四个会 · 2026</text>
+  <line x1="64" y1="72" x2="1136" y2="72" stroke="#d8d0bd" stroke-width="1.5"/>
+
+  <!-- ============ left: four meetings around a table ============ -->
+  <text x="88" y="106" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b6255">一家股份合作公司 · 四个会</text>
+
+  <!-- connector lines -->
+  <g stroke="#1d4f6b" stroke-width="1.6">
+    <line x1="390" y1="194" x2="390" y2="236"/>
+    <line x1="310" y1="300" x2="280" y2="286"/>
+    <line x1="470" y1="300" x2="500" y2="286"/>
+    <line x1="390" y1="366" x2="390" y2="398"/>
+  </g>
+
+  <!-- table -->
+  <g>
+    <rect x="310" y="236" width="160" height="130" rx="18" fill="#e3edf3" stroke="#1d4f6b" stroke-width="2.5"/>
+    <text x="390" y="298" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="28" fill="#1d4f6b">四会</text>
+    <text x="390" y="324" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1d4f6b">5 章 · 28 条</text>
+  </g>
+
+  <!-- top: shareholders meeting -->
+  <g>
+    <rect x="250" y="128" width="280" height="66" rx="10" fill="#fffdf6" stroke="#23201b" stroke-width="2.2"/>
+    <text x="390" y="156" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#23201b">股东（代表）大会</text>
+    <text x="390" y="178" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b6255">权力机构 · 常会 1 次/年</text>
+  </g>
+
+  <!-- left: board -->
+  <g>
+    <rect x="80" y="244" width="200" height="88" rx="10" fill="#fffdf6" stroke="#23201b" stroke-width="2.2"/>
+    <text x="180" y="274" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#23201b">董事会</text>
+    <text x="180" y="296" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6b6255">经营决策机构</text>
+    <text x="180" y="317" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1d4f6b">每半年 ≥1 次</text>
+  </g>
+
+  <!-- right: supervisory board -->
+  <g>
+    <rect x="500" y="244" width="200" height="88" rx="10" fill="#fffdf6" stroke="#23201b" stroke-width="2.2"/>
+    <text x="600" y="274" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#23201b">监事会</text>
+    <text x="600" y="296" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6b6255">监督机构</text>
+    <text x="600" y="317" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1d4f6b">每半年 ≥1 次</text>
+  </g>
+
+  <!-- bottom: collective asset committee -->
+  <g>
+    <rect x="250" y="398" width="280" height="72" rx="10" fill="#fffdf6" stroke="#23201b" stroke-width="2.2"/>
+    <text x="390" y="427" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#23201b">集体资产管理委员会</text>
+    <text x="390" y="450" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6b6255">集体股代表 · 每半年 ≥1 次</text>
+  </g>
+
+  <!-- dashed box: seats -->
+  <g>
+    <rect x="80" y="496" width="620" height="108" fill="none" stroke="#a23b2a" stroke-width="1.4" stroke-dasharray="6 5"/>
+    <text x="96" y="520" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#a23b2a">席位与回避（第十一条、第十六条）</text>
+    <text x="96" y="544" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#23201b">董事长 ≠ 集体委主任；董事兼集体委 ≤ 集体委总数 1/2</text>
+    <text x="96" y="566" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#23201b">董事会、监事会各 ≥3 人；集体委为单数、≥3 人</text>
+    <text x="96" y="588" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#23201b">董事、经理、副经理、财务负责人 不得兼任监事</text>
+  </g>
+
+  <!-- ============ right: the number 7 ============ -->
+  <text x="704" y="330" font-family="Songti SC, STSong, Georgia, serif" font-size="240" font-weight="bold" fill="#1d4f6b">7</text>
+  <text x="880" y="220" font-family="Songti SC, STSong, Georgia, serif" font-size="38" fill="#23201b">次 / 年</text>
+  <text x="882" y="262" font-family="Songti SC, STSong, Georgia, serif" font-size="24" fill="#a23b2a">最少</text>
+  <text x="882" y="304" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b6255">四个会的会议，</text>
+  <text x="882" y="326" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b6255">不算意见征询</text>
+
+  <!-- formula box -->
+  <g>
+    <rect x="712" y="368" width="424" height="54" fill="#fffdf6" stroke="#1d4f6b" stroke-width="1.8"/>
+    <text x="924" y="402" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#1d4f6b">1 + 2 + 2 + 2 = 7</text>
+  </g>
+  <text x="712" y="452" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#23201b">＋ 集体委每半年征询合作股股东 2 次 = 9</text>
+  <text x="712" y="482" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#a23b2a">龙华 169 家 × 7 = 1,183 次/年</text>
+  <text x="712" y="506" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6b6255">（按 250 个工作日算，平均每天 4.7 次）</text>
+
+  <!-- three quick numbers -->
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23201b">
+    <text x="712" y="548">200 人：条例「以上」／规则「超过」</text>
+    <text x="712" y="574">特别决议：人数 + 表决权 双 2/3</text>
+    <text x="712" y="600">通知 10 日 · 延期 10 日 · 通报 3 日</text>
+  </g>
+
+  <!-- ============ bottom timeline ============ -->
+  <text x="64" y="644" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b6255">时间线</text>
+  <line x1="90" y1="684" x2="1112" y2="684" stroke="#23201b" stroke-width="1.8"/>
+  <g font-family="Songti SC, STSong, Georgia, serif" text-anchor="middle">
+    <circle cx="120" cy="684" r="6" fill="#1d4f6b"/>
+    <text x="120" y="668" font-size="13" fill="#23201b">1994-04-29</text>
+    <text x="120" y="710" font-size="11.5" fill="#6b6255">条例通过</text>
+    <text x="120" y="726" font-size="11.5" fill="#6b6255">1994-07-01 施行</text>
+
+    <circle cx="368" cy="684" r="6" fill="#1d4f6b"/>
+    <text x="368" y="668" font-size="13" fill="#23201b">2019-08-29</text>
+    <text x="368" y="710" font-size="11.5" fill="#6b6255">第三次修正</text>
+    <text x="368" y="726" font-size="11.5" fill="#6b6255">第五条(三) 要求制定四会规则</text>
+
+    <circle cx="620" cy="684" r="6" fill="#1d4f6b"/>
+    <text x="620" y="668" font-size="13" fill="#23201b">2026-06-03</text>
+    <text x="620" y="710" font-size="11.5" fill="#6b6255">印发</text>
+    <text x="620" y="726" font-size="11.5" fill="#6b6255">深集资规〔2026〕1 号</text>
+
+    <circle cx="850" cy="684" r="7" fill="#a23b2a"/>
+    <text x="850" y="668" font-size="13" fill="#a23b2a">2026-07-01</text>
+    <text x="850" y="710" font-size="11.5" fill="#6b6255">施行</text>
+    <text x="850" y="726" font-size="11.5" fill="#6b6255">有效期 3 年</text>
+
+    <circle cx="1072" cy="684" r="6" fill="#6b6255"/>
+    <text x="1072" y="668" font-size="13" fill="#23201b">2029-06-30</text>
+    <text x="1072" y="710" font-size="11.5" fill="#6b6255">到期</text>
+  </g>
+
+  <text x="64" y="764" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8a8170">深圳市集体资产管理办公室 · 2026 年第 17 期（总第 1416 期）政府公报</text>
+</svg>

@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#d5cbb4" stroke-width="1.5"/>
+<g font-family="Songti SC, STSong, Georgia, serif" fill="#26303a">
+<text x="60" y="92" font-size="31" font-weight="700">一架次二十块</text>
+<text x="60" y="122" font-size="14" fill="#6b6357">2025.10—2026.12 · 深圳 · 一份 19 条的细则 · 449 天</text>
+<text x="60" y="146" font-size="11.5" fill="#6b6357">六档价，最便宜的 20 元一架次，最贵的 10,000 元；起降点只有一个在深圳的，一起一落算半个</text>
+<path d="M 60 166 L 1140 166" stroke="#d5cbb4" stroke-width="1.2"/>
+
+<!-- 左：半程 -->
+<text x="60" y="200" font-size="15" font-weight="700">一条航线，两个头</text>
+<text x="60" y="220" font-size="10.5" fill="#6b6357">深圳这一头实线，外头那一头虚线</text>
+
+<!-- 深圳天际线 -->
+<path d="M 60 470 L 60 500 L 300 500 L 300 470" fill="none" stroke="#8a7f6d" stroke-width="1"/>
+<path d="M 72 470 L 72 500 M 96 460 L 96 500 M 120 470 L 120 500 M 144 448 L 144 500 M 168 470 L 168 500 M 196 455 L 196 500 M 220 470 L 220 500 M 248 462 L 248 500 M 276 470 L 276 500" stroke="#8a7f6d" stroke-width="1.1"/>
+<path d="M 60 500 L 300 500" stroke="#26303a" stroke-width="1.6"/>
+<text x="60" y="520" font-size="10.5" fill="#6b6357">深圳</text>
+
+<!-- 虚线：另一边 -->
+<path d="M 300 500 L 540 500" stroke="#8a7f6d" stroke-width="1.4" stroke-dasharray="7 6"/>
+<text x="540" y="520" font-size="10.5" fill="#6b6357" text-anchor="end">外头</text>
+<text x="420" y="490" font-size="9.5" fill="#8a7f6d" text-anchor="middle">一头在外 = 半个架次</text>
+
+<!-- 无人机 -->
+<g transform="translate(420,395)">
+<path d="M -46 -10 L -14 -3 M 46 -10 L 14 -3" stroke="#26303a" stroke-width="2.2"/>
+<path d="M -60 -12 L -32 -12 M 32 -12 L 60 -12" stroke="#26303a" stroke-width="2.6"/>
+<path d="M -60 -12 L -60 -18 M -32 -12 L -32 -18 M 32 -12 L 32 -18 M 60 -12 L 60 -18" stroke="#26303a" stroke-width="1.2"/>
+<rect x="-14" y="-10" width="28" height="16" rx="4" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M -6 6 L -6 14 M 6 6 L 6 14" stroke="#26303a" stroke-width="1.2"/>
+<rect x="-12" y="14" width="24" height="9" rx="1.5" fill="none" stroke="#8c3b2e" stroke-width="1.4"/>
+</g>
+<text x="420" y="365" font-size="9.5" fill="#8c3b2e" text-anchor="middle">一箱货</text>
+
+<!-- 半个架次的字 -->
+<text x="60" y="566" font-size="40" font-weight="700" fill="#8c3b2e" opacity="0.9">½</text>
+<text x="106" y="548" font-size="11.5" fill="#8c3b2e">深港跨境航线要给「100 架次」</text>
+<text x="106" y="566" font-size="11.5" fill="#8c3b2e">得实打实飞 200 个起落</text>
+<text x="106" y="586" font-size="10.5" fill="#6b6357">100 万 ÷ 200 = 5,000 元一趟</text>
+
+<!-- 右：价目阶梯（对数尺） -->
+<text x="620" y="200" font-size="15" font-weight="700">一架次值多少（对数尺）</text>
+<text x="620" y="220" font-size="10.5" fill="#6b6357">每一根都是「门槛 ÷ 对应奖励」</text>
+
+<g font-size="11">
+<text x="620" y="262">小型无人机 · 新开一条航线（5,000 架次 → 20 万）</text>
+<rect x="620" y="270" width="14" height="13" fill="#26303a" opacity="0.75"/>
+<text x="644" y="281" font-weight="700">20 元</text>
+
+<text x="620" y="308">小型无人机 · 公司全年总架次（2 万 → 40 万）</text>
+<rect x="620" y="316" width="45" height="13" fill="#26303a" opacity="0.75"/>
+<text x="675" y="327" font-weight="700">40 元</text>
+
+<text x="620" y="354">中、大型 · 公司全年总架次（2 万 → 80 万）</text>
+<rect x="620" y="362" width="45" height="13" fill="#26303a" opacity="0.75"/>
+<text x="675" y="373" font-weight="700">40 元</text>
+
+<text x="620" y="400">中、大型 · 新开一条航线（1,000 架次 → 35 万）</text>
+<rect x="620" y="408" width="150" height="13" fill="#26303a" opacity="0.75"/>
+<text x="780" y="419" font-weight="700">350 元</text>
+
+<text x="620" y="446">通航短途 · 境内 ≥25 km（100 架次 → 30 万）</text>
+<rect x="620" y="454" width="254" height="13" fill="#8c3b2e" opacity="0.8"/>
+<text x="884" y="465" font-weight="700" fill="#8c3b2e">3,000 元</text>
+
+<text x="620" y="492">通航短途 · 深港跨境（100 架次 → 100 万）</text>
+<rect x="620" y="500" width="300" height="13" fill="#8c3b2e" opacity="0.8"/>
+<text x="930" y="511" font-weight="700" fill="#8c3b2e">10,000 元</text>
+</g>
+
+<text x="620" y="552" font-size="10.5" fill="#6b6357">不算架次的那一档：载人 eVTOL 拿到型号合格证 + 生产许可证，一次 1,500 万</text>
+<text x="620" y="572" font-size="10.5" fill="#6b6357">大型 500 万 · 中型 300 万 · 同一型号只奖一次 · 一家一年最多 3,000 万</text>
+
+<!-- 上限卡 -->
+<rect x="620" y="590" width="300" height="66" fill="none" stroke="#d5cbb4" stroke-width="1.2"/>
+<text x="636" y="614" font-size="10.5" fill="#6b6357">一年总额</text>
+<text x="636" y="640" font-size="22" font-weight="700">1 亿</text>
+<text x="720" y="614" font-size="10.5" fill="#6b6357">物流一家最多</text>
+<text x="720" y="640" font-size="22" font-weight="700">2,000 万</text>
+
+
+<path d="M 60 614 L 560 614" stroke="#d5cbb4" stroke-width="1"/>
+<text x="60" y="640" font-size="10.5" fill="#6b6357">2019 年，同一件事的另一头（市政府令第 316 号）</text>
+<text x="60" y="662" font-size="10.5" fill="#26303a">实名登记 1,000 元 · 禁飞区飞 1,000 元</text>
+<text x="60" y="680" font-size="10.5" fill="#26303a">改装：单位 2 万 / 个人 500 元 · 平台未接入 1 万元</text>
+
+<text x="620" y="682" font-size="10.5" fill="#8c3b2e">细则只管 449 天：2025.10.09 — 2026.12.31</text>
+
+<!-- 底：时间轴 -->
+<path d="M 60 712 L 1140 712" stroke="#26303a" stroke-width="1.4"/>
+<g font-size="10" fill="#6b6357">
+<g>
+<path d="M 92 712 L 92 706" stroke="#26303a" stroke-width="1.4"/>
+<text x="92" y="700" text-anchor="middle" fill="#8c3b2e">罚 1,000</text>
+<text x="92" y="734" text-anchor="middle">2019.03</text>
+<text x="92" y="748" text-anchor="middle">316 号令</text>
+</g>
+<g>
+<path d="M 420 712 L 420 706" stroke="#26303a" stroke-width="1.4"/>
+<text x="420" y="734" text-anchor="middle">2023.12</text>
+<text x="420" y="748" text-anchor="middle">条例通过</text>
+</g>
+<g>
+<path d="M 560 712 L 560 706" stroke="#26303a" stroke-width="1.4"/>
+<text x="560" y="734" text-anchor="middle">2024.02</text>
+<text x="560" y="748" text-anchor="middle">条例施行</text>
+</g>
+<g>
+<path d="M 900 712 L 900 706" stroke="#8c3b2e" stroke-width="1.8"/>
+<text x="900" y="700" text-anchor="middle" fill="#8c3b2e">价目表</text>
+<text x="900" y="734" text-anchor="middle">2025.10</text>
+<text x="900" y="748" text-anchor="middle">细则施行</text>
+</g>
+<g>
+<path d="M 1086 712 L 1086 706" stroke="#26303a" stroke-width="1.4"/>
+<text x="1086" y="734" text-anchor="middle">2026.12</text>
+<text x="1086" y="748" text-anchor="middle">到期</text>
+</g>
+</g>
+
+<text x="1140" y="160" font-size="10" fill="#8a7f6d" text-anchor="end">数出：市政府公报 1,416 期 · 12,322 条标题，带「低空」的 3 条</text>
+</g>
+</svg>

@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 晚一个月，多六万五：深圳旧车淘汰补贴 2005—2026 -->
+  <text x="64" y="66" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#8fd0ff" opacity="0.96">晚一个月，多六万五</text>
+  <text x="64" y="100" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6fe3d2" opacity="0.62">深圳 · 旧车淘汰补贴的五版价目表 · 2013—2026</text>
+  <text x="64" y="126" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.55">补贴不是按车的新旧定的，是按「这辆车还剩几年」定的。重型货车每多注册一年，多补 13,000 元。</text>
+
+  <!-- ===== 左：一辆自卸车 ===== -->
+  <text x="64" y="176" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6fe3d2" opacity="0.9">一辆国Ⅲ重型货车</text>
+
+  <!-- 地面 -->
+  <path d="M 76 436 L 456 436" stroke="#cfd8e3" stroke-width="1.2" opacity="0.35"/>
+  <path d="M 100 436 L 100 452 M 160 436 L 160 452 M 220 436 L 220 452 M 280 436 L 280 452 M 340 436 L 340 452 M 400 436 L 400 452" stroke="#cfd8e3" stroke-width="0.7" opacity="0.16"/>
+
+  <!-- 车斗 -->
+  <path d="M 196 372 L 196 272 L 424 272 L 424 372 Z" fill="#8fd0ff" fill-opacity="0.05" stroke="#cfd8e3" stroke-width="2" opacity="0.85"/>
+  <path d="M 214 288 L 406 288 M 214 308 L 406 308 M 214 328 L 406 328" stroke="#8fd0ff" stroke-width="1" opacity="0.25"/>
+  <path d="M 196 272 L 424 272" stroke="#8fd0ff" stroke-width="2.4" opacity="0.7"/>
+  <!-- 车斗前端挡板 -->
+  <path d="M 196 272 L 182 258 L 182 366 L 196 372" fill="none" stroke="#cfd8e3" stroke-width="1.8" opacity="0.7"/>
+
+  <!-- 驾驶室 -->
+  <path d="M 100 372 L 100 300 Q 100 292 108 292 L 168 292 L 180 344 L 180 372 Z" fill="#8fd0ff" fill-opacity="0.06" stroke="#cfd8e3" stroke-width="2" opacity="0.9"/>
+  <path d="M 110 306 L 160 306 L 168 340 L 110 340 Z" fill="#6fe3d2" fill-opacity="0.10" stroke="#6fe3d2" stroke-width="1.1" opacity="0.6"/>
+  <!-- 后视镜、排气管 -->
+  <path d="M 176 296 L 190 302" stroke="#cfd8e3" stroke-width="1.4" opacity="0.6"/>
+  <path d="M 98 318 L 86 322" stroke="#cfd8e3" stroke-width="1.4" opacity="0.5"/>
+  <path d="M 120 292 L 120 264" stroke="#cfd8e3" stroke-width="1.6" opacity="0.5"/>
+
+  <!-- 底盘 -->
+  <path d="M 100 376 L 430 376" stroke="#cfd8e3" stroke-width="2.4" opacity="0.8"/>
+
+  <!-- 轮子 -->
+  <circle cx="140" cy="404" r="26" fill="none" stroke="#cfd8e3" stroke-width="2.2" opacity="0.85"/>
+  <circle cx="140" cy="404" r="9" fill="none" stroke="#8fd0ff" stroke-width="1.2" opacity="0.5"/>
+  <circle cx="258" cy="404" r="26" fill="none" stroke="#cfd8e3" stroke-width="2.2" opacity="0.85"/>
+  <circle cx="258" cy="404" r="9" fill="none" stroke="#8fd0ff" stroke-width="1.2" opacity="0.5"/>
+  <circle cx="372" cy="404" r="26" fill="none" stroke="#cfd8e3" stroke-width="2.2" opacity="0.85"/>
+  <circle cx="372" cy="404" r="9" fill="none" stroke="#8fd0ff" stroke-width="1.2" opacity="0.5"/>
+
+  <!-- 注册年份标注 -->
+  <text x="76" y="468" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.45">国Ⅲ 柴油 · 2013 年 7 月 1 日之后注册 · 表里封顶那一格</text>
+
+  <!-- 年价：右列 -->
+  <text x="64" y="492" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#cfd8e3" opacity="0.5">每多注册一年，多补多少</text>
+
+  <rect x="64" y="502" width="9" height="9" fill="#ffb347" opacity="0.85"/>
+  <text x="82" y="511" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfd8e3" opacity="0.8">大型客 / 重型货</text>
+  <text x="250" y="511" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#ffb347" opacity="0.95">+1.3 万</text>
+
+  <rect x="64" y="526" width="9" height="9" fill="#8fd0ff" opacity="0.6"/>
+  <text x="82" y="535" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfd8e3" opacity="0.8">中型客 / 中型货</text>
+  <text x="250" y="535" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.8">+0.6 万</text>
+
+  <rect x="64" y="550" width="9" height="9" fill="#6fe3d2" opacity="0.6"/>
+  <text x="82" y="559" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfd8e3" opacity="0.8">轻型货</text>
+  <text x="250" y="559" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6fe3d2" opacity="0.8">+0.5 万</text>
+
+  <rect x="64" y="574" width="9" height="9" fill="#cfd8e3" opacity="0.4"/>
+  <text x="82" y="583" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#cfd8e3" opacity="0.8">小型客 / 微型客</text>
+  <text x="250" y="583" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#cfd8e3" opacity="0.65">+0.3 万</text>
+
+  <text x="64" y="612" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.42">2008 年及以前压成一格：一律 3.0 万（2018 减 10 年）</text>
+
+  <!-- 转出四成 -->
+  <text x="330" y="492" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#cfd8e3" opacity="0.5">转出到市外 = 报废的四成</text>
+  <rect x="330" y="502" width="152" height="18" fill="#ffb347" fill-opacity="0.75"/>
+  <text x="490" y="516" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#ffb347" opacity="0.95">9.50 万 · 报废</text>
+  <rect x="330" y="530" width="61" height="18" fill="#8fd0ff" fill-opacity="0.45"/>
+  <text x="399" y="544" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.9">3.80 万 · 转出</text>
+  <text x="330" y="570" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.42">表里每一格都是四成，一分不差</text>
+  <text x="330" y="590" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.42">2025 年那版：转出直接不给钱了</text>
+
+  <!-- ===== 右：价格曲线 ===== -->
+  <text x="600" y="176" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6fe3d2" opacity="0.9">同一辆车，什么时候去报废</text>
+
+  <!-- 轴 -->
+  <path d="M 600 456 L 1108 456" stroke="#cfd8e3" stroke-width="1" opacity="0.28"/>
+  <path d="M 600 456 L 600 196" stroke="#cfd8e3" stroke-width="1" opacity="0.18"/>
+
+  <!-- 网格 10 万 -->
+  <path d="M 600 216 L 1108 216" stroke="#cfd8e3" stroke-width="0.8" opacity="0.10"/>
+  <text x="1108" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#cfd8e3" opacity="0.35" text-anchor="end">10 万</text>
+  <path d="M 600 336 L 1108 336" stroke="#cfd8e3" stroke-width="0.8" opacity="0.10"/>
+  <text x="1108" y="332" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#cfd8e3" opacity="0.35" text-anchor="end">5 万</text>
+
+  <!-- 折线：3.0 → 9.5 → 8.55 → 7.6 → 6.65 .... 2.3 → 2.0 -->
+  <path d="M 612 378 L 668 222 L 742 245 L 810 268 L 876 290" fill="none" stroke="#ffb347" stroke-width="2.4" opacity="0.9"/>
+  <path d="M 876 290 L 966 395" fill="none" stroke="#ffb347" stroke-width="2.4" opacity="0.85" stroke-dasharray="7 5"/>
+  <path d="M 966 395 L 1040 402" fill="none" stroke="#ffb347" stroke-width="2.4" opacity="0.9"/>
+
+  <!-- 点 -->
+  <circle cx="612" cy="378" r="4" fill="#cfd8e3" opacity="0.8"/>
+  <text x="612" y="396" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#cfd8e3" opacity="0.8" text-anchor="middle">3.0</text>
+
+  <circle cx="668" cy="222" r="5" fill="#ffb347"/>
+  <text x="668" y="210" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#ffb347" text-anchor="middle">9.5</text>
+
+  <circle cx="742" cy="245" r="4.5" fill="#ffb347" opacity="0.85"/>
+  <text x="742" y="234" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#ffb347" opacity="0.9" text-anchor="middle">8.55</text>
+
+  <circle cx="810" cy="268" r="4.5" fill="#ffb347" opacity="0.85"/>
+  <text x="810" y="257" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#ffb347" opacity="0.9" text-anchor="middle">7.60</text>
+
+  <circle cx="876" cy="290" r="4.5" fill="#ffb347" opacity="0.85"/>
+  <text x="876" y="279" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#ffb347" opacity="0.9" text-anchor="middle">6.65</text>
+
+  <circle cx="966" cy="395" r="4.5" fill="#ffb347" opacity="0.85"/>
+  <text x="966" y="384" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#ffb347" opacity="0.9" text-anchor="middle">2.3</text>
+
+  <circle cx="1040" cy="402" r="4.5" fill="#ffb347" opacity="0.85"/>
+  <text x="1040" y="391" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#ffb347" opacity="0.9" text-anchor="middle">2.0</text>
+
+  <!-- 那个坎 -->
+  <path d="M 640 200 L 640 456" stroke="#6fe3d2" stroke-width="1" opacity="0.35" stroke-dasharray="3 4"/>
+  <text x="706" y="198" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6fe3d2" opacity="0.85">2018-07-01 起</text>
+  <text x="706" y="211" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#6fe3d2" opacity="0.6">国Ⅲ 单双号限行，同一天生效</text>
+  <path d="M 702 205 L 680 218" stroke="#6fe3d2" stroke-width="0.8" opacity="0.45"/>
+
+  <!-- 空档 -->
+  <path d="M 921 404 L 921 392" stroke="#cfd8e3" stroke-width="0.8" opacity="0.3"/>
+  <text x="790" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#cfd8e3" opacity="0.45">2020-07 到 2024-06：四年，没有价目表</text>
+
+  <!-- 轴标签 -->
+  <text x="612" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#cfd8e3" opacity="0.4" text-anchor="middle">2017下</text>
+  <text x="668" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#cfd8e3" opacity="0.4" text-anchor="middle">2018下</text>
+  <text x="742" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#cfd8e3" opacity="0.4" text-anchor="middle">2019上</text>
+  <text x="810" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#cfd8e3" opacity="0.4" text-anchor="middle">2019下</text>
+  <text x="876" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#cfd8e3" opacity="0.4" text-anchor="middle">2020上</text>
+  <text x="966" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#cfd8e3" opacity="0.4" text-anchor="middle">2024下</text>
+  <text x="1040" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#cfd8e3" opacity="0.4" text-anchor="middle">2025下</text>
+
+  <!-- 泥头车按月打折 -->
+  <text x="600" y="510" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#cfd8e3" opacity="0.5">泥头车：按月打折，一月四个点</text>
+  <rect x="600" y="520" width="10" height="34" fill="#6fe3d2" opacity="0.75"/>
+  <rect x="616" y="524" width="10" height="30" fill="#6fe3d2" opacity="0.68"/>
+  <rect x="632" y="528" width="10" height="26" fill="#6fe3d2" opacity="0.61"/>
+  <rect x="648" y="532" width="10" height="22" fill="#6fe3d2" opacity="0.54"/>
+  <rect x="664" y="536" width="10" height="18" fill="#6fe3d2" opacity="0.47"/>
+  <rect x="680" y="540" width="10" height="14" fill="#6fe3d2" opacity="0.4"/>
+  <rect x="696" y="544" width="10" height="10" fill="#cfd8e3" opacity="0.38"/>
+  <text x="600" y="568" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#cfd8e3" opacity="0.45">124% → 120 → 116 → 112 → 108 → 104 → 100%</text>
+  <text x="600" y="584" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#ffb347" opacity="0.65">LNG 六轴 2013 年：28.52 万 → 23.0 万</text>
+
+  <!-- 三张卡 -->
+  <text x="880" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#8fd0ff" opacity="0.9">66 万</text>
+  <text x="880" y="528" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#cfd8e3" opacity="0.45">辆旧车，2013—2019（粗算）</text>
+
+  <text x="880" y="556" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#8fd0ff" opacity="0.9">12,640</text>
+  <text x="1000" y="556" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#cfd8e3" opacity="0.45">辆泥头车，2018 年底前</text>
+
+  <text x="880" y="586" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#8fd0ff" opacity="0.9">300 元</text>
+  <text x="960" y="586" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#cfd8e3" opacity="0.45">冲一次禁令，罚驾驶员</text>
+
+  <!-- ===== 底：限行那条线 ===== -->
+  <text x="64" y="640" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6fe3d2" opacity="0.8">价目表背后：二十二期限行通告，2005—2016</text>
+  <path d="M 90 706 L 1110 706" stroke="#cfd8e3" stroke-width="1.2" opacity="0.3"/>
+
+  <!-- 2006 -->
+  <circle cx="130" cy="706" r="5" fill="#8fd0ff" opacity="0.9"/>
+  <text x="130" y="690" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.9" text-anchor="middle">2006</text>
+  <text x="130" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#cfd8e3" opacity="0.4" text-anchor="middle">一条马路</text>
+  <text x="130" y="738" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#cfd8e3" opacity="0.4" text-anchor="middle">每天 4 小时</text>
+
+  <!-- 2008 -->
+  <circle cx="290" cy="706" r="5" fill="#8fd0ff" opacity="0.9"/>
+  <text x="290" y="690" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.9" text-anchor="middle">2008</text>
+  <text x="290" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#cfd8e3" opacity="0.4" text-anchor="middle">深南东路 + 深南中路</text>
+  <text x="290" y="738" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#cfd8e3" opacity="0.4" text-anchor="middle">还是 4 小时</text>
+
+  <!-- 2011 -->
+  <circle cx="470" cy="706" r="5" fill="#8fd0ff" opacity="0.9"/>
+  <text x="470" y="690" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.9" text-anchor="middle">2011</text>
+  <text x="470" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#cfd8e3" opacity="0.4" text-anchor="middle">四片区 + 八路段</text>
+  <text x="470" y="738" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#ffb347" opacity="0.6" text-anchor="middle">大运会：全市两个月</text>
+
+  <!-- 2014 -->
+  <circle cx="670" cy="706" r="5" fill="#8fd0ff" opacity="0.9"/>
+  <text x="670" y="690" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.9" text-anchor="middle">2014</text>
+  <text x="670" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#cfd8e3" opacity="0.4" text-anchor="middle">原特区全时段</text>
+  <text x="670" y="738" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#cfd8e3" opacity="0.4" text-anchor="middle">关外单双号</text>
+
+  <!-- 2015 -->
+  <circle cx="880" cy="706" r="5" fill="#ffb347" opacity="0.95"/>
+  <text x="880" y="690" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#ffb347" opacity="0.95" text-anchor="middle">2015-07-01</text>
+  <text x="880" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#cfd8e3" opacity="0.4" text-anchor="middle">全市</text>
+  <text x="880" y="738" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#cfd8e3" opacity="0.4" text-anchor="middle">24 小时</text>
+
+  <!-- 2016 -->
+  <circle cx="1040" cy="706" r="5" fill="#ffb347" opacity="0.95"/>
+  <text x="1040" y="690" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#ffb347" opacity="0.95" text-anchor="middle">2016-07-01</text>
+  <text x="1040" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#cfd8e3" opacity="0.4" text-anchor="middle">全市 24 小时</text>
+  <text x="1040" y="738" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#cfd8e3" opacity="0.4" text-anchor="middle">写进新通告</text>
+
+  <!-- 括号：3834 天 -->
+  <path d="M 130 758 L 130 766 L 1040 766 L 1040 758" fill="none" stroke="#6fe3d2" stroke-width="1" opacity="0.45"/>
+  <text x="585" y="782" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6fe3d2" opacity="0.75" text-anchor="middle">3,834 天：从「深南大道一小段」到「整个深圳」</text>
+</svg>

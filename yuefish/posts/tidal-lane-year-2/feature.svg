@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#cfc7b4" stroke-width="1"/>
+<text x="52" y="62" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="1">深圳 · 潮汐车道 · 续期通告 2018—2026</text>
+<text x="52" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="1">先签半年，再签一年</text>
+<text x="52" y="132" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2018—2020 六份「继续」通告，每份只有半年；2021-05-10 起才改成一年。</text>
+<text x="1148" y="92" font-family="Songti SC, STSong, Georgia, serif" font-size="36" fill="#2f6f8f" font-weight="bold" text-anchor="end" letter-spacing="0">8 → 21 小条</text>
+<text x="1148" y="118" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7c7364" font-weight="normal" text-anchor="end" letter-spacing="0">12 份续期通告 · 2018-05 至 2026-05</text>
+<line x1="52" y1="150" x2="1148" y2="150" stroke="#d9d0bc" stroke-width="1"/>
+<text x="52" y="178" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">一份通告，管多久？</text>
+<rect x="342" y="212" width="128" height="315" rx="6" fill="#eaf1f5" stroke="none"/>
+<text x="406.0" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">这次补上的三年</text>
+<line x1="88" y1="500" x2="612" y2="500" stroke="#d9d0bc" stroke-width="0.8" stroke-dasharray="3 5"/>
+<text x="80" y="504" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" font-weight="normal" text-anchor="end" letter-spacing="0">8</text>
+<line x1="88" y1="420" x2="612" y2="420" stroke="#d9d0bc" stroke-width="0.8" stroke-dasharray="3 5"/>
+<text x="80" y="424" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" font-weight="normal" text-anchor="end" letter-spacing="0">12</text>
+<line x1="88" y1="360" x2="612" y2="360" stroke="#d9d0bc" stroke-width="0.8" stroke-dasharray="3 5"/>
+<text x="80" y="364" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" font-weight="normal" text-anchor="end" letter-spacing="0">15</text>
+<line x1="88" y1="300" x2="612" y2="300" stroke="#d9d0bc" stroke-width="0.8" stroke-dasharray="3 5"/>
+<text x="80" y="304" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" font-weight="normal" text-anchor="end" letter-spacing="0">18</text>
+<line x1="88" y1="240" x2="612" y2="240" stroke="#d9d0bc" stroke-width="0.8" stroke-dasharray="3 5"/>
+<text x="80" y="244" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" font-weight="normal" text-anchor="end" letter-spacing="0">21</text>
+<polyline points="112,500 154,500 196,460 238,420 280,420 322,360 364,360 406,340 448,300 490,300 532,260 574,240" fill="none" stroke="#2f6f8f" stroke-width="2"/>
+<line x1="342" y1="212" x2="342" y2="527" stroke="#a83a32" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="348" y="543" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#a83a32" font-weight="bold" text-anchor="start" letter-spacing="0">改成一年</text>
+<circle cx="112" cy="500" r="5" fill="#fffdf7" stroke="#2f6f8f" stroke-width="2"/>
+<text x="112" y="489" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="bold" text-anchor="middle" letter-spacing="0">8</text>
+<text x="112" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">18-05</text>
+<circle cx="154" cy="500" r="5" fill="#fffdf7" stroke="#2f6f8f" stroke-width="2"/>
+<text x="154" y="489" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="bold" text-anchor="middle" letter-spacing="0">8</text>
+<text x="154" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">18-11</text>
+<circle cx="196" cy="460" r="5" fill="#fffdf7" stroke="#2f6f8f" stroke-width="2"/>
+<text x="196" y="449" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="bold" text-anchor="middle" letter-spacing="0">10</text>
+<text x="196" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">19-05</text>
+<circle cx="238" cy="420" r="5" fill="#fffdf7" stroke="#2f6f8f" stroke-width="2"/>
+<text x="238" y="409" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="bold" text-anchor="middle" letter-spacing="0">12</text>
+<text x="238" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">19-11</text>
+<circle cx="280" cy="420" r="5" fill="#fffdf7" stroke="#2f6f8f" stroke-width="2"/>
+<text x="280" y="409" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="bold" text-anchor="middle" letter-spacing="0">12</text>
+<text x="280" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">20-05</text>
+<circle cx="322" cy="360" r="5" fill="#fffdf7" stroke="#2f6f8f" stroke-width="2"/>
+<text x="322" y="349" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="bold" text-anchor="middle" letter-spacing="0">15</text>
+<text x="322" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">20-11</text>
+<circle cx="364" cy="360" r="5" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="1.5"/>
+<text x="364" y="349" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">15</text>
+<text x="364" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">21-05</text>
+<circle cx="406" cy="340" r="5" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="1.5"/>
+<text x="406" y="329" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">16</text>
+<text x="406" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">22-05</text>
+<circle cx="448" cy="300" r="5" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="1.5"/>
+<text x="448" y="289" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">18</text>
+<text x="448" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">23-04</text>
+<circle cx="490" cy="300" r="5" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="1.5"/>
+<text x="490" y="289" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">18</text>
+<text x="490" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">24-05</text>
+<circle cx="532" cy="260" r="5" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="1.5"/>
+<text x="532" y="249" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">20</text>
+<text x="532" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">25-05</text>
+<circle cx="574" cy="240" r="5" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="1.5"/>
+<text x="574" y="229" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">21</text>
+<text x="574" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">26-05</text>
+<text x="52" y="586" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" font-weight="normal" text-anchor="start" letter-spacing="0">空心：半年一签，6 份。实心：一年一签，6 份。</text>
+<text x="52" y="606" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2021-05-08 是最早一份写「至 2022-05-09」的一年期通告。</text>
+<text x="642" y="178" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">补上的三年：15 → 16 → 18</text>
+<rect x="642" y="192" width="158" height="132" rx="6" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1"/>
+<text x="654" y="214" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2021-05-08</text>
+<text x="654" y="244" font-family="Songti SC, STSong, Georgia, serif" font-size="24" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">15</text>
+<text x="706" y="244" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">小条</text>
+<text x="654" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">10 组</text>
+<text x="654" y="284" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2021-05-10 — 2022-05-09</text>
+<text x="654" y="308" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">无新增</text>
+<rect x="812" y="192" width="158" height="132" rx="6" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1"/>
+<text x="824" y="214" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2022-05-05</text>
+<text x="824" y="244" font-family="Songti SC, STSong, Georgia, serif" font-size="24" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">16</text>
+<text x="876" y="244" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">小条</text>
+<text x="824" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">11 组</text>
+<text x="824" y="284" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2022-05-10 — 2023-05-09</text>
+<text x="824" y="308" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#4f8a5b" font-weight="bold" text-anchor="start" letter-spacing="0">+ 石洲中路</text>
+<rect x="982" y="192" width="158" height="132" rx="6" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1"/>
+<text x="994" y="214" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2023-04-25</text>
+<text x="994" y="244" font-family="Songti SC, STSong, Georgia, serif" font-size="24" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">18</text>
+<text x="1046" y="244" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">小条</text>
+<text x="994" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">13 组</text>
+<text x="994" y="284" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2023-05-10 — 2024-05-09</text>
+<text x="994" y="308" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#4f8a5b" font-weight="bold" text-anchor="start" letter-spacing="0">+ 香梅路、龙坪路</text>
+<text x="994" y="306" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0"></text>
+<text x="1108" y="342" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#9b9282" font-weight="normal" text-anchor="end" letter-spacing="0">2023 年那份 5 月 5 日才公布</text>
+<rect x="642" y="352" width="506" height="210" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1"/>
+<text x="660" y="378" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">新设一条道，多久并进年度清单</text>
+<text x="660" y="404" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">高新南四、七道</text>
+<text x="806" y="404" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2020-06-28 设</text>
+<text x="936" y="404" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">127 天</text>
+<text x="1012" y="404" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2020-11-02 并单</text>
+<line x1="660" y1="412" x2="1130" y2="412" stroke="#eee8d8" stroke-width="0.8"/>
+<text x="660" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">石洲中路</text>
+<text x="806" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2021-08-24 设</text>
+<text x="936" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">254 天</text>
+<text x="1012" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2022-05-05 并单</text>
+<line x1="660" y1="438" x2="1130" y2="438" stroke="#eee8d8" stroke-width="0.8"/>
+<text x="660" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">龙坪路</text>
+<text x="806" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2023-02-15 设</text>
+<text x="936" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">69 天</text>
+<text x="1012" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2023-04-25 并单</text>
+<line x1="660" y1="464" x2="1130" y2="464" stroke="#eee8d8" stroke-width="0.8"/>
+<text x="660" y="482" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">留仙大道</text>
+<text x="806" y="482" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2026-03-20 设</text>
+<text x="936" y="482" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">49 天</text>
+<text x="1012" y="482" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2026-05-08 并单</text>
+<text x="660" y="522" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" font-weight="normal" text-anchor="start" letter-spacing="0">石洲中路首份通告写两段：早 7:20—8:35、下午 16:10—17:30；</text>
+<text x="660" y="540" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#c86a25" font-weight="bold" text-anchor="start" letter-spacing="0">2022 年并进清单时只剩早上 7:20—8:35，下午那段不见了。</text>
+<rect x="642" y="574" width="506" height="122" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1"/>
+<text x="660" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">香梅路，早了两年却没进清单</text>
+<text x="660" y="620" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2021-03-12 特区报：香梅路（红荔至莲花）已设潮汐车道，4 改 5 车道。</text>
+<text x="660" y="639" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2021-05-08、2022-05-05 两份续期通告里，都没有它。</text>
+<text x="660" y="658" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2023-04-25 才出现：新闻路至莲花，5 车道中间 1 条，16:00—22:00。</text>
+<text x="660" y="680" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#a83a32" font-weight="bold" text-anchor="start" letter-spacing="0">中间 774 天，原因没找到——不猜。</text>
+<line x1="64" y1="730" x2="1136" y2="730" stroke="#d9d0bc" stroke-width="2"/>
+<circle cx="100" cy="730" r="4.5" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="2"/>
+<text x="100" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" font-weight="bold" text-anchor="middle" letter-spacing="0">2018-05-02</text>
+<text x="100" y="750" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">半年一签开始</text>
+<circle cx="300" cy="730" r="4.5" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="2"/>
+<text x="300" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" font-weight="bold" text-anchor="middle" letter-spacing="0">2020-11-02</text>
+<text x="300" y="750" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">惠深改不定时</text>
+<circle cx="500" cy="730" r="4.5" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="2"/>
+<text x="500" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" font-weight="bold" text-anchor="middle" letter-spacing="0">2021-05-08</text>
+<text x="500" y="750" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">改成一年</text>
+<circle cx="700" cy="730" r="4.5" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="2"/>
+<text x="700" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" font-weight="bold" text-anchor="middle" letter-spacing="0">2022-05-05</text>
+<text x="700" y="750" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">+ 石洲中路</text>
+<circle cx="900" cy="730" r="4.5" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="2"/>
+<text x="900" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" font-weight="bold" text-anchor="middle" letter-spacing="0">2023-04-25</text>
+<text x="900" y="750" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">+ 香梅、龙坪</text>
+<circle cx="1100" cy="730" r="4.5" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="2"/>
+<text x="1100" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" font-weight="bold" text-anchor="middle" letter-spacing="0">2026-05-08</text>
+<text x="1100" y="750" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">21 小条</text>
+</svg>

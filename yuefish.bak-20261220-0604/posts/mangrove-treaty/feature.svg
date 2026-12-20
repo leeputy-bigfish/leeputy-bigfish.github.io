@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 为一片树，签了一份条约：左边是红树，右边是那份协定 -->
+  <g fill="none" stroke="#8fd0ff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 树干 -->
+    <path d="M 300 530 L 300 316"/>
+    <path d="M 300 360 C 276 340 250 330 224 326"/>
+    <path d="M 300 344 C 326 322 352 314 378 312"/>
+    <!-- 支柱根：泡在泥里扎下去的那几条 -->
+    <path d="M 300 506 C 282 548 252 584 222 612"/>
+    <path d="M 300 512 C 300 552 300 584 300 614"/>
+    <path d="M 300 508 C 318 550 348 586 378 612"/>
+    <path d="M 292 540 C 276 566 268 584 264 600" stroke-width="6" opacity="0.75"/>
+    <path d="M 310 544 C 326 568 334 586 338 600" stroke-width="6" opacity="0.75"/>
+    <!-- 树冠：几蓬叶子 -->
+    <path d="M 206 322 C 226 296 258 288 282 300" stroke-width="6" opacity="0.85"/>
+    <path d="M 220 300 C 236 274 268 266 292 278" stroke-width="6" opacity="0.7"/>
+    <path d="M 330 300 C 352 276 386 272 406 288" stroke-width="6" opacity="0.85"/>
+    <path d="M 344 282 C 366 258 400 256 418 272" stroke-width="6" opacity="0.7"/>
+    <path d="M 288 310 C 296 282 306 268 312 258" stroke-width="5" opacity="0.55"/>
+    <!-- 胎生苗：还挂在树上就长成笔杆那样 -->
+    <path d="M 246 334 L 246 412"/>
+    <ellipse cx="246" cy="424" rx="7" ry="14" stroke-width="6"/>
+    <path d="M 372 322 L 372 390"/>
+    <ellipse cx="372" cy="402" rx="6.5" ry="13" stroke-width="6"/>
+    <path d="M 212 344 L 212 396" stroke-width="6" opacity="0.9"/>
+    <ellipse cx="212" cy="407" rx="5.5" ry="11" stroke-width="5" opacity="0.9"/>
+  </g>
+
+  <!-- 潮线 -->
+  <g fill="none" stroke="#6fe3d2" stroke-width="6" stroke-linecap="round" opacity="0.85">
+    <path d="M 120 636 Q 156 622 192 636 T 264 636 T 336 636 T 408 636 T 480 636"/>
+    <path d="M 160 668 Q 196 654 232 668 T 304 668 T 376 668 T 448 668" opacity="0.7"/>
+    <path d="M 640 660 Q 676 646 712 660 T 784 660 T 856 660 T 928 660 T 1000 660"/>
+    <path d="M 60 700 Q 96 686 132 700 T 204 700 T 276 700" opacity="0.5"/>
+  </g>
+
+  <!-- 协定：卷起来的文书 -->
+  <g fill="none" stroke="#ffd98a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 700 258 L 1000 258 L 1000 472 L 700 472 Z"/>
+    <ellipse cx="700" cy="365" rx="16" ry="107"/>
+    <ellipse cx="1000" cy="365" rx="16" ry="107"/>
+    <!-- 文书的行：一段一段的条款 -->
+    <path d="M 736 300 L 900 300" stroke-width="5" opacity="0.85"/>
+    <path d="M 736 332 L 964 332" stroke-width="5" opacity="0.6"/>
+    <path d="M 736 364 L 964 364" stroke-width="5" opacity="0.6"/>
+    <path d="M 736 396 L 880 396" stroke-width="5" opacity="0.6"/>
+    <path d="M 736 428 L 924 428" stroke-width="5" opacity="0.45"/>
+    <!-- 印章 -->
+    <rect x="906" y="378" width="58" height="58" rx="6" stroke-width="5"/>
+    <path d="M 920 392 L 950 392 M 920 422 L 950 422 M 935 392 L 935 422" stroke-width="4" opacity="0.85"/>
+  </g>
+
+  <!-- 十八个签名 -->
+  <g fill="#ffd98a" stroke="none" opacity="0.9">
+    <circle cx="700.0" cy="530" r="5.5"/>
+    <circle cx="718.2" cy="536" r="5.5"/>
+    <circle cx="736.4" cy="530" r="5.5"/>
+    <circle cx="754.6" cy="536" r="5.5"/>
+    <circle cx="772.8" cy="530" r="5.5"/>
+    <circle cx="791.0" cy="536" r="5.5"/>
+    <circle cx="809.2" cy="530" r="5.5"/>
+    <circle cx="827.4" cy="536" r="5.5"/>
+    <circle cx="845.6" cy="530" r="5.5"/>
+    <circle cx="863.8" cy="536" r="5.5"/>
+    <circle cx="882.0" cy="530" r="5.5"/>
+    <circle cx="900.2" cy="536" r="5.5"/>
+    <circle cx="918.4" cy="530" r="5.5"/>
+    <circle cx="936.6" cy="536" r="5.5"/>
+    <circle cx="954.8" cy="530" r="5.5"/>
+    <circle cx="973.0" cy="536" r="5.5"/>
+    <circle cx="991.2" cy="530" r="5.5"/>
+    <circle cx="1009.4" cy="536" r="5.5"/>
+  </g>
+
+  <!-- 一座城的轮廓：总部在这儿 -->
+  <g fill="none" stroke="#8fd0ff" stroke-width="5" stroke-linecap="round" opacity="0.5">
+    <path d="M 660 620 L 660 520 L 700 520 L 700 620"/>
+    <path d="M 706 620 L 706 492 L 742 492 L 742 620"/>
+    <path d="M 748 620 L 748 540 L 782 540 L 782 620"/>
+    <path d="M 646 620 L 796 620"/>
+  </g>
+</svg>

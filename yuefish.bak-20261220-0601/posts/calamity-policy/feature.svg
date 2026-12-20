@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<line x1="60" y1="0" x2="60" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="100" y1="0" x2="100" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="140" y1="0" x2="140" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="180" y1="0" x2="180" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="220" y1="0" x2="220" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="260" y1="0" x2="260" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="300" y1="0" x2="300" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="340" y1="0" x2="340" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="380" y1="0" x2="380" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="420" y1="0" x2="420" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="460" y1="0" x2="460" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="500" y1="0" x2="500" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="540" y1="0" x2="540" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="580" y1="0" x2="580" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="620" y1="0" x2="620" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="660" y1="0" x2="660" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="700" y1="0" x2="700" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="740" y1="0" x2="740" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="780" y1="0" x2="780" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="820" y1="0" x2="820" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="860" y1="0" x2="860" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="900" y1="0" x2="900" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="940" y1="0" x2="940" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="980" y1="0" x2="980" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="1020" y1="0" x2="1020" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="1060" y1="0" x2="1060" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="1100" y1="0" x2="1100" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="1140" y1="0" x2="1140" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<line x1="1180" y1="0" x2="1180" y2="800" stroke="#ece6d4" stroke-width="1"/>
+<text x="64" y="66" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="34" fill="#1f2a33" text-anchor="start" font-weight="bold" letter-spacing="1" opacity="1">一年两千万，保二十亿</text>
+<text x="64" y="98" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="15" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">深圳巨灾保险：一份不问户口、认人的保单，和它背后的账</text>
+<line x1="64" y1="116" x2="1136" y2="116" stroke="#c9c2ae" stroke-width="1" opacity="1"/>
+<rect x="70" y="150" width="330" height="344" fill="#fffdf6" stroke="#1f2a33" stroke-width="1.4"/>
+<path d="M370 150 L400 180 L370 180 Z" fill="#f6f2e6" stroke="#1f2a33" stroke-width="1.2"/>
+<path d="M370 150 L370 180 L400 180" fill="none" stroke="#1f2a33" stroke-width="1.2"/>
+<text x="90" y="186" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="21" fill="#1f2a33" text-anchor="start" font-weight="bold" letter-spacing="1" opacity="1">深圳市巨灾保险</text>
+<text x="90" y="206" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">（2022 年换约后的价目）</text>
+<line x1="90" y1="218" x2="380" y2="218" stroke="#c9c2ae" stroke-width="1" opacity="1"/>
+<text x="90" y="244" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12.5" fill="#1f2a33" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">身故 / 残疾 / 医疗</text>
+<text x="380" y="244" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13.5" fill="#b23a2e" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">35 万</text>
+<line x1="90" y1="251" x2="380" y2="251" stroke="#c9c2ae" stroke-width="0.8" stroke-dasharray="1 4"/>
+<text x="90" y="277" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12.5" fill="#1f2a33" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">抢险救灾 / 见义勇为</text>
+<text x="380" y="277" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13.5" fill="#b23a2e" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">70 万</text>
+<line x1="90" y1="284" x2="380" y2="284" stroke="#c9c2ae" stroke-width="0.8" stroke-dasharray="1 4"/>
+<text x="90" y="310" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12.5" fill="#1f2a33" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">紧急转移安置</text>
+<text x="380" y="310" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13.5" fill="#2f6f8f" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">50 元 / 天</text>
+<line x1="90" y1="317" x2="380" y2="317" stroke="#c9c2ae" stroke-width="0.8" stroke-dasharray="1 4"/>
+<text x="90" y="343" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12.5" fill="#1f2a33" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">灾后生活救助</text>
+<text x="380" y="343" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13.5" fill="#2f6f8f" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">100 元 / 天</text>
+<line x1="90" y1="350" x2="380" y2="350" stroke="#c9c2ae" stroke-width="0.8" stroke-dasharray="1 4"/>
+<text x="90" y="376" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12.5" fill="#1f2a33" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">住房安置</text>
+<text x="380" y="376" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13.5" fill="#2f6f8f" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">150 元 / 天</text>
+<line x1="90" y1="383" x2="380" y2="383" stroke="#c9c2ae" stroke-width="0.8" stroke-dasharray="1 4"/>
+<text x="90" y="412" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11.5" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">灾种：所有自然灾害及其次生灾害</text>
+<text x="90" y="434" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11.5" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">被保险人：灾害发生时的</text>
+<text x="90" y="451" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11.5" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">所有自然人</text>
+<text x="90" y="468" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11.5" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">（含出差、旅游、务工）</text>
+<circle cx="340" cy="444" r="33" fill="none" stroke="#b23a2e" stroke-width="2" opacity="0.85"/>
+<circle cx="340" cy="444" r="27" fill="none" stroke="#b23a2e" stroke-width="0.8" opacity="0.6"/>
+<text x="340" y="438" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="10.5" fill="#b23a2e" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">财政</text>
+<text x="340" y="454" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="10.5" fill="#b23a2e" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">全额</text>
+<text x="90" y="488" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#b23a2e" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">——不查户口。</text>
+<text x="205" y="516" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#5d6b76" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">2014 年 6 月，第一张单</text>
+<text x="448" y="150" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="15" fill="#1f2a33" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">八年半的账</text>
+<text x="448" y="170" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="10.5" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">2014.6 — 2022.12</text>
+<text x="448" y="196" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11.5" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">一年保费</text>
+<rect x="470" y="204" width="250" height="18" fill="#2f6f8f" opacity="0.82"/>
+<text x="728" y="218" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2,000 万</text>
+<text x="448" y="248" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11.5" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">八年半赔付</text>
+<rect x="470" y="256" width="245.8" height="18" fill="#b23a2e" opacity="0.82"/>
+<text x="723.80875" y="270" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12.5" fill="#b23a2e" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">1,966 万</text>
+<text x="448" y="298" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#1f2a33" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">两根条一样长：一块钱保费，赔出去九分四。</text>
+<text x="448" y="315" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="10" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">（保费按 3,000 万×4 年＋2,000 万×4.5 年粗算）</text>
+<line x1="448" y1="332" x2="780" y2="332" stroke="#c9c2ae" stroke-width="1" opacity="1"/>
+<text x="448" y="356" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12.5" fill="#1f2a33" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">摊到日子：一天 5.5 万</text>
+<text x="448" y="378" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12.5" fill="#1f2a33" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">摊到人头：一人一年 1.1 元</text>
+<text x="448" y="402" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">八年半，14.35 万人次，一人次 137 元。</text>
+<line x1="448" y1="418" x2="780" y2="418" stroke="#c9c2ae" stroke-width="1" opacity="1"/>
+<text x="448" y="442" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12.5" fill="#1f2a33" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">人次这个数，半年涨了 26 倍</text>
+<text x="448" y="464" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11.5" fill="#2f6f8f" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">2021.8   5,287 人次</text>
+<text x="448" y="484" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11.5" fill="#b23a2e" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">2022.2   13.92 万人次</text>
+<text x="448" y="504" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="10.5" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">钱只多了 161 万——口径换了，存疑。</text>
+<text x="806" y="150" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="15" fill="#1f2a33" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">一次灾害，池子有多深</text>
+<text x="806" y="170" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="10.5" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">总限额 ÷ 每人上限</text>
+<rect x="806" y="192" width="152" height="116" fill="#fffdf6" stroke="#c9c2ae" stroke-width="1"/>
+<text x="818" y="234" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="26" fill="#b23a2e" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">286</text>
+<text x="876" y="234" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">人</text>
+<text x="818" y="256" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="9" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">1 亿 ÷ 35 万</text>
+<text x="818" y="276" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="9.5" fill="#1f2a33" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">台风暴雨一档</text>
+<text x="818" y="291" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="9.5" fill="#1f2a33" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">286 条命用完</text>
+<rect x="972" y="192" width="152" height="116" fill="#fffdf6" stroke="#c9c2ae" stroke-width="1"/>
+<text x="984" y="234" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="26" fill="#1f2a33" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">4,286</text>
+<text x="1060" y="234" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">人</text>
+<text x="984" y="256" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="9" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">15 亿 ÷ 35 万</text>
+<text x="984" y="276" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="9.5" fill="#1f2a33" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">地震、海啸</text>
+<text x="984" y="291" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="9.5" fill="#1f2a33" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">那一档</text>
+<rect x="806" y="324" width="152" height="116" fill="#fffdf6" stroke="#c9c2ae" stroke-width="1"/>
+<text x="818" y="366" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="26" fill="#1f2a33" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">10</text>
+<text x="856" y="366" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">万人</text>
+<text x="818" y="388" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="9" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">1,500 万 ÷ 150 元</text>
+<text x="818" y="408" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="9.5" fill="#1f2a33" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">转移十万人时</text>
+<text x="818" y="423" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="9.5" fill="#1f2a33" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">每人不满 150 元</text>
+<rect x="972" y="324" width="152" height="116" fill="#fffdf6" stroke="#c9c2ae" stroke-width="1"/>
+<text x="984" y="366" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="26" fill="#1f2a33" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">1.1</text>
+<text x="1030" y="366" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">元</text>
+<text x="984" y="388" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="9" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">2,000 万 ÷ 1,799 万人</text>
+<text x="984" y="408" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="9.5" fill="#1f2a33" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">每个在城里的人</text>
+<text x="984" y="423" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="9.5" fill="#1f2a33" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">一年摊 1.1 元</text>
+<text x="806" y="470" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="10.5" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">注：五项上限相加，台风暴雨 6.5 亿，</text>
+<text x="806" y="487" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="10.5" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">地震海啸 22.25 亿。2021 年「20 亿」的说法，</text>
+<text x="806" y="504" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="10.5" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">多半把地震那一栏也算进去了。</text>
+<rect x="806" y="522" width="318" height="106" fill="none" stroke="#b23a2e" stroke-width="1.2" stroke-dasharray="5 3"/>
+<text x="818" y="546" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#b23a2e" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">但书：池子满了，就按比例回调</text>
+<text x="818" y="568" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="10.5" fill="#1f2a33" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">「按照总责任限额与总救助金额的</text>
+<text x="818" y="585" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="10.5" fill="#1f2a33" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">比例回调相应的每人（或每天）</text>
+<text x="818" y="602" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="10.5" fill="#1f2a33" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">的责任限额」</text>
+<text x="818" y="620" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="10.5" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">—— 35 万不是死的。</text>
+<line x1="70" y1="700" x2="1130" y2="700" stroke="#1f2a33" stroke-width="1.2" opacity="1"/>
+<circle cx="100" cy="700" r="4" fill="#f6f2e6" stroke="#1f2a33" stroke-width="1.6"/>
+<text x="100" y="688" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#1f2a33" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2014.6</text>
+<text x="100" y="722" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="10.5" fill="#5d6b76" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">签下第一份协议</text>
+<circle cx="330" cy="700" r="4" fill="#f6f2e6" stroke="#1f2a33" stroke-width="1.6"/>
+<text x="330" y="688" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#1f2a33" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2021.8</text>
+<text x="330" y="722" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="10.5" fill="#5d6b76" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">累计 5,287 人次</text>
+<circle cx="520" cy="700" r="4" fill="#f6f2e6" stroke="#1f2a33" stroke-width="1.6"/>
+<text x="520" y="688" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#1f2a33" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2022.1</text>
+<text x="520" y="722" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="10.5" fill="#5d6b76" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">换约：改兜底、改价目</text>
+<circle cx="760" cy="700" r="4" fill="#f6f2e6" stroke="#1f2a33" stroke-width="1.6"/>
+<text x="760" y="688" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#1f2a33" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2022.12</text>
+<text x="760" y="722" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="10.5" fill="#5d6b76" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">累计 14.35 万人次</text>
+<circle cx="1000" cy="700" r="4" fill="#f6f2e6" stroke="#1f2a33" stroke-width="1.6"/>
+<text x="1000" y="688" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#1f2a33" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2023.11</text>
+<text x="1000" y="722" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="10.5" fill="#5d6b76" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">写进特区条例</text>
+<text x="70" y="772" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="10" fill="#5d6b76" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">注：口径与数字均取自深圳政府在线公开文件与《深圳特区报》报道；配图为示意，不按比例。</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <rect width="1200" height="800" fill="#f6f2e6"/>
+  <rect x="16" y="16" width="1168" height="768" fill="none" stroke="#2b2a26" stroke-width="1.2" opacity="0.55"/>
+  <text x="64" y="74" font-family="Songti SC, STSong, Georgia, serif" font-size="31" fill="#2b2a26">十二万五千次检查，四十六个疑似</text>
+  <text x="64" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#8a857a">深圳　职业病防治院年度决算　「绩效目标完成情况」那一栏　2022—2024</text>
+  <text x="64" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2b2a26">二〇二二年度决算：一行字，四个数</text>
+  <path d="M 64 164 L 656 164" stroke="#2b2a26" stroke-width="1" opacity="0.4"/>
+  <text x="64" y="232" font-family="Songti SC, STSong, Georgia, serif" font-size="52" fill="#2c5f8a">124,943</text>
+  <text x="64" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#8a857a">人次</text>
+  <text x="64" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2b2a26">职业健康检查</text>
+  <text x="376" y="232" font-family="Songti SC, STSong, Georgia, serif" font-size="52" fill="#a8342a">46</text>
+  <text x="376" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#8a857a">例</text>
+  <text x="376" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2b2a26">疑似职业病</text>
+  <text x="64" y="358" font-family="Songti SC, STSong, Georgia, serif" font-size="52" fill="#2b2a26">936</text>
+  <text x="64" y="384" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#8a857a">例</text>
+  <text x="64" y="408" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2b2a26">职业禁忌证</text>
+  <text x="376" y="358" font-family="Songti SC, STSong, Georgia, serif" font-size="52" fill="#2b2a26">2,034</text>
+  <text x="376" y="384" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#8a857a">家</text>
+  <text x="376" y="408" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2b2a26">服务的用人单位</text>
+  <text x="64" y="436" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8a857a">出处：《2022 年深圳市职业病防治院部门决算》，2023-10-13 挂出</text>
+  <text x="700" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2b2a26">其后两年，同一个位置</text>
+  <path d="M 700 164 L 1136 164" stroke="#2b2a26" stroke-width="1" opacity="0.4"/>
+  <rect x="700" y="190" width="436" height="116" fill="none" stroke="#8a857a" stroke-width="1.3" stroke-dasharray="6 5"/>
+  <text x="716" y="216" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8a857a">2023 年度决算</text>
+  <text x="716" y="252" font-family="Songti SC, STSong, Georgia, serif" font-size="25" fill="#2b2a26" opacity="0.8">「持续下降」</text>
+  <text x="716" y="288" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#8a857a">检出疑似职业病</text>
+  <path d="M 816 290 L 1040 290" stroke="#c9c3b4" stroke-width="1.6"/>
+  <text x="1044" y="294" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#a8342a" opacity="0.75">没写</text>
+  <rect x="700" y="330" width="436" height="116" fill="none" stroke="#8a857a" stroke-width="1.3" stroke-dasharray="6 5"/>
+  <text x="716" y="356" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8a857a">2024 年度决算</text>
+  <text x="716" y="392" font-family="Songti SC, STSong, Georgia, serif" font-size="25" fill="#2b2a26" opacity="0.8">「同比下降」</text>
+  <text x="716" y="428" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#8a857a">检出疑似职业病</text>
+  <path d="M 816 430 L 1040 430" stroke="#c9c3b4" stroke-width="1.6"/>
+  <text x="1044" y="434" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#a8342a" opacity="0.75">没写</text>
+  <text x="700" y="486" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8a857a">「全市职业病发病数……持续下降」「接诊量与确诊数同比下降」</text>
+  <text x="700" y="506" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8a857a">两句话都对，都不带数。</text>
+  <text x="64" y="566" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2b2a26">但工作量一年没断</text>
+  <path d="M 64 578 L 1136 578" stroke="#2b2a26" stroke-width="1" opacity="0.4"/>
+  <text x="64" y="608" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2a26">职业健康检查</text>
+  <rect x="200" y="592" width="340.0" height="22" fill="#2c5f8a"/>
+  <text x="550.0" y="609" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2b2a26">124,943 人次　2022</text>
+  <rect x="200" y="622" width="329.3" height="22" fill="#2c5f8a" opacity="0.55"/>
+  <text x="539.3" y="639" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2b2a26">121,014 人次　2024（-3.1%）</text>
+  <text x="64" y="684" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2a26">服务的用人单位</text>
+  <rect x="200" y="668" width="127.1" height="22" fill="#8a857a"/>
+  <text x="337.1" y="685" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2b2a26">2,034 家　2022</text>
+  <rect x="200" y="698" width="200.0" height="22" fill="#8a857a" opacity="0.55"/>
+  <text x="410.0" y="715" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2b2a26">3,201 家次　2024（+57%）</text>
+  <text x="900" y="684" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#8a857a">一家头上的检查量</text>
+  <text x="900" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#8a857a">61.4 → 37.8 人次</text>
+  <text x="900" y="736" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#8a857a">跑更多门，每家查得更薄</text>
+  <text x="64" y="772" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8a857a">一千万劳动者（官方口径「上千万」），一年约十二万人次被看过一眼，约百分之一。</text>
+</svg>

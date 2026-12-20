@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#f6f2e6"/>
+
+  <!-- header -->
+  <text x="64" y="54" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#6b6255" letter-spacing="2">深圳 · 防空地下室 · 1994—2026</text>
+  <line x1="64" y1="72" x2="1136" y2="72" stroke="#d8d0bd" stroke-width="1.5"/>
+
+  <!-- ============ left: cross section ============ -->
+  <!-- ground -->
+  <line x1="64" y1="540" x2="640" y2="540" stroke="#23201b" stroke-width="3"/>
+  <g stroke="#23201b" stroke-width="1.1" opacity="0.55">
+    <line x1="78" y1="540" x2="70" y2="552"/><line x1="106" y1="540" x2="98" y2="552"/>
+    <line x1="134" y1="540" x2="126" y2="552"/><line x1="162" y1="540" x2="154" y2="552"/>
+    <line x1="190" y1="540" x2="182" y2="552"/><line x1="218" y1="540" x2="210" y2="552"/>
+    <line x1="246" y1="540" x2="238" y2="552"/><line x1="274" y1="540" x2="266" y2="552"/>
+    <line x1="302" y1="540" x2="294" y2="552"/><line x1="330" y1="540" x2="322" y2="552"/>
+    <line x1="358" y1="540" x2="350" y2="552"/><line x1="386" y1="540" x2="378" y2="552"/>
+    <line x1="414" y1="540" x2="406" y2="552"/><line x1="442" y1="540" x2="434" y2="552"/>
+    <line x1="470" y1="540" x2="462" y2="552"/><line x1="498" y1="540" x2="490" y2="552"/>
+    <line x1="526" y1="540" x2="518" y2="552"/><line x1="554" y1="540" x2="546" y2="552"/>
+    <line x1="582" y1="540" x2="574" y2="552"/><line x1="610" y1="540" x2="602" y2="552"/>
+  </g>
+  <text x="80" y="532" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8a8172">地面 ±0</text>
+
+  <!-- tall building: 10 floors -->
+  <rect x="96" y="190" width="284" height="350" fill="none" stroke="#23201b" stroke-width="3"/>
+  <line x1="86" y1="190" x2="390" y2="190" stroke="#23201b" stroke-width="5"/>
+  <g stroke="#23201b" stroke-width="1.5">
+    <line x1="96" y1="225" x2="380" y2="225"/>
+    <line x1="96" y1="260" x2="380" y2="260"/>
+    <line x1="96" y1="295" x2="380" y2="295"/>
+    <line x1="96" y1="330" x2="380" y2="330"/>
+    <line x1="96" y1="365" x2="380" y2="365"/>
+    <line x1="96" y1="400" x2="380" y2="400"/>
+    <line x1="96" y1="435" x2="380" y2="435"/>
+    <line x1="96" y1="470" x2="380" y2="470"/>
+    <line x1="96" y1="505" x2="380" y2="505"/>
+  </g>
+  <!-- windows -->
+  <g fill="#e3edf3" stroke="#1d4f6b" stroke-width="1.2">
+    <rect x="124" y="200" width="38" height="18"/><rect x="190" y="200" width="38" height="18"/><rect x="256" y="200" width="38" height="18"/><rect x="322" y="200" width="38" height="18"/>
+    <rect x="124" y="235" width="38" height="18"/><rect x="190" y="235" width="38" height="18"/><rect x="256" y="235" width="38" height="18"/><rect x="322" y="235" width="38" height="18"/>
+    <rect x="124" y="270" width="38" height="18"/><rect x="190" y="270" width="38" height="18"/><rect x="256" y="270" width="38" height="18"/><rect x="322" y="270" width="38" height="18"/>
+    <rect x="124" y="305" width="38" height="18"/><rect x="190" y="305" width="38" height="18"/><rect x="256" y="305" width="38" height="18"/><rect x="322" y="305" width="38" height="18"/>
+    <rect x="124" y="340" width="38" height="18"/><rect x="190" y="340" width="38" height="18"/><rect x="256" y="340" width="38" height="18"/><rect x="322" y="340" width="38" height="18"/>
+    <rect x="124" y="375" width="38" height="18"/><rect x="190" y="375" width="38" height="18"/><rect x="256" y="375" width="38" height="18"/><rect x="322" y="375" width="38" height="18"/>
+    <rect x="124" y="410" width="38" height="18"/><rect x="190" y="410" width="38" height="18"/><rect x="256" y="410" width="38" height="18"/><rect x="322" y="410" width="38" height="18"/>
+    <rect x="124" y="445" width="38" height="18"/><rect x="190" y="445" width="38" height="18"/><rect x="256" y="445" width="38" height="18"/><rect x="322" y="445" width="38" height="18"/>
+    <rect x="124" y="480" width="38" height="18"/><rect x="190" y="480" width="38" height="18"/><rect x="256" y="480" width="38" height="18"/><rect x="322" y="480" width="38" height="18"/>
+  </g>
+  <text x="238" y="176" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#23201b">10 层以上 · 或埋深 ≥ 3 米的九层以下</text>
+
+  <!-- tall basement: full footprint -->
+  <rect x="96" y="540" width="284" height="126" fill="#e3edf3" stroke="#1d4f6b" stroke-width="3"/>
+  <g stroke="#1d4f6b" stroke-width="1.1" opacity="0.5">
+    <line x1="118" y1="546" x2="118" y2="660"/><line x1="140" y1="546" x2="140" y2="660"/>
+    <line x1="162" y1="546" x2="162" y2="660"/><line x1="184" y1="546" x2="184" y2="660"/>
+    <line x1="206" y1="546" x2="206" y2="660"/><line x1="228" y1="546" x2="228" y2="660"/>
+    <line x1="250" y1="546" x2="250" y2="660"/><line x1="272" y1="546" x2="272" y2="660"/>
+    <line x1="294" y1="546" x2="294" y2="660"/><line x1="316" y1="546" x2="316" y2="660"/>
+    <line x1="338" y1="546" x2="338" y2="660"/><line x1="360" y1="546" x2="360" y2="660"/>
+  </g>
+  <rect x="112" y="574" width="252" height="58" fill="#f6f2e6" opacity="0.93"/>
+  <text x="238" y="598" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#1d4f6b" font-weight="bold">满堂红</text>
+  <text x="238" y="620" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1d4f6b">不低于首层建筑面积</text>
+
+  <!-- small building: 4 floors -->
+  <text x="505" y="384" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#23201b">九层以下 · 埋深 &lt; 3 米</text>
+  <rect x="420" y="396" width="170" height="144" fill="none" stroke="#23201b" stroke-width="2.5"/>
+  <g stroke="#23201b" stroke-width="1.3">
+    <line x1="420" y1="432" x2="590" y2="432"/>
+    <line x1="420" y1="468" x2="590" y2="468"/>
+    <line x1="420" y1="504" x2="590" y2="504"/>
+  </g>
+  <g fill="#e3edf3" stroke="#1d4f6b" stroke-width="1.1">
+    <rect x="440" y="408" width="28" height="14"/><rect x="490" y="408" width="28" height="14"/><rect x="540" y="408" width="28" height="14"/>
+    <rect x="440" y="444" width="28" height="14"/><rect x="490" y="444" width="28" height="14"/><rect x="540" y="444" width="28" height="14"/>
+    <rect x="440" y="480" width="28" height="14"/><rect x="490" y="480" width="28" height="14"/><rect x="540" y="480" width="28" height="14"/>
+  </g>
+  <!-- small basement: shallow -->
+  <rect x="420" y="540" width="170" height="40" fill="#e3edf3" stroke="#1d4f6b" stroke-width="2.5"/>
+  <g stroke="#1d4f6b" stroke-width="1" opacity="0.5">
+    <line x1="440" y1="546" x2="440" y2="574"/><line x1="462" y1="546" x2="462" y2="574"/>
+    <line x1="484" y1="546" x2="484" y2="574"/><line x1="506" y1="546" x2="506" y2="574"/>
+    <line x1="528" y1="546" x2="528" y2="574"/><line x1="550" y1="546" x2="550" y2="574"/>
+    <line x1="572" y1="546" x2="572" y2="574"/>
+  </g>
+  <text x="505" y="610" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#1d4f6b" font-weight="bold">2%（1994） → 5%（2009）</text>
+  <text x="505" y="632" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b6255">按地面以上总建筑面积算</text>
+
+  <!-- dashed note: underground space -->
+  <rect x="420" y="96" width="190" height="176" fill="none" stroke="#8a8172" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <text x="436" y="122" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#23201b" font-weight="bold">地下空间 &gt; 800㎡</text>
+  <text x="436" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b6255">不低于地下总建筑面积的</text>
+  <text x="515" y="198" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="46" fill="#1d4f6b" font-weight="bold">50%</text>
+  <text x="436" y="228" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8a8172">2009 年办法才有这一条</text>
+  <text x="436" y="250" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8a8172">1994 年没写</text>
+
+  <!-- arrow: don't build -> pay -->
+  <line x1="380" y1="694" x2="650" y2="694" stroke="#b23a2f" stroke-width="2.2"/>
+  <path d="M650 694 L636 687 L636 701 Z" fill="#b23a2f"/>
+  <text x="515" y="684" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#b23a2f">不建 → 缴易地建设费</text>
+
+  <!-- ============ right: price & data ============ -->
+  <text x="660" y="190" font-family="Songti SC, STSong, Georgia, serif" font-size="92" fill="#1d4f6b" font-weight="bold">2,400</text>
+  <text x="942" y="160" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#23201b">元 / 平方米</text>
+  <text x="943" y="190" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b6255">十层以上建筑的替代价</text>
+  <text x="665" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#6b6255">1994 年与 2021 年，是同一个数</text>
+  <text x="665" y="254" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#b23a2f" font-weight="bold">27 年没动</text>
+
+  <text x="660" y="292" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#23201b">≤ 2,000㎡ 的小楼：1,200 元/㎡（省定上限）</text>
+  <text x="660" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#23201b">企业按 92% 收：2,208 / 1,104 元/㎡（2014 起）</text>
+  <text x="660" y="340" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b6255">省定一类地区 2,000—2,400，深圳取上限</text>
+
+  <line x1="660" y1="360" x2="1136" y2="360" stroke="#d8d0bd" stroke-width="1.2"/>
+
+  <!-- exception share bars -->
+  <text x="660" y="388" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#23201b" font-weight="bold">「例外」占了多少</text>
+  <text x="660" y="410" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6b6255">龙岗 · 易地项目 / 应建项目（自建 + 易地）</text>
+
+  <text x="660" y="446" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b6255">2013</text>
+  <rect x="716" y="432" width="142" height="18" fill="#c98c7b"/>
+  <text x="866" y="446" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#b23a2f">20.3%</text>
+
+  <text x="660" y="478" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b6255">2014 上</text>
+  <rect x="716" y="464" width="204" height="18" fill="#c98c7b"/>
+  <text x="928" y="478" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#b23a2f">29.2%</text>
+
+  <text x="660" y="510" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b6255">2016 上</text>
+  <rect x="716" y="496" width="240" height="18" fill="#b23a2f"/>
+  <text x="964" y="510" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#b23a2f">34.4%</text>
+
+  <text x="660" y="538" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#b23a2f">「应建尽建为常态，易地建设为例外」</text>
+
+  <!-- 2022 box -->
+  <rect x="660" y="556" width="476" height="122" fill="none" stroke="#8a8172" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <text x="676" y="580" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#b23a2f" font-weight="bold">2022 年修法：删掉「上浮 50%」</text>
+  <text x="676" y="604" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23201b">1,000㎡ 缺口 × 2,400 元/㎡</text>
+  <text x="676" y="626" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b6255">2009：240 万 ＋ 120 万上浮 → 360 万</text>
+  <text x="676" y="648" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23201b">2022：240 万 ＋ 罚款上限 5 万 → 245 万</text>
+  <text x="676" y="670" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1d4f6b">5 万 ＝ 20.8㎡ 的价</text>
+
+  <!-- ============ bottom timeline ============ -->
+  <line x1="70" y1="728" x2="1130" y2="728" stroke="#23201b" stroke-width="1.6"/>
+  <g font-family="Songti SC, STSong, Georgia, serif" text-anchor="middle">
+    <g fill="#23201b" font-size="13" font-weight="bold">
+      <text x="90" y="716">1994</text>
+      <text x="239" y="716">1995</text>
+      <text x="387" y="716">2009</text>
+      <text x="536" y="716">2014</text>
+      <text x="684" y="716">2021</text>
+      <text x="833" y="716">2022</text>
+      <text x="981" y="716">2025</text>
+      <text x="1130" y="716">2026</text>
+    </g>
+    <g fill="#1d4f6b">
+      <circle cx="90" cy="728" r="4"/><circle cx="239" cy="728" r="4"/>
+      <circle cx="387" cy="728" r="4"/><circle cx="536" cy="728" r="4"/>
+      <circle cx="684" cy="728" r="4"/><circle cx="833" cy="728" r="4"/>
+      <circle cx="981" cy="728" r="4"/><circle cx="1130" cy="728" r="4"/>
+    </g>
+    <g fill="#6b6255" font-size="11">
+      <text x="90" y="750">深府 231 号</text>
+      <text x="90" y="764">2% · 2,400 元</text>
+      <text x="239" y="750">7 月 1 日实施</text>
+      <text x="239" y="764">之前不追溯</text>
+      <text x="387" y="750">5% · 地下 50%</text>
+      <text x="387" y="764">上浮 50%</text>
+      <text x="536" y="750">企业 92%</text>
+      <text x="536" y="764">2,208 元/㎡</text>
+      <text x="684" y="750">省定区间上限</text>
+      <text x="684" y="764">小楼 1,200 元</text>
+      <text x="833" y="750">删上浮 50%</text>
+      <text x="833" y="764">罚款 1—5 万</text>
+      <text x="981" y="750">罚款分五档</text>
+      <text x="981" y="764">1 万—5 万</text>
+      <text x="1130" y="750">验收备案</text>
+      <text x="1130" y="764">有效期 5 年</text>
+    </g>
+  </g>
+</svg>

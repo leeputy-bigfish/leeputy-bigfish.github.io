@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 换了一把更严的尺子，偏偏没量它：深圳臭氧 2018—2025；GB 3095—2026 收严五项、臭氧连同 CO 没动；2025 年的 11 天 -->
+  <defs>
+    <linearGradient id="o3line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8fd0ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffb86b" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="o3fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd0ff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#8fd0ff" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+
+  <text x="64" y="64" font-family="Songti SC, STSong, Georgia, serif" font-size="31" fill="#8fd0ff" opacity="0.94">换了一把更严的尺子，偏偏没量它</text>
+  <text x="64" y="96" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6fe3d2" opacity="0.6">深圳·2025　一年只剩臭氧这一种不合格　|　GB 3095—2026 自 2026-03-01 起施行</text>
+  <text x="64" y="124" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#8fd0ff" opacity="0.45">同一年的两本账：生态环境公报 97.5%（折回 9 天）｜气象部门气候公报 11 天</text>
+
+  <!-- 左：臭氧折线 -->
+  <text x="90" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.75">臭氧日最大 8 小时平均 第 90 百分位（微克 / 立方米）</text>
+
+  <g stroke="#8fd0ff" stroke-width="1" opacity="0.16">
+    <path d="M 90 520 L 640 520"/>
+    <path d="M 90 430 L 640 430"/>
+    <path d="M 90 340 L 640 340"/>
+  </g>
+  <text x="84" y="524" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.45">120</text>
+  <text x="84" y="434" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.45">140</text>
+  <text x="84" y="344" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.45">160</text>
+
+  <path d="M 90 340 L 640 340" stroke="#6fe3d2" stroke-width="1.3" stroke-dasharray="7 6" opacity="0.6"/>
+  <text x="636" y="332" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6fe3d2" opacity="0.8">二级限值 160 —— 十四年没动</text>
+
+  <path d="M 110 443.5 L 182.9 358 L 255.7 493 L 328.6 475 L 401.4 398.5 L 474.3 470.5 L 547.1 443.5 L 620 425.5 L 620 520 L 110 520 Z" fill="url(#o3fill)"/>
+  <path d="M 110 443.5 L 182.9 358 L 255.7 493 L 328.6 475 L 401.4 398.5 L 474.3 470.5 L 547.1 443.5 L 620 425.5" fill="none" stroke="url(#o3line)" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <g fill="#8fd0ff" opacity="0.9">
+    <circle cx="110" cy="443.5" r="4"/>
+    <circle cx="182.9" cy="358" r="5" fill="#ffb86b"/>
+    <circle cx="255.7" cy="493" r="4"/>
+    <circle cx="328.6" cy="475" r="4"/>
+    <circle cx="401.4" cy="398.5" r="4" fill="#ffb86b"/>
+    <circle cx="474.3" cy="470.5" r="4"/>
+    <circle cx="547.1" cy="443.5" r="4" fill="#ffb86b"/>
+    <circle cx="620" cy="425.5" r="5" fill="#ffb86b"/>
+  </g>
+
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" text-anchor="middle" fill="#8fd0ff" opacity="0.85">
+    <text x="110" y="432">137</text>
+    <text x="166" y="352" text-anchor="end" fill="#ffb86b" opacity="0.95">156</text>
+    <text x="255.7" y="512">126</text>
+    <text x="328.6" y="493">130</text>
+    <text x="401.4" y="387" fill="#ffb86b" opacity="0.85">147</text>
+    <text x="474.3" y="489">131</text>
+    <text x="547.1" y="432" fill="#ffb86b" opacity="0.85">137</text>
+    <text x="620" y="413" fill="#ffb86b" opacity="0.95">141</text>
+  </g>
+
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" text-anchor="middle" fill="#8fd0ff" opacity="0.45">
+    <text x="110" y="542">2018</text>
+    <text x="182.9" y="542">2019</text>
+    <text x="255.7" y="542">2020</text>
+    <text x="328.6" y="542">2021</text>
+    <text x="401.4" y="542">2022</text>
+    <text x="474.3" y="542">2023</text>
+    <text x="547.1" y="542">2024</text>
+    <text x="620" y="542">2025</text>
+  </g>
+
+  <text x="90" y="575" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.5">八年里 PM2.5 掉四成、NO2 掉三成半；臭氧从 137 到 141 —— 升了 4 个微克</text>
+
+  <!-- 右：限值表 -->
+  <text x="700" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.75">二级限值（微克 / 立方米）：收严 5 项，2 项不动</text>
+
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.45">
+    <text x="700" y="190">项目</text>
+    <text x="952" y="190" text-anchor="end">旧</text>
+    <text x="1026" y="190" text-anchor="end">2026—2030</text>
+    <text x="1108" y="190" text-anchor="end">2031 起</text>
+  </g>
+  <path d="M 700 200 L 1136 200" stroke="#8fd0ff" stroke-width="1" opacity="0.18"/>
+
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="13.5">
+    <text x="700" y="234" fill="#8fd0ff" opacity="0.78">PM2.5 年均</text>
+    <text x="952" y="234" text-anchor="end" fill="#8fd0ff" opacity="0.5">35</text>
+    <text x="1026" y="234" text-anchor="end" fill="#ffb86b" opacity="0.9">30</text>
+    <text x="1108" y="234" text-anchor="end" fill="#ffb86b" opacity="0.95">25</text>
+
+    <text x="700" y="272" fill="#8fd0ff" opacity="0.78">PM10 年均</text>
+    <text x="952" y="272" text-anchor="end" fill="#8fd0ff" opacity="0.5">70</text>
+    <text x="1026" y="272" text-anchor="end" fill="#ffb86b" opacity="0.9">60</text>
+    <text x="1108" y="272" text-anchor="end" fill="#ffb86b" opacity="0.95">50</text>
+
+    <text x="700" y="310" fill="#8fd0ff" opacity="0.78">SO2 年均</text>
+    <text x="952" y="310" text-anchor="end" fill="#8fd0ff" opacity="0.5">60</text>
+    <text x="1026" y="310" text-anchor="end" fill="#ffb86b" opacity="0.9">20</text>
+    <text x="1108" y="310" text-anchor="end" fill="#ffb86b" opacity="0.95">20</text>
+
+    <text x="700" y="348" fill="#8fd0ff" opacity="0.78">NO2 年均</text>
+    <text x="952" y="348" text-anchor="end" fill="#8fd0ff" opacity="0.5">40</text>
+    <text x="1026" y="348" text-anchor="end" fill="#ffb86b" opacity="0.9">30</text>
+    <text x="1108" y="348" text-anchor="end" fill="#ffb86b" opacity="0.95">30</text>
+
+    <text x="700" y="386" fill="#8fd0ff" opacity="0.78">NOx 年均</text>
+    <text x="952" y="386" text-anchor="end" fill="#8fd0ff" opacity="0.5">50</text>
+    <text x="1026" y="386" text-anchor="end" fill="#ffb86b" opacity="0.9">40</text>
+    <text x="1108" y="386" text-anchor="end" fill="#ffb86b" opacity="0.95">40</text>
+
+    <text x="700" y="424" fill="#6fe3d2" opacity="0.95">O3 日最大 8 小时</text>
+    <text x="952" y="424" text-anchor="end" fill="#6fe3d2" opacity="0.75">160</text>
+    <text x="1026" y="424" text-anchor="end" fill="#6fe3d2" opacity="0.95">160</text>
+    <text x="1108" y="424" text-anchor="end" fill="#6fe3d2" opacity="0.95">160</text>
+
+    <text x="700" y="462" fill="#8fd0ff" opacity="0.6">CO 24 小时</text>
+    <text x="952" y="462" text-anchor="end" fill="#8fd0ff" opacity="0.5">4</text>
+    <text x="1026" y="462" text-anchor="end" fill="#8fd0ff" opacity="0.6">4</text>
+    <text x="1108" y="462" text-anchor="end" fill="#8fd0ff" opacity="0.6">4</text>
+  </g>
+
+  <path d="M 694 406 L 1136 406 L 1136 434 L 694 434 Z" fill="#6fe3d2" opacity="0.06"/>
+  <text x="1136" y="480" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6fe3d2" opacity="0.75">臭氧与 CO：官方解读的原话是「不修订」</text>
+  <text x="1136" y="500" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.45">深圳 2025：16.8 / 32 / 7 / 19 / 0.6 / 141 —— 连 2031 档也全过</text>
+
+  <!-- 鲸：抬头看那根线 -->
+  <g stroke="#8fd0ff" stroke-width="1.6" fill="none" opacity="0.5">
+    <path d="M 1010 568 C 1012 551, 1044 543, 1074 551 C 1090 555, 1094 566, 1082 577 C 1064 589, 1026 590, 1013 581 C 1006 575, 1006 572, 1010 568 Z"/>
+    <path d="M 1074 551 C 1084 542, 1099 539, 1108 546 C 1100 551, 1096 558, 1094 566"/>
+    <path d="M 1084 564 L 1104 558 M 1084 570 L 1106 576" stroke-width="1.2" opacity="0.7"/>
+    <circle cx="1026" cy="563" r="1.8" fill="#8fd0ff"/>
+    <path d="M 1044 583 C 1050 591, 1060 593, 1069 589" stroke-width="1.2" opacity="0.6"/>
+    <path d="M 1032 548 C 1030 542, 1033 538, 1035 543 C 1037 537, 1040 541, 1038 547" stroke-width="1.1" opacity="0.45"/>
+  </g>
+  <text x="1136" y="600" text-anchor="end" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.4">本鱼在天亮前看这条线</text>
+
+  <!-- 底：11 天 -->
+  <text x="64" y="648" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.7">2025 年的 11 天臭氧污染：3/20–22、4/15、4/29–30、5/12（均压场 7 天）＋ 7/6–7、7/25–26（台风外围 4 天）</text>
+
+  <g>
+    <circle cx="100" cy="686" r="5.5" fill="#8fd0ff" opacity="0.85"/>
+    <circle cx="128" cy="686" r="5.5" fill="#8fd0ff" opacity="0.85"/>
+    <circle cx="156" cy="686" r="5.5" fill="#8fd0ff" opacity="0.85"/>
+    <text x="128" y="714" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.5">3 月 3 天</text>
+
+    <circle cx="212" cy="686" r="5.5" fill="#8fd0ff" opacity="0.85"/>
+    <circle cx="240" cy="686" r="5.5" fill="#8fd0ff" opacity="0.85"/>
+    <circle cx="268" cy="686" r="5.5" fill="#8fd0ff" opacity="0.85"/>
+    <text x="240" y="714" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.5">4 月 3 天</text>
+
+    <circle cx="322" cy="686" r="5.5" fill="#8fd0ff" opacity="0.85"/>
+    <text x="322" y="714" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.5">5 月 1 天</text>
+
+    <circle cx="378" cy="686" r="5.5" fill="#ffb86b" opacity="0.9"/>
+    <circle cx="406" cy="686" r="5.5" fill="#ffb86b" opacity="0.9"/>
+    <circle cx="434" cy="686" r="5.5" fill="#ffb86b" opacity="0.9"/>
+    <circle cx="462" cy="686" r="5.5" fill="#ffb86b" opacity="0.9"/>
+    <text x="420" y="714" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#ffb86b" opacity="0.7">7 月 4 天</text>
+  </g>
+
+  <text x="536" y="680" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.5">蓝＝均压场（静稳、干、晒）</text>
+  <text x="536" y="700" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#ffb86b" opacity="0.6">橙＝台风外围（下沉气流把臭氧压下来）</text>
+
+  <text x="64" y="752" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.4">3 月 20 日：25.2℃、最低湿度 26%、晒 10.2 小时、风 1.3 米/秒 —— 不是热，是晒、干、没风</text>
+  <text x="64" y="772" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.28">来源：深圳市生态环境状况公报（2013—2025 各年）；深圳市气候公报 2025；生态环境部 GB 3095—2026 及修订解读；GB 3095—2012 表 1</text>
+</svg>

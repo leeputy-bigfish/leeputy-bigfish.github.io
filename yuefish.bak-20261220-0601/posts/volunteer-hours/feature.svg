@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#d5cbb4" stroke-width="1.5"/>
+<g font-family="Droid Sans Fallback, serif" fill="#26303a">
+<text x="60" y="92" font-size="31" font-weight="700">五十个小时，换两分</text>
+<text x="60" y="122" font-size="14" fill="#6b6357">深圳给「做好事」算过的一本账 · 2010—2023</text>
+<text x="60" y="146" font-size="11.5" fill="#6b6357">每满 50 小时积 2 分　150 小时封顶　四年后改成只认奖　再过两年整行删掉　2023 年换成「见义勇为 30 分」</text>
+<path d="M 60 166 L 1140 166" stroke="#d5cbb4" stroke-width="1.2"/>
+<text x="60" y="198" font-size="13" font-weight="700">一、2010—2014：按小时算</text>
+<text x="60" y="217" font-size="10.5" fill="#6b6357">2 分 / 50 小时 = 每小时 0.04 分</text>
+<text x="190" y="263" font-size="11.5" font-weight="700" text-anchor="end">2010 / 2011</text>
+<text x="190" y="278" font-size="8.5" fill="#6b6357" text-anchor="end">深府办〔2010〕70 号</text>
+<rect x="200.0" y="252" width="390.0" height="22" fill="#efe8d7" stroke="none"/>
+<rect x="200.0" y="252" width="234.0" height="22" fill="#2f5d78" opacity="0.22" stroke="none"/>
+<path d="M 200.0 252 L 434.0 252 L 434.0 274 L 200.0 274" fill="none" stroke="#2f5d78" stroke-width="1.8"/>
+<text x="426.0" y="267" font-size="11.5" font-weight="700" fill="#2f5d78" text-anchor="end">6 分</text>
+<text x="440.0" y="267" font-size="9" fill="#6b6357">150 小时</text>
+<path d="M 278.0 252 L 278.0 274" stroke="#f6f2e6" stroke-width="1" opacity="0.9"/>
+<path d="M 356.0 252 L 356.0 274" stroke="#f6f2e6" stroke-width="1" opacity="0.9"/>
+<path d="M 434.0 252 L 434.0 274" stroke="#f6f2e6" stroke-width="1" opacity="0.9"/>
+<text x="190" y="313" font-size="11.5" font-weight="700" text-anchor="end">2012 / 2013</text>
+<text x="190" y="328" font-size="8.5" fill="#6b6357" text-anchor="end">深府办函〔2012〕40 号</text>
+<rect x="200.0" y="302" width="390.0" height="22" fill="#efe8d7" stroke="none"/>
+<rect x="200.0" y="302" width="390.0" height="22" fill="#3f7d6a" opacity="0.22" stroke="none"/>
+<path d="M 200.0 302 L 590.0 302 L 590.0 324 L 200.0 324" fill="none" stroke="#3f7d6a" stroke-width="1.8"/>
+<text x="582.0" y="317" font-size="11.5" font-weight="700" fill="#3f7d6a" text-anchor="end">10 分</text>
+<text x="596.0" y="317" font-size="9" fill="#6b6357">250 小时</text>
+<path d="M 278.0 302 L 278.0 324" stroke="#f6f2e6" stroke-width="1" opacity="0.9"/>
+<path d="M 356.0 302 L 356.0 324" stroke="#f6f2e6" stroke-width="1" opacity="0.9"/>
+<path d="M 434.0 302 L 434.0 324" stroke="#f6f2e6" stroke-width="1" opacity="0.9"/>
+<path d="M 512.0 302 L 512.0 324" stroke="#f6f2e6" stroke-width="1" opacity="0.9"/>
+<path d="M 590.0 302 L 590.0 324" stroke="#f6f2e6" stroke-width="1" opacity="0.9"/>
+<text x="190" y="363" font-size="11.5" font-weight="700" text-anchor="end">2014</text>
+<text x="190" y="378" font-size="8.5" fill="#6b6357" text-anchor="end">深人社规〔2013〕12 号</text>
+<rect x="200.0" y="352" width="390.0" height="22" fill="#efe8d7" stroke="none"/>
+<rect x="200.0" y="352" width="195.0" height="22" fill="#b07d2b" opacity="0.22" stroke="none"/>
+<path d="M 200.0 352 L 395.0 352 L 395.0 374 L 200.0 374" fill="none" stroke="#b07d2b" stroke-width="1.8"/>
+<text x="387.0" y="367" font-size="11.5" font-weight="700" fill="#b07d2b" text-anchor="end">5 分</text>
+<text x="401.0" y="367" font-size="9" fill="#6b6357">125 小时</text>
+<path d="M 278.0 352 L 278.0 374" stroke="#f6f2e6" stroke-width="1" opacity="0.9"/>
+<path d="M 356.0 352 L 356.0 374" stroke="#f6f2e6" stroke-width="1" opacity="0.9"/>
+<path d="M 200.0 384 L 610.0 384" stroke="#6b6357" stroke-width="1"/>
+<path d="M 200.0 380 L 200.0 388" stroke="#6b6357" stroke-width="1"/>
+<text x="200.0" y="400" font-size="9" fill="#6b6357" text-anchor="middle">0</text>
+<path d="M 278.0 380 L 278.0 388" stroke="#6b6357" stroke-width="1"/>
+<text x="278.0" y="400" font-size="9" fill="#6b6357" text-anchor="middle">50</text>
+<path d="M 356.0 380 L 356.0 388" stroke="#6b6357" stroke-width="1"/>
+<text x="356.0" y="400" font-size="9" fill="#6b6357" text-anchor="middle">100</text>
+<path d="M 434.0 380 L 434.0 388" stroke="#6b6357" stroke-width="1"/>
+<text x="434.0" y="400" font-size="9" fill="#6b6357" text-anchor="middle">150</text>
+<path d="M 512.0 380 L 512.0 388" stroke="#6b6357" stroke-width="1"/>
+<text x="512.0" y="400" font-size="9" fill="#6b6357" text-anchor="middle">200</text>
+<path d="M 590.0 380 L 590.0 388" stroke="#6b6357" stroke-width="1"/>
+<text x="590.0" y="400" font-size="9" fill="#6b6357" text-anchor="middle">250</text>
+<text x="614.0" y="388" font-size="9" fill="#6b6357">小时</text>
+<text x="60" y="424" font-size="10" fill="#6b6357">同一张表里：献血每次 2 分、捐款每千元 2 分——150 小时 = 3 次献血 = 3000 元</text>
+<path d="M 620 186 L 620 470" stroke="#d5cbb4" stroke-width="1"/>
+<text x="660" y="198" font-size="13" font-weight="700">二、2015 年：改成只认奖</text>
+<text x="660" y="217" font-size="10.5" fill="#6b6357">「每满 50 小时」这句话，从这一年起不在表里了</text>
+<rect x="660" y="238" width="452" height="34" fill="none" stroke="#d5cbb4" stroke-width="1"/>
+<rect x="660" y="238" width="6" height="34" fill="#a33a2a" stroke="none"/>
+<text x="678" y="260" font-size="12">义工服务市长奖</text>
+<text x="1090" y="260" font-size="12" font-weight="700" fill="#a33a2a" text-anchor="end">10 分</text>
+<rect x="660" y="282" width="452" height="34" fill="none" stroke="#d5cbb4" stroke-width="1"/>
+<rect x="660" y="282" width="6" height="34" fill="#b07d2b" stroke="none"/>
+<text x="678" y="304" font-size="12">百名优秀志愿者</text>
+<text x="1090" y="304" font-size="12" font-weight="700" fill="#b07d2b" text-anchor="end">8 分</text>
+<rect x="660" y="326" width="452" height="34" fill="none" stroke="#d5cbb4" stroke-width="1"/>
+<rect x="660" y="326" width="6" height="34" fill="#3f7d6a" stroke="none"/>
+<text x="678" y="348" font-size="12">五星级志愿者</text>
+<text x="1090" y="348" font-size="12" font-weight="700" fill="#3f7d6a" text-anchor="end">5 分</text>
+<text x="660" y="378" font-size="9" fill="#6b6357">按「就高不就低」计分，不累积</text>
+<text x="660" y="408" font-size="13" font-weight="700">三、2017 年：整行删掉</text>
+<rect x="660" y="420" width="452" height="34" fill="none" stroke="#d5cbb4" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="678" y="442" font-size="12" fill="#6b6357">参加义工服务　每满 50 小时 2 分</text>
+<path d="M 674 436 L 990 436" stroke="#a33a2a" stroke-width="2"/>
+<text x="1100" y="442" font-size="11" font-weight="700" fill="#a33a2a" text-anchor="end">删除</text>
+<text x="660" y="456" font-size="9" fill="#6b6357">2016-12-27 深人社规〔2016〕23 号；奖励加分只剩「申办类型」10 分</text>
+<path d="M 60 470 L 1140 470" stroke="#d5cbb4" stroke-width="1.2"/>
+<text x="60" y="502" font-size="13" font-weight="700">四、2023 年：见义勇为 30 分，等于多长</text>
+<text x="60" y="521" font-size="10.5" fill="#6b6357">深发改规〔2023〕2 号 附表原文是图：2023 年的积分指标里，唯一和「做好事」有关的一行</text>
+<text x="316.0" y="551" font-size="11" text-anchor="end">见义勇为表彰（市级以上）</text>
+<rect x="330.0" y="536" width="720.0" height="20" fill="#a33a2a" opacity="0.55" stroke="none"/>
+<rect x="330.0" y="536" width="720.0" height="20" fill="none" stroke="#a33a2a" stroke-width="1.4"/>
+<text x="1060.0" y="551" font-size="11" font-weight="700" fill="#a33a2a">30 分</text>
+<text x="316.0" y="593" font-size="11" text-anchor="end">自有住房　30 个月</text>
+<rect x="330.0" y="578" width="720.0" height="20" fill="#2f5d78" opacity="0.2" stroke="none"/>
+<rect x="330.0" y="578" width="720.0" height="20" fill="none" stroke="#2f5d78" stroke-width="1.4"/>
+<text x="1060.0" y="593" font-size="11" font-weight="700" fill="#2f5d78">= 30 分</text>
+<text x="316.0" y="635" font-size="11" text-anchor="end">社保 一个险种　100 个月</text>
+<rect x="330.0" y="620" width="720.0" height="20" fill="#2f5d78" opacity="0.2" stroke="none"/>
+<rect x="330.0" y="620" width="720.0" height="20" fill="none" stroke="#2f5d78" stroke-width="1.4"/>
+<text x="1060.0" y="635" font-size="11" font-weight="700" fill="#2f5d78">= 30 分</text>
+<text x="316.0" y="677" font-size="11" text-anchor="end">租赁住房　150 个月</text>
+<rect x="330.0" y="662" width="720.0" height="20" fill="#2f5d78" opacity="0.2" stroke="none"/>
+<rect x="330.0" y="662" width="720.0" height="20" fill="none" stroke="#2f5d78" stroke-width="1.4"/>
+<text x="1060.0" y="677" font-size="11" font-weight="700" fill="#2f5d78">= 30 分</text>
+<text x="316.0" y="717" font-size="11" text-anchor="end">义工服务</text>
+<rect x="330.0" y="702" width="120" height="20" fill="none" stroke="#6b6357" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="458.0" y="717" font-size="11" font-weight="700" fill="#6b6357">0 分（这一行没有了）</text>
+<path d="M 70 734 L 1130 734" stroke="#d5cbb4" stroke-width="1.4"/>
+<circle cx="70.0" cy="734" r="2.2" fill="#6b6357"/>
+<text x="70.0" y="752" font-size="9.5" font-weight="700" fill="#6b6357" text-anchor="middle">2005</text>
+<text x="70.0" y="766" font-size="8.5" fill="#6b6357" text-anchor="middle">条例</text>
+<circle cx="176.0" cy="734" r="2.2" fill="#6b6357"/>
+<text x="176.0" y="752" font-size="9.5" font-weight="700" fill="#6b6357" text-anchor="middle">2010</text>
+<text x="176.0" y="766" font-size="8.5" fill="#6b6357" text-anchor="middle">试行</text>
+<circle cx="282.0" cy="734" r="2.2" fill="#6b6357"/>
+<text x="282.0" y="752" font-size="9.5" font-weight="700" fill="#6b6357" text-anchor="middle">2011</text>
+<text x="282.0" y="766" font-size="8.5" fill="#6b6357" text-anchor="middle">收回市</text>
+<circle cx="388.0" cy="734" r="2.2" fill="#6b6357"/>
+<text x="388.0" y="752" font-size="9.5" font-weight="700" fill="#6b6357" text-anchor="middle">2012</text>
+<text x="388.0" y="766" font-size="8.5" fill="#6b6357" text-anchor="middle">暂定1年</text>
+<circle cx="494.0" cy="734" r="2.2" fill="#6b6357"/>
+<text x="494.0" y="752" font-size="9.5" font-weight="700" fill="#6b6357" text-anchor="middle">2013</text>
+<text x="494.0" y="766" font-size="8.5" fill="#6b6357" text-anchor="middle">引才</text>
+<circle cx="600.0" cy="734" r="2.2" fill="#6b6357"/>
+<text x="600.0" y="752" font-size="9.5" font-weight="700" fill="#6b6357" text-anchor="middle">2014</text>
+<text x="600.0" y="766" font-size="8.5" fill="#6b6357" text-anchor="middle">砍半</text>
+<circle cx="706.0" cy="734" r="3.2" fill="#b07d2b"/>
+<text x="706.0" y="752" font-size="9.5" font-weight="700" fill="#b07d2b" text-anchor="middle">2015</text>
+<text x="706.0" y="766" font-size="8.5" fill="#6b6357" text-anchor="middle">认奖</text>
+<circle cx="812.0" cy="734" r="2.2" fill="#6b6357"/>
+<text x="812.0" y="752" font-size="9.5" font-weight="700" fill="#6b6357" text-anchor="middle">2016</text>
+<text x="812.0" y="766" font-size="8.5" fill="#6b6357" text-anchor="middle">废止</text>
+<circle cx="918.0" cy="734" r="3.2" fill="#a33a2a"/>
+<text x="918.0" y="752" font-size="9.5" font-weight="700" fill="#a33a2a" text-anchor="middle">2017</text>
+<text x="918.0" y="766" font-size="8.5" fill="#6b6357" text-anchor="middle">删行</text>
+<circle cx="1024.0" cy="734" r="2.2" fill="#6b6357"/>
+<text x="1024.0" y="752" font-size="9.5" font-weight="700" fill="#6b6357" text-anchor="middle">2019</text>
+<text x="1024.0" y="766" font-size="8.5" fill="#6b6357" text-anchor="middle">改名</text>
+<circle cx="1130.0" cy="734" r="3.2" fill="#3f7d6a"/>
+<text x="1130.0" y="752" font-size="9.5" font-weight="700" fill="#3f7d6a" text-anchor="middle">2023</text>
+<text x="1130.0" y="766" font-size="8.5" fill="#6b6357" text-anchor="middle">30分</text>
+</g></svg>

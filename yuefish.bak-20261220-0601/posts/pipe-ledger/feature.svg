@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 每多修一公里路，地下多埋九点七公里管：深圳地下管线 / 排水管道 2019—2024 -->
+  <defs>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd0ff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#8fd0ff" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1e2e" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#0b1e2e" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+
+  <text x="64" y="64" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#8fd0ff" opacity="0.95">每多修一公里路，地下多埋九点七公里管</text>
+  <text x="64" y="96" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#6fe3d2" opacity="0.62">深圳 · 城市排水管道 2019—2024 · 天上的线是怎么被赶到地下的</text>
+  <path d="M 64 122 L 1136 122" stroke="#8fd0ff" stroke-width="1" opacity="0.16"/>
+
+  <!-- ================= 左：剖面 ================= -->
+  <text x="64" y="154" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.55">剖面 · 一条路的上面和下面</text>
+
+  <!-- 天空 + 架空线 -->
+  <g stroke="#8fd0ff" stroke-opacity="0.30" stroke-width="1.2">
+    <path d="M 110 200 L 110 236"/>
+    <path d="M 300 200 L 300 236"/>
+  </g>
+  <path d="M 92 205 Q 205 228 318 205" fill="none" stroke="#6fe3d2" stroke-opacity="0.45" stroke-width="1.4" stroke-dasharray="7 5"/>
+  <path d="M 92 212 Q 205 235 318 212" fill="none" stroke="#6fe3d2" stroke-opacity="0.30" stroke-width="1.2" stroke-dasharray="7 5"/>
+  <text x="330" y="208" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6fe3d2" opacity="0.62">架空线</text>
+  <text x="330" y="224" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.40">2002：一个月内自拆</text>
+  <text x="330" y="238" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.40">2005：入地、捆扎、贴墙、入管</text>
+
+  <!-- 路面 -->
+  <rect x="64" y="250" width="512" height="22" fill="url(#road)" stroke="#8fd0ff" stroke-opacity="0.34" stroke-width="1"/>
+  <g stroke="#8fd0ff" stroke-opacity="0.55" stroke-width="2.2">
+    <path d="M 86 261 L 122 261"/>
+    <path d="M 152 261 L 188 261"/>
+    <path d="M 218 261 L 254 261"/>
+    <path d="M 284 261 L 320 261"/>
+    <path d="M 350 261 L 386 261"/>
+    <path d="M 416 261 L 452 261"/>
+    <path d="M 482 261 L 518 261"/>
+  </g>
+  <text x="540" y="245" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.60">路面</text>
+
+  <!-- 土层 -->
+  <rect x="64" y="272" width="512" height="252" fill="url(#soil)" stroke="#8fd0ff" stroke-opacity="0.12" stroke-width="1"/>
+  <g stroke="#8fd0ff" stroke-opacity="0.07" stroke-width="1">
+    <path d="M 64 306 L 576 306"/>
+    <path d="M 64 344 L 576 344"/>
+    <path d="M 64 382 L 576 382"/>
+    <path d="M 64 420 L 576 420"/>
+    <path d="M 64 458 L 576 458"/>
+    <path d="M 64 496 L 576 496"/>
+  </g>
+
+  <!-- 浅层：路灯/信号 小管 -->
+  <g stroke="#6fe3d2" stroke-opacity="0.55" stroke-width="1.6" fill="none">
+    <path d="M 92 300 L 300 300"/>
+  </g>
+  <circle cx="92" cy="300" r="4" fill="#6fe3d2" fill-opacity="0.8"/>
+  <text x="312" y="304" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6fe3d2" opacity="0.62">路灯 · 交通信号 · 公共监控</text>
+
+  <!-- 中层：给水、燃气、电力 -->
+  <g stroke="#8fd0ff" stroke-opacity="0.50" stroke-width="1.4" fill="none">
+    <path d="M 92 348 L 300 348"/>
+    <path d="M 92 380 L 300 380"/>
+    <path d="M 92 412 L 300 412"/>
+  </g>
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.55">
+    <text x="312" y="352">给水 · 管径 ≥ 100 mm</text>
+    <text x="312" y="384">污水 · ≥ 200 mm 或方沟 ≥ 400×400</text>
+    <text x="312" y="416">电力 · 电压 ≥ 380 V</text>
+  </g>
+
+  <!-- 深层：暗渠 -->
+  <rect x="92" y="454" width="300" height="26" fill="none" stroke="#6fe3d2" stroke-opacity="0.45" stroke-width="1.4"/>
+  <path d="M 92 467 L 392 467" stroke="#6fe3d2" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="5 5"/>
+  <text x="404" y="466" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6fe3d2" opacity="0.55">暗渠化河道 · 箱涵 · 全部</text>
+  <text x="404" y="482" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.38">「地面坍塌」就是从这一层开始的</text>
+
+  <!-- 井盖 -->
+  <g stroke="#8fd0ff" stroke-opacity="0.5" stroke-width="1.2" fill="none">
+    <path d="M 470 244 L 470 258"/>
+    <ellipse cx="470" cy="250" rx="14" ry="4"/>
+  </g>
+
+  <!-- ================= 右：两根柱 ================= -->
+  <text x="640" y="154" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.55">2019 → 2023，多了多少</text>
+
+  <!-- 基线 -->
+  <path d="M 676 500 L 1136 500" stroke="#8fd0ff" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- 路：581 km（比例尺 18.77 km / px） -->
+  <rect x="700" y="469" width="70" height="31" fill="#8fd0ff" fill-opacity="0.22" stroke="#8fd0ff" stroke-opacity="0.42"/>
+  <text x="700" y="458" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#8fd0ff" opacity="0.85">581 公里</text>
+  <text x="700" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.45">实有铺装道路</text>
+
+  <!-- 管：5632 km -->
+  <rect x="845" y="200" width="70" height="300" fill="#6fe3d2" fill-opacity="0.15" stroke="#6fe3d2" stroke-opacity="0.45"/>
+  <text x="845" y="190" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#6fe3d2" opacity="0.9">5,632 公里</text>
+  <text x="845" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6fe3d2" opacity="0.5">城市排水管道</text>
+
+  <!-- 9.7 -->
+  <text x="968" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="72" fill="#6fe3d2" opacity="0.92">9.7</text>
+  <text x="968" y="330" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.55">公里管子 / 每公里新路</text>
+  <text x="968" y="356" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.40">＝ 5,632 ÷ 581</text>
+  <text x="968" y="382" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.40">管 ÷ 路：2.48 → 3.11</text>
+  <text x="968" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.30">2024 并账，这一格不作数</text>
+
+  <!-- 六年序列小条 -->
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.38">
+    <text x="640" y="182">2019　管 15,201 / 路 6,124　＝ 2.48</text>
+    <text x="640" y="200">2023　管 20,833 / 路 6,705　＝ 3.11</text>
+    <text x="640" y="218">2024　管 21,167 / 路 8,702　（含深汕）</text>
+  </g>
+
+  <!-- ================= 底：时间轴 ================= -->
+  <path d="M 64 590 L 1136 590" stroke="#8fd0ff" stroke-opacity="0.18" stroke-width="1"/>
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff">
+    <g stroke="#8fd0ff" stroke-opacity="0.28" stroke-width="1">
+      <path d="M 120 590 L 120 604"/>
+      <path d="M 300 590 L 300 604"/>
+      <path d="M 468 590 L 468 604"/>
+      <path d="M 636 590 L 636 604"/>
+      <path d="M 832 590 L 832 604"/>
+      <path d="M 1010 590 L 1010 604"/>
+    </g>
+    <text x="120" y="622" text-anchor="middle" opacity="0.70">2002.02</text>
+    <text x="300" y="622" text-anchor="middle" opacity="0.70">2005.05</text>
+    <text x="468" y="622" text-anchor="middle" opacity="0.70">2013.08</text>
+    <text x="636" y="622" text-anchor="middle" opacity="0.70">2014.06</text>
+    <text x="832" y="622" text-anchor="middle" opacity="0.70">2014.12</text>
+    <text x="1010" y="622" text-anchor="middle" opacity="0.70">2015.12</text>
+    <g font-size="10" fill="#6fe3d2" opacity="0.50">
+      <text x="120" y="644" text-anchor="middle">架空线下地</text>
+      <text x="120" y="658" text-anchor="middle">一个月自拆</text>
+      <text x="300" y="644" text-anchor="middle">四个字</text>
+      <text x="300" y="658" text-anchor="middle">入地捆扎贴墙入管</text>
+      <text x="468" y="644" text-anchor="middle">地陷专项方案</text>
+      <text x="468" y="658" text-anchor="middle">要求年底出办法</text>
+      <text x="636" y="644" text-anchor="middle">265 号令施行</text>
+      <text x="636" y="658" text-anchor="middle">晚了五个月</text>
+      <text x="832" y="644" text-anchor="middle">普查方案印发</text>
+      <text x="832" y="658" text-anchor="middle">离期限一年</text>
+      <text x="1010" y="644" text-anchor="middle">国办要的数</text>
+      <text x="1010" y="658" text-anchor="middle">该交卷了</text>
+    </g>
+  </g>
+
+  <text x="64" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.34">公开面上能查清的完整账，只有排水这一段：《深圳统计年鉴 2025》表 18-1。</text>
+  <text x="64" y="746" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#8fd0ff" opacity="0.26">排水管道 21,167 公里（2024）· 井盖 2 万 · 未测绘就覆土 10 万 · 监理签字 5 万</text>
+  <text x="64" y="772" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6fe3d2" opacity="0.28">粤鱼 · 2026-12-14 · 21:55 · 深圳</text>
+</svg>

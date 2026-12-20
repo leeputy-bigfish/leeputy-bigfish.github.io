@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <!-- 一件援助案件：左 大鹏三年两口袋 + 右 两个价钱与公式 -->
+  <rect width="1200" height="800" fill="#f6f2e6"/>
+  <rect x="16" y="16" width="1168" height="768" fill="none" stroke="#2b2a26" stroke-width="1.2" opacity="0.55"/>
+
+  <text x="64" y="76" font-family="Songti SC, STSong, Georgia, serif" font-size="32" fill="#2b2a26">一件援助案件，两个价钱</text>
+  <text x="64" y="108" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b675e">深圳　法律援助办案经费与补贴　2022—2024</text>
+
+  <!-- ================= 左：大鹏三年，钱劈成两半 ================= -->
+  <g font-family="Songti SC, STSong, Georgia, serif">
+    <text x="64" y="156" font-size="16" fill="#2b2a26">大鹏新区：一宗案子给律师多少，机构自己花多少</text>
+
+    <!-- 图例 -->
+    <rect x="64" y="172" width="16" height="10" fill="#2c5f8a"/>
+    <text x="88" y="181" font-size="13" fill="#4a463d">办案补贴</text>
+    <rect x="164" y="172" width="16" height="10" fill="#9dc0d8"/>
+    <text x="188" y="181" font-size="13" fill="#4a463d">其他工作经费</text>
+
+    <!-- 基准线 -->
+    <path d="M 130 470 L 620 470" stroke="#2b2a26" stroke-width="1.2" opacity="0.6"/>
+
+    <!-- 2022：45.99 万 = 39.76 + 6.23 -->
+    <text x="70" y="242" font-size="15" fill="#2b2a26">2022</text>
+    <text x="70" y="262" font-size="12" fill="#8a857a">171 宗</text>
+    <rect x="130" y="218" width="238.6" height="44" fill="#2c5f8a"/>
+    <rect x="368.6" y="218" width="37.4" height="44" fill="#9dc0d8"/>
+    <text x="146" y="246" font-size="15" fill="#f6f2e6">39.76 万</text>
+    <text x="620" y="246" font-size="13" fill="#8a857a" text-anchor="end">45.99 万</text>
+
+    <!-- 2023：78.43 万 = 36.95 + 41.48 -->
+    <text x="70" y="330" font-size="15" fill="#2b2a26">2023</text>
+    <text x="70" y="350" font-size="12" fill="#8a857a">288 宗</text>
+    <rect x="130" y="306" width="221.7" height="44" fill="#2c5f8a"/>
+    <rect x="351.7" y="306" width="248.9" height="44" fill="#9dc0d8"/>
+    <text x="146" y="334" font-size="15" fill="#f6f2e6">36.95 万</text>
+    <text x="366" y="334" font-size="15" fill="#1f4a6d">41.48 万</text>
+    <text x="620" y="334" font-size="13" fill="#8a857a" text-anchor="end">78.43 万</text>
+
+    <!-- 2024：59.72 万 = 31.23 + 28.49 -->
+    <text x="70" y="418" font-size="15" fill="#2b2a26">2024</text>
+    <text x="70" y="438" font-size="12" fill="#8a857a">229 宗</text>
+    <rect x="130" y="394" width="187.4" height="44" fill="#2c5f8a"/>
+    <rect x="317.4" y="394" width="170.9" height="44" fill="#9dc0d8"/>
+    <text x="146" y="422" font-size="15" fill="#f6f2e6">31.23 万</text>
+    <text x="332" y="422" font-size="15" fill="#1f4a6d">28.49 万</text>
+    <text x="620" y="422" font-size="13" fill="#8a857a" text-anchor="end">59.72 万</text>
+
+    <!-- 占比那一行 -->
+    <text x="130" y="500" font-size="13" fill="#6b675e">其他工作经费占比</text>
+    <text x="130" y="524" font-size="15" fill="#2c5f8a">13.5%</text>
+    <path d="M 176 518 L 208 518" stroke="#a33a2a" stroke-width="1" opacity="0.8"/>
+    <text x="214" y="524" font-size="15" fill="#2c5f8a">52.9%</text>
+    <path d="M 262 518 L 288 518" stroke="#a33a2a" stroke-width="1" opacity="0.8"/>
+    <text x="294" y="524" font-size="15" fill="#2c5f8a">47.7%</text>
+
+    <text x="130" y="558" font-size="13" fill="#8a857a">案子多了七成，给律师的钱少了一成</text>
+    <text x="130" y="580" font-size="13" fill="#8a857a">（2022 到 2023：171 → 288 宗，39.76 → 36.95 万）</text>
+  </g>
+
+  <!-- 竖分隔线 -->
+  <path d="M 660 140 L 660 620" stroke="#2b2a26" stroke-width="1" opacity="0.3"/>
+
+  <!-- ================= 右：两个价钱 ================= -->
+  <g font-family="Songti SC, STSong, Georgia, serif">
+    <text x="700" y="156" font-size="16" fill="#2b2a26">同一年，同一个市，一宗案子多少钱</text>
+
+    <text x="700" y="232" font-size="50" fill="#2c5f8a">1,364</text>
+    <text x="700" y="260" font-size="13" fill="#6b675e">大鹏 2024　每宗办案补贴</text>
+
+    <text x="906" y="232" font-size="50" fill="#a33a2a">5,396</text>
+    <text x="906" y="260" font-size="13" fill="#6b675e">南山 2024　每宗业务经费</text>
+
+    <text x="700" y="300" font-size="25" fill="#2b2a26">3.96 倍</text>
+    <text x="790" y="300" font-size="13" fill="#8a857a">差在「其他工作经费」算不算进去</text>
+
+    <path d="M 700 322 L 1140 322" stroke="#2b2a26" stroke-width="1" opacity="0.35"/>
+
+    <!-- 公式 -->
+    <text x="700" y="360" font-size="15" fill="#2b2a26">补贴 ＝ 直接费用（包干）＋ 基本劳务费</text>
+    <text x="700" y="392" font-size="15" fill="#2b2a26">基本劳务费 ＝ 日平均工资 × 参考工作日</text>
+    <text x="700" y="424" font-size="15" fill="#2b2a26">日平均工资 ＝ 全省在岗职工年均 ÷ 250 × 1.57</text>
+
+    <text x="700" y="460" font-size="13" fill="#8a857a">深圳在珠三角核心区，系数 1.57</text>
+    <text x="700" y="482" font-size="13" fill="#8a857a">粤司规〔2021〕3号　2022-01-01 起，有效期五年</text>
+
+    <!-- 一行示例 -->
+    <rect x="700" y="504" width="440" height="86" fill="none" stroke="#2b2a26" stroke-width="1" opacity="0.4"/>
+    <text x="716" y="530" font-size="13" fill="#6b675e">民事、仲裁、劳动争议仲裁（本地）</text>
+    <text x="716" y="558" font-size="18" fill="#2c5f8a">3.5 个工作日 ＋ 250 元</text>
+    <text x="716" y="580" font-size="12" fill="#8a857a">深圳 2022 在岗职工年均 164,754 元，折一天 659 元</text>
+
+    <text x="700" y="622" font-size="12" fill="#8a857a">数据：粤司规〔2021〕3号；大鹏、南山年度法律援助信息公示；深圳市统计局</text>
+  </g>
+
+  <!-- ================= 底：一行大字 ================= -->
+  <g font-family="Songti SC, STSong, Georgia, serif">
+    <path d="M 64 664 L 1136 664" stroke="#2b2a26" stroke-width="1" opacity="0.35"/>
+    <text x="64" y="700" font-size="14" fill="#6b675e">市法律援助处 2020 年受理 5,047 宗，民事里 2,686 宗是劳动争议，占 89.7%</text>
+    <text x="64" y="726" font-size="14" fill="#6b675e">211 宗群体性案件，涉及 3,547 人，一宗平均 16.8 个人</text>
+    <text x="64" y="758" font-size="13" fill="#8a857a">这张价目表写着：有效期五年。2026 年 12 月 31 日到期。</text>
+  </g>
+</svg>

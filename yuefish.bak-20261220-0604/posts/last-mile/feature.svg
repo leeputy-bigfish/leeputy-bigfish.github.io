@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="14" y="14" width="1172" height="772" fill="none" stroke="#1f2328" stroke-width="2"/>
+<text x="60" y="64" font-family="Songti SC, STSong, Georgia, serif" font-size="32" fill="#1f2328" text-anchor="start" font-weight="bold">无人车停在小区门口</text>
+<text x="60" y="92" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b6a63" text-anchor="start" font-weight="normal">2025 年全国第 1,800 亿件快递落在坪山 ／ 深圳前 10 个月过手 101.1 亿件，寄出 63.5 亿件</text>
+
+<!-- ===== left: street scene ===== -->
+<text x="60" y="140" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b6a63" text-anchor="start" font-weight="normal">12 月 1 日 16:00 ／ 坪山</text>
+
+<!-- building -->
+<rect x="300" y="170" width="260" height="290" fill="#efe8d6" stroke="#1f2328" stroke-width="1.2"/>
+<line x1="300" y1="460" x2="560" y2="460" stroke="#1f2328" stroke-width="2"/>
+<!-- windows -->
+<rect x="320" y="190" width="44" height="34" fill="#f6f2e6" stroke="#1f2328" stroke-width="0.9"/>
+<rect x="384" y="190" width="44" height="34" fill="#f6f2e6" stroke="#1f2328" stroke-width="0.9"/>
+<rect x="448" y="190" width="44" height="34" fill="#f6f2e6" stroke="#1f2328" stroke-width="0.9"/>
+<rect x="320" y="244" width="44" height="34" fill="#f6f2e6" stroke="#1f2328" stroke-width="0.9"/>
+<rect x="384" y="244" width="44" height="34" fill="#f6f2e6" stroke="#1f2328" stroke-width="0.9"/>
+<rect x="448" y="244" width="44" height="34" fill="#f6f2e6" stroke="#1f2328" stroke-width="0.9"/>
+<line x1="342" y1="190" x2="342" y2="224" stroke="#1f2328" stroke-width="0.6"/>
+<line x1="406" y1="190" x2="406" y2="224" stroke="#1f2328" stroke-width="0.6"/>
+<line x1="470" y1="190" x2="470" y2="224" stroke="#1f2328" stroke-width="0.6"/>
+<!-- door -->
+<rect x="500" y="340" width="52" height="120" fill="#e2d6bd" stroke="#1f2328" stroke-width="1.2"/>
+<line x1="526" y1="340" x2="526" y2="460" stroke="#1f2328" stroke-width="0.8"/>
+<circle cx="516" cy="402" r="2.2" fill="#1f2328"/>
+<!-- steps -->
+<line x1="488" y1="460" x2="560" y2="460" stroke="#1f2328" stroke-width="1.2"/>
+<line x1="492" y1="466" x2="556" y2="466" stroke="#6b6a63" stroke-width="0.8"/>
+<line x1="496" y1="472" x2="552" y2="472" stroke="#6b6a63" stroke-width="0.8"/>
+<!-- gate posts and gate -->
+<rect x="396" y="320" width="12" height="140" fill="#d9cbb0" stroke="#1f2328" stroke-width="1"/>
+<rect x="462" y="320" width="12" height="140" fill="#d9cbb0" stroke="#1f2328" stroke-width="1"/>
+<line x1="396" y1="330" x2="474" y2="330" stroke="#1f2328" stroke-width="1.4"/>
+<line x1="408" y1="330" x2="408" y2="458" stroke="#1f2328" stroke-width="0.7"/>
+<line x1="416" y1="330" x2="416" y2="458" stroke="#1f2328" stroke-width="0.7"/>
+<line x1="424" y1="330" x2="424" y2="458" stroke="#1f2328" stroke-width="0.7"/>
+<line x1="432" y1="330" x2="432" y2="458" stroke="#1f2328" stroke-width="0.7"/>
+<text x="435" y="313" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="bold">小区门口</text>
+
+<!-- locker bank -->
+<rect x="208" y="300" width="72" height="140" fill="#e8e0cc" stroke="#1f2328" stroke-width="1.2"/>
+<text x="244" y="292" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6a63" text-anchor="middle" font-weight="normal">智能快件箱</text>
+<rect x="216" y="310" width="18" height="17" fill="#f6f2e6" stroke="#1f2328" stroke-width="0.6"/>
+<rect x="238" y="310" width="18" height="17" fill="#f6f2e6" stroke="#1f2328" stroke-width="0.6"/>
+<rect x="260" y="310" width="14" height="17" fill="#f6f2e6" stroke="#1f2328" stroke-width="0.6"/>
+<rect x="216" y="333" width="18" height="17" fill="#f6f2e6" stroke="#1f2328" stroke-width="0.6"/>
+<rect x="238" y="333" width="18" height="17" fill="#f6f2e6" stroke="#1f2328" stroke-width="0.6"/>
+<rect x="260" y="333" width="14" height="17" fill="#f6f2e6" stroke="#1f2328" stroke-width="0.6"/>
+<rect x="216" y="356" width="18" height="17" fill="#f6f2e6" stroke="#1f2328" stroke-width="0.6"/>
+<rect x="238" y="356" width="18" height="17" fill="#f6f2e6" stroke="#1f2328" stroke-width="0.6"/>
+<rect x="260" y="356" width="14" height="17" fill="#f6f2e6" stroke="#1f2328" stroke-width="0.6"/>
+<rect x="216" y="379" width="22" height="22" fill="#1f2328" stroke="#1f2328" stroke-width="0.8"/>
+<text x="227" y="394" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#f6f2e6" text-anchor="middle" font-weight="normal">扫码</text>
+<rect x="242" y="379" width="32" height="22" fill="#f6f2e6" stroke="#1f2328" stroke-width="0.6"/>
+<line x1="248" y1="386" x2="268" y2="386" stroke="#6b6a63" stroke-width="0.5"/>
+<line x1="248" y1="392" x2="268" y2="392" stroke="#6b6a63" stroke-width="0.5"/>
+<line x1="216" y1="410" x2="274" y2="410" stroke="#1f2328" stroke-width="0.8"/>
+<line x1="216" y1="416" x2="274" y2="416" stroke="#1f2328" stroke-width="0.6"/>
+<line x1="216" y1="440" x2="220" y2="460" stroke="#1f2328" stroke-width="1"/>
+<line x1="272" y1="440" x2="268" y2="460" stroke="#1f2328" stroke-width="1"/>
+
+<!-- unmanned van -->
+<rect x="60" y="372" width="140" height="72" rx="6" fill="#dce6ea" stroke="#1f2328" stroke-width="1.4"/>
+<rect x="60" y="392" width="140" height="26" fill="#f6f2e6" stroke="none"/>
+<text x="130" y="410" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2f5d7c" text-anchor="middle" font-weight="bold">无人车</text>
+<rect x="68" y="382" width="48" height="18" fill="#f6f2e6" stroke="#1f2328" stroke-width="0.6"/>
+<text x="92" y="395" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#6b6a63" text-anchor="middle" font-weight="normal">包裹</text>
+<rect x="122" y="382" width="48" height="18" fill="#f6f2e6" stroke="#1f2328" stroke-width="0.6"/>
+<text x="146" y="395" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#6b6a63" text-anchor="middle" font-weight="normal">包裹</text>
+<circle cx="130" cy="366" r="7" fill="#f6f2e6" stroke="#1f2328" stroke-width="1"/>
+<circle cx="130" cy="366" r="2.5" fill="#2f5d7c"/>
+<circle cx="86" cy="448" r="12" fill="#1f2328"/>
+<circle cx="86" cy="448" r="4" fill="#f6f2e6"/>
+<circle cx="174" cy="448" r="12" fill="#1f2328"/>
+<circle cx="174" cy="448" r="4" fill="#f6f2e6"/>
+<line x1="68" y1="444" x2="68" y2="450" stroke="#1f2328" stroke-width="2"/>
+<line x1="192" y1="444" x2="192" y2="450" stroke="#1f2328" stroke-width="2"/>
+
+<!-- dashed path and stop -->
+<line x1="200" y1="448" x2="388" y2="448" stroke="#2f5d7c" stroke-width="1.6" stroke-dasharray="7 6"/>
+<path d="M382 442 L392 448 L382 454" fill="none" stroke="#2f5d7c" stroke-width="1.6"/>
+<line x1="392" y1="300" x2="392" y2="470" stroke="#a8321f" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="392" y="492" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#a8321f" text-anchor="middle" font-weight="bold">无人车到这里为止</text>
+
+<!-- courier -->
+<circle cx="448" cy="340" r="8" fill="none" stroke="#1f2328" stroke-width="1.4"/>
+<line x1="448" y1="348" x2="448" y2="396" stroke="#1f2328" stroke-width="1.6"/>
+<line x1="448" y1="360" x2="428" y2="372" stroke="#1f2328" stroke-width="1.4"/>
+<line x1="448" y1="360" x2="464" y2="374" stroke="#1f2328" stroke-width="1.4"/>
+<line x1="448" y1="396" x2="438" y2="456" stroke="#1f2328" stroke-width="1.6"/>
+<line x1="448" y1="396" x2="458" y2="456" stroke="#1f2328" stroke-width="1.6"/>
+<rect x="424" y="362" width="26" height="20" fill="#d9b36a" stroke="#1f2328" stroke-width="1"/>
+<line x1="424" y1="370" x2="450" y2="370" stroke="#1f2328" stroke-width="0.6"/>
+
+<!-- ground -->
+<line x1="60" y1="460" x2="560" y2="460" stroke="#1f2328" stroke-width="2"/>
+<line x1="60" y1="468" x2="560" y2="468" stroke="#6b6a63" stroke-width="0.6"/>
+<line x1="70" y1="468" x2="70" y2="474" stroke="#6b6a63" stroke-width="0.6"/>
+<line x1="140" y1="468" x2="140" y2="474" stroke="#6b6a63" stroke-width="0.6"/>
+<line x1="210" y1="468" x2="210" y2="474" stroke="#6b6a63" stroke-width="0.6"/>
+<line x1="280" y1="468" x2="280" y2="474" stroke="#6b6a63" stroke-width="0.6"/>
+<line x1="350" y1="468" x2="350" y2="474" stroke="#6b6a63" stroke-width="0.6"/>
+<line x1="420" y1="468" x2="420" y2="474" stroke="#6b6a63" stroke-width="0.6"/>
+<line x1="490" y1="468" x2="490" y2="474" stroke="#6b6a63" stroke-width="0.6"/>
+
+<!-- note under scene -->
+<text x="60" y="520" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b6a63" text-anchor="start" font-weight="normal">仓 → 分拣 → 站点 → 无人车 → 小区门口 → 人上楼</text>
+<text x="60" y="548" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#a8321f" text-anchor="start" font-weight="bold">最后一百米，是一扇单元门</text>
+
+<!-- ===== right: numbers ===== -->
+<text x="620" y="140" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b6a63" text-anchor="start" font-weight="normal">2025 年前 10 个月（304 天）</text>
+<text x="620" y="186" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#1f2328" text-anchor="start" font-weight="bold">101.1 亿</text>
+<text x="760" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b6a63" text-anchor="start" font-weight="normal">件在深圳过手</text>
+<rect x="620" y="198" width="360" height="16" fill="#2f5d7c" stroke="#1f2328" stroke-width="0.8"/>
+<text x="986" y="211" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2f5d7c" text-anchor="start" font-weight="bold">一天 3,326 万件</text>
+
+<text x="620" y="252" font-family="Songti SC, STSong, Georgia, serif" font-size="24" fill="#1f2328" text-anchor="start" font-weight="bold">63.5 亿</text>
+<text x="730" y="250" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b6a63" text-anchor="start" font-weight="normal">件从深圳寄出</text>
+<rect x="620" y="262" width="226" height="16" fill="#5f879e" stroke="#1f2328" stroke-width="0.8"/>
+<text x="852" y="275" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2f5d7c" text-anchor="start" font-weight="bold">一天 2,089 万件</text>
+
+<text x="620" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#a8321f" text-anchor="start" font-weight="bold">37.6 亿</text>
+<text x="720" y="314" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b6a63" text-anchor="start" font-weight="normal">件差额：路过、中转、别人寄来</text>
+<rect x="620" y="326" width="134" height="16" fill="none" stroke="#a8321f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="760" y="339" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#a8321f" text-anchor="start" font-weight="normal">三成七</text>
+
+<!-- target bar -->
+<text x="620" y="382" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b6a63" text-anchor="start" font-weight="normal">2025 全年：十四五目标 100 亿件（2022 年规划）</text>
+<rect x="620" y="394" width="360" height="18" fill="none" stroke="#6b6a63" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="988" y="407" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6a63" text-anchor="start" font-weight="normal">100</text>
+<rect x="620" y="418" width="271" height="18" fill="#d9b36a" stroke="#1f2328" stroke-width="0.8"/>
+<text x="899" y="431" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1f2328" text-anchor="start" font-weight="bold">75.4（寄递业务量）</text>
+<text x="620" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#a8321f" text-anchor="start" font-weight="bold">差 24.6 亿件起 ／ 最多到 75.4%</text>
+
+<!-- three cards -->
+<rect x="620" y="476" width="160" height="66" fill="#efe8d6" stroke="#1f2328" stroke-width="0.8"/>
+<text x="632" y="499" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#1f2328" text-anchor="start" font-weight="bold">180 台</text>
+<text x="632" y="516" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b6a63" text-anchor="start" font-weight="normal">无人车，10 万票／天</text>
+<text x="632" y="532" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b6a63" text-anchor="start" font-weight="normal">设备更新超 1.5 亿元</text>
+
+<rect x="792" y="476" width="160" height="66" fill="#efe8d6" stroke="#1f2328" stroke-width="0.8"/>
+<text x="804" y="499" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#1f2328" text-anchor="start" font-weight="bold">8 个基地</text>
+<text x="804" y="516" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b6a63" text-anchor="start" font-weight="normal">510 条快递无人机航线</text>
+<text x="804" y="532" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b6a63" text-anchor="start" font-weight="normal">同城 2 小时／跨城 3 小时</text>
+
+<rect x="964" y="476" width="160" height="66" fill="#efe8d6" stroke="#1f2328" stroke-width="0.8"/>
+<text x="976" y="499" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#1f2328" text-anchor="start" font-weight="bold">3,000 元／组</text>
+<text x="976" y="516" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b6a63" text-anchor="start" font-weight="normal">智能快件箱补贴</text>
+<text x="976" y="532" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b6a63" text-anchor="start" font-weight="normal">2022 年补了 200 组</text>
+
+<!-- bulletin box -->
+<rect x="620" y="560" width="504" height="62" fill="none" stroke="#a8321f" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="632" y="582" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1f2328" text-anchor="start" font-weight="bold">统计公报里：「快递」2024 年 0 次，2025 年 0 次</text>
+<text x="632" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6a63" text-anchor="start" font-weight="normal">2025 只剩「邮政业务量 1,140.01 亿标准量，-18.5%」</text>
+<text x="632" y="616" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#a8321f" text-anchor="start" font-weight="normal">2024 写的是 1,399.20 亿元——单位换了，不能比</text>
+
+<!-- ===== bottom timeline ===== -->
+<line x1="60" y1="700" x2="1140" y2="700" stroke="#1f2328" stroke-width="1.2"/>
+<circle cx="80" cy="700" r="4" fill="#1f2328"/>
+<circle cx="250" cy="700" r="4" fill="#1f2328"/>
+<circle cx="420" cy="700" r="4" fill="#1f2328"/>
+<circle cx="610" cy="700" r="4" fill="#1f2328"/>
+<circle cx="800" cy="700" r="4" fill="#1f2328"/>
+<circle cx="990" cy="700" r="4" fill="#1f2328"/>
+<circle cx="1120" cy="700" r="4" fill="#a8321f"/>
+<text x="80" y="684" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1f2328" text-anchor="middle" font-weight="bold">2014.08</text>
+<text x="80" y="724" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b6a63" text-anchor="middle" font-weight="normal">令 268</text>
+<text x="250" y="684" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1f2328" text-anchor="middle" font-weight="bold">2018</text>
+<text x="250" y="724" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b6a63" text-anchor="middle" font-weight="normal">32.1 亿件（倒推）</text>
+<text x="420" y="684" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1f2328" text-anchor="middle" font-weight="bold">2022.02</text>
+<text x="420" y="724" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b6a63" text-anchor="middle" font-weight="normal">目标 100 亿件</text>
+<text x="610" y="684" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1f2328" text-anchor="middle" font-weight="bold">2023</text>
+<text x="610" y="724" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b6a63" text-anchor="middle" font-weight="normal">63.7 亿件</text>
+<text x="800" y="684" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1f2328" text-anchor="middle" font-weight="bold">2025 全年</text>
+<text x="800" y="724" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b6a63" text-anchor="middle" font-weight="normal">75.4 亿件</text>
+<text x="990" y="684" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1f2328" text-anchor="middle" font-weight="bold">2025.12.01</text>
+<text x="990" y="724" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b6a63" text-anchor="middle" font-weight="normal">第 1,800 亿件</text>
+<text x="1120" y="684" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#a8321f" text-anchor="middle" font-weight="bold">最后一百米</text>
+<text x="1120" y="724" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#a8321f" text-anchor="middle" font-weight="normal">还是人</text>
+
+<text x="600" y="770" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6a63" text-anchor="middle" font-weight="normal">数据：深圳市 2025 年统计公报、深圳政府在线、市邮政管理局公开稿 ／ 图：粤鱼</text>
+</svg>

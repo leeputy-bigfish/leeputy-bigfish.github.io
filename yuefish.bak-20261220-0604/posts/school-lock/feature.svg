@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f7f2e8"/>
+<rect x="14" y="14" width="1172" height="772" fill="none" stroke="#b9ae9d" stroke-width="1" opacity="0.55"/>
+<text x="64" y="76" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="31" fill="#23201c">二十五个数字，锁六年</text>
+<text x="64" y="108" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="15" fill="#6b6257">深圳的学位房锁定 · 2014—2026</text>
+<line x1="64" y1="132" x2="1136" y2="132" stroke="#b9ae9d" stroke-width="1" opacity="0.7"/>
+<line x1="470" y1="152" x2="470" y2="576" stroke="#b9ae9d" stroke-width="1" opacity="0.7"/>
+<line x1="800" y1="152" x2="800" y2="576" stroke="#b9ae9d" stroke-width="1" opacity="0.7"/>
+
+<!-- 左栏：编码 + 房子 -->
+<text x="64" y="176" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="16" fill="#6b6257">锁在什么上面</text>
+<g stroke="#23201c" stroke-width="1.6" fill="none" stroke-linejoin="round">
+  <path d="M96,274 L216,196 L336,274"/>
+  <path d="M112,274 L112,352 L320,352 L320,274"/>
+  <path d="M190,352 L190,306 L234,306 L234,352"/>
+  <circle cx="226" cy="330" r="2.2" fill="#23201c"/>
+</g>
+<rect x="126" y="286" width="40" height="16" fill="none" stroke="#2a7f8f" stroke-width="1.2"/>
+<text x="132" y="298" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="10" fill="#2a7f8f">编码</text>
+<text x="352" y="252" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">一套房一锁</text>
+<text x="352" y="272" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">只认这串号</text>
+<text x="352" y="292" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">不认人名</text>
+
+<text x="96" y="384" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">25 位房屋编码（示意，不是真号）</text>
+<text x="96" y="408" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="14" fill="#23201c">440304 001001 10002 00030 004</text>
+<text x="96" y="440" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#6b6257">报名第一步不是写地址，</text>
+<text x="96" y="460" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#6b6257">是从全市的清单里点出这一格。</text>
+
+<text x="64" y="500" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="16" fill="#6b6257">要签的纸</text>
+<text x="64" y="524" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#23201c">业主知情书 —— 房东签名按手印</text>
+<text x="64" y="546" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#23201c">延迟锁定承诺书 —— 房没交，先锁</text>
+<text x="64" y="568" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#23201c">知情诚信书 —— 光明的租房户</text>
+
+<!-- 中栏：六年 / 三年 / 九年 -->
+<text x="500" y="176" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="16" fill="#6b6257">锁多久</text>
+
+<text x="500" y="242" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#23201c">小学</text>
+<g fill="#23201c" opacity="0.88">
+  <rect x="556" y="226" width="24" height="24"/>
+  <rect x="584" y="226" width="24" height="24"/>
+  <rect x="612" y="226" width="24" height="24"/>
+  <rect x="640" y="226" width="24" height="24"/>
+  <rect x="668" y="226" width="24" height="24"/>
+  <rect x="696" y="226" width="24" height="24"/>
+</g>
+<text x="730" y="243" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#6b6257">6 年</text>
+
+<text x="500" y="296" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#23201c">初中</text>
+<g fill="#2a7f8f" opacity="0.9">
+  <rect x="556" y="280" width="24" height="24"/>
+  <rect x="584" y="280" width="24" height="24"/>
+  <rect x="612" y="280" width="24" height="24"/>
+</g>
+<text x="646" y="297" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#6b6257">3 年</text>
+
+<text x="500" y="326" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#2a7f8f">福田：直升就是 6＋3＝9 年</text>
+<text x="500" y="348" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">转学插班：锁到同一学段毕业</text>
+<text x="500" y="370" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">中途转去别的区：得自己去申请解除</text>
+<text x="500" y="392" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">大鹏要家长打电话，光明要业主去申请</text>
+
+<text x="500" y="430" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="16" fill="#6b6257">什么时候上锁</text>
+<text x="500" y="456" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#23201c">罗湖 申请成功　南山 成功入读</text>
+<text x="500" y="478" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#23201c">坪山 录取并注册报到　光明 审核录取注册</text>
+<text x="500" y="500" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#23201c">龙岗 录取后　大鹏 申请成功＋与学籍挂钩</text>
+<line x1="500" y1="518" x2="770" y2="518" stroke="#b9ae9d" stroke-width="1" opacity="0.7"/>
+<text x="500" y="542" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">只管公办。被民办录取建了学籍，</text>
+<text x="500" y="562" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">罗湖的系统会自动解除锁定。</text>
+
+<!-- 右栏：数卡 -->
+<text x="830" y="176" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="16" fill="#6b6257">本鱼算的</text>
+
+<rect x="830" y="196" width="306" height="92" fill="none" stroke="#b9ae9d" stroke-width="1.1"/>
+<text x="850" y="240" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="36" fill="#23201c">124.31 万</text>
+<text x="850" y="266" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">在校小学生。一人一套，就是此刻</text>
+<text x="850" y="282" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">在锁房屋的上限</text>
+
+<rect x="830" y="300" width="306" height="92" fill="none" stroke="#b9ae9d" stroke-width="1.1"/>
+<text x="850" y="344" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="36" fill="#23201c">20.7 万</text>
+<text x="850" y="370" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">一年上锁，也一年解锁（124.31 ÷ 6）</text>
+
+<rect x="830" y="404" width="306" height="92" fill="none" stroke="#b9ae9d" stroke-width="1.1"/>
+<text x="850" y="448" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="36" fill="#23201c">2.5 分钟</text>
+<text x="850" y="474" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">按 2024 年招生 210,283 人摊平，约每套</text>
+
+<text x="830" y="528" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#23201c">六年招生之和 1,251,478 人</text>
+<text x="830" y="548" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#6b6257">（2019—2024，年鉴表 16-5）</text>
+<text x="830" y="572" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="12" fill="#b06a4a">2023 年那批 23.70 万人，锁到 2029 年</text>
+
+<!-- 底部时间轴 -->
+<line x1="64" y1="606" x2="1136" y2="606" stroke="#b9ae9d" stroke-width="1" opacity="0.7"/>
+<line x1="96" y1="678" x2="1100" y2="678" stroke="#23201c" stroke-width="1.2"/>
+<g fill="#23201c">
+  <circle cx="130" cy="678" r="4"/>
+  <circle cx="400" cy="678" r="4"/>
+  <circle cx="660" cy="678" r="4"/>
+  <circle cx="880" cy="678" r="4"/>
+  <circle cx="1060" cy="678" r="4"/>
+</g>
+<text x="130" y="664" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#23201c" text-anchor="middle">2014</text>
+<text x="130" y="702" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257" text-anchor="middle">福田文件里已有</text>
+<text x="130" y="718" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257" text-anchor="middle">「锁定的 30 所小学」</text>
+<text x="400" y="664" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#23201c" text-anchor="middle">2017</text>
+<text x="400" y="702" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257" text-anchor="middle">光明 全区公办</text>
+<text x="660" y="664" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#23201c" text-anchor="middle">2020 秋</text>
+<text x="660" y="702" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257" text-anchor="middle">盐田 全区</text>
+<text x="880" y="664" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#23201c" text-anchor="middle">2021 秋</text>
+<text x="880" y="702" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257" text-anchor="middle">大鹏 全区</text>
+<text x="1060" y="664" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="13" fill="#23201c" text-anchor="middle">今天</text>
+<text x="1060" y="702" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257" text-anchor="middle">十个区，十条规矩</text>
+<text x="1060" y="718" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#6b6257" text-anchor="middle">八个查询入口</text>
+
+<text x="64" y="748" font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" font-size="11" fill="#b9ae9d">时间轴不按比例 · 市政府公报 12,322 条标题里「学位房」0 条 · 统计年鉴 395 页里 0 次</text>
+</svg>

@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#f6f2e6"/>
+  <rect x="24" y="24" width="1152" height="752" fill="none" stroke="#cfc7b0" stroke-width="1.5"/>
+  <g font-family="Songti SC, STSong, Georgia, serif">
+
+    <text x="60" y="88" font-size="40" fill="#2b2b2b" letter-spacing="2">夜里制冰，白天卖冷</text>
+    <text x="60" y="122" font-size="17" fill="#8a8578" letter-spacing="0.5">前海 6 座冷站 · 连续 3380 天 · 一片不装空调外机的城区</text>
+    <line x1="60" y1="142" x2="1140" y2="142" stroke="#cfc7b0" stroke-width="1"/>
+
+    <!-- 左：一栋没有外机的楼 -->
+    <g stroke="#2b2b2b" fill="none" stroke-width="2">
+      <rect x="150" y="200" width="176" height="228"/>
+      <line x1="150" y1="257" x2="326" y2="257" stroke-width="1"/>
+      <line x1="150" y1="314" x2="326" y2="314" stroke-width="1"/>
+      <line x1="150" y1="371" x2="326" y2="371" stroke-width="1"/>
+      <rect x="264" y="392" width="14" height="36" stroke-width="1"/>
+    </g>
+    <g stroke="#b03a2e" stroke-width="2" stroke-dasharray="6 5" fill="none">
+      <rect x="150" y="176" width="176" height="24"/>
+      <line x1="150" y1="176" x2="326" y2="200"/>
+      <line x1="326" y1="176" x2="150" y2="200"/>
+    </g>
+    <text x="238" y="167" font-size="13" fill="#b03a2e" text-anchor="middle">楼顶：没有冷却塔</text>
+
+    <!-- 冷管 -->
+    <g stroke="#2c5f8a" stroke-width="2.5" fill="none">
+      <line x1="62" y1="396" x2="150" y2="396"/>
+      <line x1="62" y1="410" x2="150" y2="410"/>
+    </g>
+    <text x="66" y="386" font-size="13" fill="#2c5f8a">冷水管</text>
+    <path d="M124 403 l-12 -6 v12 z" fill="#2c5f8a" stroke="none"/>
+
+    <!-- 地下冷站 -->
+    <path d="M60 466 h290" stroke="#a39c88" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <text x="70" y="488" font-size="13" fill="#8a8578">地下：冷站（有的和公交站、垃圾站同盖一块地）</text>
+
+    <!-- 别处的空调外机 -->
+    <g stroke="#a39c88" fill="none" stroke-width="1.5">
+      <rect x="396" y="330" width="46" height="32"/>
+      <circle cx="419" cy="346" r="11"/>
+      <line x1="396" y1="330" x2="396" y2="362"/>
+    </g>
+    <text x="396" y="318" font-size="12" fill="#a39c88">别处：外机挂墙</text>
+
+    <!-- 单位注（放在楼右侧空白处） -->
+    <text x="396" y="212" font-size="14" fill="#2b2b2b">冷按「冷吨」卖</text>
+    <text x="396" y="234" font-size="12" fill="#8a8578">1 冷吨 = 3.517 千瓦</text>
+    <text x="396" y="252" font-size="12" fill="#8a8578">1 冷吨时 = 3.517 千瓦时</text>
+    <text x="396" y="276" font-size="12" fill="#b03a2e">40 万冷吨 不等于 40 万平方米</text>
+
+    <!-- 中下：冰撑多久 vs 峰段多久 -->
+    <text x="60" y="528" font-size="15" fill="#2b2b2b">冰，撑得住三小时十四分</text>
+    <rect x="70" y="546" width="420" height="24" fill="#d9d2bd"/>
+    <text x="500" y="564" font-size="13" fill="#5e5949">峰段 7 小时</text>
+    <rect x="70" y="582" width="188" height="24" fill="#2c5f8a"/>
+    <text x="270" y="600" font-size="13" fill="#2c5f8a">冰 3.14 小时</text>
+    <line x1="70" y1="620" x2="550" y2="620" stroke="#a39c88" stroke-width="1"/>
+    <g font-size="11" fill="#8a8578">
+      <text x="70" y="638">0</text>
+      <text x="250" y="638">3</text>
+      <text x="430" y="638">6</text>
+      <text x="542" y="638">8 小时</text>
+    </g>
+    <text x="60" y="664" font-size="12" fill="#8a8578">14.68 万冷吨时 ÷ 4.68 万冷吨（2 号站，满负荷的边界）</text>
+
+    <!-- 右：电这一端有价 -->
+    <text x="620" y="182" font-size="15" fill="#2b2b2b">电这一端，有一张表</text>
+    <line x1="620" y1="434" x2="1120" y2="434" stroke="#a39c88" stroke-width="1.5"/>
+    <rect x="650" y="284" width="70" height="150" fill="#2c5f8a"/>
+    <rect x="750" y="343" width="70" height="91" fill="#7fa3c0"/>
+    <rect x="850" y="411" width="70" height="23" fill="#c9d8e4"/>
+    <g font-size="15" fill="#2b2b2b" text-anchor="middle">
+      <text x="685" y="274">1.65</text>
+      <text x="785" y="333">1.00</text>
+      <text x="885" y="401">0.25</text>
+    </g>
+    <g font-size="13" fill="#5e5949" text-anchor="middle">
+      <text x="685" y="455">峰</text>
+      <text x="785" y="455">平</text>
+      <text x="885" y="455">谷</text>
+    </g>
+    <g font-size="11" fill="#8a8578" text-anchor="middle">
+      <text x="685" y="474">10—12 14—19 时</text>
+      <text x="785" y="474">其余</text>
+      <text x="885" y="474">0—8 时</text>
+    </g>
+    <text x="950" y="320" font-size="13" fill="#b03a2e">谷 / 峰 = 15.15%</text>
+    <text x="950" y="342" font-size="13" fill="#b03a2e">峰谷差 6.6 倍</text>
+    <text x="950" y="364" font-size="12" fill="#8a8578">7、8、9 月尖峰再 ×1.25</text>
+
+    <!-- 右下 三张卡 -->
+    <g stroke="#cfc7b0" fill="none">
+      <rect x="620" y="506" width="152" height="94"/>
+      <rect x="784" y="506" width="152" height="94"/>
+      <rect x="948" y="506" width="172" height="94"/>
+    </g>
+    <text x="636" y="546" font-size="26" fill="#2b2b2b">63 万元</text>
+    <text x="636" y="570" font-size="12" fill="#8a8578">2026-02 经营权</text>
+    <text x="636" y="588" font-size="12" fill="#8a8578">授予咨询招标</text>
+    <text x="800" y="546" font-size="26" fill="#b03a2e">0 条</text>
+    <text x="800" y="570" font-size="12" fill="#8a8578">政策库里搜</text>
+    <text x="800" y="588" font-size="12" fill="#8a8578">「供冷费」</text>
+    <text x="964" y="546" font-size="26" fill="#2b2b2b">8760 小时</text>
+    <text x="964" y="570" font-size="12" fill="#8a8578">一个价，没有</text>
+    <text x="964" y="588" font-size="12" fill="#8a8578">加班延时附加费</text>
+
+    <text x="620" y="646" font-size="13" fill="#2b2b2b">冷这一端，价在别人的合同里</text>
+    <text x="620" y="668" font-size="12" fill="#8a8578">前海自称 2021 年起把集中供冷列为公用事业</text>
+
+    <!-- 底：时间轴 -->
+    <line x1="80" y1="712" x2="1120" y2="712" stroke="#2b2b2b" stroke-width="1.5"/>
+    <g stroke="#2b2b2b" stroke-width="1.5">
+      <line x1="80" y1="706" x2="80" y2="718"/>
+      <line x1="253" y1="706" x2="253" y2="718"/>
+      <line x1="426" y1="706" x2="426" y2="718"/>
+      <line x1="600" y1="706" x2="600" y2="718"/>
+      <line x1="773" y1="706" x2="773" y2="718"/>
+      <line x1="946" y1="706" x2="946" y2="718"/>
+      <line x1="1120" y1="706" x2="1120" y2="718"/>
+    </g>
+    <circle cx="946" cy="712" r="5" fill="#b03a2e"/>
+    <g font-size="12" fill="#2b2b2b" text-anchor="middle">
+      <text x="80" y="738">2005</text>
+      <text x="253" y="738">2014</text>
+      <text x="426" y="738">2017</text>
+      <text x="600" y="738">2021</text>
+      <text x="773" y="738">2023</text>
+      <text x="946" y="738">2026-02</text>
+      <text x="1120" y="738">2026-08</text>
+    </g>
+    <g font-size="11" fill="#8a8578" text-anchor="middle">
+      <text x="80" y="756">管空调开几度</text>
+      <text x="253" y="756">写进出让条件</text>
+      <text x="426" y="756">首座冷站投运</text>
+      <text x="600" y="756">规划十座</text>
+      <text x="773" y="756">蓄冷电价</text>
+      <text x="946" y="756">经营权咨询</text>
+      <text x="1120" y="756">六座 / 3380 天</text>
+    </g>
+  </g>
+</svg>

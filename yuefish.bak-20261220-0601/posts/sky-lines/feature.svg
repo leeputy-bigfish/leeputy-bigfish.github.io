@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="16" y="16" width="1168" height="768" fill="none" stroke="#2b2a26" stroke-width="1.2" opacity="0.55"/>
+<text x="52" y="74" font-family="Songti SC, STSong, Georgia, serif" font-size="40" fill="#2b2a26" text-anchor="start" font-weight="bold" opacity="1.0">头顶上面有四条线</text>
+<text x="52" y="110" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">三十米归农用机，五十米归最小的那种，一百二十米把「随便飞」和「说一声」分开</text>
+<line x1="52" y1="126" x2="1148" y2="126" stroke="#2b2a26" stroke-width="1" opacity="0.5"/>
+<text x="52" y="158" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2f5f8a" text-anchor="start" font-weight="bold" opacity="1.0">一、四根线，四个立法者</text>
+<line x1="104" y1="600" x2="742" y2="600" stroke="#2b2a26" stroke-width="1.6" opacity="0.8"/>
+<text x="90" y="604" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b675e" text-anchor="end" font-weight="normal" opacity="1.0">0</text>
+<rect x="150" y="566" width="26" height="34" rx="0" fill="none" stroke="#2b2a26" stroke-width="1.0" opacity="0.5"/>
+<rect x="186" y="548" width="18" height="52" rx="0" fill="none" stroke="#2b2a26" stroke-width="1.0" opacity="0.5"/>
+<rect x="214" y="578" width="30" height="22" rx="0" fill="none" stroke="#2b2a26" stroke-width="1.0" opacity="0.5"/>
+<rect x="536" y="560" width="22" height="40" rx="0" fill="none" stroke="#2b2a26" stroke-width="1.0" opacity="0.5"/>
+<rect x="566" y="574" width="28" height="26" rx="0" fill="none" stroke="#2b2a26" stroke-width="1.0" opacity="0.5"/>
+<rect x="700" y="554" width="20" height="46" rx="0" fill="none" stroke="#2b2a26" stroke-width="1.0" opacity="0.5"/>
+<circle cx="398" cy="599" r="15" fill="none" stroke="#2b2a26" stroke-width="1.3" opacity="0.7"/>
+<path d="M398 591 v16 M390 599 h16" stroke="#2b2a26" stroke-width="1.6" opacity="0.7"/>
+<text x="398" y="618" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b675e" text-anchor="middle" font-weight="normal" opacity="1.0">起降坪</text>
+<line x1="104" y1="525" x2="742" y2="525" stroke="#2b2a26" stroke-width="1.0" opacity="0.45" stroke-dasharray="5 4"/>
+<text x="90" y="529" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6b675e" text-anchor="end" font-weight="normal" opacity="1.0">30 m</text>
+<line x1="104" y1="485" x2="742" y2="485" stroke="#2b2a26" stroke-width="1.0" opacity="0.45" stroke-dasharray="5 4"/>
+<text x="90" y="489" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6b675e" text-anchor="end" font-weight="normal" opacity="1.0">50 m</text>
+<line x1="104" y1="232" x2="742" y2="232" stroke="#2b2a26" stroke-width="1.0" opacity="0.45" stroke-dasharray="5 4"/>
+<text x="90" y="236" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6b675e" text-anchor="end" font-weight="normal" opacity="1.0">300 m</text>
+<line x1="104" y1="372" x2="742" y2="372" stroke="#a8452f" stroke-width="2.2" opacity="0.9"/>
+<text x="90" y="377" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#a8452f" text-anchor="end" font-weight="bold" opacity="1.0">120 m</text>
+<rect x="104" y="346" width="216" height="22" fill="#f6f2e6" stroke="none"/>
+<text x="108" y="363" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#a8452f" text-anchor="start" font-weight="bold" opacity="1.0">120 米以上 —— 管制空域</text>
+<text x="108" y="390" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">120 米以下 —— 适飞空域（微、轻、小免申请）</text>
+<line x1="196" y1="600" x2="196" y2="591" stroke="#2f5f8a" stroke-width="1.0" opacity="0.4"/>
+<line x1="208" y1="600" x2="208" y2="591" stroke="#2f5f8a" stroke-width="1.0" opacity="0.4"/>
+<line x1="220" y1="600" x2="220" y2="591" stroke="#2f5f8a" stroke-width="1.0" opacity="0.4"/>
+<line x1="232" y1="600" x2="232" y2="591" stroke="#2f5f8a" stroke-width="1.0" opacity="0.4"/>
+<line x1="244" y1="600" x2="244" y2="591" stroke="#2f5f8a" stroke-width="1.0" opacity="0.4"/>
+<line x1="256" y1="600" x2="256" y2="591" stroke="#2f5f8a" stroke-width="1.0" opacity="0.4"/>
+<line x1="268" y1="600" x2="268" y2="591" stroke="#2f5f8a" stroke-width="1.0" opacity="0.4"/>
+<line x1="280" y1="600" x2="280" y2="591" stroke="#2f5f8a" stroke-width="1.0" opacity="0.4"/>
+<ellipse cx="250" cy="552" rx="35" ry="12" fill="none" stroke="#6b675e" stroke-width="0.9" opacity="0.4"/>
+<line x1="250" y1="552" x2="228" y2="547" stroke="#2b2a26" stroke-width="2.2" opacity="0.75"/>
+<ellipse cx="228" cy="547" rx="11" ry="3" fill="none" stroke="#2f5f8a" stroke-width="1.1" opacity="0.75"/>
+<line x1="250" y1="552" x2="272" y2="547" stroke="#2b2a26" stroke-width="2.2" opacity="0.75"/>
+<ellipse cx="272" cy="547" rx="11" ry="3" fill="none" stroke="#2f5f8a" stroke-width="1.1" opacity="0.75"/>
+<line x1="250" y1="552" x2="228" y2="557" stroke="#2b2a26" stroke-width="2.2" opacity="0.75"/>
+<ellipse cx="228" cy="557" rx="11" ry="3" fill="none" stroke="#2f5f8a" stroke-width="1.1" opacity="0.75"/>
+<line x1="250" y1="552" x2="272" y2="557" stroke="#2b2a26" stroke-width="2.2" opacity="0.75"/>
+<ellipse cx="272" cy="557" rx="11" ry="3" fill="none" stroke="#2f5f8a" stroke-width="1.1" opacity="0.75"/>
+<rect x="243" y="547.5" width="14" height="9" rx="3" fill="#2b2a26" opacity="0.8"/>
+<line x1="234" y1="560" x2="227.6" y2="588" stroke="#2f5f8a" stroke-width="0.9" opacity="0.45" stroke-dasharray="3 3"/>
+<line x1="244" y1="560" x2="241.6" y2="588" stroke="#2f5f8a" stroke-width="0.9" opacity="0.45" stroke-dasharray="3 3"/>
+<line x1="256" y1="560" x2="258.4" y2="588" stroke="#2f5f8a" stroke-width="0.9" opacity="0.45" stroke-dasharray="3 3"/>
+<line x1="266" y1="560" x2="272.4" y2="588" stroke="#2f5f8a" stroke-width="0.9" opacity="0.45" stroke-dasharray="3 3"/>
+<text x="300" y="548" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">农用机：不超过 30 米</text>
+<ellipse cx="470" cy="468" rx="28" ry="10" fill="none" stroke="#6b675e" stroke-width="0.9" opacity="0.4"/>
+<line x1="470" y1="468" x2="455" y2="463" stroke="#2b2a26" stroke-width="2.2" opacity="0.75"/>
+<ellipse cx="455" cy="463" rx="11" ry="3" fill="none" stroke="#2f5f8a" stroke-width="1.1" opacity="0.75"/>
+<line x1="470" y1="468" x2="485" y2="463" stroke="#2b2a26" stroke-width="2.2" opacity="0.75"/>
+<ellipse cx="485" cy="463" rx="11" ry="3" fill="none" stroke="#2f5f8a" stroke-width="1.1" opacity="0.75"/>
+<line x1="470" y1="468" x2="455" y2="473" stroke="#2b2a26" stroke-width="2.2" opacity="0.75"/>
+<ellipse cx="455" cy="473" rx="11" ry="3" fill="none" stroke="#2f5f8a" stroke-width="1.1" opacity="0.75"/>
+<line x1="470" y1="468" x2="485" y2="473" stroke="#2b2a26" stroke-width="2.2" opacity="0.75"/>
+<ellipse cx="485" cy="473" rx="11" ry="3" fill="none" stroke="#2f5f8a" stroke-width="1.1" opacity="0.75"/>
+<rect x="463" y="463.5" width="14" height="9" rx="3" fill="#2b2a26" opacity="0.8"/>
+<text x="512" y="466" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">微型机 50 米（空机 &lt; 0.25 kg）</text>
+<ellipse cx="258" cy="214" rx="30" ry="13" fill="none" stroke="#2b2a26" stroke-width="1.3" opacity="0.8"/>
+<line x1="286" y1="212" x2="330" y2="203" stroke="#2b2a26" stroke-width="2.0" opacity="0.75"/>
+<line x1="330" y1="201" x2="330" y2="212" stroke="#2b2a26" stroke-width="2.4" opacity="0.8"/>
+<line x1="224" y1="190" x2="292" y2="190" stroke="#2b2a26" stroke-width="1.4" opacity="0.7"/>
+<ellipse cx="258" cy="190" rx="44" ry="3.4" fill="none" stroke="#2f5f8a" stroke-width="1.0" opacity="0.55"/>
+<line x1="246" y1="227" x2="240" y2="233" stroke="#2b2a26" stroke-width="1.4" opacity="0.6"/>
+<line x1="266" y1="227" x2="272" y2="233" stroke="#2b2a26" stroke-width="1.4" opacity="0.6"/>
+<text x="300" y="262" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">和有人机混飞：不超过 300 米（要批）</text>
+<ellipse cx="620" cy="416" rx="37" ry="13" fill="none" stroke="#6b675e" stroke-width="0.9" opacity="0.4"/>
+<line x1="620" y1="416" x2="596" y2="411" stroke="#2b2a26" stroke-width="2.2" opacity="0.75"/>
+<ellipse cx="596" cy="411" rx="11" ry="3" fill="none" stroke="#2f5f8a" stroke-width="1.1" opacity="0.75"/>
+<line x1="620" y1="416" x2="644" y2="411" stroke="#2b2a26" stroke-width="2.2" opacity="0.75"/>
+<ellipse cx="644" cy="411" rx="11" ry="3" fill="none" stroke="#2f5f8a" stroke-width="1.1" opacity="0.75"/>
+<line x1="620" y1="416" x2="596" y2="421" stroke="#2b2a26" stroke-width="2.2" opacity="0.75"/>
+<ellipse cx="596" cy="421" rx="11" ry="3" fill="none" stroke="#2f5f8a" stroke-width="1.1" opacity="0.75"/>
+<line x1="620" y1="416" x2="644" y2="421" stroke="#2b2a26" stroke-width="2.2" opacity="0.75"/>
+<ellipse cx="644" cy="421" rx="11" ry="3" fill="none" stroke="#2f5f8a" stroke-width="1.1" opacity="0.75"/>
+<rect x="613" y="411.5" width="14" height="9" rx="3" fill="#2b2a26" opacity="0.8"/>
+<rect x="610" y="428" width="20" height="16" rx="0" fill="#f6f2e6" stroke="#2b2a26" stroke-width="1.2" opacity="0.85"/>
+<line x1="616" y1="422" x2="616" y2="428" stroke="#2b2a26" stroke-width="1.0" opacity="0.7"/>
+<line x1="624" y1="422" x2="624" y2="428" stroke="#2b2a26" stroke-width="1.0" opacity="0.7"/>
+<line x1="620" y1="584" x2="620" y2="446" stroke="#a8452f" stroke-width="1.1" opacity="0.5" stroke-dasharray="4 4"/>
+<path d="M620 586 l-4 -8 l8 0 z" fill="#a8452f" opacity="0.7"/>
+<text x="672" y="412" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#a8452f" text-anchor="start" font-weight="bold" opacity="1.0">投放物品 → 要申请</text>
+<text x="52" y="630" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="0.9">竖轴不按比例，只为把四条线分开看；地面那条横线是 0 米。</text>
+<text x="52" y="646" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#a8452f" text-anchor="start" font-weight="normal" opacity="0.95">红色那条但书写的：运载危险品或者投放物品 —— 回到「提前 1 日 12 时前申请」。</text>
+<text x="52" y="662" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="0.9">常态飞行另有第 26 条第 2 款：固定空域可长期申请，按日备案。</text>
+<text x="790" y="158" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2f5f8a" text-anchor="start" font-weight="bold" opacity="1.0">二、线下面的账</text>
+<rect x="790" y="176" width="358" height="82" rx="0" fill="none" stroke="#2b2a26" stroke-width="1.0" opacity="0.45"/>
+<text x="808" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="25" fill="#2b2a26" text-anchor="start" font-weight="bold" opacity="1.0">77.6 万架次</text>
+<text x="808" y="234" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">2024 年载货飞行（同比 +27%）</text>
+<text x="808" y="250" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">一分钟 1.5 架</text>
+<rect x="790" y="268" width="358" height="82" rx="0" fill="none" stroke="#2b2a26" stroke-width="1.0" opacity="0.45"/>
+<text x="808" y="304" font-family="Songti SC, STSong, Georgia, serif" font-size="25" fill="#2b2a26" text-anchor="start" font-weight="bold" opacity="1.0">100 万架次</text>
+<text x="808" y="326" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">2025 年，破百万、全国第一</text>
+<text x="808" y="342" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">一分钟 1.9 架</text>
+<rect x="790" y="360" width="358" height="82" rx="0" fill="none" stroke="#2b2a26" stroke-width="1.0" opacity="0.45"/>
+<text x="808" y="396" font-family="Songti SC, STSong, Georgia, serif" font-size="25" fill="#2b2a26" text-anchor="start" font-weight="bold" opacity="1.0">483 → 1200+</text>
+<text x="808" y="418" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">起降设施，一年加至少 717 个</text>
+<text x="808" y="434" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">一天落成 2 个</text>
+<rect x="790" y="452" width="358" height="82" rx="0" fill="none" stroke="#2b2a26" stroke-width="1.0" opacity="0.45"/>
+<text x="808" y="488" font-family="Songti SC, STSong, Georgia, serif" font-size="25" fill="#2b2a26" text-anchor="start" font-weight="bold" opacity="1.0">75%</text>
+<text x="808" y="510" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">2026 年目标：120 米以下</text>
+<text x="808" y="526" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">适飞空域占比</text>
+<rect x="790" y="544" width="358" height="82" rx="0" fill="none" stroke="#2b2a26" stroke-width="1.0" opacity="0.45"/>
+<text x="808" y="580" font-family="Songti SC, STSong, Georgia, serif" font-size="25" fill="#2b2a26" text-anchor="start" font-weight="bold" opacity="1.0">3.9 倍</text>
+<text x="808" y="602" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">300 万架次能力 ÷ 2024 实际</text>
+<text x="808" y="618" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">一分钟 5.7 架</text>
+<text x="790" y="646" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">2024 年底建成区 444.3 平方公里 ÷ 1200 个</text>
+<text x="790" y="663" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#2f5f8a" text-anchor="start" font-weight="normal" opacity="1.0">＝ 每平方公里 2.7 个，平均走六百米一个</text>
+<text x="52" y="688" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2f5f8a" text-anchor="start" font-weight="bold" opacity="1.0">三、时间轴</text>
+<line x1="70" y1="706" x2="1130" y2="706" stroke="#2b2a26" stroke-width="1.3" opacity="0.65"/>
+<circle cx="96" cy="706" r="4" fill="#2b2a26" opacity="0.85"/>
+<line x1="96" y1="712" x2="96" y2="722" stroke="#2b2a26" stroke-width="0.9" opacity="0.5"/>
+<text x="96" y="738" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#2b2a26" text-anchor="start" font-weight="bold" opacity="1.0">2019.3.1</text>
+<text x="96" y="754" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0">316 号令：画出 120 米</text>
+<circle cx="352" cy="706" r="4" fill="#2b2a26" opacity="0.85"/>
+<line x1="352" y1="712" x2="352" y2="722" stroke="#2b2a26" stroke-width="0.9" opacity="0.5"/>
+<text x="352" y="738" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#2b2a26" text-anchor="middle" font-weight="bold" opacity="1.0">2021.10</text>
+<text x="352" y="754" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b675e" text-anchor="middle" font-weight="normal" opacity="1.0">修订稿没下文</text>
+<circle cx="596" cy="706" r="4" fill="#2b2a26" opacity="0.85"/>
+<line x1="596" y1="712" x2="596" y2="722" stroke="#2b2a26" stroke-width="0.9" opacity="0.5"/>
+<text x="596" y="738" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#2b2a26" text-anchor="middle" font-weight="bold" opacity="1.0">2024.1.1</text>
+<text x="596" y="754" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b675e" text-anchor="middle" font-weight="normal" opacity="1.0">761 号令：国家接管</text>
+<circle cx="836" cy="706" r="4" fill="#2b2a26" opacity="0.85"/>
+<line x1="836" y1="712" x2="836" y2="722" stroke="#2b2a26" stroke-width="0.9" opacity="0.5"/>
+<text x="836" y="738" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#2b2a26" text-anchor="middle" font-weight="bold" opacity="1.0">2024.2.1</text>
+<text x="836" y="754" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b675e" text-anchor="middle" font-weight="normal" opacity="1.0">产业条例施行</text>
+<circle cx="1046" cy="706" r="4" fill="#2b2a26" opacity="0.85"/>
+<line x1="1046" y1="712" x2="1046" y2="722" stroke="#2b2a26" stroke-width="0.9" opacity="0.5"/>
+<text x="1046" y="738" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#2b2a26" text-anchor="end" font-weight="bold" opacity="1.0">2026 年底</text>
+<text x="1046" y="754" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b675e" text-anchor="end" font-weight="normal" opacity="1.0">适飞空域 75%</text>
+</svg>

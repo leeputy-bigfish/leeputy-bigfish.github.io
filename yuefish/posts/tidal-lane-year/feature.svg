@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#cfc7b4" stroke-width="1"/>
+<text x="52" y="62" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="1">深圳 · 潮汐车道 · 2014—2026</text>
+<text x="52" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="1">十二组潮汐车道，一年一签</text>
+<text x="52" y="132" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">2026-05-08 通告：2026-05-10 至 2027-05-09，只有一年。</text>
+<text x="1148" y="92" font-family="Songti SC, STSong, Georgia, serif" font-size="36" fill="#2f6f8f" font-weight="bold" text-anchor="end" letter-spacing="0">12 组 · 21 小条</text>
+<text x="1148" y="118" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7c7364" font-weight="normal" text-anchor="end" letter-spacing="0">6 个区 · 6 条自动化潮汐车道</text>
+<line x1="52" y1="150" x2="1148" y2="150" stroke="#d9d0bc" stroke-width="1"/>
+<text x="52" y="178" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">2026 年通告上的 12 组（◆ 自动化 6 组）</text>
+<rect x="52" y="194" width="260" height="54" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="0.9"/>
+<rect x="62" y="203" width="34" height="20" rx="3" fill="#e9efe9" stroke="none"/>
+<text x="79" y="217" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">福田</text>
+<text x="104" y="219" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">◆ 新洲路</text>
+<text x="64" y="238" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">7:30—9:30 / 17:30—20:00</text>
+<rect x="52" y="256" width="260" height="54" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="0.9"/>
+<rect x="62" y="265" width="34" height="20" rx="3" fill="#e9efe9" stroke="none"/>
+<text x="79" y="279" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">福田</text>
+<text x="104" y="281" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">下梅林一街</text>
+<text x="64" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">每天 17:30—19:30</text>
+<rect x="52" y="318" width="260" height="54" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="0.9"/>
+<rect x="62" y="327" width="34" height="20" rx="3" fill="#e9efe9" stroke="none"/>
+<text x="79" y="341" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">福田</text>
+<text x="104" y="343" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">◆ 彩田路</text>
+<text x="64" y="362" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">18:30—20:00</text>
+<rect x="52" y="380" width="260" height="54" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="0.9"/>
+<rect x="62" y="389" width="34" height="20" rx="3" fill="#e9efe9" stroke="none"/>
+<text x="79" y="403" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">福田</text>
+<text x="104" y="405" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">◆ 红岭北路</text>
+<text x="64" y="424" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">7:30—9:30</text>
+<rect x="52" y="442" width="260" height="54" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="0.9"/>
+<rect x="62" y="451" width="34" height="20" rx="3" fill="#e9efe9" stroke="none"/>
+<text x="79" y="465" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">福田</text>
+<text x="104" y="467" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">香梅路</text>
+<text x="64" y="486" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">每天 16:00—22:00</text>
+<rect x="52" y="504" width="260" height="54" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="0.9"/>
+<rect x="62" y="513" width="34" height="20" rx="3" fill="#e9efe9" stroke="none"/>
+<text x="79" y="527" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">罗湖</text>
+<text x="104" y="529" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">◆ 文锦北路</text>
+<text x="64" y="548" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">7:00—9:30 / 18:00—20:00</text>
+<rect x="330" y="194" width="260" height="54" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="0.9"/>
+<rect x="340" y="203" width="34" height="20" rx="3" fill="#e9efe9" stroke="none"/>
+<text x="357" y="217" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">南山</text>
+<text x="382" y="219" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">深南大道</text>
+<text x="342" y="238" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">7:30—9:30</text>
+<rect x="330" y="256" width="260" height="54" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="0.9"/>
+<rect x="340" y="265" width="34" height="20" rx="3" fill="#e9efe9" stroke="none"/>
+<text x="357" y="279" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">南山</text>
+<text x="382" y="281" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">科技园片区</text>
+<text x="342" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">7 小条 · 8:00—10:00 / 17:30—20:00</text>
+<rect x="330" y="318" width="260" height="54" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="0.9"/>
+<rect x="340" y="327" width="34" height="20" rx="3" fill="#e9efe9" stroke="none"/>
+<text x="357" y="341" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">南山</text>
+<text x="382" y="343" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">◆ 留仙大道</text>
+<text x="342" y="362" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">17:30—20:00</text>
+<rect x="330" y="380" width="260" height="54" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="0.9"/>
+<rect x="340" y="389" width="34" height="20" rx="3" fill="#e9efe9" stroke="none"/>
+<text x="357" y="403" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">盐田</text>
+<text x="382" y="405" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">◆ 惠深沿海高速</text>
+<text x="342" y="424" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">节假日、休息日不定时</text>
+<rect x="330" y="442" width="260" height="54" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="0.9"/>
+<rect x="340" y="451" width="34" height="20" rx="3" fill="#e9efe9" stroke="none"/>
+<text x="357" y="465" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">龙华</text>
+<text x="382" y="467" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">求知二路</text>
+<text x="342" y="486" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">7:00—16:00</text>
+<rect x="330" y="504" width="260" height="54" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="0.9"/>
+<rect x="340" y="513" width="34" height="20" rx="3" fill="#e9efe9" stroke="none"/>
+<text x="357" y="527" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" font-weight="bold" text-anchor="middle" letter-spacing="0">坪山</text>
+<text x="382" y="529" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">龙坪路</text>
+<text x="342" y="548" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">7:30—8:30</text>
+<text x="52" y="584" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#9b9282" font-weight="normal" text-anchor="start" letter-spacing="0">注：科技园片区 7 小条含科技南十路两段、科技南十二路、高新南四道、高新南七道、科技南路、高新南一道。</text>
+<rect x="620" y="164" width="528" height="400" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1"/>
+<text x="642" y="192" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">三年的续期清单 · 小条数</text>
+<text x="642" y="234" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">2024</text>
+<rect x="700" y="220" width="234" height="20" rx="3" fill="#dbe7ee" stroke="#2f6f8f" stroke-width="1"/>
+<text x="942" y="236" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">18</text>
+<text x="1008" y="236" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">东昌路、石洲中路还在</text>
+<text x="642" y="278" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">2025</text>
+<rect x="700" y="264" width="260" height="20" rx="3" fill="#dbe7ee" stroke="#2f6f8f" stroke-width="1"/>
+<text x="968" y="280" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">20</text>
+<text x="1008" y="280" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">− 2 条 · + 4 条</text>
+<text x="642" y="322" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">2026</text>
+<rect x="700" y="308" width="273" height="20" rx="3" fill="#cfe2d4" stroke="#4f8a5b" stroke-width="1"/>
+<text x="981" y="324" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#4f8a5b" font-weight="bold" text-anchor="start" letter-spacing="0">21</text>
+<text x="1008" y="324" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">+ 留仙大道</text>
+<line x1="642" y1="360" x2="1126" y2="360" stroke="#d9d0bc" stroke-width="1"/>
+<text x="642" y="386" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">那条「拉链」</text>
+<line x1="634" y1="546" x2="830" y2="546" stroke="#d9d0bc" stroke-width="3"/>
+<line x1="634" y1="556" x2="830" y2="556" stroke="#d9d0bc" stroke-width="1" stroke-dasharray="10 8"/>
+<rect x="720" y="478" width="60" height="38" rx="5" fill="#fffdf7" stroke="#23201b" stroke-width="2"/>
+<path d="M780 492 h22 l10 16 v8 h-32 z" fill="#fffdf7" stroke="#23201b" stroke-width="2"/>
+<circle cx="736" cy="520" r="8" fill="#fffdf7" stroke="#23201b" stroke-width="2"/>
+<circle cx="768" cy="520" r="8" fill="#fffdf7" stroke="#23201b" stroke-width="2"/>
+<circle cx="802" cy="520" r="8" fill="#fffdf7" stroke="#23201b" stroke-width="2"/>
+<path d="M720 484 l-24 -14 l-10 7 l22 13" fill="none" stroke="#23201b" stroke-width="2"/>
+<path d="M686 477 l-16 -8" fill="none" stroke="#2f6f8f" stroke-width="2"/>
+<rect x="636" y="524" width="16" height="14" rx="2" fill="#f1e7d2" stroke="#a83a32" stroke-width="1.4"/>
+<line x1="640" y1="524" x2="640" y2="538" stroke="#a83a32" stroke-width="1.2"/>
+<rect x="656" y="524" width="16" height="14" rx="2" fill="#f1e7d2" stroke="#a83a32" stroke-width="1.4"/>
+<line x1="660" y1="524" x2="660" y2="538" stroke="#a83a32" stroke-width="1.2"/>
+<rect x="676" y="524" width="16" height="14" rx="2" fill="#f1e7d2" stroke="#a83a32" stroke-width="1.4"/>
+<line x1="680" y1="524" x2="680" y2="538" stroke="#a83a32" stroke-width="1.2"/>
+<rect x="696" y="524" width="16" height="14" rx="2" fill="#f1e7d2" stroke="#a83a32" stroke-width="1.4"/>
+<line x1="700" y1="524" x2="700" y2="538" stroke="#a83a32" stroke-width="1.2"/>
+<text x="640" y="572" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">拉链车搬水马 · 5—10 km/h</text>
+<text x="846" y="412" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#a83a32" font-weight="bold" text-anchor="start" letter-spacing="0">2016-10-24</text>
+<text x="846" y="432" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">国内首条快速路自动化潮汐车道</text>
+<text x="846" y="450" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" font-weight="normal" text-anchor="start" letter-spacing="0">布吉路·文锦北路 2 km</text>
+<text x="846" y="466" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">20 分钟布设 · 试运行入关 +20%</text>
+<text x="846" y="492" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#4f8a5b" font-weight="bold" text-anchor="start" letter-spacing="0">2026-03-23</text>
+<text x="846" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#23201b" font-weight="bold" text-anchor="start" letter-spacing="0">留仙大道 10—15 分钟布设</text>
+<text x="846" y="530" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">去北站省 10—15 分钟 · 排队 −50%</text>
+<text x="52" y="604" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2f6f8f" font-weight="bold" text-anchor="start" letter-spacing="0">时间线 · 从半年一签到一年一签</text>
+<line x1="70" y1="686" x2="1136" y2="686" stroke="#d9d0bc" stroke-width="2"/>
+<circle cx="96" cy="686" r="5" fill="#23201b" stroke="#f6f2e6" stroke-width="1.5"/>
+<text x="96" y="650" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b" font-weight="bold" text-anchor="middle" letter-spacing="0">新洲路第一条</text>
+<text x="96" y="667" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">2014-09 · 半年期</text>
+<circle cx="230" cy="686" r="5" fill="#a83a32" stroke="#f6f2e6" stroke-width="1.5"/>
+<text x="230" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#a83a32" font-weight="bold" text-anchor="middle" letter-spacing="0">布吉路·文锦北路</text>
+<text x="230" y="735" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">2016-10 · 拉链车</text>
+<circle cx="364" cy="686" r="5" fill="#23201b" stroke="#f6f2e6" stroke-width="1.5"/>
+<text x="364" y="650" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b" font-weight="bold" text-anchor="middle" letter-spacing="0">深南大道</text>
+<text x="364" y="667" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">2017-04 · 350 米</text>
+<circle cx="498" cy="686" r="5" fill="#23201b" stroke="#f6f2e6" stroke-width="1.5"/>
+<text x="498" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b" font-weight="bold" text-anchor="middle" letter-spacing="0">惠深沿海高速</text>
+<text x="498" y="735" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">2019-06 · 5 公里</text>
+<circle cx="632" cy="686" r="5" fill="#c86a25" stroke="#f6f2e6" stroke-width="1.5"/>
+<text x="632" y="650" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#c86a25" font-weight="bold" text-anchor="middle" letter-spacing="0">石洲中路</text>
+<text x="632" y="667" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">2021-08 · 3 年 8 个月后消失</text>
+<circle cx="766" cy="686" r="5" fill="#23201b" stroke="#f6f2e6" stroke-width="1.5"/>
+<text x="766" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b" font-weight="bold" text-anchor="middle" letter-spacing="0">龙坪路</text>
+<text x="766" y="735" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">2023-02 · 3 条车道</text>
+<circle cx="900" cy="686" r="5" fill="#7c7364" stroke="#f6f2e6" stroke-width="1.5"/>
+<text x="900" y="650" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7c7364" font-weight="bold" text-anchor="middle" letter-spacing="0">清单 18 → 20</text>
+<text x="900" y="667" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">2025-05 · 东昌、石洲不见</text>
+<circle cx="1034" cy="686" r="5" fill="#4f8a5b" stroke="#f6f2e6" stroke-width="1.5"/>
+<text x="1034" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#4f8a5b" font-weight="bold" text-anchor="middle" letter-spacing="0">留仙大道</text>
+<text x="1034" y="735" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">2026-03 · 10—15 分钟</text>
+<rect x="1068" y="650" width="68" height="54" rx="6" fill="#fffdf7" stroke="#4f8a5b" stroke-width="1.2"/>
+<text x="1102" y="672" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#4f8a5b" font-weight="bold" text-anchor="middle" letter-spacing="0">2026-05</text>
+<text x="1102" y="690" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#23201b" font-weight="bold" text-anchor="middle" letter-spacing="0">21 小条</text>
+<text x="1102" y="714" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="middle" letter-spacing="0">一年</text>
+<text x="52" y="766" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" font-weight="normal" text-anchor="start" letter-spacing="0">依据：2014—2026 年潮汐车道通告；深圳晚报 2026-03-25；央广网 2016-10-25。「小条」按通告里每一项独立走向计。</text>
+<text x="1148" y="766" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#9b9282" font-weight="normal" text-anchor="end" letter-spacing="0">粤鱼 绘</text>
+</svg>

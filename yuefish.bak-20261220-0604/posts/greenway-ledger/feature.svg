@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6fe3d2" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#6fe3d2" stop-opacity="0.03"/>
+    </linearGradient>
+    <pattern id="hatch" width="7" height="7" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#ffb45c" stroke-width="1.1" opacity="0.7"/>
+    </pattern>
+    <pattern id="dot" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="0.9" fill="#8fd0ff" opacity="0.28"/>
+    </pattern>
+  </defs>
+<text x="64" y="64" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#8fd0ff" opacity="0.97" text-anchor="start">四千公里绿道，三分之一画在人行道上</text>
+<text x="64" y="96" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#6fe3d2" opacity="0.68" text-anchor="start">4,018.9 km ｜ 省立 359.53 · 城市 1,857.67 · 社区 1,801.70 ｜ 其中 1,259.97 km 落在人行道红线内，占 31.4%</text>
+<path d="M 64 115 L 1136 115" stroke="#8fd0ff" stroke-width="1" opacity="0.16"/>
+<text x="64" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.62" text-anchor="start">2010 年的蓝图 ／ 2025 年的账面</text>
+<text x="64" y="205" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.8" text-anchor="start">省立绿道</text>
+<text x="64" y="221" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.4" text-anchor="start">目标 300</text>
+<rect x="196" y="196" width="46.5" height="10" fill="none" stroke="#8fd0ff" stroke-width="1" opacity="0.55" rx="1"/>
+<rect x="196" y="210" width="55.727149999999995" height="10" fill="none" stroke="#6fe3d2" stroke-width="1" opacity="0.9" rx="1"/>
+<text x="259.72715" y="219" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6fe3d2" opacity="0.85" text-anchor="start">359.53</text>
+<text x="64" y="261" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.8" text-anchor="start">城市绿道</text>
+<text x="64" y="277" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.4" text-anchor="start">目标 500</text>
+<rect x="196" y="252" width="77.5" height="10" fill="none" stroke="#8fd0ff" stroke-width="1" opacity="0.55" rx="1"/>
+<rect x="196" y="266" width="287.93885" height="10" fill="none" stroke="#6fe3d2" stroke-width="1" opacity="0.9" rx="1"/>
+<text x="491.93885" y="275" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6fe3d2" opacity="0.85" text-anchor="start">1,857.67</text>
+<rect x="196" y="266" width="195.29535" height="10" fill="url(#hatch)" stroke="#ffb45c" stroke-width="1" opacity="0.95" rx="1"/>
+<path d="M 391.29535 266 L 391.29535 276" stroke="#ffb45c" stroke-width="1" opacity="0.9"/>
+<text x="64" y="317" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#8fd0ff" opacity="0.8" text-anchor="start">社区绿道</text>
+<text x="64" y="333" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.4" text-anchor="start">目标 1,200</text>
+<rect x="196" y="308" width="186.0" height="10" fill="none" stroke="#8fd0ff" stroke-width="1" opacity="0.55" rx="1"/>
+<rect x="196" y="322" width="279.2635" height="10" fill="none" stroke="#6fe3d2" stroke-width="1" opacity="0.9" rx="1"/>
+<text x="483.2635" y="331" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6fe3d2" opacity="0.85" text-anchor="start">1,801.70</text>
+<text x="552" y="176" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#8fd0ff" opacity="0.35" text-anchor="end">实际 ÷ 目标</text>
+<text x="552" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.5" text-anchor="end">倍 1.20</text>
+<text x="552" y="260" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#ffb45c" opacity="0.9" text-anchor="end">倍 3.72</text>
+<text x="552" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.5" text-anchor="end">倍 1.50</text>
+<rect x="64" y="344" width="26" height="8" fill="none" stroke="#8fd0ff" stroke-width="1" opacity="0.55" rx="1"/>
+<text x="96" y="352" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.55" text-anchor="start">2010 年目标</text>
+<rect x="196" y="344" width="26" height="8" fill="none" stroke="#6fe3d2" stroke-width="1" opacity="0.9" rx="1"/>
+<text x="228" y="352" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#6fe3d2" opacity="0.8" text-anchor="start">2025 年实际</text>
+<rect x="330" y="344" width="26" height="8" fill="url(#hatch)" stroke="#ffb45c" stroke-width="1" opacity="0.95" rx="1"/>
+<text x="362" y="352" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#ffb45c" opacity="0.85" text-anchor="start">其中人行道红线内 1,259.97</text>
+<text x="64" y="392" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.5" text-anchor="start">三条线不是一起长的：省立 8.9%，城市 46.2%，社区 44.8%。</text>
+<text x="64" y="410" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8fd0ff" opacity="0.5" text-anchor="start">城市绿道长到目标的 3.7 倍——多出来的那一截，脚注写的是“人行道”。</text>
+<text x="600" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.62" text-anchor="start">里程账：2010 → 2025</text>
+<path d="M 616 392.0 L 1120 392.0" stroke="#8fd0ff" stroke-width="0.6" opacity="0.14"/>
+<text x="608" y="396.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.4" text-anchor="end">0</text>
+<path d="M 616 337.7142857142857 L 1120 337.7142857142857" stroke="#8fd0ff" stroke-width="0.6" opacity="0.14"/>
+<text x="608" y="341.7142857142857" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.4" text-anchor="end">1,000</text>
+<path d="M 616 283.42857142857144 L 1120 283.42857142857144" stroke="#8fd0ff" stroke-width="0.6" opacity="0.14"/>
+<text x="608" y="287.42857142857144" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.4" text-anchor="end">2,000</text>
+<path d="M 616 229.14285714285714 L 1120 229.14285714285714" stroke="#8fd0ff" stroke-width="0.6" opacity="0.14"/>
+<text x="608" y="233.14285714285714" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.4" text-anchor="end">3,000</text>
+<path d="M 616 174.85714285714286 L 1120 174.85714285714286" stroke="#8fd0ff" stroke-width="0.6" opacity="0.14"/>
+<text x="608" y="178.85714285714286" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.4" text-anchor="end">4,000</text>
+<path d="M 616 369 L 750 369 L 750 261 L 985 261 L 985 237 L 1019 237 L 1019 222 L 1052 222 L 1052 207 L 1086 207 L 1086 195 L 1120 195 L 1120 173" fill="none" stroke="#6fe3d2" stroke-width="1.9" opacity="0.95"/>
+<path d="M 616 369 L 750 369 L 750 261 L 985 261 L 985 237 L 1019 237 L 1019 222 L 1052 222 L 1052 207 L 1086 207 L 1086 195 L 1120 195 L 1120 173 L 1120 392 L 616 392 Z" fill="url(#area)" opacity="0.9"/>
+<path d="M 616 283.42857142857144 L 1120 283.42857142857144" stroke="#ffb45c" stroke-width="0.9" opacity="0.45" stroke-dasharray="4 4"/>
+<text x="620" y="277.42857142857144" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#ffb45c" opacity="0.65" text-anchor="start">2015 目标 2,000</text>
+<path d="M 616 174.85714285714286 L 1120 174.85714285714286" stroke="#ffb45c" stroke-width="0.9" opacity="0.45" stroke-dasharray="4 4"/>
+<text x="620" y="168.85714285714286" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#ffb45c" opacity="0.65" text-anchor="start">2025 规划目标 4,000</text>
+<circle cx="616" cy="369" r="2.4" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="750" cy="261" r="2.4" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="985" cy="237" r="2.4" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="1019" cy="222" r="2.4" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="1052" cy="207" r="2.4" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="1086" cy="195" r="2.4" fill="#6fe3d2" opacity="0.95"/>
+<circle cx="1120" cy="173" r="2.4" fill="#6fe3d2" opacity="0.95"/>
+<text x="618.0" y="385.63428571428574" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6fe3d2" opacity="0.8" text-anchor="start">412</text>
+<text x="750.4" y="253.71428571428572" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6fe3d2" opacity="0.8" text-anchor="middle">2,400</text>
+<text x="979.6" y="229.66571428571427" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6fe3d2" opacity="0.75" text-anchor="end">2,843</text>
+<text x="1118.0" y="164.83114285714285" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#ffb45c" opacity="0.95" text-anchor="end">4,018.9</text>
+<text x="1056.8" y="222.10285714285715" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6fe3d2" opacity="0.6" text-anchor="start">3,406</text>
+<text x="616.0" y="408" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.42" text-anchor="middle">2010</text>
+<text x="750.4" y="408" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.42" text-anchor="middle">2014</text>
+<text x="884.8" y="408" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.42" text-anchor="middle">2018</text>
+<text x="1019.2" y="408" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.42" text-anchor="middle">2022</text>
+<text x="1120.0" y="408" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.42" text-anchor="middle">2025</text>
+<text x="600" y="420" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.5" text-anchor="start">2014 年 2,400 → 2021 年 2,843：七年每年 63 km。</text>
+<text x="600" y="436" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.5" text-anchor="start">2021 → 2025：四年每年 294 km。</text>
+<text x="64" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.62" text-anchor="start">一条绿道由什么拼成（2025.12）</text>
+<text x="64" y="501" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.65" text-anchor="start">省立</text>
+<text x="146" y="501" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.4" text-anchor="start">8.9%</text>
+<rect x="190" y="492" width="34.83686553585944" height="10" fill="none" stroke="#6fe3d2" stroke-width="1" opacity="0.75" rx="1"/>
+<text x="430" y="501" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6fe3d2" opacity="0.72" text-anchor="end">359.53</text>
+<text x="64" y="527" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.65" text-anchor="start">城市</text>
+<text x="146" y="527" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.4" text-anchor="start">46.2%</text>
+<rect x="190" y="518" width="180.0" height="10" fill="none" stroke="#6fe3d2" stroke-width="1" opacity="0.75" rx="1"/>
+<text x="430" y="527" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6fe3d2" opacity="0.72" text-anchor="end">1,857.67</text>
+<rect x="190" y="518" width="122.08551572668989" height="10" fill="url(#hatch)" stroke="#ffb45c" stroke-width="1" opacity="0.95" rx="1"/>
+<path d="M 312.0855157266899 518 L 312.0855157266899 528" stroke="#ffb45c" stroke-width="1" opacity="0.9"/>
+<text x="64" y="553" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.65" text-anchor="start">社区</text>
+<text x="146" y="553" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.4" text-anchor="start">44.8%</text>
+<rect x="190" y="544" width="174.57675475192042" height="10" fill="none" stroke="#6fe3d2" stroke-width="1" opacity="0.75" rx="1"/>
+<text x="430" y="553" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6fe3d2" opacity="0.72" text-anchor="end">1,801.70</text>
+<text x="64" y="578" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#ffb45c" opacity="0.7" text-anchor="start">橙色＝人行道红线内 1,259.97 km，占城市绿道的 67.8%。</text>
+<text x="64" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.55" text-anchor="start">2012 年那份办法只覆盖省立＋城市（55.2%）；</text>
+<text x="64" y="614" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.55" text-anchor="start">社区绿道按绿化、道路法规管，与道路重合的归交通运输部门。</text>
+<text x="470" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.62" text-anchor="start">账上的五处毛刺</text>
+<circle cx="474" cy="494" r="2" fill="#ffb45c" opacity="0.8"/>
+<text x="484" y="498" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#ffb45c" opacity="0.8" text-anchor="start">新建 1,538 ／ 净增 1,176 ／ 年报 1,301</text>
+<circle cx="474" cy="518" r="2" fill="#8fd0ff" opacity="0.8"/>
+<text x="484" y="522" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.62" text-anchor="start">2023 两表差 27.00 ＝ 深汕 27.00</text>
+<circle cx="474" cy="542" r="2" fill="#8fd0ff" opacity="0.8"/>
+<text x="484" y="546" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.62" text-anchor="start">盐田登山环道 141.5，只列一年</text>
+<circle cx="474" cy="566" r="2" fill="#ffb45c" opacity="0.8"/>
+<text x="484" y="570" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#ffb45c" opacity="0.8" text-anchor="start">远足径 420 ／ 郊野径 490 ／ 称 1,000</text>
+<circle cx="474" cy="590" r="2" fill="#8fd0ff" opacity="0.8"/>
+<text x="484" y="594" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#8fd0ff" opacity="0.62" text-anchor="start">1,259.97 四年未动</text>
+<text x="470" y="630" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#8fd0ff" opacity="0.42" text-anchor="start">规划自己写的：公园绿道连接度仅 50%。</text>
+<text x="760" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8fd0ff" opacity="0.62" text-anchor="start">远足径：2016 → 2026</text>
+<path d="M 770 504 L 1122 504" stroke="#6fe3d2" stroke-width="0.8" opacity="0.35"/>
+<path d="M 1122 504 L 1114 501 L 1114 507 Z" fill="#6fe3d2" opacity="0.5"/>
+<circle cx="805" cy="504" r="2.2" fill="#6fe3d2" opacity="0.9"/>
+<text x="805.2" y="518" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#8fd0ff" opacity="0.4" text-anchor="middle">2017</text>
+<circle cx="946" cy="504" r="2.2" fill="#6fe3d2" opacity="0.9"/>
+<text x="946.0" y="518" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#8fd0ff" opacity="0.4" text-anchor="middle">2021</text>
+<circle cx="1016" cy="504" r="2.2" fill="#6fe3d2" opacity="0.9"/>
+<text x="1016.4" y="518" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#8fd0ff" opacity="0.4" text-anchor="middle">2023</text>
+<circle cx="1086" cy="504" r="2.2" fill="#6fe3d2" opacity="0.9"/>
+<text x="1086.8" y="518" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#8fd0ff" opacity="0.4" text-anchor="middle">2025</text>
+<text x="770" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#8fd0ff" opacity="0.4" text-anchor="middle">2016</text>
+<text x="1122" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#8fd0ff" opacity="0.4" text-anchor="middle">2026</text>
+<text x="770" y="562" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.6" text-anchor="start">2016 规划 300 · 2017 首建 100</text>
+<text x="770" y="580" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.6" text-anchor="start">2021 郊野径 +260 · 2022 +230</text>
+<text x="770" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.6" text-anchor="start">2023 累计 420 · 2025 “千公里”</text>
+<text x="770" y="622" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#ffb45c" opacity="0.85" text-anchor="start">2026-08-10 新规施行：</text>
+<text x="770" y="638" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#ffb45c" opacity="0.85" text-anchor="start">手作步道、自然郊野、禁止骑行。</text>
+<path d="M 64 742 L 1136 742" stroke="#8fd0ff" stroke-width="1" opacity="0.14"/>
+<text x="64" y="766" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8fd0ff" opacity="0.45" text-anchor="start">2010 年第一条：二线巡逻道上的梅林坳—长岭陂试验示范段。</text>
+<text x="1136" y="766" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#ffb45c" opacity="0.5" text-anchor="end">脚注：1,259.97 km 人行道红线内，已在各区汇总，不重复计算</text>
+</svg>

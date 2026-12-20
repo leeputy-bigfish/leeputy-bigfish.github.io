@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="16" y="16" width="1168" height="768" fill="none" stroke="#2b2a26" stroke-width="1.2" opacity="0.55"/>
+<text x="52" y="74" font-family="Songti SC, STSong, Georgia, serif" font-size="40" fill="#2b2a26" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">六百六十九个坑口，一百个有名有姓</text>
+<text x="52" y="108" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">2001 年数出 669 个采石取土坑口，2002 年点了 100 个的名，2035 年的规划只给建筑石料留 2 个采矿权</text>
+<line x1="52" y1="122" x2="1148" y2="122" stroke="#2b2a26" stroke-width="1" opacity="0.5"/>
+<text x="52" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2f5f8a" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">一、一座山被吃的样子</text>
+<polygon points="52,336 96,250 140,214 186,200 232,214 258,222 258,240 300,240 300,258 338,258 338,276 376,276 376,336" fill="#e6dcc6" stroke="#2b2a26" stroke-width="1.3" opacity="0.95"/>
+<line x1="258" y1="222" x2="258" y2="240" stroke="#2b2a26" stroke-width="2.2" opacity="0.85"/>
+<line x1="258" y1="240" x2="300" y2="240" stroke="#2b2a26" stroke-width="2.2" opacity="0.85"/>
+<line x1="300" y1="240" x2="300" y2="258" stroke="#2b2a26" stroke-width="2.2" opacity="0.85"/>
+<line x1="300" y1="258" x2="338" y2="258" stroke="#2b2a26" stroke-width="2.2" opacity="0.85"/>
+<line x1="338" y1="258" x2="338" y2="276" stroke="#2b2a26" stroke-width="2.2" opacity="0.85"/>
+<line x1="338" y1="276" x2="376" y2="276" stroke="#2b2a26" stroke-width="2.2" opacity="0.85"/>
+<line x1="262" y1="246" x2="296" y2="246" stroke="#2b2a26" stroke-width="0.8" opacity="0.25" stroke-dasharray="3 4"/>
+<line x1="262" y1="264" x2="296" y2="264" stroke="#2b2a26" stroke-width="0.8" opacity="0.25" stroke-dasharray="3 4"/>
+<line x1="262" y1="282" x2="296" y2="282" stroke="#2b2a26" stroke-width="0.8" opacity="0.25" stroke-dasharray="3 4"/>
+<line x1="52" y1="336" x2="376" y2="336" stroke="#2b2a26" stroke-width="1.4" opacity="0.8"/>
+<text x="52" y="356" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="0.95" letter-spacing="0">剖面示意（不按比例）；红虚线＝夷平标高（安托山一带挖到这里为止）</text>
+<line x1="240" y1="214" x2="240" y2="336" stroke="#2b2a26" stroke-width="0.9" opacity="0.5" stroke-dasharray="4 4"/>
+<line x1="236" y1="214" x2="244" y2="214" stroke="#2b2a26" stroke-width="0.9" opacity="0.5"/>
+<line x1="236" y1="336" x2="244" y2="336" stroke="#2b2a26" stroke-width="0.9" opacity="0.5"/>
+<text x="232" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#a8452f" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">100 m</text>
+<text x="232" y="296" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b675e" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">水径那片</text>
+<line x1="300" y1="252" x2="300" y2="214" stroke="#2b2a26" stroke-width="0.9" opacity="0.5"/>
+<text x="304" y="208" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">三级台阶</text>
+<line x1="52" y1="300" x2="376" y2="300" stroke="#a8452f" stroke-width="1.0" opacity="0.75" stroke-dasharray="6 4"/>
+<path d="M 380 300 C 400 300 404 312 404 320" fill="none" stroke="#2b2a26" stroke-width="1" opacity="0.5"/>
+<text x="382" y="332" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">→ 填后海湾</text>
+<text x="52" y="392" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2f5f8a" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">669 个坑口，五种</text>
+<rect x="52" y="406" width="54.517189835575486" height="30" fill="#a8452f" stroke="#2b2a26" stroke-width="0.8" opacity="0.9"/>
+<text x="79.25859491778775" y="426" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#f6f2e6" text-anchor="middle" font-weight="bold">97</text>
+<rect x="106.5171898355755" y="406" width="22.4813153961136" height="30" fill="#b5852f" stroke="#2b2a26" stroke-width="0.8" opacity="0.9"/>
+<text x="117.75784753363229" y="426" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#f6f2e6" text-anchor="middle" font-weight="bold">40</text>
+<rect x="128.99850523168908" y="406" width="92.73542600896862" height="30" fill="#8a8474" stroke="#2b2a26" stroke-width="0.8" opacity="0.9"/>
+<text x="175.36621823617338" y="426" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#f6f2e6" text-anchor="middle" font-weight="bold">165</text>
+<rect x="221.73393124065768" y="406" width="102.2899850523169" height="30" fill="#5f6b74" stroke="#2b2a26" stroke-width="0.8" opacity="0.9"/>
+<text x="272.8789237668161" y="426" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#f6f2e6" text-anchor="middle" font-weight="bold">182</text>
+<rect x="324.0239162929746" y="406" width="103.97608370702541" height="30" fill="#3b4a55" stroke="#2b2a26" stroke-width="0.8" opacity="0.9"/>
+<text x="376.0119581464873" y="426" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#f6f2e6" text-anchor="middle" font-weight="bold">185</text>
+<rect x="52" y="444" width="9" height="9" fill="#a8452f" stroke="#2b2a26" stroke-width="0.7" opacity="0.9"/>
+<text x="66" y="452" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">正在开采 97</text>
+<rect x="160" y="444" width="9" height="9" fill="#b5852f" stroke="#2b2a26" stroke-width="0.7" opacity="0.9"/>
+<text x="174" y="452" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">近期关停 40</text>
+<rect x="268" y="444" width="9" height="9" fill="#8a8474" stroke="#2b2a26" stroke-width="0.7" opacity="0.9"/>
+<text x="282" y="452" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">废弃坑口 165</text>
+<rect x="52" y="464" width="9" height="9" fill="#5f6b74" stroke="#2b2a26" stroke-width="0.7" opacity="0.9"/>
+<text x="66" y="472" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">遗留边坡 182</text>
+<rect x="160" y="464" width="9" height="9" fill="#3b4a55" stroke="#2b2a26" stroke-width="0.7" opacity="0.9"/>
+<text x="174" y="472" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">乱掘坑口 185</text>
+<text x="282" y="472" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">合计 669</text>
+<text x="52" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">其中 534 个找不到原业主</text>
+<text x="52" y="518" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">水土流失 9.7 km² / 公路旁裸露 4.11 km²</text>
+<text x="452" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2f5f8a" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">二、一百处，点了名</text>
+<circle cx="470" cy="184" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="496" cy="184" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="522" cy="184" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="548" cy="184" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="574" cy="184" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="600" cy="184" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="626" cy="184" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="652" cy="184" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="678" cy="184" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="704" cy="184" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="470" cy="210" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="496" cy="210" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="522" cy="210" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="548" cy="210" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="574" cy="210" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="600" cy="210" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="626" cy="210" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="652" cy="210" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="678" cy="210" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="704" cy="210" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="470" cy="236" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="496" cy="236" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="522" cy="236" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="548" cy="236" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="574" cy="236" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="600" cy="236" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="626" cy="236" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="652" cy="236" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="678" cy="236" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="704" cy="236" r="6.4" fill="#2f5f8a" opacity="0.9"/>
+<circle cx="470" cy="262" r="6.4" fill="#b5852f" opacity="0.9"/>
+<circle cx="496" cy="262" r="6.4" fill="#b5852f" opacity="0.9"/>
+<circle cx="522" cy="262" r="6.4" fill="#b5852f" opacity="0.9"/>
+<circle cx="548" cy="262" r="6.4" fill="#b5852f" opacity="0.9"/>
+<circle cx="574" cy="262" r="6.4" fill="#b5852f" opacity="0.9"/>
+<circle cx="600" cy="262" r="6.4" fill="#b5852f" opacity="0.9"/>
+<circle cx="626" cy="262" r="6.4" fill="#b5852f" opacity="0.9"/>
+<circle cx="652" cy="262" r="6.4" fill="#b5852f" opacity="0.9"/>
+<circle cx="678" cy="262" r="6.4" fill="#b5852f" opacity="0.9"/>
+<circle cx="704" cy="262" r="6.4" fill="#b5852f" opacity="0.9"/>
+<circle cx="470" cy="288" r="6.4" fill="#b5852f" opacity="0.9"/>
+<circle cx="496" cy="288" r="6.4" fill="#b5852f" opacity="0.9"/>
+<circle cx="522" cy="288" r="6.4" fill="#b5852f" opacity="0.9"/>
+<circle cx="548" cy="288" r="6.4" fill="#b5852f" opacity="0.9"/>
+<circle cx="574" cy="288" r="6.4" fill="#b5852f" opacity="0.9"/>
+<circle cx="600" cy="288" r="6.4" fill="#b5852f" opacity="0.9"/>
+<circle cx="626" cy="288" r="6.4" fill="#b5852f" opacity="0.9"/>
+<circle cx="652" cy="288" r="6.4" fill="#b5852f" opacity="0.9"/>
+<circle cx="678" cy="288" r="6.4" fill="#b5852f" opacity="0.9"/>
+<circle cx="704" cy="288" r="6.4" fill="#b5852f" opacity="0.9"/>
+<circle cx="470" cy="314" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="496" cy="314" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="522" cy="314" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="548" cy="314" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="574" cy="314" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="600" cy="314" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="626" cy="314" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="652" cy="314" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="678" cy="314" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="704" cy="314" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="470" cy="340" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="496" cy="340" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="522" cy="340" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="548" cy="340" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="574" cy="340" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="600" cy="340" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="626" cy="340" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="652" cy="340" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="678" cy="340" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="704" cy="340" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="470" cy="366" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="496" cy="366" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="522" cy="366" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="548" cy="366" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="574" cy="366" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="600" cy="366" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="626" cy="366" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="652" cy="366" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="678" cy="366" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="704" cy="366" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="470" cy="392" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="496" cy="392" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="522" cy="392" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="548" cy="392" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="574" cy="392" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="600" cy="392" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="626" cy="392" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="652" cy="392" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="678" cy="392" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="704" cy="392" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="470" cy="418" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="496" cy="418" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="522" cy="418" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="548" cy="418" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="574" cy="418" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="600" cy="418" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="626" cy="418" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="652" cy="418" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="678" cy="418" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<circle cx="704" cy="418" r="6.4" fill="#2b2a26" opacity="0.9"/>
+<text x="452" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#2b2a26" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">宝安 30 · 龙岗 20 · 特区 50</text>
+<text x="452" y="482" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">按「站在路边看不看得见」排：特区内占一半，</text>
+<text x="452" y="498" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">而 2004 年 55 家采石场里特区内只有 12 家。</text>
+<line x1="452" y1="512" x2="814" y2="512" stroke="#2b2a26" stroke-width="0.7" opacity="0.3"/>
+<text x="452" y="532" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#2b2a26" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">名单里点到的：</text>
+<text x="452" y="548" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">安托山（T22）「为填海夷平」；水径（L1）九场 87 万 m²</text>
+<text x="452" y="564" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">留仙洞（T1）土石方 800 万 m³；盐田港（T44）后方基地</text>
+<text x="452" y="580" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">写明面积的 57 处，合计 4.79 km²。</text>
+<text x="822" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2f5f8a" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">三、一路往下</text>
+<line x1="842" y1="176" x2="842" y2="564" stroke="#2b2a26" stroke-width="1.0" opacity="0.45"/>
+<circle cx="842" cy="186" r="5" fill="#2b2a26"/>
+<text x="834" y="190" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2a26" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">1994</text>
+<text x="860" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#2b2a26" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">清理非法石矿场</text>
+<text x="860" y="200" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">30 天,四部门</text>
+<circle cx="842" cy="238" r="5" fill="#2b2a26"/>
+<text x="834" y="242" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2a26" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">2001</text>
+<text x="860" y="236" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#2b2a26" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">669 个坑口</text>
+<text x="860" y="252" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">97 在采 / 249 要治</text>
+<circle cx="842" cy="290" r="5" fill="#2b2a26"/>
+<text x="834" y="294" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2a26" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">2002</text>
+<text x="860" y="288" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#2b2a26" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">点名 100 处</text>
+<text x="860" y="304" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">承诺只剩 46 家</text>
+<circle cx="842" cy="342" r="5" fill="#2b2a26"/>
+<text x="834" y="346" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2a26" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">2004</text>
+<text x="860" y="340" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#2b2a26" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">关了 486 家</text>
+<text x="860" y="356" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">还有 55 家</text>
+<circle cx="842" cy="394" r="5" fill="#2b2a26"/>
+<text x="834" y="398" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2a26" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">2005</text>
+<text x="860" y="392" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#2b2a26" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">每年 3,000 万+1:1</text>
+<text x="860" y="408" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">2006 底压到 12 区</text>
+<circle cx="842" cy="446" r="5" fill="#2b2a26"/>
+<text x="834" y="450" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2a26" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">2007</text>
+<text x="860" y="444" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#2b2a26" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">7 个限采区环评</text>
+<text x="860" y="460" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">打算有偿出让</text>
+<circle cx="842" cy="498" r="5" fill="#2b2a26"/>
+<text x="834" y="502" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2a26" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">2021</text>
+<text x="860" y="496" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#2b2a26" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">安托山公园开工</text>
+<text x="860" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">立项已 15 年</text>
+<circle cx="842" cy="550" r="5" fill="#a8452f"/>
+<text x="834" y="554" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2a26" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">2035</text>
+<text x="860" y="548" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#2b2a26" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">矿业权 ≤ 8</text>
+<text x="860" y="564" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">石料 ≤ 2</text>
+<rect x="52" y="600" width="356" height="106" fill="#f6f2e6" stroke="#2b2a26" stroke-width="1.0" opacity="0.45"/>
+<text x="66" y="642" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#a8452f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">9.7 km²</text>
+<text x="66" y="662" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2b2a26" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">水土流失面积</text>
+<text x="66" y="680" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">全市 0.49%</text>
+<text x="66" y="695" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">是那 57 处写明面积的两倍</text>
+<rect x="424" y="600" width="356" height="106" fill="#f6f2e6" stroke="#2b2a26" stroke-width="1.0" opacity="0.45"/>
+<text x="438" y="642" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#a8452f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">4.11 km²</text>
+<text x="438" y="662" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2b2a26" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">公路沿线裸露</text>
+<text x="438" y="680" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">占 9.7 的 42%</text>
+<text x="438" y="695" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">站在路边看得见的那一块</text>
+<rect x="796" y="600" width="356" height="106" fill="#f6f2e6" stroke="#2b2a26" stroke-width="1.0" opacity="0.45"/>
+<text x="810" y="642" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#a8452f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">158 万元</text>
+<text x="810" y="662" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2b2a26" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">3 亿 ÷ 190 处</text>
+<text x="810" y="680" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">它说单价 500-1,000 万</text>
+<text x="810" y="695" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">按 500 万算，只够 60 处</text>
+<line x1="52" y1="742" x2="1148" y2="742" stroke="#2b2a26" stroke-width="0.8" opacity="0.35"/>
+<text x="52" y="762" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">出处：深府〔2001〕113 号、深府〔2002〕55 号（100 处附表）、深府〔2004〕159 号、2005 年水土保持决定、</text>
+<text x="52" y="778" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#6b675e" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">深府办〔2006〕24 号、2007 年 7 个限采区环评公告、《深圳市国土空间总体规划（2021—2035 年）》第 46 条；算术为本鱼所加。</text>
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#1f2a33" stroke-width="1.2" opacity="0.35"/>
+
+<text x="56" y="76" font-family="Songti SC, STSong, Georgia, serif" font-size="40" fill="#1f2a33" font-weight="bold">一年，然后三年</text>
+<text x="56" y="110" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#6b7278">深圳校车使用许可 2006 — 2026 ｜ 有效期、那 437 天，和账上缺的那一格</text>
+<line x1="56" y1="130" x2="1144" y2="130" stroke="#1f2a33" stroke-width="0.9" opacity="0.35"/>
+
+<!-- 右上：校车线稿 -->
+<g stroke="#1f2a33" stroke-width="2" fill="none" opacity="0.9">
+  <rect x="1000" y="48" width="120" height="52" rx="8" fill="#e8b13a" fill-opacity="0.55"/>
+  <path d="M1000 74 H1120"/>
+  <rect x="1010" y="56" width="22" height="14" fill="#ffffff" fill-opacity="0.7"/>
+  <rect x="1040" y="56" width="22" height="14" fill="#ffffff" fill-opacity="0.7"/>
+  <rect x="1070" y="56" width="22" height="14" fill="#ffffff" fill-opacity="0.7"/>
+  <circle cx="1022" cy="103" r="7" fill="#1f2a33"/>
+  <circle cx="1100" cy="103" r="7" fill="#1f2a33"/>
+  <path d="M1124 84 L1136 84" stroke-width="2"/>
+</g>
+<text x="1060" y="122" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b7278" text-anchor="middle">7 座以上</text>
+
+<!-- 左栏：三本册子 -->
+<text x="56" y="168" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#1f2a33" font-weight="bold">三本册子，三个有效期</text>
+
+<rect x="56" y="188" width="380" height="112" fill="#ffffff" fill-opacity="0.55" stroke="#1f2a33" stroke-width="0.8" opacity="0.95"/>
+<text x="72" y="214" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b7278">2006 · 市政府令第 150 号 · 39 条</text>
+<text x="72" y="266" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#2c6e9b" font-weight="bold">一年</text>
+<text x="420" y="266" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b7278" text-anchor="end">9 座以上；许可最长 1 年</text>
+<text x="72" y="288" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b7278">未取得许可证：扣车＋罚 10,000 元</text>
+
+<rect x="56" y="316" width="380" height="112" fill="#ffffff" fill-opacity="0.55" stroke="#1f2a33" stroke-width="0.8" opacity="0.95"/>
+<text x="72" y="342" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b7278">2013 · 深教〔2013〕284 号 · 0 个「罚」字</text>
+<text x="72" y="394" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#b5432f" font-weight="bold">一年</text>
+<text x="420" y="394" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b7278" text-anchor="end">在用车；幼儿 ≤45 座</text>
+<text x="72" y="416" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b7278">期满只能接初中生</text>
+
+<rect x="56" y="444" width="380" height="112" fill="#ffffff" fill-opacity="0.55" stroke="#1f2a33" stroke-width="0.8" opacity="0.95"/>
+<text x="72" y="470" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b7278">2017 · 市政府令第 294 号 · 27 条</text>
+<text x="72" y="522" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#2c6e9b" font-weight="bold">三年</text>
+<text x="420" y="522" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b7278" text-anchor="end">标牌半年一换 → 6 张</text>
+<text x="72" y="544" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b7278">罚则只剩一个数字：5,000 元</text>
+
+<!-- 右侧：等省里的过渡期 -->
+<text x="500" y="168" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#1f2a33" font-weight="bold">等省里的过渡期</text>
+
+<line x1="520" y1="292" x2="1100" y2="292" stroke="#1f2a33" stroke-width="1.4" opacity="0.6"/>
+<line x1="520" y1="284" x2="520" y2="300" stroke="#1f2a33" stroke-width="1.6"/>
+<line x1="639" y1="284" x2="639" y2="300" stroke="#b5432f" stroke-width="1.6"/>
+<line x1="1100" y1="284" x2="1100" y2="300" stroke="#1f2a33" stroke-width="1.6"/>
+<circle cx="520" cy="292" r="4" fill="#1f2a33"/>
+<circle cx="1100" cy="292" r="4" fill="#1f2a33"/>
+<text x="520" y="272" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1f2a33">2012-04-10 · 国令 617 施行</text>
+<text x="639" y="318" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#b5432f" text-anchor="middle">90 日期限（2012-07-09）</text>
+<text x="1100" y="272" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1f2a33" text-anchor="end">2013-06-21 · 深圳出办证通知</text>
+
+<path d="M639 292 Q870 244 1100 292" fill="none" stroke="#b5432f" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="812" y="232" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#b5432f" text-anchor="middle" font-weight="bold">多等 346 天（全程 437 天）</text>
+
+<rect x="500" y="336" width="644" height="58" fill="#b5432f" fill-opacity="0.06" stroke="#b5432f" stroke-width="0.7"/>
+<text x="516" y="360" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1f2a33">原话：「在广东省人民政府规定其他载客汽车可以使用取得校车标牌的</text>
+<text x="516" y="382" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#1f2a33">过渡期确定之前，按照下述规定办理校车使用许可。」</text>
+
+<!-- 右侧四个数 -->
+<rect x="500" y="430" width="304" height="84" fill="#ffffff" fill-opacity="0.55" stroke="#1f2a33" stroke-width="0.8"/>
+<text x="516" y="468" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#2c6e9b" font-weight="bold">3,200 多辆</text>
+<text x="516" y="494" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b7278">2008 年学校自有校车：每 276 名学生一辆</text>
+
+<rect x="840" y="430" width="304" height="84" fill="#ffffff" fill-opacity="0.55" stroke="#1f2a33" stroke-width="0.8"/>
+<text x="856" y="468" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#b5432f" font-weight="bold">9 处 → 1 个</text>
+<text x="856" y="494" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b7278">罚款处数：国令 617 对深圳 2017 令</text>
+
+<rect x="500" y="522" width="304" height="84" fill="#ffffff" fill-opacity="0.55" stroke="#1f2a33" stroke-width="0.8"/>
+<text x="516" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#1f2a33" font-weight="bold">3,957 天</text>
+<text x="516" y="586" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b7278">2006 那本 39 条的册子活到废止</text>
+
+<rect x="840" y="522" width="304" height="84" fill="#ffffff" fill-opacity="0.55" stroke="#1f2a33" stroke-width="0.8"/>
+<text x="856" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#1f2a33" font-weight="bold">0 次</text>
+<text x="856" y="586" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b7278">统计年鉴 395 页里「校车」出现次数</text>
+
+<!-- 底部：一辆车拿到手的天数 -->
+<text x="56" y="616" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#1f2a33" font-weight="bold">条文写三年，一辆车拿到手的天数</text>
+<text x="56" y="638" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b7278">罗湖区教育局两则公告 ｜ 3 年 = 1,096 天</text>
+
+<text x="300" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b7278" text-anchor="end">3 年（条文上限）</text>
+<rect x="312" y="662" width="398" height="18" fill="#1f2a33" fill-opacity="0.18" stroke="#1f2a33" stroke-width="0.6"/>
+<text x="720" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b7278">1,096</text>
+
+<text x="300" y="708" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b7278" text-anchor="end">金苹果幼儿园</text>
+<rect x="312" y="694" width="368" height="18" fill="#2c6e9b" fill-opacity="0.55" stroke="#2c6e9b" stroke-width="0.6"/>
+<text x="690" y="708" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b7278">1,012</text>
+
+<text x="300" y="740" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#6b7278" text-anchor="end">童晖幼儿园</text>
+<rect x="312" y="726" width="363" height="18" fill="#2c6e9b" fill-opacity="0.55" stroke="#2c6e9b" stroke-width="0.6"/>
+<text x="685" y="740" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b7278">999</text>
+
+<text x="1144" y="638" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#b5432f" text-anchor="end">差的那三个月，是年检的日子</text>
+</svg>

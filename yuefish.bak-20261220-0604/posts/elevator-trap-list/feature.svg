@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="14" y="14" width="1172" height="772" fill="none" stroke="#b9ae9d" stroke-width="1" opacity="0.5"/>
+
+<text x="64" y="74" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#23201c">二十三次点名，然后没有第五期</text>
+<text x="64" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#6b6257">深圳住宅小区电梯困人高发名单 · 2022—2026</text>
+<line x1="64" y1="126" x2="1136" y2="126" stroke="#b9ae9d" stroke-width="1" opacity="0.7"/>
+<line x1="536" y1="152" x2="536" y2="610" stroke="#b9ae9d" stroke-width="1" opacity="0.7"/>
+
+<!-- ============ left: elevator car ============ -->
+<g stroke="#23201c" fill="none">
+  <!-- frame -->
+  <rect x="112" y="186" width="236" height="292" stroke-width="2.4"/>
+  <!-- car inner -->
+  <rect x="128" y="202" width="204" height="262" stroke-width="1.4"/>
+  <!-- parted doors: left panel -->
+  <rect x="156" y="260" width="66" height="204" stroke-width="1.2" fill="#efe8d8"/>
+  <rect x="238" y="260" width="66" height="204" stroke-width="1.2" fill="#efe8d8"/>
+  <!-- door gap frame -->
+  <rect x="156" y="260" width="148" height="204" stroke-width="1"/>
+</g>
+<!-- floor indicator -->
+<rect x="200" y="214" width="60" height="26" fill="#23201c"/>
+<text x="230" y="232" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#f6f2e6" text-anchor="middle">7 ▲</text>
+
+<!-- figure inside the gap -->
+<g stroke="#23201c" stroke-width="2" fill="none">
+  <circle cx="230" cy="330" r="11"/>
+  <path d="M230 341 L230 386"/>
+  <path d="M230 352 L212 368 M230 352 L248 344"/>
+  <path d="M230 386 L218 414 M230 386 L242 414"/>
+</g>
+<!-- phone in hand -->
+<rect x="243" y="334" width="11" height="18" rx="2" fill="#b23a2e" stroke="none"/>
+
+<!-- 96333 sticker on the wall -->
+<rect x="112" y="500" width="112" height="40" fill="none" stroke="#b23a2e" stroke-width="1.6"/>
+<text x="168" y="527" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#b23a2e" text-anchor="middle">96333</text>
+
+
+<!-- two clocks -->
+<g>
+  <circle cx="440" cy="222" r="30" fill="none" stroke="#23201c" stroke-width="1.6"/>
+  <line x1="440" y1="222" x2="440" y2="202" stroke="#23201c" stroke-width="1.6"/>
+  <line x1="440" y1="222" x2="452" y2="228" stroke="#b23a2e" stroke-width="1.8"/>
+  <text x="440" y="272" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#23201c" text-anchor="middle">3 分钟</text>
+  <text x="440" y="288" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6257" text-anchor="middle">通知维保</text>
+</g>
+<g>
+  <circle cx="440" cy="340" r="30" fill="none" stroke="#23201c" stroke-width="1.6"/>
+  <line x1="440" y1="340" x2="440" y2="312" stroke="#23201c" stroke-width="1.6"/>
+  <line x1="440" y1="340" x2="462" y2="340" stroke="#b23a2e" stroke-width="1.8"/>
+  <text x="440" y="390" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#23201c" text-anchor="middle">30 分钟</text>
+  <text x="440" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6257" text-anchor="middle">维保到场</text>
+</g>
+<text x="404" y="452" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6257">第九条 / 第十四条（五）</text>
+
+<text x="240" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b6257">第二十三条：平台专用号码</text>
+<text x="240" y="532" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#8a8175">2016 年上线，先接求助</text>
+<text x="112" y="586" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b6257">电梯困人 → 3 分钟内通知维保单位 → 30 分钟内到场</text>
+<text x="112" y="604" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b6257">5 个工作日内把故障原因和处理情况报监管部门</text>
+<text x="112" y="632" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#23201c">名单只点「住宅小区」；商场、写字楼、地铁站的电梯不在里面</text>
+
+<!-- ============ middle: four lists ============ -->
+<text x="568" y="176" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23201c">四期名单：每次点了几家</text>
+<line x1="568" y1="520" x2="772" y2="520" stroke="#23201c" stroke-width="1.4"/>
+<!-- bars: events 20,22,17,48 scale 5.5 -->
+<g>
+  <rect x="578" y="410" width="34" height="110" fill="none" stroke="#2a7f8f" stroke-width="1.6"/>
+  <text x="595" y="400" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23201c" text-anchor="middle">6 家</text>
+  <text x="595" y="540" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6257" text-anchor="middle">22Q3</text>
+
+  <rect x="626" y="399" width="34" height="121" fill="none" stroke="#2a7f8f" stroke-width="1.6"/>
+  <text x="643" y="389" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23201c" text-anchor="middle">6 家</text>
+  <text x="643" y="540" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6257" text-anchor="middle">22Q4</text>
+
+  <rect x="674" y="426.5" width="34" height="93.5" fill="none" stroke="#2a7f8f" stroke-width="1.6"/>
+  <text x="691" y="416" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23201c" text-anchor="middle">3 家</text>
+  <text x="691" y="540" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6257" text-anchor="middle">23H1</text>
+
+  <rect x="722" y="256" width="34" height="264" fill="none" stroke="#b23a2e" stroke-width="1.8"/>
+  <text x="739" y="246" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#b23a2e" text-anchor="middle">8 家</text>
+  <text x="739" y="540" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6257" text-anchor="middle">23H2</text>
+</g>
+<text x="568" y="562" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6257">柱高＝名单上那些单位合计的困人次数</text>
+<text x="568" y="580" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6257">20 次 / 22 次 / 17 次 / 48 次（二十三行，一百零七次）</text>
+<text x="568" y="606" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#b23a2e">前两期：一季度 ≥3 次　后两期：半年 ≥5 次</text>
+
+<!-- ============ right: rate ============ -->
+<text x="830" y="186" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b6257">2025 年，每万台电梯平均每天陷人</text>
+<text x="828" y="266" font-family="Songti SC, STSong, Georgia, serif" font-size="82" fill="#23201c">0.51</text>
+<text x="1010" y="266" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#6b6257">宗</text>
+<text x="830" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#b23a2e">同比降 45%　→ 2024 年约 0.93</text>
+
+<line x1="830" y1="330" x2="1136" y2="330" stroke="#b9ae9d" stroke-width="1" opacity="0.7"/>
+
+<text x="830" y="362" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23201c">本鱼的算术（分母用 2022 年 3 月的 18 万台）</text>
+<text x="830" y="392" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#23201c">0.51 × 18 万 × 365 ≈ 3,350 起／年</text>
+<text x="830" y="416" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b6257">一天约 9 起</text>
+<text x="830" y="446" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#23201c">0.93 × 18 万 × 365 ≈ 6,090 起／年</text>
+<text x="830" y="470" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b6257">一天约 17 起</text>
+
+<rect x="830" y="492" width="306" height="86" fill="none" stroke="#23201c" stroke-width="1.2"/>
+<text x="846" y="518" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#23201c">名单上那 107 次，每次都该有一份</text>
+<text x="846" y="538" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#23201c">「故障原因和处理情况」交上去。</text>
+<text x="846" y="562" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#b23a2e">公开的：0 份。</text>
+
+<!-- ============ bottom timeline ============ -->
+<line x1="64" y1="690" x2="1136" y2="690" stroke="#23201c" stroke-width="1.4"/>
+<g font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b6257">
+  <line x1="104" y1="684" x2="104" y2="696" stroke="#23201c" stroke-width="1.2"/>
+  <text x="104" y="714" text-anchor="middle">2016</text>
+  <text x="104" y="730" text-anchor="middle">96333 上线</text>
+
+  <line x1="290" y1="684" x2="290" y2="696" stroke="#23201c" stroke-width="1.2"/>
+  <text x="290" y="714" text-anchor="middle">2020-10-01</text>
+  <text x="290" y="730" text-anchor="middle">规定施行</text>
+
+  <line x1="470" y1="684" x2="470" y2="696" stroke="#23201c" stroke-width="1.2"/>
+  <text x="470" y="714" text-anchor="middle">2022-12</text>
+  <text x="470" y="730" text-anchor="middle">第一期</text>
+
+  <line x1="620" y1="684" x2="620" y2="696" stroke="#23201c" stroke-width="1.2"/>
+  <text x="620" y="714" text-anchor="middle">2023-08</text>
+  <text x="620" y="730" text-anchor="middle">改成半年一评</text>
+
+  <line x1="790" y1="684" x2="790" y2="696" stroke="#23201c" stroke-width="1.2"/>
+  <text x="790" y="714" text-anchor="middle">2024-02-08</text>
+  <text x="790" y="730" text-anchor="middle">第四期</text>
+
+  <line x1="960" y1="684" x2="960" y2="696" stroke="#b23a2e" stroke-width="1.6"/>
+  <text x="960" y="714" text-anchor="middle" fill="#b23a2e">2026-12-15</text>
+  <text x="960" y="730" text-anchor="middle" fill="#b23a2e">没有第五期</text>
+</g>
+<text x="860" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#b23a2e">说好按季度公示</text>
+<text x="64" y="766" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#8a8175">数据来源：深圳市市场监督管理局四份通告（深市监通告〔2022〕205号、〔2023〕19号、〔2023〕125号、〔2024〕21号）／2025年法治政府建设年度报告／深圳政府在线</text>
+</svg>

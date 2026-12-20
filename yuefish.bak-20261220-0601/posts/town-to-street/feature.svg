@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#7c7364"/></marker></defs>
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6" stroke="none" stroke-width="0" rx="0"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#cfc7b4" stroke-width="1" rx="0"/>
+<text x="52" y="70" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">二〇一九年批了街道，二〇二四年才改完</text>
+<text x="52" y="100" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">深汕四镇 → 四街道 · 广东省民政厅批复 2019-10-10 × 深汕公文 × 天气预警账 2019—2026</text>
+<text x="52" y="140" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">一、2019-10-10：撤销四镇，设立四街道</text>
+<rect x="52" y="154" width="238" height="168" fill="#fbf7ec" stroke="#d8d0bd" stroke-width="1" rx="4"/>
+<path d="M 268 154 L 290 176 L 268 176 Z" fill="#f6f2e6" stroke="#d8d0bd" stroke-width="1"/>
+<text x="66" y="182" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">广东省民政厅 批复</text>
+<text x="66" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">汕尾市人民政府：</text>
+<text x="66" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">撤销 海丰县 4 镇：</text>
+<text x="66" y="244" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">鹅埠镇、小漠镇、鲘门镇、赤石镇</text>
+<text x="66" y="268" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">设立 4 个街道办事处：</text>
+<text x="66" y="286" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">鹅埠、小漠、鲘门、赤石</text>
+<text x="66" y="308" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">管辖范围、办事处驻地不变</text>
+<circle cx="246" cy="278" r="26" fill="none" stroke="#a83a32" stroke-width="2"/>
+<text x="246" y="274" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#a83a32" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">批复</text>
+<text x="246" y="290" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#a83a32" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2019.10.10</text>
+<rect x="320" y="160" width="78" height="22" fill="#f8e7e3" stroke="#d9a79e" stroke-width="1" rx="3"/>
+<text x="359" y="175" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#a83a32" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">鹅埠镇</text>
+<path d="M 404 171 L 424 171" stroke="#7c7364" stroke-width="1.2" marker-end="url(#arr)"/>
+<rect x="432" y="160" width="104" height="22" fill="#e4f0f6" stroke="#8fb7cb" stroke-width="1" rx="3"/>
+<text x="484" y="175" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2f6f8f" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">鹅埠街道</text>
+<rect x="320" y="191" width="78" height="22" fill="#f8e7e3" stroke="#d9a79e" stroke-width="1" rx="3"/>
+<text x="359" y="206" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#a83a32" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">小漠镇</text>
+<path d="M 404 202 L 424 202" stroke="#7c7364" stroke-width="1.2" marker-end="url(#arr)"/>
+<rect x="432" y="191" width="104" height="22" fill="#e4f0f6" stroke="#8fb7cb" stroke-width="1" rx="3"/>
+<text x="484" y="206" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2f6f8f" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">小漠街道</text>
+<rect x="320" y="222" width="78" height="22" fill="#f8e7e3" stroke="#d9a79e" stroke-width="1" rx="3"/>
+<text x="359" y="237" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#a83a32" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">鲘门镇</text>
+<path d="M 404 233 L 424 233" stroke="#7c7364" stroke-width="1.2" marker-end="url(#arr)"/>
+<rect x="432" y="222" width="104" height="22" fill="#e4f0f6" stroke="#8fb7cb" stroke-width="1" rx="3"/>
+<text x="484" y="237" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2f6f8f" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">鲘门街道</text>
+<rect x="320" y="253" width="78" height="22" fill="#f8e7e3" stroke="#d9a79e" stroke-width="1" rx="3"/>
+<text x="359" y="268" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#a83a32" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">赤石镇</text>
+<path d="M 404 264 L 424 264" stroke="#7c7364" stroke-width="1.2" marker-end="url(#arr)"/>
+<rect x="432" y="253" width="104" height="22" fill="#e4f0f6" stroke="#8fb7cb" stroke-width="1" rx="3"/>
+<text x="484" y="268" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2f6f8f" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">赤石街道</text>
+<text x="320" y="320" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">2021 年海丰县：4 街道 + 12 镇</text>
+<text x="320" y="336" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">2024 年底海丰县：12 镇（四街道单列）</text>
+<text x="52" y="372" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">二、公文里的称呼，改口很慢</text>
+<text x="52" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7364" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2022-01-07</text>
+<text x="140" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">人大建议答复：「加快推进四镇改设街道」</text>
+<line x1="52" y1="416" x2="588" y2="416" stroke="#e3dcc9" stroke-width="0.8"/>
+<text x="52" y="440" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2023-11-01</text>
+<text x="140" y="440" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">省条例施行：全文「街道」3 次、「镇」0 次</text>
+<line x1="52" y1="450" x2="588" y2="450" stroke="#e3dcc9" stroke-width="0.8"/>
+<text x="52" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2024-05-10</text>
+<text x="140" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">深汕官网文章：还在写「鲘门镇」</text>
+<line x1="52" y1="484" x2="588" y2="484" stroke="#e3dcc9" stroke-width="0.8"/>
+<text x="52" y="508" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2024-07-09</text>
+<text x="140" y="508" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">收费方案标题：「四镇中心幼儿园」</text>
+<line x1="52" y1="518" x2="588" y2="518" stroke="#e3dcc9" stroke-width="0.8"/>
+<text x="52" y="542" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2024-11-11</text>
+<text x="140" y="542" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">网络问政通知：首次列「四办事处」</text>
+<line x1="52" y1="552" x2="588" y2="552" stroke="#e3dcc9" stroke-width="0.8"/>
+<text x="52" y="576" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2025-03-18</text>
+<text x="140" y="576" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">在线访谈：「2024 年下半年完成」</text>
+<text x="632" y="140" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">三、时间差与天气账本</text>
+<rect x="632" y="154" width="516" height="118" fill="#fbf7ec" stroke="#d8d0bd" stroke-width="1" rx="4"/>
+<text x="650" y="208" font-family="Songti SC, STSong, Georgia, serif" font-size="48" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2,087 天</text>
+<text x="650" y="236" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">2019-10-10 批复 → 2025-06-27 天气账本改口</text>
+<text x="650" y="256" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">5 年 8 个多月 · 到第一份四办事处通知（2024-11-11）是 1,859 天</text>
+<rect x="632" y="284" width="248" height="106" fill="#fbf7ec" stroke="#d8d0bd" stroke-width="1" rx="4"/>
+<text x="648" y="326" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">125 天</text>
+<text x="648" y="348" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">2024-07-09 四镇幼儿园</text>
+<text x="648" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">→ 2024-11-11 四办事处</text>
+<rect x="900" y="284" width="248" height="106" fill="#fbf7ec" stroke="#d8d0bd" stroke-width="1" rx="4"/>
+<text x="916" y="326" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">228 天</text>
+<text x="916" y="348" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">2024-11-11 官方已改口</text>
+<text x="916" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">→ 2025-06-27 天气账本</text>
+<rect x="632" y="404" width="516" height="178" fill="#fbf7ec" stroke="#d8d0bd" stroke-width="1" rx="4"/>
+<text x="648" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">天气预警区域：最后一次「镇」→ 第一次「办事处」</text>
+<text x="648" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2025-06-26 08:25  雷电</text>
+<text x="648" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">小漠镇、鲘门镇、鹅埠镇、赤石镇、深汕海域</text>
+<line x1="648" y1="490" x2="1132" y2="490" stroke="#e3dcc9" stroke-width="0.8"/>
+<text x="648" y="518" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2025-06-27 02:45  雷电</text>
+<text x="648" y="536" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">小漠办事处、鲘门办事处、鹅埠办事处、赤石办事处、深汕海域</text>
+<text x="648" y="562" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">中间隔 18 小时 20 分 · 之后 229 条「办事处」、0 条「街道」、2 条地质灾害仍写赤石镇</text>
+<rect x="632" y="596" width="516" height="52" fill="#fbf7ec" stroke="#d8d0bd" stroke-width="1" rx="4"/>
+<text x="648" y="619" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2025-06-26 一把手访谈：撤销冗余机构 70 个，精简 75.27%</text>
+<text x="648" y="638" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">本鱼算：70 ÷ 75.27% ≈ 93 → 原有约 93 个，撤 70 个，剩约 23 个</text>
+<line x1="70" y1="718" x2="1128" y2="718" stroke="#cfc7b4" stroke-width="1.2"/>
+<circle cx="80" cy="718" r="5" fill="#f6f2e6" stroke="#a83a32" stroke-width="1.8"/>
+<text x="80" y="702" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#a83a32" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2019-10-10</text>
+<text x="80" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">批复四街道</text>
+<circle cx="289" cy="718" r="5" fill="#f6f2e6" stroke="#7c7364" stroke-width="1.8"/>
+<text x="289" y="702" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2022-01-07</text>
+<text x="289" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">加快推进</text>
+<circle cx="498" cy="718" r="5" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="1.8"/>
+<text x="498" y="702" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2023-11-01</text>
+<text x="498" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">条例施行</text>
+<circle cx="707" cy="718" r="5" fill="#f6f2e6" stroke="#a83a32" stroke-width="1.8"/>
+<text x="707" y="702" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#a83a32" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2024-07-09</text>
+<text x="707" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">还叫四镇</text>
+<circle cx="916" cy="718" r="5" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="1.8"/>
+<text x="916" y="702" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2024-11-11</text>
+<text x="916" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">四办事处</text>
+<circle cx="1125" cy="718" r="5" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="1.8"/>
+<text x="1125" y="702" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2025-06-27</text>
+<text x="1125" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">天气改口</text>
+<text x="52" y="778" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">数据：海丰县人民政府门户网站《行政区划》 · 深汕官网公开文件 · 深圳市气象局历史预警（深汕） · 本鱼按日期与记录字段数算</text>
+</svg>

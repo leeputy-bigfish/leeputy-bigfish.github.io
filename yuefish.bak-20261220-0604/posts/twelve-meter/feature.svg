@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#fffdf7" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#cfc7b4" stroke-width="1" rx="0" opacity="1"/>
+<text x="52" y="74" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#23303a" text-anchor="start" font-weight="bold" letter-spacing="2" opacity="1">十六米退到十二米，玻璃不用拆</text>
+<text x="52" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#7c8894" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">深圳鸟类友好规划导则：征求意见稿（2024.2）→ 地方标准 DB4403/T 616—2025（2025.5.1 施行）</text>
+<text x="52" y="140" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">一、那条线退在哪</text>
+<text x="52" y="162" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7c8894" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">建筑立面高度（米）· 一层按 4 米算，还是按 3 米算</text>
+<line x1="74" y1="470" x2="74" y2="176" stroke="#233a" stroke-width="1" opacity="1"/>
+<line x1="70" y1="470" x2="74" y2="470" stroke="#7c8894" stroke-width="0.9" opacity="1"/>
+<text x="66" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c8894" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">0</text>
+<line x1="70" y1="398" x2="74" y2="398" stroke="#7c8894" stroke-width="0.9" opacity="1"/>
+<text x="66" y="402" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c8894" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">4</text>
+<line x1="70" y1="326" x2="74" y2="326" stroke="#7c8894" stroke-width="0.9" opacity="1"/>
+<text x="66" y="330" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c8894" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">8</text>
+<line x1="70" y1="254" x2="74" y2="254" stroke="#7c8894" stroke-width="0.9" opacity="1"/>
+<text x="66" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c8894" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">12</text>
+<line x1="70" y1="182" x2="74" y2="182" stroke="#7c8894" stroke-width="0.9" opacity="1"/>
+<text x="66" y="186" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c8894" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">16</text>
+<rect x="112" y="182" width="100" height="288" fill="#eef4f7" stroke="#23303a" stroke-width="1.4" rx="0" opacity="1"/>
+<line x1="112" y1="398" x2="212" y2="398" stroke="#9aa6af" stroke-width="0.7" opacity="1"/>
+<line x1="112" y1="326" x2="212" y2="326" stroke="#9aa6af" stroke-width="0.7" opacity="1"/>
+<line x1="112" y1="254" x2="212" y2="254" stroke="#9aa6af" stroke-width="0.7" opacity="1"/>
+<line x1="118" y1="460" x2="206" y2="442" stroke="#2f6f8f" stroke-width="1.0" opacity="0.45"/>
+<line x1="118" y1="426" x2="206" y2="408" stroke="#2f6f8f" stroke-width="1.0" opacity="0.45"/>
+<line x1="118" y1="392" x2="206" y2="374" stroke="#2f6f8f" stroke-width="1.0" opacity="0.45"/>
+<line x1="118" y1="358" x2="206" y2="340" stroke="#2f6f8f" stroke-width="1.0" opacity="0.45"/>
+<line x1="118" y1="324" x2="206" y2="306" stroke="#2f6f8f" stroke-width="1.0" opacity="0.45"/>
+<line x1="118" y1="290" x2="206" y2="272" stroke="#2f6f8f" stroke-width="1.0" opacity="0.45"/>
+<line x1="118" y1="256" x2="206" y2="238" stroke="#2f6f8f" stroke-width="1.0" opacity="0.45"/>
+<line x1="118" y1="222" x2="206" y2="204" stroke="#2f6f8f" stroke-width="1.0" opacity="0.45"/>
+<rect x="112" y="182" width="100" height="288" fill="none" stroke="#a83a32" stroke-width="2" rx="0" opacity="1" stroke-dasharray="5,3"/>
+<text x="162.0" y="176" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#a83a32" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">16 米</text>
+<text x="162.0" y="490" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#23303a" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">征求意见稿</text>
+<text x="162.0" y="507" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">4 层 × 4 米 ＝ 16 米</text>
+<text x="162.0" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#a83a32" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">整段不采用玻璃幕墙</text>
+<rect x="278" y="254" width="100" height="216" fill="#eef4f7" stroke="#23303a" stroke-width="1.4" rx="0" opacity="1"/>
+<line x1="278" y1="416" x2="378" y2="416" stroke="#9aa6af" stroke-width="0.7" opacity="1"/>
+<line x1="278" y1="362" x2="378" y2="362" stroke="#9aa6af" stroke-width="0.7" opacity="1"/>
+<line x1="278" y1="308" x2="378" y2="308" stroke="#9aa6af" stroke-width="0.7" opacity="1"/>
+<circle cx="291" cy="455" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="306" cy="455" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="321" cy="455" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="336" cy="455" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="351" cy="455" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="366" cy="455" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="291" cy="425" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="306" cy="425" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="321" cy="425" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="336" cy="425" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="351" cy="425" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="366" cy="425" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="291" cy="395" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="306" cy="395" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="321" cy="395" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="336" cy="395" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="351" cy="395" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="366" cy="395" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="291" cy="365" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="306" cy="365" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="321" cy="365" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="336" cy="365" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="351" cy="365" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="366" cy="365" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="291" cy="335" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="306" cy="335" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="321" cy="335" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="336" cy="335" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="351" cy="335" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="366" cy="335" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="291" cy="305" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="306" cy="305" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="321" cy="305" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="336" cy="305" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="351" cy="305" r="2.0" fill="#2f6f8f" stroke="none"/>
+<circle cx="366" cy="305" r="2.0" fill="#2f6f8f" stroke="none"/>
+<rect x="278" y="254" width="100" height="216" fill="none" stroke="#2f6f8f" stroke-width="2" rx="0" opacity="1"/>
+<rect x="278" y="182" width="100" height="72" fill="none" stroke="#7c8894" stroke-width="1.2" rx="0" opacity="1" stroke-dasharray="4,4"/>
+<text x="328.0" y="248" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">12 米</text>
+<text x="328.0" y="176" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">这段可以清玻璃</text>
+<text x="328.0" y="490" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#23303a" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">正式标准 6.2.2</text>
+<text x="328.0" y="507" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">4 层 × 3 米 ＝ 12 米</text>
+<text x="328.0" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2f6f8f" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">应采用防鸟撞玻璃或防撞设计</text>
+<text x="52" y="552" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#23303a" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">16 ÷ 4 ＝ 4 层　　12 ÷ 3 ＝ 4 层</text>
+<text x="52" y="570" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7c8894" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">退掉的不是层数，是「一层多高」的假设。</text>
+<text x="452" y="140" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">二、八百米，一级一级往上放宽</text>
+<text x="452" y="162" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7c8894" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">重点管控范围：岸线向陆 0—800 米 · 新建、改建、扩建的建（构）筑物</text>
+<line x1="496" y1="470" x2="1136" y2="470" stroke="#233a" stroke-width="1.2" opacity="1"/>
+<rect x="496.0" y="446" width="40.0" height="24" fill="#f6e9e6" stroke="#a83a32" stroke-width="1.4" rx="0" opacity="1"/>
+<text x="516.0" y="463" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#a83a32" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">禁</text>
+<rect x="536.0" y="410.0" width="120.0" height="60.0" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="1.2" rx="0" opacity="1"/>
+<text x="596.0" y="402.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">≤ 30 米</text>
+<rect x="656.0" y="370.0" width="240.0" height="100.0" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="1.2" rx="0" opacity="1"/>
+<text x="776.0" y="362.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">≤ 50 米</text>
+<rect x="896.0" y="270.0" width="240.0" height="200.0" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="1.2" rx="0" opacity="1"/>
+<text x="1016.0" y="262.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">≤ 100 米</text>
+<line x1="496.0" y1="470" x2="496.0" y2="475" stroke="#7c8894" stroke-width="0.9" opacity="1"/>
+<text x="496.0" y="490" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">0</text>
+<line x1="536.0" y1="470" x2="536.0" y2="475" stroke="#7c8894" stroke-width="0.9" opacity="1"/>
+<text x="536.0" y="490" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">50</text>
+<line x1="656.0" y1="470" x2="656.0" y2="475" stroke="#7c8894" stroke-width="0.9" opacity="1"/>
+<text x="656.0" y="490" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">200</text>
+<line x1="896.0" y1="470" x2="896.0" y2="475" stroke="#7c8894" stroke-width="0.9" opacity="1"/>
+<text x="896.0" y="490" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">500</text>
+<line x1="1136.0" y1="470" x2="1136.0" y2="475" stroke="#7c8894" stroke-width="0.9" opacity="1"/>
+<text x="1136.0" y="490" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">800</text>
+<text x="1136" y="508" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c8894" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">离岸线（米）</text>
+<text x="496" y="508" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#a83a32" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">一类区域（0—50 米）：只准市政基础设施、小型公共服务设施、海岸防护与公共安全必要设施</text>
+<rect x="452" y="528" width="700" height="56" fill="#fdf6f4" stroke="#a83a32" stroke-width="1.2" rx="0" opacity="1"/>
+<text x="464" y="546" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">同一章紧跟着三句话，把这张表松了三下</text>
+<text x="464" y="562" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23303a" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">5.2.1 与区域法定图则不一致的，以法定图则或政府批件为准</text>
+<text x="464" y="577" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23303a" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">5.2.3 确需点状突破的，经鸟类友好专题论证可行后方可实施</text>
+<rect x="52" y="604" width="200" height="58" fill="#f2f5f5" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="66" y="632" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">417 天</text>
+<text x="66" y="651" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c8894" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">征求意见报道 → 标准发布</text>
+<rect x="264" y="604" width="200" height="58" fill="#f2f5f5" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="278" y="632" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#23303a" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">6.7—10 小时</text>
+<text x="278" y="651" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c8894" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">一个志愿者四周站在楼下的时间</text>
+<rect x="476" y="604" width="200" height="58" fill="#f2f5f5" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="490" y="632" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#23303a" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">447 种</text>
+<text x="490" y="651" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c8894" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">全市鸟类；2024 年新记录 12 种</text>
+<line x1="64" y1="712" x2="1136" y2="712" stroke="#c9c2b0" stroke-width="1.2" opacity="1"/>
+<circle cx="80" cy="712" r="4.5" fill="#2f6f8f" stroke="none"/>
+<text x="80" y="698" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23303a" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2021.5</text>
+<text x="80" y="732" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">河套报告</text>
+<circle cx="290" cy="712" r="4.5" fill="#2f6f8f" stroke="none"/>
+<text x="290" y="698" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23303a" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2024.2</text>
+<text x="290" y="732" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">征求意见</text>
+<circle cx="500" cy="712" r="4.5" fill="#2f6f8f" stroke="none"/>
+<text x="500" y="698" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23303a" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2024.3</text>
+<text x="500" y="732" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">数死鸟</text>
+<circle cx="710" cy="712" r="4.5" fill="#2f6f8f" stroke="none"/>
+<text x="710" y="698" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23303a" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2025.4</text>
+<text x="710" y="732" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">标准发布</text>
+<circle cx="920" cy="712" r="4.5" fill="#2f6f8f" stroke="none"/>
+<text x="920" y="698" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23303a" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2025.5.1</text>
+<text x="920" y="732" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">施行</text>
+<circle cx="1090" cy="712" r="4.5" fill="#2f6f8f" stroke="none"/>
+<text x="1090" y="698" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23303a" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">今天</text>
+<text x="1090" y="732" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c8894" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">594 天</text>
+<text x="64" y="756" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#a83a32" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">标准只管新建、改建、扩建；已经立在岸边的楼，不在它手里。数过四个星期死鸟的那场调查，结论没公开。</text>
+<text x="64" y="772" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#7c8894" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">数据：DB4403/T 616—2025 及解读 · 深圳市地方标准批准发布公告（总第 185 号）· 深圳特区报 2024-02-22／2026-07-15</text>
+</svg>

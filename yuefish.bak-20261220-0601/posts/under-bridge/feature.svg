@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" font-family="Songti SC, STSong, Georgia, serif">
+  <rect width="1200" height="800" fill="#f6f2e6"/>
+
+  <!-- 标题 -->
+  <text x="40" y="52" font-size="26" fill="#1c1a17" letter-spacing="1">桥底下那四百一十九万平方米</text>
+  <text x="40" y="76" font-size="12.5" fill="#6b655c">深圳 3,488 座桥涵 / 792 座立交桥和高架桥 / 占地 4.19 平方公里　·　数截至 2020-12-31</text>
+
+  <!-- ================= 左：桥的剖面 ================= -->
+  <g>
+    <!-- 桥面 -->
+    <rect x="60" y="150" width="480" height="26" fill="#d9d2c1" stroke="#8d8677" stroke-width="1.5"/>
+    <line x1="60" y1="163" x2="540" y2="163" stroke="#8d8677" stroke-width="1"/>
+    <text x="112" y="143" font-size="11.5" fill="#6b655c">桥面（车在跑）</text>
+    <text x="470" y="196" font-size="11" fill="#a23b2a">梁底</text>
+
+    <!-- 桥墩 -->
+    <rect x="200" y="176" width="30" height="184" fill="#d9d2c1" stroke="#8d8677" stroke-width="1.5"/>
+    <rect x="420" y="176" width="30" height="184" fill="#d9d2c1" stroke="#8d8677" stroke-width="1.5"/>
+    <text x="196" y="378" font-size="11" fill="#6b655c">桥墩</text>
+
+    <!-- 地面 -->
+    <line x1="60" y1="360" x2="540" y2="360" stroke="#1c1a17" stroke-width="2"/>
+    <text x="60" y="378" font-size="11" fill="#6b655c">地面</text>
+
+    <!-- 用地红线 -->
+    <line x1="88" y1="120" x2="88" y2="380" stroke="#a23b2a" stroke-width="1" stroke-dasharray="5 4"/>
+    <line x1="512" y1="120" x2="512" y2="380" stroke="#a23b2a" stroke-width="1" stroke-dasharray="5 4"/>
+    <text x="92" y="116" font-size="10.5" fill="#a23b2a">用地红线</text>
+
+    <!-- 允许的：主跨 230-420 -->
+    <g stroke="#2f6b4f" fill="none" stroke-width="1.6">
+      <!-- 公交车 -->
+      <rect x="236" y="322" width="40" height="22"/>
+      <circle cx="245" cy="348" r="3.2"/><circle cx="267" cy="348" r="3.2"/>
+      <line x1="236" y1="332" x2="276" y2="332"/>
+      <!-- 垃圾桶 -->
+      <rect x="290" y="326" width="13" height="20"/>
+      <line x1="288" y1="326" x2="305" y2="326"/>
+      <!-- 公厕（小人） -->
+      <circle cx="325" cy="326" r="4"/>
+      <line x1="325" y1="330" x2="325" y2="344"/>
+      <line x1="325" y1="336" x2="318" y2="340"/>
+      <line x1="325" y1="336" x2="332" y2="340"/>
+      <line x1="325" y1="344" x2="320" y2="350"/>
+      <line x1="325" y1="344" x2="330" y2="350"/>
+      <!-- 5G 塔 -->
+      <line x1="362" y1="348" x2="362" y2="300"/>
+      <line x1="356" y1="312" x2="368" y2="312"/>
+      <line x1="354" y1="324" x2="370" y2="324"/>
+      <circle cx="362" cy="296" r="3.5"/>
+      <!-- 充电桩 -->
+      <rect x="386" y="322" width="14" height="26"/>
+      <line x1="393" y1="316" x2="393" y2="322"/>
+    </g>
+    <text x="232" y="258" font-size="11.5" fill="#2f6b4f">能放这些（清单在右）</text>
+
+    <!-- 禁止的：右跨 450-540 -->
+    <g stroke="#a23b2a" fill="none" stroke-width="1.6">
+      <!-- 床 -->
+      <rect x="452" y="336" width="42" height="12"/>
+      <line x1="452" y1="348" x2="452" y2="356"/><line x1="494" y1="348" x2="494" y2="356"/>
+      <rect x="452" y="328" width="14" height="8"/>
+      <!-- 锅/明火 -->
+      <path d="M504 336 h26 v10 h-26 z"/>
+      <line x1="504" y1="326" x2="530" y2="326"/>
+    </g>
+    <g stroke="#a23b2a" stroke-width="2.4">
+      <line x1="455" y1="316" x2="493" y2="356"/>
+      <line x1="493" y1="316" x2="455" y2="356"/>
+    </g>
+    <text x="448" y="378" font-size="11" fill="#a23b2a">不能住人 · 不能开火</text>
+    <text x="448" y="394" font-size="11" fill="#a23b2a">不能洗车、餐饮、市集</text>
+
+    <!-- 尺寸注 -->
+    <line x1="230" y1="410" x2="420" y2="410" stroke="#8d8677" stroke-width="1"/>
+    <line x1="230" y1="404" x2="230" y2="416" stroke="#8d8677" stroke-width="1"/>
+    <line x1="420" y1="404" x2="420" y2="416" stroke="#8d8677" stroke-width="1"/>
+    <text x="262" y="428" font-size="11" fill="#6b655c">设施距梁底、盖梁、桥墩 大于 1 米</text>
+    <text x="60" y="452" font-size="11" fill="#6b655c">办法 2021 年给这块地写的身份是「用地红线内的陆域用地」；</text>
+    <text x="60" y="470" font-size="11" fill="#6b655c">2004 年的规章管它叫「桥孔」——桥梁的附属设施。</text>
+    <line x1="60" y1="486" x2="540" y2="486" stroke="#c9c1ac" stroke-width="1"/>
+    <text x="60" y="506" font-size="11" fill="#6b655c">桥下空间不含基本农田、河道管理范围线内；也不含土地立体出让的情形。</text>
+    <text x="60" y="524" font-size="11" fill="#6b655c">2021 年这份不含隧道、涵洞、人行地下通道；2004 年那份全算桥梁。</text>
+    <text x="60" y="542" font-size="11" fill="#6b655c">可提前 30 日通知收回，利用单位无条件退出；台风、泄洪的损失自担。</text>
+  </g>
+
+  <!-- ================= 右上：数 ================= -->
+  <g>
+    <rect x="600" y="88" width="270" height="72" fill="#efe9d8" stroke="#c9c1ac"/>
+    <text x="616" y="116" font-size="12" fill="#6b655c">各类型桥涵（含人行天桥与通道）</text>
+    <text x="616" y="146" font-size="26" fill="#1c1a17">3,488 座</text>
+
+    <rect x="886" y="88" width="274" height="72" fill="#efe9d8" stroke="#c9c1ac"/>
+    <text x="902" y="116" font-size="12" fill="#6b655c">立交桥 576 座 ＋ 高架桥 216 座</text>
+    <text x="902" y="146" font-size="26" fill="#1c1a17">792 座</text>
+
+    <rect x="600" y="172" width="270" height="72" fill="#efe9d8" stroke="#c9c1ac"/>
+    <text x="616" y="200" font-size="12" fill="#6b655c">立交桥和高架桥占地</text>
+    <text x="616" y="230" font-size="26" fill="#1c1a17">419 万 ㎡</text>
+
+    <rect x="886" y="172" width="274" height="72" fill="#efe9d8" stroke="#c9c1ac"/>
+    <text x="902" y="200" font-size="12" fill="#6b655c">本鱼除的：792 座摊下来</text>
+    <text x="902" y="230" font-size="26" fill="#1c1a17">5,290 ㎡ / 座</text>
+
+    <text x="600" y="270" font-size="11.5" fill="#6b655c">4.19 平方公里 ＝ 全市面积 0.21% ＝ 587 个标准足球场。</text>
+    <text x="600" y="287" font-size="11.5" fill="#6b655c">另有 2,696 座跨线桥、人行天桥与通道，不在 792 座里。</text>
+  </g>
+
+  <!-- ================= 右中：两张清单 ================= -->
+  <g>
+    <text x="600" y="316" font-size="14" fill="#2f6b4f">能放的八样</text>
+    <line x1="600" y1="324" x2="750" y2="324" stroke="#2f6b4f" stroke-width="1"/>
+    <text x="600" y="346" font-size="12" fill="#33302a">公交停车、蓄车场地</text>
+    <text x="600" y="366" font-size="12" fill="#33302a">垃圾转运点、公共厕所</text>
+    <text x="600" y="386" font-size="12" fill="#33302a">水务防洪排涝设施</text>
+    <text x="600" y="406" font-size="12" fill="#33302a">道路养护场地、工具房</text>
+    <text x="600" y="426" font-size="12" fill="#33302a">监控、岗亭、保洁工具房</text>
+    <text x="600" y="446" font-size="12" fill="#33302a">绿化景观带、绿道、驿站</text>
+    <text x="600" y="466" font-size="12" fill="#33302a">5G 机房、智慧灯杆、箱变</text>
+    <text x="600" y="486" font-size="12" fill="#33302a">单车停放、宜停车、充电桩</text>
+
+    <text x="886" y="316" font-size="14" fill="#a23b2a">不能放的十项</text>
+    <line x1="886" y1="324" x2="1036" y2="324" stroke="#a23b2a" stroke-width="1"/>
+    <text x="886" y="344" font-size="12" fill="#33302a">危险物品的场所与设施</text>
+    <text x="886" y="362" font-size="12" fill="#33302a">洗车、修车、加油</text>
+    <text x="886" y="380" font-size="12" fill="#33302a">商业、餐饮、娱乐、集贸市场</text>
+    <text x="886" y="398" font-size="14" fill="#a23b2a">生产、生活、居住</text>
+    <text x="886" y="416" font-size="12" fill="#33302a">燃气、电炉或明火</text>
+    <text x="886" y="434" font-size="12" fill="#33302a">拆改桥梁附属设施</text>
+    <text x="886" y="452" font-size="12" fill="#33302a">压占地下管线</text>
+    <text x="886" y="470" font-size="12" fill="#33302a">搭建、开挖、摆卖</text>
+    <text x="886" y="488" font-size="12" fill="#33302a">轨道桥两侧 30 米内（绿化除外）</text>
+    <text x="886" y="506" font-size="12" fill="#33302a">擅改用途、转让给第三方</text>
+
+    <text x="600" y="536" font-size="11.5" fill="#6b655c">申请主体只有两种：政府有关部门、企业。个人、业主、居委会、社会组织都不在名单里。</text>
+    <text x="600" y="553" font-size="11.5" fill="#6b655c">期限 5 年，续期再 5 年；不予续期的六条里，第五条是「出现负面舆情且未能有效控制」。</text>
+  </g>
+
+  <!-- ================= 底：时间轴 ================= -->
+  <g>
+    <line x1="80" y1="608" x2="1120" y2="608" stroke="#8d8677" stroke-width="1.5"/>
+    <g fill="#8d8677">
+      <circle cx="120" cy="608" r="5"/>
+      <circle cx="500" cy="608" r="5"/>
+      <circle cx="900" cy="608" r="5"/>
+      <circle cx="1090" cy="608" r="6" fill="#a23b2a"/>
+    </g>
+    <text x="86" y="592" font-size="12.5" fill="#1c1a17">2004-04-01</text>
+    <text x="86" y="632" font-size="11.5" fill="#6b655c">令第 129 号施行</text>
+    <text x="86" y="649" font-size="11.5" fill="#6b655c">桥下搭棚：拆除＋每处 5,000—10,000 元</text>
+
+    <text x="452" y="592" font-size="12.5" fill="#1c1a17">2021-09-01</text>
+    <text x="452" y="632" font-size="11.5" fill="#6b655c">深交规〔2021〕6 号施行</text>
+    <text x="452" y="649" font-size="11.5" fill="#6b655c">17 条，有效期 5 年</text>
+
+    <text x="850" y="592" font-size="12.5" fill="#1c1a17">2026-08-31</text>
+    <text x="850" y="632" font-size="11.5" fill="#6b655c">有效期届满（1,826 天）</text>
+    <text x="850" y="649" font-size="11.5" fill="#6b655c">公报 8 份续期件里没有它</text>
+
+    <text x="1040" y="592" font-size="12.5" fill="#a23b2a">2026-12-15</text>
+    <text x="1040" y="632" font-size="11.5" fill="#a23b2a">已经 105 天</text>
+    <text x="1040" y="649" font-size="11.5" fill="#a23b2a">没找到新办法</text>
+  </g>
+
+  <!-- ================= 红框 ================= -->
+  <g>
+    <rect x="80" y="678" width="300" height="56" fill="none" stroke="#a23b2a" stroke-width="1.5"/>
+    <text x="96" y="700" font-size="13" fill="#a23b2a">全文「元」出现 0 次</text>
+    <text x="96" y="720" font-size="11.5" fill="#33302a">租金、有偿、罚款：一个数都没有</text>
+
+    <rect x="404" y="678" width="300" height="56" fill="none" stroke="#a23b2a" stroke-width="1.5"/>
+    <text x="420" y="700" font-size="13" fill="#a23b2a">审查公示：找到 0 条</text>
+    <text x="420" y="720" font-size="11.5" fill="#33302a">第十条说「定期公示」</text>
+
+    <rect x="728" y="678" width="392" height="56" fill="none" stroke="#8d8677" stroke-width="1.5"/>
+    <text x="744" y="700" font-size="13" fill="#33302a">谁在用：只有政府部门和企业能递申请</text>
+    <text x="744" y="720" font-size="11.5" fill="#33302a">5G 机房、公交停放、供配电、充电桩可由企业申请</text>
+
+    <text x="80" y="764" font-size="10.5" fill="#8d8677">出处：《深圳市城市道路管理办法》（令 129 号，331 号修正）、《深圳市城市桥梁桥下空间利用和管理办法》（深交规〔2021〕6 号）及政策解读材料。数字口径见正文与「存疑的地方」。</text>
+  </g>
+</svg>

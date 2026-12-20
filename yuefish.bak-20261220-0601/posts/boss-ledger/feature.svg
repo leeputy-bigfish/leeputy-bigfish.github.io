@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#f6f2e6" stroke="none" stroke-width="1" opacity="1"/>
+<text x="60" y="58" font-family="Droid Sans Fallback" font-size="15" fill="#7d8790" text-anchor="start" font-weight="normal" opacity="1">深圳 · 营业执照的一本账</text>
+<text x="60" y="92" font-family="Droid Sans Fallback" font-size="26" fill="#232d33" text-anchor="start" font-weight="bold" opacity="1">一天开一千五百家，一天关一千家</text>
+<text x="1140" y="58" font-family="Droid Sans Fallback" font-size="14" fill="#7d8790" text-anchor="end" font-weight="normal" opacity="1">1979 — 2025</text>
+<rect x="60" y="120" width="530" height="350" rx="6" fill="#fbf7ea" stroke="#ddd3bd" stroke-width="1" opacity="1"/>
+<text x="84" y="154" font-family="Droid Sans Fallback" font-size="18" fill="#232d33" text-anchor="start" font-weight="bold" opacity="1">两把尺子</text>
+<text x="84" y="178" font-family="Droid Sans Fallback" font-size="12" fill="#7d8790" text-anchor="start" font-weight="normal" opacity="1">企业总数（1979—2014）→ 商事主体（2015—），纵轴按对数</text>
+<line x1="118" y1="406.84892086330933" x2="540" y2="406.84892086330933" stroke="#b9b0a0" stroke-width="0.7" stroke-dasharray="2 4" opacity="1"/>
+<text x="110" y="410.84892086330933" font-family="Droid Sans Fallback" font-size="10.5" fill="#7d8790" text-anchor="end" font-weight="normal" opacity="1">1 千</text>
+<line x1="118" y1="359.8465227817746" x2="540" y2="359.8465227817746" stroke="#b9b0a0" stroke-width="0.7" stroke-dasharray="2 4" opacity="1"/>
+<text x="110" y="363.8465227817746" font-family="Droid Sans Fallback" font-size="10.5" fill="#7d8790" text-anchor="end" font-weight="normal" opacity="1">1 万</text>
+<line x1="118" y1="312.84412470023983" x2="540" y2="312.84412470023983" stroke="#b9b0a0" stroke-width="0.7" stroke-dasharray="2 4" opacity="1"/>
+<text x="110" y="316.84412470023983" font-family="Droid Sans Fallback" font-size="10.5" fill="#7d8790" text-anchor="end" font-weight="normal" opacity="1">10 万</text>
+<line x1="118" y1="265.841726618705" x2="540" y2="265.841726618705" stroke="#b9b0a0" stroke-width="0.7" stroke-dasharray="2 4" opacity="1"/>
+<text x="110" y="269.841726618705" font-family="Droid Sans Fallback" font-size="10.5" fill="#7d8790" text-anchor="end" font-weight="normal" opacity="1">100 万</text>
+<line x1="118" y1="428" x2="540" y2="428" stroke="#8a8172" stroke-width="1.2" opacity="1"/>
+<text x="118.0" y="446" font-family="Droid Sans Fallback" font-size="11" fill="#7d8790" text-anchor="middle" font-weight="normal" opacity="1">1979</text>
+<text x="218.91304347826087" y="446" font-family="Droid Sans Fallback" font-size="11" fill="#7d8790" text-anchor="middle" font-weight="normal" opacity="1">1990</text>
+<text x="310.6521739130435" y="446" font-family="Droid Sans Fallback" font-size="11" fill="#7d8790" text-anchor="middle" font-weight="normal" opacity="1">2000</text>
+<text x="402.39130434782606" y="446" font-family="Droid Sans Fallback" font-size="11" fill="#7d8790" text-anchor="middle" font-weight="normal" opacity="1">2010</text>
+<text x="494.1304347826087" y="446" font-family="Droid Sans Fallback" font-size="11" fill="#7d8790" text-anchor="middle" font-weight="normal" opacity="1">2020</text>
+<text x="540.0" y="446" font-family="Droid Sans Fallback" font-size="11" fill="#7d8790" text-anchor="middle" font-weight="normal" opacity="1">2025</text>
+<polyline points="118.0,421.0 173.0,367.6 218.9,345.9 264.8,319.9 310.7,311.4 356.5,297.8 402.4,286.6 420.7,280.8 429.9,275.3 439.1,269.3" fill="none" stroke="#2f6f9f" stroke-width="2.6"/>
+<circle cx="118.0" cy="420.95726756115585" r="2.6" fill="#2f6f9f" stroke="none" stroke-width="1"/>
+<circle cx="173.04347826086956" cy="367.56052195774356" r="2.6" fill="#2f6f9f" stroke="none" stroke-width="1"/>
+<circle cx="218.91304347826087" cy="345.8747306255017" r="2.6" fill="#2f6f9f" stroke="none" stroke-width="1"/>
+<circle cx="264.78260869565213" cy="319.89724644265425" r="2.6" fill="#2f6f9f" stroke="none" stroke-width="1"/>
+<circle cx="310.6521739130435" cy="311.37601834667066" r="2.6" fill="#2f6f9f" stroke="none" stroke-width="1"/>
+<circle cx="356.52173913043475" cy="297.7532598101369" r="2.6" fill="#2f6f9f" stroke="none" stroke-width="1"/>
+<circle cx="402.39130434782606" cy="286.64492586296444" r="2.6" fill="#2f6f9f" stroke="none" stroke-width="1"/>
+<circle cx="420.73913043478257" cy="280.7803971581285" r="2.6" fill="#2f6f9f" stroke="none" stroke-width="1"/>
+<circle cx="429.9130434782609" cy="275.2712580006677" r="2.6" fill="#2f6f9f" stroke="none" stroke-width="1"/>
+<circle cx="439.0869565217391" cy="269.3043645469213" r="2.6" fill="#2f6f9f" stroke="none" stroke-width="1"/>
+<polyline points="448.3,253.2 521.7,236.4 530.8,235.6 540.0,234.5" fill="none" stroke="#b4452f" stroke-width="2.6" stroke-dasharray="7 4"/>
+<circle cx="448.26086956521743" cy="253.19593307124842" r="3" fill="#b4452f" stroke="none" stroke-width="1"/>
+<circle cx="521.6521739130435" cy="236.42003243057587" r="3" fill="#b4452f" stroke="none" stroke-width="1"/>
+<circle cx="530.8260869565217" cy="235.58020727311228" r="3" fill="#b4452f" stroke="none" stroke-width="1"/>
+<circle cx="540.0" cy="234.46983722627556" r="3" fill="#b4452f" stroke="none" stroke-width="1"/>
+<line x1="435.9130434782609" y1="228" x2="435.9130434782609" y2="430" stroke="#b4452f" stroke-width="1.4" stroke-dasharray="5 4" opacity="1"/>
+<text x="427.9130434782609" y="414" font-family="Droid Sans Fallback" font-size="11.5" fill="#b4452f" text-anchor="start" transform="rotate(-90 427.9130434782609 414)">2013.3.1 商改</text>
+<text x="132.0" y="390" font-family="Droid Sans Fallback" font-size="12" fill="#2f6f9f" text-anchor="start" font-weight="normal" opacity="1">501 家</text>
+<text x="429.0869565217391" y="242" font-family="Droid Sans Fallback" font-size="11.5" fill="#2f6f9f" text-anchor="end" font-weight="normal" opacity="1">84.4 万</text>
+<line x1="439.0869565217391" y1="248" x2="439.0869565217391" y2="257" stroke="#2f6f9f" stroke-width="0.9" opacity="1"/>
+<text x="458.26086956521743" y="242" font-family="Droid Sans Fallback" font-size="12" fill="#b4452f" text-anchor="start" font-weight="normal" opacity="1">185.8 万</text>
+<text x="540.0" y="220.46983722627556" font-family="Droid Sans Fallback" font-size="13" fill="#b4452f" text-anchor="end" font-weight="bold" opacity="1">465 万</text>
+<rect x="610" y="120" width="530" height="350" rx="6" fill="#fbf7ea" stroke="#ddd3bd" stroke-width="1" opacity="1"/>
+<text x="634" y="154" font-family="Droid Sans Fallback" font-size="18" fill="#232d33" text-anchor="start" font-weight="bold" opacity="1">2024 年一年</text>
+<text x="634" y="178" font-family="Droid Sans Fallback" font-size="11.5" fill="#7d8790" text-anchor="start" font-weight="normal" opacity="1">新设 561,603 户 ／ 退出 371,334 户（注销 300,954 ＋ 吊销 70,380）</text>
+<rect x="700" y="230" width="372.0" height="30" rx="2" fill="#2f6f9f" stroke="none" stroke-width="1" opacity="1"/>
+<text x="690" y="250" font-family="Droid Sans Fallback" font-size="13.5" fill="#232d33" text-anchor="end" font-weight="normal" opacity="1">开</text>
+<text x="1080.0" y="250" font-family="Droid Sans Fallback" font-size="12.5" fill="#232d33" text-anchor="start" font-weight="normal" opacity="1">561,603</text>
+<text x="1080.0" y="266" font-family="Droid Sans Fallback" font-size="10.5" fill="#7d8790" text-anchor="start" font-weight="normal" opacity="1">1,539 / 天</text>
+<rect x="700" y="294" width="199.34880689739904" height="30" rx="2" fill="#8d8a82" stroke="none" stroke-width="1" opacity="1"/>
+<text x="690" y="314" font-family="Droid Sans Fallback" font-size="13.5" fill="#232d33" text-anchor="end" font-weight="normal" opacity="1">注销</text>
+<text x="907.3488068973991" y="314" font-family="Droid Sans Fallback" font-size="12.5" fill="#232d33" text-anchor="start" font-weight="normal" opacity="1">300,954</text>
+<text x="907.3488068973991" y="330" font-family="Droid Sans Fallback" font-size="10.5" fill="#7d8790" text-anchor="start" font-weight="normal" opacity="1">824 / 天</text>
+<rect x="700" y="358" width="46.618981736208674" height="30" rx="2" fill="#c08a7a" stroke="none" stroke-width="1" opacity="1"/>
+<text x="690" y="378" font-family="Droid Sans Fallback" font-size="13.5" fill="#232d33" text-anchor="end" font-weight="normal" opacity="1">吊销</text>
+<text x="754.6189817362086" y="378" font-family="Droid Sans Fallback" font-size="12.5" fill="#232d33" text-anchor="start" font-weight="normal" opacity="1">70,380</text>
+<text x="754.6189817362086" y="394" font-family="Droid Sans Fallback" font-size="10.5" fill="#7d8790" text-anchor="start" font-weight="normal" opacity="1">193 / 天</text>
+<line x1="700" y1="452" x2="817.5774702058216" y2="452" stroke="#2f6f9f" stroke-width="2.4" opacity="1"/>
+<line x1="817.5774702058216" y1="446" x2="817.5774702058216" y2="458" stroke="#2f6f9f" stroke-width="2.4" opacity="1"/>
+<text x="827.5774702058216" y="456" font-family="Droid Sans Fallback" font-size="12" fill="#7d8790" text-anchor="start" font-weight="normal" opacity="1">177,505 户</text>
+<text x="690" y="456" font-family="Droid Sans Fallback" font-size="13.5" fill="#232d33" text-anchor="end" font-weight="normal" opacity="1">净增</text>
+<text x="1116" y="214" font-family="Droid Sans Fallback" font-size="12.5" fill="#b4452f" text-anchor="end" font-weight="normal" opacity="1">开是关的 1.51 倍</text>
+<rect x="60" y="494" width="1080" height="222" rx="6" fill="#fbf7ea" stroke="#ddd3bd" stroke-width="1" opacity="1"/>
+<rect x="84" y="514" width="326" height="182" rx="4" fill="#fffaf0" stroke="#ddd3bd" stroke-width="0.8" opacity="1"/>
+<text x="106" y="566" font-family="Droid Sans Fallback" font-size="34" fill="#232d33" text-anchor="start" font-weight="bold" opacity="1">6.4</text>
+<text x="106" y="596" font-family="Droid Sans Fallback" font-size="13" fill="#232d33" text-anchor="start" font-weight="normal" opacity="1">个人里，一家企业</text>
+<text x="106" y="628" font-family="Droid Sans Fallback" font-size="11" fill="#7d8790" text-anchor="start" font-weight="normal" opacity="1">2,867,941 家企业</text>
+<text x="106" y="650" font-family="Droid Sans Fallback" font-size="11" fill="#7d8790" text-anchor="start" font-weight="normal" opacity="1">1,824.85 万人（2025 年末）</text>
+<text x="106" y="672" font-family="Droid Sans Fallback" font-size="11" fill="#7d8790" text-anchor="start" font-weight="normal" opacity="1">每千人 157 家</text>
+<line x1="426" y1="530" x2="426" y2="682" stroke="#e4dcc9" stroke-width="1" opacity="1"/>
+<rect x="442" y="514" width="326" height="182" rx="4" fill="#fffaf0" stroke="#ddd3bd" stroke-width="0.8" opacity="1"/>
+<text x="464" y="566" font-family="Droid Sans Fallback" font-size="34" fill="#232d33" text-anchor="start" font-weight="bold" opacity="1">38.5%</text>
+<text x="464" y="596" font-family="Droid Sans Fallback" font-size="13" fill="#232d33" text-anchor="start" font-weight="normal" opacity="1">的「老板」是个体户</text>
+<text x="464" y="628" font-family="Droid Sans Fallback" font-size="11" fill="#7d8790" text-anchor="start" font-weight="normal" opacity="1">1,694,527 户（2024 年末）</text>
+<text x="464" y="650" font-family="Droid Sans Fallback" font-size="11" fill="#7d8790" text-anchor="start" font-weight="normal" opacity="1">企业 2,709,290 户</text>
+<text x="464" y="672" font-family="Droid Sans Fallback" font-size="11" fill="#7d8790" text-anchor="start" font-weight="normal" opacity="1">个体户同比只涨 0.8%</text>
+<line x1="784" y1="530" x2="784" y2="682" stroke="#e4dcc9" stroke-width="1" opacity="1"/>
+<rect x="800" y="514" width="326" height="182" rx="4" fill="#fffaf0" stroke="#ddd3bd" stroke-width="0.8" opacity="1"/>
+<text x="822" y="566" font-family="Droid Sans Fallback" font-size="34" fill="#232d33" text-anchor="start" font-weight="bold" opacity="1">1.09</text>
+<text x="822" y="596" font-family="Droid Sans Fallback" font-size="13" fill="#232d33" text-anchor="start" font-weight="normal" opacity="1">个体户开是关的倍数</text>
+<text x="822" y="628" font-family="Droid Sans Fallback" font-size="11" fill="#7d8790" text-anchor="start" font-weight="normal" opacity="1">2025 前九月 开 134,646</text>
+<text x="822" y="650" font-family="Droid Sans Fallback" font-size="11" fill="#7d8790" text-anchor="start" font-weight="normal" opacity="1">关 124,034</text>
+<text x="822" y="672" font-family="Droid Sans Fallback" font-size="11" fill="#7d8790" text-anchor="start" font-weight="normal" opacity="1">企业那一头是 2.38 倍</text>
+<text x="60" y="752" font-family="Droid Sans Fallback" font-size="11" fill="#b9b0a0" text-anchor="start" font-weight="normal" opacity="1">纵轴按对数；两段尺子不能直接相接——1979—2014 是「企业」，2015 年起是「商事主体」。</text>
+<text x="1140" y="752" font-family="Droid Sans Fallback" font-size="11" fill="#b9b0a0" text-anchor="end" font-weight="normal" opacity="1">数据与出处见正文</text>
+</svg>

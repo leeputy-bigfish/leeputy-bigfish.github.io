@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#d5cbb4" stroke-width="1.5"/>
+<g font-family="Songti SC, STSong, Georgia, 'Droid Sans Fallback', serif" fill="#26303a">
+<text x="60" y="86" font-size="31" font-weight="700">二十六台电梯，全在同一个大院</text>
+<text x="60" y="116" font-size="13.5" fill="#6b6357">深圳既有住宅加装电梯 · 2013-12 至 2026-12</text>
+<text x="60" y="140" font-size="11.5" fill="#6b6357">政府按楼层给钱（4 层 26 万到 7 层及以上 35 万），住户按系数分摊（一层 0）；两年装 789 台，底数是 12,560 个单元</text>
+<path d="M 60 156 L 1140 156" stroke="#d5cbb4" stroke-width="1.2"/>
+<text x="60" y="188" font-size="15" font-weight="700">一栋七层楼梯楼，外加一个井</text>
+<text x="60" y="208" font-size="11" fill="#6b6357">每层写的是 2018 年那张系数表算出的分摊比例</text>
+<rect x="110" y="240" width="220" height="360" fill="#efe8d8" stroke="#26303a" stroke-width="1.8"/>
+<path d="M 104 240 L 336 240" stroke="#26303a" stroke-width="2.6"/>
+<path d="M 110 291.43 L 330 291.43" stroke="#26303a" stroke-width="0.9" opacity="0.4"/>
+<path d="M 110 342.86 L 330 342.86" stroke="#26303a" stroke-width="0.9" opacity="0.4"/>
+<path d="M 110 394.29 L 330 394.29" stroke="#26303a" stroke-width="0.9" opacity="0.4"/>
+<path d="M 110 445.71 L 330 445.71" stroke="#26303a" stroke-width="0.9" opacity="0.4"/>
+<path d="M 110 497.14 L 330 497.14" stroke="#26303a" stroke-width="0.9" opacity="0.4"/>
+<path d="M 110 548.57 L 330 548.57" stroke="#26303a" stroke-width="0.9" opacity="0.4"/>
+<rect x="150" y="559.89" width="44" height="22.63" fill="#f6f2e6" stroke="#26303a" stroke-width="1"/>
+<path d="M 172 559.89 L 172 582.51" stroke="#26303a" stroke-width="0.7" opacity="0.5"/>
+<rect x="245" y="559.89" width="44" height="22.63" fill="#f6f2e6" stroke="#26303a" stroke-width="1"/>
+<path d="M 267 559.89 L 267 582.51" stroke="#26303a" stroke-width="0.7" opacity="0.5"/>
+<rect x="150" y="508.46" width="44" height="22.63" fill="#f6f2e6" stroke="#26303a" stroke-width="1"/>
+<path d="M 172 508.46 L 172 531.09" stroke="#26303a" stroke-width="0.7" opacity="0.5"/>
+<rect x="245" y="508.46" width="44" height="22.63" fill="#f6f2e6" stroke="#26303a" stroke-width="1"/>
+<path d="M 267 508.46 L 267 531.09" stroke="#26303a" stroke-width="0.7" opacity="0.5"/>
+<rect x="150" y="457.03" width="44" height="22.63" fill="#f6f2e6" stroke="#26303a" stroke-width="1"/>
+<path d="M 172 457.03 L 172 479.66" stroke="#26303a" stroke-width="0.7" opacity="0.5"/>
+<rect x="245" y="457.03" width="44" height="22.63" fill="#f6f2e6" stroke="#26303a" stroke-width="1"/>
+<path d="M 267 457.03 L 267 479.66" stroke="#26303a" stroke-width="0.7" opacity="0.5"/>
+<rect x="150" y="405.60" width="44" height="22.63" fill="#f6f2e6" stroke="#26303a" stroke-width="1"/>
+<path d="M 172 405.60 L 172 428.23" stroke="#26303a" stroke-width="0.7" opacity="0.5"/>
+<rect x="245" y="405.60" width="44" height="22.63" fill="#f6f2e6" stroke="#26303a" stroke-width="1"/>
+<path d="M 267 405.60 L 267 428.23" stroke="#26303a" stroke-width="0.7" opacity="0.5"/>
+<rect x="150" y="354.17" width="44" height="22.63" fill="#f6f2e6" stroke="#26303a" stroke-width="1"/>
+<path d="M 172 354.17 L 172 376.80" stroke="#26303a" stroke-width="0.7" opacity="0.5"/>
+<rect x="245" y="354.17" width="44" height="22.63" fill="#f6f2e6" stroke="#26303a" stroke-width="1"/>
+<path d="M 267 354.17 L 267 376.80" stroke="#26303a" stroke-width="0.7" opacity="0.5"/>
+<rect x="150" y="302.74" width="44" height="22.63" fill="#f6f2e6" stroke="#26303a" stroke-width="1"/>
+<path d="M 172 302.74 L 172 325.37" stroke="#26303a" stroke-width="0.7" opacity="0.5"/>
+<rect x="245" y="302.74" width="44" height="22.63" fill="#f6f2e6" stroke="#26303a" stroke-width="1"/>
+<path d="M 267 302.74 L 267 325.37" stroke="#26303a" stroke-width="0.7" opacity="0.5"/>
+<rect x="150" y="251.31" width="44" height="22.63" fill="#f6f2e6" stroke="#26303a" stroke-width="1"/>
+<path d="M 172 251.31 L 172 273.94" stroke="#26303a" stroke-width="0.7" opacity="0.5"/>
+<rect x="245" y="251.31" width="44" height="22.63" fill="#f6f2e6" stroke="#26303a" stroke-width="1"/>
+<path d="M 267 251.31 L 267 273.94" stroke="#26303a" stroke-width="0.7" opacity="0.5"/>
+<rect x="176" y="248" width="42" height="344" fill="none" stroke="#26303a" stroke-width="1" opacity="0.5" stroke-dasharray="4 3"/>
+<rect x="332" y="240" width="42" height="360" fill="#f6f2e6" stroke="#26303a" stroke-width="1.8"/>
+<path d="M 332 291.43 L 374 291.43" stroke="#26303a" stroke-width="0.7" opacity="0.35"/>
+<path d="M 332 342.86 L 374 342.86" stroke="#26303a" stroke-width="0.7" opacity="0.35"/>
+<path d="M 332 394.29 L 374 394.29" stroke="#26303a" stroke-width="0.7" opacity="0.35"/>
+<path d="M 332 445.71 L 374 445.71" stroke="#26303a" stroke-width="0.7" opacity="0.35"/>
+<path d="M 332 497.14 L 374 497.14" stroke="#26303a" stroke-width="0.7" opacity="0.35"/>
+<path d="M 332 548.57 L 374 548.57" stroke="#26303a" stroke-width="0.7" opacity="0.35"/>
+<rect x="339" y="303.43" width="28" height="33.43" fill="none" stroke="#26303a" stroke-width="1.2"/>
+<path d="M 339 168.43 L 367 168.43" stroke="#26303a" stroke-width="0.7" opacity="0.45"/>
+<path d="M 330 554.57 L 332 554.57" stroke="#26303a" stroke-width="1.4"/>
+<path d="M 330 503.14 L 332 503.14" stroke="#26303a" stroke-width="1.4"/>
+<path d="M 330 451.71 L 332 451.71" stroke="#26303a" stroke-width="1.4"/>
+<path d="M 330 400.29 L 332 400.29" stroke="#26303a" stroke-width="1.4"/>
+<path d="M 330 348.86 L 332 348.86" stroke="#26303a" stroke-width="1.4"/>
+<path d="M 330 297.43 L 332 297.43" stroke="#26303a" stroke-width="1.4"/>
+<text x="353.0" y="228" font-size="10" fill="#6b6357" text-anchor="middle">井</text>
+<path d="M 328 240 L 378 240" stroke="#26303a" stroke-width="2.2"/>
+<text x="386" y="568.11" font-size="11.5" fill="#6b6357">1 层</text>
+<text x="430" y="568.11" font-size="11.5" fill="#a8342a" font-weight="700">0%</text>
+<text x="386" y="516.69" font-size="11.5" fill="#6b6357">2 层</text>
+<text x="430" y="516.69" font-size="11.5" fill="#26303a" font-weight="700">7.7%</text>
+<text x="386" y="465.26" font-size="11.5" fill="#6b6357">3 层</text>
+<text x="430" y="465.26" font-size="11.5" fill="#26303a" font-weight="700">15.4%</text>
+<text x="386" y="413.83" font-size="11.5" fill="#6b6357">4 层</text>
+<text x="430" y="413.83" font-size="11.5" fill="#26303a" font-weight="700">16.9%</text>
+<text x="386" y="362.40" font-size="11.5" fill="#6b6357">5 层</text>
+<text x="430" y="362.40" font-size="11.5" fill="#26303a" font-weight="700">18.5%</text>
+<text x="386" y="310.97" font-size="11.5" fill="#6b6357">6 层</text>
+<text x="430" y="310.97" font-size="11.5" fill="#26303a" font-weight="700">20.0%</text>
+<text x="386" y="259.54" font-size="11.5" fill="#6b6357">7 层</text>
+<text x="430" y="259.54" font-size="11.5" fill="#26303a" font-weight="700">21.5%</text>
+<text x="60" y="614" font-size="11" fill="#a8342a">一层 0 元；不使用电梯且受影响的低楼层，协商后可获补偿</text>
+<text x="60" y="632" font-size="11" fill="#2f5d7c">井与相邻住宅卧室／起居室窗户：正投影净距不宜小于 12 米</text>
+<text x="520" y="188" font-size="15" font-weight="700">政府那张表：按层结账</text>
+<text x="520" y="208" font-size="11" fill="#6b6357">每台补贴，全市一套口径；每高一层，多三万</text>
+<text x="520" y="258.72" font-size="12" fill="#26303a">4 层</text>
+<rect x="600" y="240" width="245.1" height="26" fill="#d9cfba" stroke="#26303a" stroke-width="1.1"/>
+<text x="853.1" y="258.72" font-size="12.5" font-weight="700">26 万</text>
+<text x="520" y="306.72" font-size="12" fill="#26303a">5 层</text>
+<rect x="600" y="288" width="273.4" height="26" fill="#d9cfba" stroke="#26303a" stroke-width="1.1"/>
+<text x="881.4" y="306.72" font-size="12.5" font-weight="700">29 万</text>
+<text x="520" y="354.72" font-size="12" fill="#26303a">6 层</text>
+<rect x="600" y="336" width="301.7" height="26" fill="#d9cfba" stroke="#26303a" stroke-width="1.1"/>
+<text x="909.7" y="354.72" font-size="12.5" font-weight="700">32 万</text>
+<text x="520" y="402.72" font-size="12" fill="#26303a">7 层及以上</text>
+<rect x="600" y="384" width="330.0" height="26" fill="#d9cfba" stroke="#26303a" stroke-width="1.1"/>
+<text x="938.0" y="402.72" font-size="12.5" font-weight="700">35 万</text>
+<text x="520" y="432" font-size="10.5" fill="#6b6357">出自《深圳市既有住宅加装电梯奖励补贴方案》（2022 年 5 月）</text>
+<rect x="520" y="440" width="310" height="126" fill="#efe8d8" stroke="#d5cbb4" stroke-width="1.2"/>
+<rect x="846" y="440" width="294" height="126" fill="#efe8d8" stroke="#d5cbb4" stroke-width="1.2"/>
+<text x="538" y="466" font-size="11" fill="#6b6357">福田 2023 第一批补贴名单</text>
+<text x="538" y="512" font-size="40" font-weight="700">26<tspan font-size="17"> 台</tspan></text>
+<text x="538" y="536" font-size="11" fill="#6b6357">合计 910 万元；26 行地址全在莲花街道市政大院（市政生活区）</text>
+<text x="538" y="554" font-size="11" fill="#a8342a">最早一台 2016-08-24 发证，到公示等了 2,550 天</text>
+<text x="864" y="466" font-size="11" fill="#6b6357">2023 + 2024 年加装台数 ÷ 单元总数</text>
+<text x="864" y="512" font-size="40" font-weight="700" fill="#3f6b4a">6.3%</text>
+<text x="864" y="536" font-size="11" fill="#6b6357">789 台 ÷ 12,560 个没电梯的居住单元</text>
+<text x="864" y="554" font-size="11" fill="#26303a">按这个速度，剩下的一万一千多个要 31.8 年</text>
+<text x="520" y="590" font-size="11" fill="#26303a">龙岗 2024-12：271 台投用，累计发放补贴 164 台（60.5%）</text>
+<text x="520" y="610" font-size="11" fill="#a8342a">2026 年报告里那一格换成「老旧电梯更新改造 1,925 台」，「加装」零次</text>
+<path d="M 60 690 L 1140 690" stroke="#26303a" stroke-width="1.4"/>
+<circle cx="90" cy="690" r="4.2" fill="#f6f2e6" stroke="#26303a" stroke-width="1.6"/>
+<text x="90" y="678" font-size="11.5" font-weight="700" text-anchor="middle">2013-12-25</text>
+<text x="90" y="712" font-size="10.5" fill="#6b6357" text-anchor="middle">实施意见（有效期 3 年）</text>
+<circle cx="340" cy="690" r="4.2" fill="#f6f2e6" stroke="#26303a" stroke-width="1.6"/>
+<text x="340" y="678" font-size="11.5" font-weight="700" text-anchor="middle">2018-09-05</text>
+<text x="340" y="712" font-size="10.5" fill="#6b6357" text-anchor="middle">管理规定（5 年）</text>
+<circle cx="620" cy="690" r="4.2" fill="#f6f2e6" stroke="#26303a" stroke-width="1.6"/>
+<text x="620" y="678" font-size="11.5" font-weight="700" text-anchor="middle">2023-10-18</text>
+<text x="620" y="712" font-size="10.5" fill="#6b6357" text-anchor="middle">联合审查，免规划许可</text>
+<circle cx="960" cy="690" r="4.2" fill="#f6f2e6" stroke="#26303a" stroke-width="1.6"/>
+<text x="960" y="678" font-size="11.5" font-weight="700" text-anchor="middle">2025-12-31</text>
+<text x="960" y="712" font-size="10.5" fill="#6b6357" text-anchor="middle">补贴窗口到期</text>
+<text x="215" y="656" font-size="10.5" fill="#a8342a" text-anchor="middle">618 天空档</text>
+<text x="480" y="656" font-size="10.5" fill="#a8342a" text-anchor="middle">43 天空档</text>
+<text x="60" y="742" font-size="10.5" fill="#6b6357" font-style="italic">台数来自政府工作报告，单元数来自 2022 年市政协活动上的数——两个数不是一本账。</text>
+</g></svg>

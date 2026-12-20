@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" font-family="Songti SC, STSong, Georgia, serif">
+  <rect width="1200" height="800" fill="#f6f2e6"/>
+  <!-- subtle paper frame -->
+  <rect x="24" y="24" width="1152" height="752" fill="none" stroke="#d8cfb8" stroke-width="1"/>
+
+  <!-- Title -->
+  <text x="56" y="68" font-size="46" font-weight="bold" fill="#1f3a52">六张入场券</text>
+  <text x="58" y="100" font-size="17" fill="#5b6b76">深圳产业集聚基地入驻企业标准 · 2004-12-20 同一天印发 · 深府办〔2004〕225—230 号</text>
+
+  <!-- Stamp top right -->
+  <g transform="translate(1000, 78) rotate(-8)">
+    <rect x="-116" y="-34" width="232" height="64" rx="6" fill="none" stroke="#b5483a" stroke-width="3"/>
+    <text x="0" y="-8" text-anchor="middle" font-size="18" font-weight="bold" fill="#b5483a">2014-08-13 废止</text>
+    <text x="0" y="16" text-anchor="middle" font-size="14" fill="#b5483a">七份一起收走 · 3,523 天</text>
+  </g>
+
+  <!-- Ticket grid: 3 x 2 -->
+  <!-- Row 1: y=132, Row 2: y=266 ; w=196 h=114 ; x: 56, 268, 480 -->
+  <!-- Ticket 1 服装 -->
+  <g transform="translate(56,132)">
+    <rect x="0" y="0" width="196" height="114" rx="8" fill="#fdfaf0" stroke="#1f3a52" stroke-width="1.6"/>
+    <line x1="44" y1="0" x2="44" y2="114" stroke="#9aa7b0" stroke-width="1.2" stroke-dasharray="4 4"/>
+    <circle cx="44" cy="0" r="5" fill="#f6f2e6" stroke="#1f3a52" stroke-width="1.2"/>
+    <circle cx="44" cy="114" r="5" fill="#f6f2e6" stroke="#1f3a52" stroke-width="1.2"/>
+    <text x="22" y="60" text-anchor="middle" font-size="14" fill="#5b6b76" transform="rotate(-90 22 60)">No.225</text>
+    <text x="56" y="34" font-size="22" font-weight="bold" fill="#1f3a52">服装</text>
+    <text x="56" y="62" font-size="13.5" fill="#2c6e9b">注册资本 ≥500 万元</text>
+    <text x="56" y="84" font-size="13.5" fill="#2c6e9b">设备投资 ≥25%</text>
+    <text x="56" y="103" font-size="11.5" fill="#7a3b2e">新增项目占 50% 以上</text>
+  </g>
+  <!-- Ticket 2 家具 -->
+  <g transform="translate(268,132)">
+    <rect x="0" y="0" width="196" height="114" rx="8" fill="#fdfaf0" stroke="#1f3a52" stroke-width="1.6"/>
+    <line x1="44" y1="0" x2="44" y2="114" stroke="#9aa7b0" stroke-width="1.2" stroke-dasharray="4 4"/>
+    <circle cx="44" cy="0" r="5" fill="#f6f2e6" stroke="#1f3a52" stroke-width="1.2"/>
+    <circle cx="44" cy="114" r="5" fill="#f6f2e6" stroke="#1f3a52" stroke-width="1.2"/>
+    <text x="22" y="60" text-anchor="middle" font-size="14" fill="#5b6b76" transform="rotate(-90 22 60)">No.226</text>
+    <text x="56" y="34" font-size="22" font-weight="bold" fill="#1f3a52">家具</text>
+    <text x="56" y="60" font-size="12" fill="#2c6e9b">板式终端 投资≥5,000万</text>
+    <text x="56" y="79" font-size="12" fill="#2c6e9b">年销售 ≥2 亿元</text>
+    <text x="56" y="101" font-size="11" fill="#7a3b2e">四档：5,000 → 300 万元</text>
+  </g>
+  <!-- Ticket 3 钟表 -->
+  <g transform="translate(480,132)">
+    <rect x="0" y="0" width="196" height="114" rx="8" fill="#fdfaf0" stroke="#1f3a52" stroke-width="1.6"/>
+    <line x1="44" y1="0" x2="44" y2="114" stroke="#9aa7b0" stroke-width="1.2" stroke-dasharray="4 4"/>
+    <circle cx="44" cy="0" r="5" fill="#f6f2e6" stroke="#1f3a52" stroke-width="1.2"/>
+    <circle cx="44" cy="114" r="5" fill="#f6f2e6" stroke="#1f3a52" stroke-width="1.2"/>
+    <text x="22" y="60" text-anchor="middle" font-size="14" fill="#5b6b76" transform="rotate(-90 22 60)">No.227</text>
+    <text x="56" y="34" font-size="22" font-weight="bold" fill="#1f3a52">钟表</text>
+    <text x="56" y="62" font-size="13.5" fill="#2c6e9b">注册资本 ≥500 万元</text>
+    <text x="56" y="84" font-size="12.5" fill="#b5483a">设备占比 ≥15% 最低</text>
+    <text x="56" y="103" font-size="11" fill="#5b6b76">国内前十或 10 项专利优先</text>
+  </g>
+  <!-- Ticket 4 模具 -->
+  <g transform="translate(56,266)">
+    <rect x="0" y="0" width="196" height="114" rx="8" fill="#fdfaf0" stroke="#1f3a52" stroke-width="1.6"/>
+    <line x1="44" y1="0" x2="44" y2="114" stroke="#9aa7b0" stroke-width="1.2" stroke-dasharray="4 4"/>
+    <circle cx="44" cy="0" r="5" fill="#f6f2e6" stroke="#1f3a52" stroke-width="1.2"/>
+    <circle cx="44" cy="114" r="5" fill="#f6f2e6" stroke="#1f3a52" stroke-width="1.2"/>
+    <text x="22" y="60" text-anchor="middle" font-size="14" fill="#5b6b76" transform="rotate(-90 22 60)">No.228</text>
+    <text x="56" y="34" font-size="22" font-weight="bold" fill="#1f3a52">模具</text>
+    <text x="56" y="61" font-size="12.5" fill="#b5483a">注册资本 ≥1,000 万</text>
+    <text x="56" y="82" font-size="12.5" fill="#b5483a">设备占比 ≥30% 最高</text>
+    <text x="56" y="102" font-size="12" fill="#2c6e9b">年销售 ≥5,000 万元</text>
+  </g>
+  <!-- Ticket 5 黄金珠宝 -->
+  <g transform="translate(268,266)">
+    <rect x="0" y="0" width="196" height="114" rx="8" fill="#fdfaf0" stroke="#1f3a52" stroke-width="1.6"/>
+    <line x1="44" y1="0" x2="44" y2="114" stroke="#9aa7b0" stroke-width="1.2" stroke-dasharray="4 4"/>
+    <circle cx="44" cy="0" r="5" fill="#f6f2e6" stroke="#1f3a52" stroke-width="1.2"/>
+    <circle cx="44" cy="114" r="5" fill="#f6f2e6" stroke="#1f3a52" stroke-width="1.2"/>
+    <text x="22" y="60" text-anchor="middle" font-size="14" fill="#5b6b76" transform="rotate(-90 22 60)">No.229</text>
+    <text x="56" y="32" font-size="22" font-weight="bold" fill="#1f3a52">黄金珠宝</text>
+    <text x="56" y="56" font-size="12" fill="#2c6e9b">注册资本 ≥500 万元</text>
+    <text x="56" y="75" font-size="12" fill="#2c6e9b">融资 ≥3,000 万元</text>
+    <text x="56" y="94" font-size="12" fill="#7a3b2e">银行授信 3A 以上</text>
+    <text x="56" y="110" font-size="10.5" fill="#5b6b76">没写设备占比</text>
+  </g>
+  <!-- Ticket 6 内衣 -->
+  <g transform="translate(480,266)">
+    <rect x="0" y="0" width="196" height="114" rx="8" fill="#fdfaf0" stroke="#1f3a52" stroke-width="1.6"/>
+    <line x1="44" y1="0" x2="44" y2="114" stroke="#9aa7b0" stroke-width="1.2" stroke-dasharray="4 4"/>
+    <circle cx="44" cy="0" r="5" fill="#f6f2e6" stroke="#1f3a52" stroke-width="1.2"/>
+    <circle cx="44" cy="114" r="5" fill="#f6f2e6" stroke="#1f3a52" stroke-width="1.2"/>
+    <text x="22" y="60" text-anchor="middle" font-size="14" fill="#5b6b76" transform="rotate(-90 22 60)">No.230</text>
+    <text x="56" y="34" font-size="22" font-weight="bold" fill="#1f3a52">内衣</text>
+    <text x="56" y="62" font-size="13.5" fill="#2c6e9b">注册资本 ≥500 万元</text>
+    <text x="56" y="84" font-size="13.5" fill="#2c6e9b">设备投资 ≥25%</text>
+    <text x="56" y="103" font-size="11" fill="#7a3b2e">不得漂、印、染、水洗</text>
+  </g>
+
+  <!-- Shared band -->
+  <rect x="56" y="398" width="620" height="46" rx="6" fill="#e9eef2" stroke="#2c6e9b" stroke-width="1.4"/>
+  <text x="72" y="417" font-size="14.5" font-weight="bold" fill="#1f3a52">六家统一：投资密度 ≥2,500 元/㎡（≈166.7 万元/亩）</text>
+  <text x="72" y="436" font-size="13.5" fill="#2c6e9b">退出时厂房、土地需要转让的，仅限于本行业内转让</text>
+
+  <!-- 2003 box left -->
+  <rect x="56" y="460" width="620" height="104" rx="6" fill="#fdfaf0" stroke="#cfc4ab" stroke-width="1.2"/>
+  <text x="74" y="486" font-size="16" font-weight="bold" fill="#1f3a52">2003-10-27　深府〔2003〕190 号</text>
+  <text x="74" y="512" font-size="14" fill="#3e4f5c">十二个基地，其中六个写了五年产值目标：家具 150 亿、服装 200 亿、钟表 50 亿、</text>
+  <text x="74" y="534" font-size="14" fill="#3e4f5c">模具 100 亿、内衣 100 亿、工艺礼品 80 亿 —— 合计 680 亿元。</text>
+  <text x="74" y="556" font-size="13" fill="#7a3b2e">工艺礼品定了目标却没有入驻标准；黄金珠宝没定目标，却领到一张券。</text>
+
+  <!-- Right column -->
+  <text x="728" y="146" font-size="15" fill="#5b6b76">2003 年六个基地的五年目标合计</text>
+  <text x="726" y="226" font-size="82" font-weight="bold" fill="#1f3a52">680 亿</text>
+  <text x="728" y="256" font-size="14" fill="#3e4f5c">= 2003 年深圳 GDP 的 18.4%（3,695 亿元）</text>
+
+  <line x1="728" y1="274" x2="1146" y2="274" stroke="#cfc4ab" stroke-width="1.2"/>
+
+  <text x="728" y="300" font-size="15" fill="#5b6b76">二十年后，同一个数</text>
+  <text x="728" y="332" font-size="27" font-weight="bold" fill="#b5483a">钟表一个行业 ≈ 680 亿</text>
+  <text x="728" y="358" font-size="13.5" fill="#3e4f5c">2023 年深圳钟表年产值；手表产量占中国 53%、全球 42%</text>
+  <text x="728" y="378" font-size="12" fill="#7a3b2e">（口径不同：一个是基地目标，一个是行业年产值）</text>
+
+  <!-- Repeal box -->
+  <rect x="728" y="394" width="418" height="86" rx="6" fill="#fdf5f2" stroke="#b5483a" stroke-width="1.6"/>
+  <text x="744" y="420" font-size="15" font-weight="bold" fill="#b5483a">2014-08-13　深府〔2014〕64 号</text>
+  <text x="744" y="443" font-size="13.5" fill="#3e4f5c">废止 73 件 · 失效 9 件；224—230 七份全在废止目录</text>
+  <text x="744" y="465" font-size="13.5" fill="#b5483a">2004-12-20 → 2014-08-13 = 3,523 天（9 年 7 个月 24 天）</text>
+
+  <!-- 2009 box -->
+  <rect x="728" y="492" width="418" height="54" rx="6" fill="#fdfaf0" stroke="#cfc4ab" stroke-width="1.2"/>
+  <text x="744" y="514" font-size="13.5" fill="#1f3a52" font-weight="bold">2009-09-30：四个基地还在修市政路</text>
+  <text x="744" y="535" font-size="12.5" fill="#3e4f5c">服装（大浪）/ 模具 / 内衣二期 / 钟表（公明）合计 9.06 亿元</text>
+
+  <!-- Today box -->
+  <rect x="728" y="558" width="418" height="68" rx="6" fill="#eef4f7" stroke="#2c6e9b" stroke-width="1.2"/>
+  <text x="744" y="580" font-size="13.5" font-weight="bold" fill="#1f3a52">2025-10-08：同一批地方，换了说法</text>
+  <text x="744" y="600" font-size="12.5" fill="#3e4f5c">传统产业经营主体 24.67 万家 · 上市公司 25 家</text>
+  <text x="744" y="619" font-size="12.5" fill="#2c6e9b">3 年目标：传统产业总规模突破 7,000 亿元</text>
+
+  <!-- Timeline -->
+  <line x1="70" y1="690" x2="1130" y2="690" stroke="#1f3a52" stroke-width="2"/>
+  <!-- node 1 -->
+  <circle cx="110" cy="690" r="6" fill="#1f3a52"/>
+  <text x="110" y="676" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f3a52">2003-10-27</text>
+  <text x="110" y="716" text-anchor="middle" font-size="12" fill="#3e4f5c">十二个基地 · 六个目标</text>
+  <!-- node 2 -->
+  <circle cx="360" cy="690" r="6" fill="#2c6e9b"/>
+  <text x="360" y="676" text-anchor="middle" font-size="13" font-weight="bold" fill="#2c6e9b">2004-12-20</text>
+  <text x="360" y="716" text-anchor="middle" font-size="12" fill="#3e4f5c">同一天发六张券</text>
+  <!-- node 3 -->
+  <circle cx="610" cy="690" r="6" fill="#2c6e9b"/>
+  <text x="610" y="676" text-anchor="middle" font-size="13" font-weight="bold" fill="#2c6e9b">2009-09-30</text>
+  <text x="610" y="716" text-anchor="middle" font-size="12" fill="#3e4f5c">扩大内需，还在修路</text>
+  <!-- node 4 -->
+  <circle cx="860" cy="690" r="6" fill="#b5483a"/>
+  <text x="860" y="676" text-anchor="middle" font-size="13" font-weight="bold" fill="#b5483a">2014-08-13</text>
+  <text x="860" y="716" text-anchor="middle" font-size="12" fill="#3e4f5c">七份一起废止</text>
+  <!-- node 5 -->
+  <circle cx="1095" cy="690" r="6" fill="#1f3a52"/>
+  <text x="1095" y="676" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f3a52">2025-10-08</text>
+  <text x="1095" y="716" text-anchor="middle" font-size="12" fill="#3e4f5c">目标 7,000 亿</text>
+
+  <!-- bottom caption -->
+  <text x="600" y="754" text-anchor="middle" font-size="12" fill="#7a3b2e">同一天发出，同一天收走。两张券之间，隔着一摞公报。</text>
+</svg>

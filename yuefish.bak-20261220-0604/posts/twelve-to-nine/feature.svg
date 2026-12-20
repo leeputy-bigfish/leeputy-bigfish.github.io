@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" font-family="Songti SC, STSong, Georgia, serif">
+  <rect width="1200" height="800" fill="#f6f2e6"/>
+  <rect x="24" y="24" width="1152" height="752" fill="none" stroke="#d8cfb8" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="56" y="70" font-size="46" font-weight="bold" fill="#1f3a52">十二个基地，九张牌子</text>
+  <text x="58" y="102" font-size="16" fill="#5b6b76">2003-10-27 十二个 · 2004-12-20 六个标准 · 2006-03-26 九个名字 · 881 天里五张名单</text>
+
+  <g transform="translate(1018, 78) rotate(-7)">
+    <rect x="-118" y="-34" width="236" height="64" rx="6" fill="none" stroke="#b5483a" stroke-width="3"/>
+    <text x="0" y="-8" text-anchor="middle" font-size="18" font-weight="bold" fill="#b5483a">没有「调整通知」</text>
+    <text x="0" y="16" text-anchor="middle" font-size="14" fill="#b5483a">十二 → 九，名单自己换的</text>
+  </g>
+
+  <!-- Left: 2003 twelve -->
+  <text x="56" y="146" font-size="20" font-weight="bold" fill="#1f3a52">2003-10-27　十二个</text>
+
+  <!-- Row 1: keep 4 -->
+  <g transform="translate(56,160)">
+    <rect width="132" height="48" rx="6" fill="#fdfaf0" stroke="#1f3a52" stroke-width="1.6"/>
+    <text x="66" y="31" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f3a52">家具</text>
+  </g>
+  <g transform="translate(198,160)">
+    <rect width="132" height="48" rx="6" fill="#fdfaf0" stroke="#1f3a52" stroke-width="1.6"/>
+    <text x="66" y="31" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f3a52">钟表</text>
+  </g>
+  <g transform="translate(340,160)">
+    <rect width="132" height="48" rx="6" fill="#fdfaf0" stroke="#1f3a52" stroke-width="1.6"/>
+    <text x="66" y="31" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f3a52">模具</text>
+  </g>
+  <g transform="translate(482,160)">
+    <rect width="132" height="48" rx="6" fill="#fdfaf0" stroke="#1f3a52" stroke-width="1.6"/>
+    <text x="66" y="31" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f3a52">服装</text>
+  </g>
+
+  <!-- Row 2: crafts(drop), underwear(keep), toys(drop), printing(drop) -->
+  <g transform="translate(56,216)">
+    <rect width="132" height="48" rx="6" fill="#fbeeee" stroke="#b5483a" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <line x1="14" y1="24" x2="118" y2="24" stroke="#b5483a" stroke-width="2"/>
+    <text x="66" y="31" text-anchor="middle" font-size="18" fill="#b5483a">工艺礼品</text>
+  </g>
+  <g transform="translate(198,216)">
+    <rect width="132" height="48" rx="6" fill="#fdfaf0" stroke="#1f3a52" stroke-width="1.6"/>
+    <text x="66" y="31" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f3a52">内衣</text>
+  </g>
+  <g transform="translate(340,216)">
+    <rect width="132" height="48" rx="6" fill="#fbeeee" stroke="#b5483a" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <line x1="14" y1="24" x2="118" y2="24" stroke="#b5483a" stroke-width="2"/>
+    <text x="66" y="31" text-anchor="middle" font-size="19" fill="#b5483a">玩具</text>
+  </g>
+  <g transform="translate(482,216)">
+    <rect width="132" height="48" rx="6" fill="#fbeeee" stroke="#b5483a" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <line x1="14" y1="24" x2="118" y2="24" stroke="#b5483a" stroke-width="2"/>
+    <text x="66" y="31" text-anchor="middle" font-size="19" fill="#b5483a">印刷</text>
+  </g>
+
+  <!-- Row 3: jewelry(keep), fine chem(drop), auto electronics(keep), equipment(drop) -->
+  <g transform="translate(56,272)">
+    <rect width="132" height="48" rx="6" fill="#fdfaf0" stroke="#1f3a52" stroke-width="1.6"/>
+    <text x="66" y="25" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f3a52">珠宝</text>
+    <text x="66" y="41" text-anchor="middle" font-size="10.5" fill="#5b6b76">后来写黄金珠宝</text>
+  </g>
+  <g transform="translate(198,272)">
+    <rect width="132" height="48" rx="6" fill="#fbeeee" stroke="#b5483a" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <line x1="14" y1="24" x2="118" y2="24" stroke="#b5483a" stroke-width="2"/>
+    <text x="66" y="31" text-anchor="middle" font-size="18" fill="#b5483a">精细化工</text>
+  </g>
+  <g transform="translate(340,272)">
+    <rect width="132" height="48" rx="6" fill="#fdfaf0" stroke="#1f3a52" stroke-width="1.6"/>
+    <text x="66" y="31" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f3a52">汽车电子</text>
+  </g>
+  <g transform="translate(482,272)">
+    <rect width="132" height="48" rx="6" fill="#fbeeee" stroke="#b5483a" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <line x1="14" y1="24" x2="118" y2="24" stroke="#b5483a" stroke-width="2"/>
+    <text x="66" y="31" text-anchor="middle" font-size="18" fill="#b5483a">装备工业</text>
+  </g>
+
+  <text x="56" y="346" font-size="13.5" fill="#5b6b76">蓝框 = 留在九大里（7）　红框 = 被划掉（5）</text>
+  <text x="56" y="366" font-size="13.5" fill="#2e7d32">2006-03-26 又添两个：现代家电、新型自行车</text>
+  <text x="56" y="386" font-size="13.5" fill="#2c6e9b">五张名单里从头到尾都在的四个：服装、家具、钟表、黄金珠宝</text>
+
+  <!-- Right: 2006 nine -->
+  <text x="660" y="146" font-size="20" font-weight="bold" fill="#1f3a52">2006-03-26　十一五规划里的九个</text>
+
+  <!-- Row 1 -->
+  <g transform="translate(660,158)">
+    <rect width="150" height="56" rx="6" fill="#fdfaf0" stroke="#1f3a52" stroke-width="1.6"/>
+    <circle cx="14" cy="14" r="4" fill="#2c6e9b"/>
+    <text x="75" y="24" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f3a52">家具</text>
+    <text x="75" y="44" text-anchor="middle" font-size="12" fill="#5b6b76">坑梓</text>
+  </g>
+  <g transform="translate(820,158)">
+    <rect width="150" height="56" rx="6" fill="#fdfaf0" stroke="#1f3a52" stroke-width="1.6"/>
+    <circle cx="14" cy="14" r="4" fill="#2c6e9b"/>
+    <text x="75" y="24" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f3a52">钟表</text>
+    <text x="75" y="44" text-anchor="middle" font-size="12" fill="#5b6b76">光明公明</text>
+  </g>
+  <g transform="translate(980,158)">
+    <rect width="150" height="56" rx="6" fill="#fdfaf0" stroke="#1f3a52" stroke-width="1.6"/>
+    <circle cx="14" cy="14" r="4" fill="#2c6e9b"/>
+    <text x="75" y="24" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f3a52">模具</text>
+    <text x="75" y="44" text-anchor="middle" font-size="12" fill="#5b6b76">光明公明</text>
+  </g>
+
+  <!-- Row 2 -->
+  <g transform="translate(660,224)">
+    <rect width="150" height="56" rx="6" fill="#fdfaf0" stroke="#1f3a52" stroke-width="1.6"/>
+    <circle cx="14" cy="14" r="4" fill="#2c6e9b"/>
+    <text x="75" y="24" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f3a52">服装</text>
+    <text x="75" y="44" text-anchor="middle" font-size="12" fill="#5b6b76">宝安大浪</text>
+  </g>
+  <g transform="translate(820,224)">
+    <rect width="150" height="56" rx="6" fill="#fdfaf0" stroke="#1f3a52" stroke-width="1.6"/>
+    <circle cx="14" cy="14" r="4" fill="#2c6e9b"/>
+    <text x="75" y="24" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f3a52">内衣</text>
+    <text x="75" y="44" text-anchor="middle" font-size="12" fill="#5b6b76">光明公明</text>
+  </g>
+  <g transform="translate(980,224)">
+    <rect width="150" height="56" rx="6" fill="#fdfaf0" stroke="#1f3a52" stroke-width="1.6"/>
+    <circle cx="14" cy="14" r="4" fill="#2c6e9b"/>
+    <text x="75" y="24" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f3a52">黄金珠宝</text>
+    <text x="75" y="44" text-anchor="middle" font-size="12" fill="#5b6b76">罗湖水贝</text>
+  </g>
+
+  <!-- Row 3 -->
+  <g transform="translate(660,290)">
+    <rect width="150" height="56" rx="6" fill="#fdfaf0" stroke="#1f3a52" stroke-width="1.6"/>
+    <circle cx="14" cy="14" r="4" fill="none" stroke="#5b6b76" stroke-width="1.6"/>
+    <text x="75" y="24" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f3a52">汽车电子</text>
+    <text x="75" y="44" text-anchor="middle" font-size="12" fill="#5b6b76">龙岗</text>
+  </g>
+  <g transform="translate(820,290)">
+    <rect width="150" height="56" rx="6" fill="#e8f3e8" stroke="#2e7d32" stroke-width="1.8"/>
+    <circle cx="14" cy="14" r="4" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+    <text x="75" y="24" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f5e24">现代家电</text>
+    <text x="75" y="44" text-anchor="middle" font-size="12" fill="#2e7d32">南湾 · 新添</text>
+  </g>
+  <g transform="translate(980,290)">
+    <rect width="150" height="56" rx="6" fill="#e8f3e8" stroke="#2e7d32" stroke-width="1.8"/>
+    <circle cx="14" cy="14" r="4" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+    <text x="75" y="24" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f5e24">新型自行车</text>
+    <text x="75" y="44" text-anchor="middle" font-size="12" fill="#2e7d32">坑梓 · 新添</text>
+  </g>
+
+  <text x="660" y="374" font-size="13" fill="#5b6b76">● 有 2004 年入驻标准（6）　○ 无标准（3）　绿框 = 2006 年新添（2）</text>
+
+  <!-- Middle left: 2009 stimulus bars -->
+  <text x="56" y="414" font-size="18" font-weight="bold" fill="#1f3a52">2009-09-30　第一批扩大内需（万元）</text>
+
+  <text x="56" y="457" font-size="13.5" fill="#1f3a52">七个基地工程合计</text>
+  <rect x="220" y="440" width="94" height="24" rx="3" fill="#2c6e9b"/>
+  <text x="322" y="457" font-size="14" font-weight="bold" fill="#2c6e9b">163,033</text>
+
+  <text x="56" y="503" font-size="13.5" fill="#b5483a">精细化工园区</text>
+  <text x="56" y="520" font-size="11.5" fill="#b5483a">（被划出九大）</text>
+  <rect x="220" y="486" width="310" height="24" rx="3" fill="#b5483a"/>
+  <text x="538" y="503" font-size="14" font-weight="bold" fill="#b5483a">539,763</text>
+
+  <text x="56" y="548" font-size="14" font-weight="bold" fill="#b5483a">53.98 亿元 = 七个基地工程合计（16.30 亿元）的 3.31 倍</text>
+  <text x="56" y="570" font-size="12.5" fill="#5b6b76">七项年度投资 14,400 万元；精细化工园区年度 30,000 万元</text>
+  <text x="56" y="592" font-size="12.5" fill="#5b6b76">九大里的家具、黄金珠宝，本鱼在这张名单里没找着；</text>
+  <text x="56" y="612" font-size="12.5" fill="#5b6b76">家具在 2010 年度实施计划里有地块，黄金珠宝在罗湖水贝。</text>
+
+  <!-- Middle right: 2008 white paper six -->
+  <text x="660" y="414" font-size="18" font-weight="bold" fill="#1f3a52">2008 年白皮书里的「六个基地」</text>
+
+  <g transform="translate(660,430)">
+    <rect width="146" height="40" rx="5" fill="#2c6e9b"/>
+    <text x="73" y="26" text-anchor="middle" font-size="15" fill="#ffffff">服装 · 基本完成</text>
+  </g>
+  <g transform="translate(816,430)">
+    <rect width="146" height="40" rx="5" fill="#2c6e9b"/>
+    <text x="73" y="26" text-anchor="middle" font-size="15" fill="#ffffff">家具 · 基本完成</text>
+  </g>
+  <g transform="translate(972,430)">
+    <rect width="158" height="40" rx="5" fill="#2c6e9b"/>
+    <text x="79" y="26" text-anchor="middle" font-size="15" fill="#ffffff">黄金珠宝 · 基本完成</text>
+  </g>
+  <g transform="translate(660,480)">
+    <rect width="146" height="40" rx="5" fill="#e3eef5" stroke="#2c6e9b" stroke-width="1.4"/>
+    <text x="73" y="26" text-anchor="middle" font-size="14" fill="#1f3a52">内衣 · ≥ 2/3</text>
+  </g>
+  <g transform="translate(816,480)">
+    <rect width="146" height="40" rx="5" fill="#e3eef5" stroke="#2c6e9b" stroke-width="1.4"/>
+    <text x="73" y="26" text-anchor="middle" font-size="14" fill="#1f3a52">模具 · ≥ 2/3</text>
+  </g>
+  <g transform="translate(972,480)">
+    <rect width="158" height="40" rx="5" fill="#e3eef5" stroke="#2c6e9b" stroke-width="1.4"/>
+    <text x="79" y="26" text-anchor="middle" font-size="14" fill="#1f3a52">家电 · ≥ 2/3</text>
+  </g>
+
+  <text x="660" y="552" font-size="19" font-weight="bold" fill="#1f3a52">83.9%</text>
+  <text x="738" y="552" font-size="13" fill="#5b6b76">六个基地累计基础设施投资 / 预算总额</text>
+  <text x="660" y="578" font-size="12.5" fill="#5b6b76">钟表不在这个「六个」里；同年扩大内需名单里钟表有 25,308 万元</text>
+  <text x="660" y="600" font-size="12.5" fill="#5b6b76">2008 年白皮书目标「30 家以上入驻企业开工」，2009 年总结没报完成数</text>
+
+  <!-- Bottom timeline -->
+  <text x="56" y="662" font-size="12" fill="#5b6b76">时间轴示意，不按比例</text>
+  <line x1="70" y1="700" x2="1138" y2="700" stroke="#1f3a52" stroke-width="1.6"/>
+
+  <!-- nodes x: 92, 240, 388, 536, 684, 832, 980, 1120 -->
+  <g transform="translate(92,700)">
+    <circle r="5" fill="#1f3a52"/>
+    <text y="-14" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f3a52">2003-10-27</text>
+    <text y="28" text-anchor="middle" font-size="12" fill="#2c6e9b">十二个</text>
+  </g>
+  <g transform="translate(240,700)">
+    <circle r="5" fill="#1f3a52"/>
+    <text y="-14" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f3a52">2004-12-20</text>
+    <text y="28" text-anchor="middle" font-size="12" fill="#2c6e9b">六个标准</text>
+  </g>
+  <g transform="translate(388,700)">
+    <circle r="5" fill="#1f3a52"/>
+    <text y="-14" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f3a52">2005-01-21</text>
+    <text y="28" text-anchor="middle" font-size="12" fill="#2c6e9b">八个行业</text>
+  </g>
+  <g transform="translate(536,700)">
+    <circle r="5" fill="#1f3a52"/>
+    <text y="-14" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f3a52">2006-01-19</text>
+    <text y="28" text-anchor="middle" font-size="12" fill="#2c6e9b">六个重点</text>
+  </g>
+  <g transform="translate(684,700)">
+    <circle r="5" fill="#b5483a"/>
+    <text y="-14" text-anchor="middle" font-size="12" font-weight="bold" fill="#b5483a">2006-02-23</text>
+    <text y="28" text-anchor="middle" font-size="12" fill="#b5483a">「九大」</text>
+  </g>
+  <g transform="translate(832,700)">
+    <circle r="5" fill="#b5483a"/>
+    <text y="-14" text-anchor="middle" font-size="12" font-weight="bold" fill="#b5483a">2006-03-26</text>
+    <text y="28" text-anchor="middle" font-size="12" fill="#b5483a">九个名字</text>
+  </g>
+  <g transform="translate(980,700)">
+    <circle r="5" fill="#1f3a52"/>
+    <text y="-14" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f3a52">2009-09-30</text>
+    <text y="28" text-anchor="middle" font-size="12" fill="#2c6e9b">七项工程</text>
+  </g>
+  <g transform="translate(1120,700)">
+    <circle r="5" fill="#1f3a52"/>
+    <text y="-14" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f3a52">2014-08-13</text>
+    <text y="28" text-anchor="middle" font-size="12" fill="#2c6e9b">标准废止</text>
+  </g>
+</svg>

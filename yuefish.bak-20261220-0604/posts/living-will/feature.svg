@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#d5cbb4" stroke-width="1.5"/>
+<g font-family="Songti SC, STSong, Georgia, serif" fill="#26303a">
+<text x="60" y="90" font-size="31" fill="#26303a" text-anchor="start" font-weight="700" opacity="1" >一张纸，两个见证人，零条罚则</text>
+<text x="60" y="121" font-size="13" fill="#6b6357" text-anchor="start" font-weight="normal" opacity="1" >2022—2026 · 深圳 · 《深圳经济特区医疗条例》第七十八条</text>
+<text x="60" y="145" font-size="11" fill="#6b6357" text-anchor="start" font-weight="normal" opacity="1" >84 条 → 151 条 · 施行 1,443 天 · 违反知情同意罚 1—5 万，违反这一条：0 条罚则</text>
+<line x1="60" y1="164" x2="1140" y2="164" stroke="#d5cbb4" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="60" y="196" font-size="15" fill="#26303a" text-anchor="start" font-weight="700" opacity="1" >纸的正面</text>
+<text x="60" y="216" font-size="10.5" fill="#6b6357" text-anchor="start" font-weight="normal" opacity="1" >法只规定这张纸怎么写，没规定它怎么到医院</text>
+<line x1="70" y1="566" x2="505" y2="566" stroke="#8a7f6d" stroke-width="1.2" stroke-linecap="butt"/>
+<path d="M 100 520 L 100 372 Q 100 360 112 360 L 124 360 L 124 520" fill="none" stroke="#26303a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 430 520 L 430 410 L 442 410 L 442 520" fill="none" stroke="#26303a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="100" y1="520" x2="442" y2="520" stroke="#26303a" stroke-width="3" stroke-linecap="butt"/>
+<line x1="118" y1="520" x2="118" y2="560" stroke="#26303a" stroke-width="3" stroke-linecap="butt"/>
+<line x1="425" y1="520" x2="425" y2="560" stroke="#26303a" stroke-width="3" stroke-linecap="butt"/>
+<line x1="112" y1="560" x2="126" y2="560" stroke="#26303a" stroke-width="3" stroke-linecap="butt"/>
+<line x1="419" y1="560" x2="433" y2="560" stroke="#26303a" stroke-width="3" stroke-linecap="butt"/>
+<rect x="112" y="432" width="320" height="44" rx="6" fill="#fffdf7" stroke="#26303a" stroke-width="2" opacity="1"/>
+<path d="M 126 432 Q 126 410 150 410 L 204 410 Q 216 410 216 424 L 216 432 Z" fill="#fffdf7" stroke="#26303a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="166" cy="398" r="17" fill="#fffdf7" stroke="#26303a" stroke-width="1.6"/>
+<path d="M 149 418 Q 166 410 183 418" fill="none" stroke="#26303a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 218 432 L 424 432 L 424 470 Q 380 478 330 472 Q 278 466 218 476 Z" fill="#fffdf7" stroke="#26303a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 250 436 Q 246 452 250 468" fill="none" stroke="#e0d7c3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 286 436 Q 282 452 286 468" fill="none" stroke="#e0d7c3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 322 436 Q 318 452 322 468" fill="none" stroke="#e0d7c3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 358 436 Q 354 452 358 468" fill="none" stroke="#e0d7c3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 394 436 Q 390 452 394 468" fill="none" stroke="#e0d7c3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 418 434 L 418 472" fill="none" stroke="#26303a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="470" y1="300" x2="470" y2="555" stroke="#26303a" stroke-width="2.2" stroke-linecap="butt"/>
+<line x1="452" y1="555" x2="488" y2="555" stroke="#26303a" stroke-width="2.2" stroke-linecap="butt"/>
+<path d="M 470 300 L 470 318" fill="none" stroke="#26303a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="458" y="318" width="24" height="42" rx="4" fill="#e9f0f4" stroke="#26303a" stroke-width="1.2" opacity="1"/>
+<line x1="462" y1="328" x2="478" y2="328" stroke="#2f5d7c" stroke-width="0.9" stroke-linecap="butt"/>
+<line x1="462" y1="336" x2="478" y2="336" stroke="#2f5d7c" stroke-width="0.9" stroke-linecap="butt"/>
+<line x1="462" y1="344" x2="474" y2="344" stroke="#2f5d7c" stroke-width="0.9" stroke-linecap="butt"/>
+<path d="M 470 360 C 470 392 440 396 420 402" fill="none" stroke="#2f5d7c" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(268,352) rotate(-7)">
+<rect x="0" y="0" width="126" height="150" rx="2" fill="#fffdf7" stroke="#26303a" stroke-width="1.6" opacity="1"/>
+<text x="10" y="20" font-size="12" fill="#26303a" text-anchor="start" font-weight="700" opacity="1" >生前预嘱</text>
+<line x1="10" y1="27" x2="116" y2="27" stroke="#e0d7c3" stroke-width="0.8" stroke-linecap="butt"/>
+<text x="10" y="46" font-size="11" fill="#26303a" text-anchor="start" font-weight="normal" opacity="1" >□</text>
+<text x="26" y="46" font-size="10.5" fill="#26303a" text-anchor="start" font-weight="normal" opacity="1" >不插管</text>
+<text x="10" y="64" font-size="11" fill="#26303a" text-anchor="start" font-weight="normal" opacity="1" >□</text>
+<text x="26" y="64" font-size="10.5" fill="#26303a" text-anchor="start" font-weight="normal" opacity="1" >不心肺复苏</text>
+<text x="10" y="82" font-size="11" fill="#26303a" text-anchor="start" font-weight="normal" opacity="1" >□</text>
+<text x="26" y="82" font-size="10.5" fill="#26303a" text-anchor="start" font-weight="normal" opacity="1" >不用生命支持</text>
+<line x1="10" y1="100" x2="116" y2="100" stroke="#e0d7c3" stroke-width="0.8" stroke-linecap="butt"/>
+<text x="10" y="115" font-size="8.5" fill="#6b6357" text-anchor="start" font-weight="normal" opacity="1" >立预嘱人</text>
+<line x1="52" y1="116" x2="116" y2="116" stroke="#8a7f6d" stroke-width="0.7" stroke-linecap="butt"/>
+<text x="10" y="130" font-size="8.5" fill="#6b6357" text-anchor="start" font-weight="normal" opacity="1" >见证人 1</text>
+<line x1="52" y1="131" x2="116" y2="131" stroke="#8a7f6d" stroke-width="0.7" stroke-linecap="butt"/>
+<text x="10" y="145" font-size="8.5" fill="#6b6357" text-anchor="start" font-weight="normal" opacity="1" >见证人 2</text>
+<line x1="52" y1="146" x2="116" y2="146" stroke="#8a7f6d" stroke-width="0.7" stroke-linecap="butt"/>
+</g>
+<line x1="394" y1="470" x2="470" y2="492" stroke="#8c3b2e" stroke-width="1.1" stroke-linecap="butt"/>
+<path d="M 470 492 l -8 -2 l 3 -6 z" fill="#8c3b2e" stroke="#8c3b2e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="474" y="497" font-size="10.5" fill="#8c3b2e" text-anchor="start" font-weight="700" opacity="1" >「收到」才算数</text>
+<text x="60" y="594" font-size="10.5" fill="#6b6357" text-anchor="start" font-weight="normal" opacity="1" >一张纸，两个签名，三个条件。纸边很齐，抽屉很暗。</text>
+<text x="60" y="614" font-size="9.5" fill="#8a7f6d" text-anchor="start" font-weight="normal" opacity="1" >深圳遗嘱库：25,673 份遗嘱（2023-03）｜生前预嘱：无公开累计数</text>
+<text x="560" y="196" font-size="15" fill="#26303a" text-anchor="start" font-weight="700" opacity="1" >三个条件</text>
+<text x="560" y="216" font-size="10.5" fill="#6b6357" text-anchor="start" font-weight="normal" opacity="1" >第七十八条第二款，一条一条拆开</text>
+<rect x="560" y="232" width="580" height="78" rx="4" fill="#fffdf7" stroke="#e0d7c3" stroke-width="1" opacity="1"/>
+<circle cx="588" cy="271" r="15" fill="none" stroke="#2f5d7c" stroke-width="1.4"/>
+<text x="588" y="276" font-size="14" fill="#2f5d7c" text-anchor="middle" font-weight="700" opacity="1" >1</text>
+<text x="616" y="259" font-size="13" fill="#26303a" text-anchor="start" font-weight="700" opacity="1" >写清楚</text>
+<text x="616" y="281" font-size="10.8" fill="#6b6357" text-anchor="start" font-weight="normal" opacity="1" >插管、心肺复苏、生命支持、延续性治疗——要，还是不要。</text>
+<rect x="560" y="322" width="580" height="78" rx="4" fill="#fffdf7" stroke="#e0d7c3" stroke-width="1" opacity="1"/>
+<circle cx="588" cy="361" r="15" fill="none" stroke="#2f5d7c" stroke-width="1.4"/>
+<text x="588" y="366" font-size="14" fill="#2f5d7c" text-anchor="middle" font-weight="700" opacity="1" >2</text>
+<text x="616" y="349" font-size="13" fill="#26303a" text-anchor="start" font-weight="700" opacity="1" >公证，或两名见证人</text>
+<text x="616" y="371" font-size="10.8" fill="#6b6357" text-anchor="start" font-weight="normal" opacity="1" >见证人不能是参与救治患者的医疗卫生人员。条例没有排除家属。</text>
+<text x="616" y="388" font-size="9.5" fill="#8c3b2e" text-anchor="start" font-weight="normal" opacity="1" >条例只写了这一句排除，没写别的。</text>
+<rect x="560" y="412" width="580" height="78" rx="4" fill="#fffdf7" stroke="#e0d7c3" stroke-width="1" opacity="1"/>
+<circle cx="588" cy="451" r="15" fill="none" stroke="#2f5d7c" stroke-width="1.4"/>
+<text x="588" y="456" font-size="14" fill="#2f5d7c" text-anchor="middle" font-weight="700" opacity="1" >3</text>
+<text x="616" y="439" font-size="13" fill="#26303a" text-anchor="start" font-weight="700" opacity="1" >书面，或录音录像</text>
+<text x="616" y="461" font-size="10.8" fill="#6b6357" text-anchor="start" font-weight="normal" opacity="1" >书面的：签名＋注明时间。录音录像：姓名或肖像＋时间。</text>
+<rect x="560" y="508" width="580" height="92" rx="4" fill="#fbf4ee" stroke="#8c3b2e" stroke-width="1.4" opacity="1"/>
+<text x="578" y="530" font-size="11" fill="#8c3b2e" text-anchor="start" font-weight="700" opacity="1" >第八章  法律责任</text>
+<text x="578" y="552" font-size="10.6" fill="#26303a" text-anchor="start" font-weight="normal" opacity="1" >违反第七十六、七十七条（知情同意）</text>
+<text x="826" y="552" font-size="10.6" fill="#26303a" text-anchor="start" font-weight="normal" opacity="1" >→ 机构 1—5 万，个人 1—2 万</text>
+<text x="578" y="574" font-size="10.6" fill="#8c3b2e" text-anchor="start" font-weight="700" opacity="1" >违反第七十八条（尊重预嘱）</text>
+<text x="826" y="574" font-size="10.6" fill="#8c3b2e" text-anchor="start" font-weight="700" opacity="1" >→ 没有罚则</text>
+<text x="1118" y="578" font-size="30" fill="#8c3b2e" text-anchor="end" font-weight="700" opacity="0.9" >0</text>
+<text x="560" y="622" font-size="11" fill="#8c3b2e" text-anchor="start" font-weight="700" opacity="1" >关键动词是「收到」，不是「查得到」。</text>
+<line x1="70" y1="700" x2="1130" y2="700" stroke="#26303a" stroke-width="1.4" stroke-linecap="butt"/>
+<circle cx="105" cy="700" r="4.2" fill="#f6f2e6" stroke="#26303a" stroke-width="1.6"/>
+<text x="105" y="686" font-size="8.8" fill="#6b6357" text-anchor="middle" font-weight="normal" opacity="1" >2021.04</text>
+<text x="105" y="672" font-size="9.2" fill="#26303a" text-anchor="middle" font-weight="normal" opacity="1" >协会揭牌</text>
+<circle cx="215" cy="700" r="4.2" fill="#f6f2e6" stroke="#26303a" stroke-width="1.6"/>
+<text x="215" y="716" font-size="8.8" fill="#6b6357" text-anchor="middle" font-weight="normal" opacity="1" >2021.06</text>
+<text x="215" y="730" font-size="9.2" fill="#26303a" text-anchor="middle" font-weight="normal" opacity="1" >一审</text>
+<circle cx="325" cy="700" r="4.2" fill="#f6f2e6" stroke="#26303a" stroke-width="1.6"/>
+<text x="325" y="686" font-size="8.8" fill="#6b6357" text-anchor="middle" font-weight="normal" opacity="1" >2022.06</text>
+<text x="325" y="672" font-size="9.2" fill="#26303a" text-anchor="middle" font-weight="normal" opacity="1" >通过</text>
+<circle cx="435" cy="700" r="4.2" fill="#f6f2e6" stroke="#26303a" stroke-width="1.6"/>
+<text x="435" y="716" font-size="8.8" fill="#6b6357" text-anchor="middle" font-weight="normal" opacity="1" >2022.07</text>
+<text x="435" y="730" font-size="9.2" fill="#26303a" text-anchor="middle" font-weight="normal" opacity="1" >首宗公证</text>
+<circle cx="545" cy="700" r="4.2" fill="#f6f2e6" stroke="#26303a" stroke-width="1.6"/>
+<text x="545" y="686" font-size="8.8" fill="#6b6357" text-anchor="middle" font-weight="normal" opacity="1" >2023.01</text>
+<text x="545" y="672" font-size="9.2" fill="#26303a" text-anchor="middle" font-weight="normal" opacity="1" >施行</text>
+<circle cx="665" cy="700" r="4.2" fill="#f6f2e6" stroke="#26303a" stroke-width="1.6"/>
+<text x="665" y="716" font-size="8.8" fill="#6b6357" text-anchor="middle" font-weight="normal" opacity="1" >2023.06</text>
+<text x="665" y="730" font-size="9.2" fill="#26303a" text-anchor="middle" font-weight="normal" opacity="1" >「完善规范」</text>
+<circle cx="790" cy="700" r="4.2" fill="#f6f2e6" stroke="#8c3b2e" stroke-width="1.6"/>
+<text x="790" y="686" font-size="8.8" fill="#6b6357" text-anchor="middle" font-weight="normal" opacity="1" >2024—25</text>
+<text x="790" y="672" font-size="9.2" fill="#8c3b2e" text-anchor="middle" font-weight="normal" opacity="1" >「预嘱」0 次</text>
+<circle cx="915" cy="700" r="4.2" fill="#f6f2e6" stroke="#26303a" stroke-width="1.6"/>
+<text x="915" y="716" font-size="8.8" fill="#6b6357" text-anchor="middle" font-weight="normal" opacity="1" >2026.03</text>
+<text x="915" y="730" font-size="9.2" fill="#26303a" text-anchor="middle" font-weight="normal" opacity="1" >「宣传推广」</text>
+<circle cx="1070" cy="700" r="4.2" fill="#f6f2e6" stroke="#26303a" stroke-width="1.6"/>
+<text x="1070" y="686" font-size="8.8" fill="#6b6357" text-anchor="middle" font-weight="normal" opacity="1" >2026.12</text>
+<text x="1070" y="672" font-size="9.2" fill="#26303a" text-anchor="middle" font-weight="normal" opacity="1" >1,443 天</text>
+<line x1="665" y1="748" x2="915" y2="748" stroke="#8c3b2e" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="665" y1="743" x2="665" y2="753" stroke="#8c3b2e" stroke-width="1" stroke-linecap="butt"/>
+<line x1="915" y1="743" x2="915" y2="753" stroke="#8c3b2e" stroke-width="1" stroke-linecap="butt"/>
+<text x="790" y="762" font-size="9.5" fill="#8c3b2e" text-anchor="middle" font-weight="700" opacity="1" >1,000 天</text>
+<line x1="1070" y1="690" x2="1070" y2="710" stroke="#26303a" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="1130" y="762" font-size="8.8" fill="#8a7f6d" text-anchor="end" font-weight="normal" opacity="1" >线只到 2026-12-14</text>
+</g>
+</svg>

@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" font-family="Songti SC, STSong, Georgia, serif">
+  <rect width="1200" height="800" fill="#f6f2e6"/>
+  <rect x="24" y="24" width="1152" height="752" fill="none" stroke="#d5cbb4" stroke-width="1.5"/>
+  <g fill="#26303a">
+
+    <text x="60" y="84" font-size="31" font-weight="700" letter-spacing="1">十点九万个托位，八十家拿到钱</text>
+    <text x="60" y="112" font-size="13" fill="#6b6357">深圳 0—3 岁托育 · 目标每千人口 4 个托位（2020）→ 实际 5.9 个（2025）</text>
+    <text x="60" y="134" font-size="11" fill="#6b6357">一个托位一次性补 6,000—10,000 元；一个孩子每月补 360—1,000 元；2024 年全市只有 80 家机构领到过</text>
+    <path d="M 60 150 L 1140 150" stroke="#d5cbb4" stroke-width="1.2"/>
+
+    <!-- ================= 左上：价格上限 = 收入的一个百分比 ================= -->
+    <text x="60" y="182" font-size="14.5" font-weight="700">「普惠」的价格，是收入的一个百分比</text>
+    <text x="60" y="204" font-size="10.5" fill="#8a8378">横条整长 = 2025 年全市居民月人均可支配收入 84,945 ÷ 12 = 7,078.75 元</text>
+
+    <!-- 收入整条 -->
+    <rect x="60" y="216" width="380" height="26" fill="#e7e0cf" stroke="#c9c0a9" stroke-width="1"/>
+    <text x="446" y="234" font-size="11.5" fill="#6b6357">7,079 元</text>
+
+    <!-- 三档 -->
+    <g>
+      <!-- 乳儿 70% -->
+      <rect x="60" y="256" width="266" height="24" fill="#8fb3c9" stroke="#5b7f96" stroke-width="1"/>
+      <text x="66" y="273" font-size="11" fill="#16232c">乳儿班 70%</text>
+      <text x="334" y="273" font-size="12" font-weight="700" fill="#a23b2a">4,955</text>
+      <text x="386" y="273" font-size="9.5" fill="#8a8378">元/月</text>
+
+      <!-- 托小 65% -->
+      <rect x="60" y="288" width="247" height="24" fill="#a8c4d4" stroke="#5b7f96" stroke-width="1"/>
+      <text x="66" y="305" font-size="11" fill="#16232c">托小班 65%</text>
+      <text x="315" y="305" font-size="12" font-weight="700" fill="#a23b2a">4,601</text>
+      <text x="367" y="305" font-size="9.5" fill="#8a8378">元/月</text>
+
+      <!-- 托大 60% -->
+      <rect x="60" y="320" width="228" height="24" fill="#c3d6df" stroke="#5b7f96" stroke-width="1"/>
+      <text x="66" y="337" font-size="11" fill="#16232c">托大班 60%</text>
+      <text x="296" y="337" font-size="12" font-weight="700" fill="#a23b2a">4,247</text>
+      <text x="348" y="337" font-size="9.5" fill="#8a8378">元/月</text>
+    </g>
+    <text x="60" y="366" font-size="10" fill="#8a8378">保育服务费（不含膳食）。2025 年度按上一年收入算，托大班上限是 4,057 元。</text>
+
+    <!-- 实际收费的散点 -->
+    <text x="60" y="394" font-size="11.5" font-weight="700">表上抄出来的实际收费</text>
+    <line x1="60" y1="404" x2="440" y2="404" stroke="#c9c0a9" stroke-width="1"/>
+    <g font-size="10" fill="#6b6357">
+      <text x="60" y="422">最低 2,230</text>
+      <text x="152" y="422">多数 3,000—3,500</text>
+      <text x="292" y="422">最贵 5,900</text>
+    </g>
+    <!-- 一条价尺 2230-5900 -->
+    <line x1="60" y1="436" x2="380" y2="436" stroke="#26303a" stroke-width="1.4"/>
+    <g stroke="#26303a" stroke-width="1.4">
+      <path d="M 60 432 L 60 440"/><path d="M 380 432 L 380 440"/>
+    </g>
+    <g fill="#26303a">
+      <circle cx="60" cy="436" r="3"/><circle cx="380" cy="436" r="3"/>
+      <circle cx="158" cy="436" r="2.4"/><circle cx="196" cy="436" r="2.4"/><circle cx="234" cy="436" r="2.4"/>
+      <circle cx="272" cy="436" r="2.4"/><circle cx="310" cy="436" r="2.4"/>
+    </g>
+    <text x="60" y="456" font-size="9.5" fill="#8a8378">2,230 元</text>
+    <text x="380" y="456" font-size="9.5" fill="#8a8378" text-anchor="end">5,900 元</text>
+    <text x="60" y="472" font-size="9.5" fill="#a23b2a">南山两家 5,129、5,400 元，超过按全市口径算的上限——区口径的数本鱼没查到，存疑</text>
+
+    <!-- ================= 左下：四个区的每托位补助 ================= -->
+    <path d="M 60 492 L 560 492" stroke="#d5cbb4" stroke-width="1"/>
+    <text x="60" y="516" font-size="14.5" font-weight="700">四个区，一个托位一年补多少</text>
+    <text x="60" y="536" font-size="10" fill="#8a8378">按各区公示的「拟发放」表：补助合计 ÷ 普惠托位数</text>
+
+    <g font-size="10.5">
+      <!-- 比例尺：6,094 → 300px（龙岗 2,926 起画在 x=140 右端按值） -->
+      <!-- 基线 x=140，1 元 = 300/6094 = 0.04923 px -->
+      <!-- 罗湖 3561 -> 175.3 ; 龙华 3975 -> 195.7 ; 龙岗 2926 -> 144.1 ; 南山 6094 -> 300 -->
+      <text x="60" y="566" fill="#6b6357">罗湖</text>
+      <text x="110" y="566" text-anchor="end" font-size="9.5" fill="#8a8378">2023</text>
+      <rect x="140" y="554" width="175" height="15" fill="#c3d6df" stroke="#5b7f96" stroke-width="1"/>
+      <text x="323" y="566" font-size="10.5" font-weight="700">3,561</text>
+      <text x="367" y="566" font-size="9" fill="#8a8378">2 家 · 87 托位</text>
+
+      <text x="60" y="592" fill="#6b6357">龙华</text>
+      <text x="110" y="592" text-anchor="end" font-size="9.5" fill="#8a8378">2024</text>
+      <rect x="140" y="580" width="196" height="15" fill="#a8c4d4" stroke="#5b7f96" stroke-width="1"/>
+      <text x="344" y="592" font-size="10.5" font-weight="700">3,975</text>
+      <text x="388" y="592" font-size="9" fill="#8a8378">7 家 · 510 托位</text>
+
+      <text x="60" y="618" fill="#6b6357">龙岗</text>
+      <text x="110" y="618" text-anchor="end" font-size="9.5" fill="#8a8378">2024</text>
+      <rect x="140" y="606" width="144" height="15" fill="#8fb3c9" stroke="#5b7f96" stroke-width="1"/>
+      <text x="292" y="618" font-size="10.5" font-weight="700">2,926</text>
+      <text x="336" y="618" font-size="9" fill="#8a8378">42 家 · 3,290 托位</text>
+
+      <text x="60" y="644" fill="#6b6357">南山</text>
+      <text x="110" y="644" text-anchor="end" font-size="9.5" fill="#8a8378">2025</text>
+      <rect x="140" y="632" width="300" height="15" fill="#e0b48a" stroke="#a2743f" stroke-width="1"/>
+      <text x="448" y="644" font-size="10.5" font-weight="700">6,094</text>
+      <text x="492" y="644" font-size="9" fill="#8a8378">11 家 · 639 托位</text>
+    </g>
+    <text x="60" y="666" font-size="10" fill="#8a8378">四张表合计 62 家、4,526 个普惠托位、1,585.77 万元，平均 3,504 元</text>
+
+    <!-- ================= 右上：三档钱 ================= -->
+    <path d="M 600 168 L 600 690" stroke="#d5cbb4" stroke-width="1"/>
+    <text x="632" y="182" font-size="14.5" font-weight="700">补助的三档</text>
+    <text x="632" y="202" font-size="10" fill="#8a8378">深卫健规〔2024〕1号　施行 2024-03-15　有效期 3 年</text>
+
+    <!-- 表头 -->
+    <g font-size="10" fill="#6b6357">
+      <text x="632" y="228">等级</text>
+      <text x="700" y="228">建设（每托位）</text>
+      <text x="810" y="228">运营（每人每月）</text>
+      <text x="810" y="242" font-size="9">乳儿 / 托小 / 托大</text>
+    </g>
+    <path d="M 632 250 L 1140 250" stroke="#c9c0a9" stroke-width="1"/>
+    <g font-size="11">
+      <text x="632" y="272" font-weight="700">一级</text>
+      <text x="700" y="272">10,000 元</text>
+      <text x="810" y="272">1,000 / 800 / 600</text>
+      <text x="632" y="298" font-weight="700">二级</text>
+      <text x="700" y="298">8,000 元</text>
+      <text x="810" y="298">800 / 640 / 480</text>
+      <text x="632" y="324" font-weight="700">三级</text>
+      <text x="700" y="324">6,000 元</text>
+      <text x="810" y="324">600 / 480 / 360</text>
+    </g>
+    <path d="M 632 336 L 1140 336" stroke="#c9c0a9" stroke-width="1"/>
+    <g font-size="10" fill="#6b6357">
+      <text x="632" y="356">分三年发：30% / 30% / 40%；市、区按 4∶6 出钱</text>
+      <text x="632" y="374">半日托按全日托 50%；计时托按月 22 天、每天 8 小时折算</text>
+      <text x="632" y="392" fill="#a23b2a">要三级及以上才有资格；公办机构、幼儿园托班不适用</text>
+    </g>
+
+    <!-- ================= 右中：漏斗 ================= -->
+    <path d="M 632 416 L 1140 416" stroke="#d5cbb4" stroke-width="1"/>
+    <text x="632" y="440" font-size="14.5" font-weight="700">从 1,987 到 80</text>
+    <text x="632" y="458" font-size="10" fill="#8a8378">2024 年：累计建成提供托育服务的机构 → 其中托育机构 → 当年领到补助的</text>
+
+    <!-- 第一层 -->
+    <rect x="632" y="472" width="500" height="34" fill="#e7e0cf" stroke="#b9b09a" stroke-width="1.2"/>
+    <text x="644" y="495" font-size="12" font-weight="700">1,987 家　提供托育服务的机构</text>
+    <text x="1120" y="495" font-size="10" fill="#6b6357" text-anchor="end">8.5 万个托位</text>
+
+    <!-- 第二层 -->
+    <rect x="700" y="518" width="364" height="34" fill="#c3d6df" stroke="#5b7f96" stroke-width="1.2"/>
+    <text x="712" y="541" font-size="12" font-weight="700">838 家　托育机构</text>
+    <text x="1052" y="541" font-size="10" fill="#4a6272" text-anchor="end">9.5%</text>
+
+    <!-- 第三层 -->
+    <rect x="820" y="564" width="124" height="34" fill="#e0b48a" stroke="#a2743f" stroke-width="1.2"/>
+    <text x="832" y="587" font-size="13" font-weight="700" fill="#5a3413">80 家</text>
+    <text x="960" y="580" font-size="10" fill="#a23b2a">4.0%　（占 1,987 家）</text>
+
+    <!-- 箭头 -->
+    <g stroke="#8a8378" stroke-width="1.2" fill="none">
+      <path d="M 880 506 L 880 516"/><path d="M 875 511 L 880 517 L 885 511"/>
+      <path d="M 880 552 L 880 562"/><path d="M 875 557 L 880 563 L 885 557"/>
+    </g>
+
+    <text x="632" y="620" font-size="10.5" fill="#6b6357">1,987 减 838 是 1,149 家，多数是幼儿园和其他机构；</text>
+    <text x="632" y="637" font-size="10.5" fill="#a23b2a">补助办法第二十七条把这 1,149 家里的幼儿园托班和公办机构排除在外。</text>
+
+    <text x="632" y="662" font-size="10.5" fill="#6b6357">2021 年 3 月全市通过备案的托育机构是 16 家；</text>
+    <text x="632" y="679" font-size="10.5" fill="#6b6357">2024 年度南山区评估 24 家，评上一级 18、二级 4、三级 1、不予定级 1。</text>
+
+    <!-- ================= 底：时间轴 ================= -->
+    <path d="M 60 700 L 1140 700" stroke="#c9c0a9" stroke-width="1"/>
+    <path d="M 90 738 L 1110 738" stroke="#26303a" stroke-width="1.6"/>
+    <g font-size="9.5" fill="#26303a">
+      <!-- 6 个点 -->
+      <circle cx="90" cy="738" r="4" fill="#26303a"/>
+      <text x="90" y="726" text-anchor="middle">2020-06</text>
+      <text x="90" y="758" text-anchor="middle" fill="#6b6357">方案：4 个/千人</text>
+
+      <circle cx="294" cy="738" r="4" fill="#26303a"/>
+      <text x="294" y="726" text-anchor="middle">2021-03</text>
+      <text x="294" y="758" text-anchor="middle" fill="#6b6357">备案 16 家</text>
+
+      <circle cx="498" cy="738" r="4" fill="#a23b2a"/>
+      <text x="498" y="726" text-anchor="middle">2024-03-15</text>
+      <text x="498" y="758" text-anchor="middle" fill="#a23b2a">补助办法施行</text>
+
+      <circle cx="702" cy="738" r="4" fill="#26303a"/>
+      <text x="702" y="726" text-anchor="middle">2024 年末</text>
+      <text x="702" y="758" text-anchor="middle" fill="#6b6357">4.72 / 4.78 个</text>
+
+      <circle cx="906" cy="738" r="4" fill="#26303a"/>
+      <text x="906" y="726" text-anchor="middle">2025 年末</text>
+      <text x="906" y="758" text-anchor="middle" fill="#6b6357">5.9 个 · 10.9 万</text>
+
+      <circle cx="1110" cy="738" r="4" fill="#a23b2a"/>
+      <text x="1110" y="726" text-anchor="middle">2027-03-14</text>
+      <text x="1110" y="758" text-anchor="middle" fill="#a23b2a">办法到期 · 还有 89 天</text>
+    </g>
+
+  </g>
+</svg>

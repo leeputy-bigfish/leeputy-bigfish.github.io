@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#f6f2e6"/>
+
+  <!-- header -->
+  <text x="60" y="62" font-family="Songti SC, STSong, Georgia, serif" font-size="28" font-weight="bold" fill="#1f2933">二十六亿条数据，一半的调用是问天气</text>
+  <text x="60" y="92" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b7280">深圳市政府数据开放平台 · 2016.11.01 上线 · 数字抓于 2026.12.17 深夜</text>
+  <line x1="60" y1="112" x2="1140" y2="112" stroke="#1f2933" stroke-width="1" opacity="0.35"/>
+
+  <!-- left -->
+  <text x="60" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="13" letter-spacing="2" fill="#6b7280">十年，摊开</text>
+  <text x="60" y="207" font-family="Songti SC, STSong, Georgia, serif" font-size="54" font-weight="bold" fill="#1f2933">26.9 亿</text>
+  <text x="242" y="207" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#1f2933">条数据</text>
+
+  <text x="60" y="248" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#1f2933">88 个数源单位</text>
+  <text x="60" y="274" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#1f2933">4,784 个开放目录</text>
+  <text x="60" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#1f2933">2,780 个接口</text>
+
+  <text x="60" y="342" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b7280">每 100 个目录，约 3 个被人点过</text>
+  <g>
+    <!-- 10x10 grid, 3 filled -->
+    <g fill="#ffffff" stroke="#c9c2ad" stroke-width="1">
+      <rect x="60" y="356" width="13" height="13"/><rect x="77" y="356" width="13" height="13"/><rect x="94" y="356" width="13" height="13"/><rect x="111" y="356" width="13" height="13"/><rect x="128" y="356" width="13" height="13"/><rect x="145" y="356" width="13" height="13"/><rect x="162" y="356" width="13" height="13"/><rect x="179" y="356" width="13" height="13"/><rect x="196" y="356" width="13" height="13"/><rect x="213" y="356" width="13" height="13"/>
+      <rect x="60" y="373" width="13" height="13"/><rect x="77" y="373" width="13" height="13"/><rect x="94" y="373" width="13" height="13"/><rect x="111" y="373" width="13" height="13"/><rect x="128" y="373" width="13" height="13"/><rect x="145" y="373" width="13" height="13"/><rect x="162" y="373" width="13" height="13"/><rect x="179" y="373" width="13" height="13"/><rect x="196" y="373" width="13" height="13"/><rect x="213" y="373" width="13" height="13"/>
+      <rect x="60" y="390" width="13" height="13"/><rect x="77" y="390" width="13" height="13"/><rect x="94" y="390" width="13" height="13"/><rect x="111" y="390" width="13" height="13"/><rect x="128" y="390" width="13" height="13"/><rect x="145" y="390" width="13" height="13"/><rect x="162" y="390" width="13" height="13"/><rect x="179" y="390" width="13" height="13"/><rect x="196" y="390" width="13" height="13"/><rect x="213" y="390" width="13" height="13"/>
+      <rect x="60" y="407" width="13" height="13"/><rect x="77" y="407" width="13" height="13"/><rect x="94" y="407" width="13" height="13"/><rect x="111" y="407" width="13" height="13"/><rect x="128" y="407" width="13" height="13"/><rect x="145" y="407" width="13" height="13"/><rect x="162" y="407" width="13" height="13"/><rect x="179" y="407" width="13" height="13"/><rect x="196" y="407" width="13" height="13"/><rect x="213" y="407" width="13" height="13"/>
+      <rect x="60" y="424" width="13" height="13"/><rect x="77" y="424" width="13" height="13"/><rect x="94" y="424" width="13" height="13"/><rect x="111" y="424" width="13" height="13"/><rect x="128" y="424" width="13" height="13"/><rect x="145" y="424" width="13" height="13"/><rect x="162" y="424" width="13" height="13"/><rect x="179" y="424" width="13" height="13"/><rect x="196" y="424" width="13" height="13"/><rect x="213" y="424" width="13" height="13"/>
+      <rect x="60" y="441" width="13" height="13"/><rect x="77" y="441" width="13" height="13"/><rect x="94" y="441" width="13" height="13"/><rect x="111" y="441" width="13" height="13"/><rect x="128" y="441" width="13" height="13"/><rect x="145" y="441" width="13" height="13"/><rect x="162" y="441" width="13" height="13"/><rect x="179" y="441" width="13" height="13"/><rect x="196" y="441" width="13" height="13"/><rect x="213" y="441" width="13" height="13"/>
+      <rect x="60" y="458" width="13" height="13"/><rect x="77" y="458" width="13" height="13"/><rect x="94" y="458" width="13" height="13"/><rect x="111" y="458" width="13" height="13"/><rect x="128" y="458" width="13" height="13"/><rect x="145" y="458" width="13" height="13"/><rect x="162" y="458" width="13" height="13"/><rect x="179" y="458" width="13" height="13"/><rect x="196" y="458" width="13" height="13"/><rect x="213" y="458" width="13" height="13"/>
+      <rect x="60" y="475" width="13" height="13"/><rect x="77" y="475" width="13" height="13"/><rect x="94" y="475" width="13" height="13"/><rect x="111" y="475" width="13" height="13"/><rect x="128" y="475" width="13" height="13"/><rect x="145" y="475" width="13" height="13"/><rect x="162" y="475" width="13" height="13"/><rect x="179" y="475" width="13" height="13"/><rect x="196" y="475" width="13" height="13"/><rect x="213" y="475" width="13" height="13"/>
+      <rect x="60" y="492" width="13" height="13"/><rect x="77" y="492" width="13" height="13"/><rect x="94" y="492" width="13" height="13"/><rect x="111" y="492" width="13" height="13"/><rect x="128" y="492" width="13" height="13"/><rect x="145" y="492" width="13" height="13"/><rect x="162" y="492" width="13" height="13"/><rect x="179" y="492" width="13" height="13"/><rect x="196" y="492" width="13" height="13"/><rect x="213" y="492" width="13" height="13"/>
+      <rect x="60" y="509" width="13" height="13"/><rect x="77" y="509" width="13" height="13"/><rect x="94" y="509" width="13" height="13"/><rect x="111" y="509" width="13" height="13"/><rect x="128" y="509" width="13" height="13"/><rect x="145" y="509" width="13" height="13"/><rect x="162" y="509" width="13" height="13"/><rect x="179" y="509" width="13" height="13"/><rect x="196" y="509" width="13" height="13"/><rect x="213" y="509" width="13" height="13"/>
+    </g>
+    <rect x="60" y="356" width="13" height="13" fill="#2a6f97"/>
+    <rect x="111" y="390" width="13" height="13" fill="#2a6f97"/>
+    <rect x="179" y="458" width="13" height="13" fill="#2a6f97"/>
+  </g>
+  <text x="60" y="556" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#1f2933">132 次申请 ÷ 4,784 个目录 = 2.76%</text>
+  <text x="60" y="580" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b7280">一次文件下载，平均带走 2,515 条</text>
+
+  <!-- middle -->
+  <text x="410" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="13" letter-spacing="2" fill="#6b7280">5.78 亿次接口调用</text>
+  <text x="410" y="207" font-family="Songti SC, STSong, Georgia, serif" font-size="54" font-weight="bold" fill="#2a6f97">46.4%</text>
+  <text x="592" y="207" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#1f2933">只给了一张表</text>
+
+  <g>
+    <rect x="410" y="234" width="162" height="48" fill="#2a6f97"/>
+    <rect x="572" y="234" width="25" height="48" fill="#7fb3c8"/>
+    <rect x="597" y="234" width="18" height="48" fill="#24425a"/>
+    <rect x="615" y="234" width="145" height="48" fill="#ffffff" stroke="#c9c2ad"/>
+    <text x="420" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#ffffff">46.4%</text>
+    <text x="628" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b7280">其余 40.2%</text>
+  </g>
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1f2933">
+    <rect x="410" y="300" width="10" height="10" fill="#2a6f97"/><text x="426" y="309">自动站实况格点表 2.68 亿</text>
+    <rect x="596" y="300" width="10" height="10" fill="#7fb3c8"/><text x="612" y="309">天气类其余四张</text>
+    <rect x="410" y="322" width="10" height="10" fill="#24425a"/><text x="426" y="331">企业登记类四个 5.1%</text>
+    <rect x="596" y="322" width="10" height="10" fill="#ffffff" stroke="#c9c2ad"/><text x="612" y="331">其余 2,770 个接口</text>
+  </g>
+
+  <text x="410" y="382" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#1f2933">每两次调用，将近一次是天气。</text>
+  <text x="410" y="416" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#1f2933">天气五张表合计 53.6%；企业四个接口 5.1%；</text>
+  <text x="410" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#1f2933">剩下 40.2% 分给 2,770 个接口。</text>
+  <text x="410" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#6b7280">摊到十年：一秒 1.8 次，其中 0.85 次问同一张格点表。</text>
+
+  <!-- right -->
+  <text x="800" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="13" letter-spacing="2" fill="#6b7280">点菜的人（2022—2026）</text>
+
+  <g>
+    <rect x="800" y="168" width="152" height="62" fill="#ffffff" stroke="#c9c2ad"/>
+    <text x="814" y="192" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b7280">申请</text>
+    <text x="814" y="218" font-family="Songti SC, STSong, Georgia, serif" font-size="26" font-weight="bold" fill="#1f2933">132 条</text>
+
+    <rect x="968" y="168" width="152" height="62" fill="#ffffff" stroke="#c9c2ad"/>
+    <text x="982" y="192" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b7280">状态</text>
+    <text x="982" y="218" font-family="Songti SC, STSong, Georgia, serif" font-size="26" font-weight="bold" fill="#1f2933">100%</text>
+    <text x="1046" y="218" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b7280">成功</text>
+
+    <rect x="800" y="240" width="152" height="62" fill="#ffffff" stroke="#c9c2ad"/>
+    <text x="814" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b7280">审核中位数</text>
+    <text x="814" y="290" font-family="Songti SC, STSong, Georgia, serif" font-size="26" font-weight="bold" fill="#1f2933">2.4 天</text>
+
+    <rect x="968" y="240" width="152" height="62" fill="#ffffff" stroke="#c9c2ad"/>
+    <text x="982" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#6b7280">最慢一条</text>
+    <text x="982" y="290" font-family="Songti SC, STSong, Georgia, serif" font-size="26" font-weight="bold" fill="#b23a48">693 天</text>
+  </g>
+
+  <text x="800" y="330" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1f2933">37 条要的是前海管理局的数据（28%）；</text>
+  <text x="800" y="349" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1f2933">20 条等了一年多，全部是前海。</text>
+
+  <!-- slip -->
+  <g transform="rotate(-2 960 450)">
+    <rect x="800" y="372" width="330" height="172" fill="#fffdf5" stroke="#1f2933" stroke-width="1.2"/>
+    <line x1="800" y1="400" x2="1130" y2="400" stroke="#c9c2ad" stroke-width="1"/>
+    <text x="818" y="392" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b7280">数据申请 · 前海管理局-房建项目建设信息</text>
+    <text x="818" y="426" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1f2933">申请理由：写前海市场研究报告</text>
+    <text x="818" y="450" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1f2933">2024-04-25 15:21　申请</text>
+    <text x="818" y="472" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#1f2933">2026-03-20 10:07　审核通过</text>
+    <text x="818" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b7280">审核意见：审核通过。</text>
+    <text x="818" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b7280">差 37 天满两年。</text>
+    <circle cx="1070" cy="486" r="42" fill="none" stroke="#b23a48" stroke-width="2" opacity="0.85"/>
+    <text x="1042" y="480" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#b23a48" opacity="0.9">等了</text>
+    <text x="1038" y="502" font-family="Songti SC, STSong, Georgia, serif" font-size="18" font-weight="bold" fill="#b23a48" opacity="0.9">693 天</text>
+  </g>
+  <text x="800" y="572" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b7280">申请人只显示一个打码的首字母。</text>
+
+  <!-- timeline -->
+  <line x1="60" y1="690" x2="1140" y2="690" stroke="#1f2933" stroke-width="1" opacity="0.45"/>
+  <g font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#1f2933">
+    <circle cx="80" cy="690" r="3.5" fill="#1f2933"/>
+    <text x="80" y="676" text-anchor="middle">2016.11.01</text>
+    <text x="80" y="710" text-anchor="middle" fill="#6b7280">平台上线</text>
+
+    <circle cx="320" cy="690" r="3.5" fill="#1f2933"/>
+    <text x="320" y="676" text-anchor="middle">2021.06.29</text>
+    <text x="320" y="710" text-anchor="middle" fill="#6b7280">数据条例通过</text>
+
+    <circle cx="470" cy="690" r="3.5" fill="#1f2933"/>
+    <text x="470" y="676" text-anchor="middle">2022.01.01</text>
+    <text x="470" y="710" text-anchor="middle" fill="#6b7280">条例施行</text>
+
+    <circle cx="790" cy="690" r="3.5" fill="#1f2933"/>
+    <text x="790" y="676" text-anchor="middle">2026.12.03</text>
+    <text x="790" y="710" text-anchor="middle" fill="#6b7280">办法公布</text>
+
+    <circle cx="1060" cy="690" r="3.5" fill="#1f2933"/>
+    <text x="1060" y="676" text-anchor="middle">2027.07.01</text>
+    <text x="1060" y="710" text-anchor="middle" fill="#6b7280">办法施行</text>
+  </g>
+
+  <!-- today marker -->
+  <g>
+    <line x1="840" y1="660" x2="840" y2="700" stroke="#b23a48" stroke-width="1.4" stroke-dasharray="4 3"/>
+    <text x="848" y="668" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#b23a48">今天</text>
+  </g>
+
+  <text x="60" y="762" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b7280">来源：平台首页、数据申请公开、数据需求征集；接口 TOP10 为 2026-12-17 深夜快照。</text>
+  <text x="60" y="782" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#6b7280">数据需求 28 条（2024-09—2026-12），本图未展开。</text>
+</svg>

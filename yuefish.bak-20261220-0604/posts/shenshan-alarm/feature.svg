@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#cfc7b4" stroke-width="1" rx="0" opacity="1"/>
+<text x="52" y="70" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="1" opacity="1">深汕那本台风账，四成时间颜色不同</text>
+<text x="52" y="100" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">深圳 60 次 · 深汕 46 次 · 台风预警 2018.09.10—2026.12.18 · 106 条过程记录，105 条从白开始</text>
+<text x="52" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">一、历史预警查询里的两格</text>
+<rect x="52" y="160" width="238" height="120" fill="#fbf7ec" stroke="#d8d0bd" stroke-width="1" rx="4" opacity="1"/>
+<text x="68" y="188" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">深圳</text>
+<text x="68" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">4,830 条预警</text>
+<text x="68" y="234" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">台风 176 条 · 60 次过程</text>
+<text x="68" y="252" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">白开场 60 / 60</text>
+<rect x="220" y="168" width="54" height="20" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="3" opacity="1"/>
+<text x="236" y="182" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">深圳</text>
+<path d="M 258 176 L 266 176 L 262 181 Z" fill="#7c7364" stroke="#7c7364" stroke-width="0.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="306" y="160" width="250" height="120" fill="#fbf7ec" stroke="#d8d0bd" stroke-width="1" rx="4" opacity="1"/>
+<text x="322" y="188" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">深汕</text>
+<text x="322" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">1,974 条预警</text>
+<text x="322" y="234" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">台风 135 条 · 46 次过程</text>
+<text x="322" y="252" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">白开场 45 / 46</text>
+<rect x="488" y="168" width="54" height="20" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="1" rx="3" opacity="1"/>
+<text x="504" y="182" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#fffdf7" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">深汕</text>
+<path d="M 526 176 L 534 176 L 530 181 Z" fill="#fffdf7" stroke="#fffdf7" stroke-width="0.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="52" y="302" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2f6f8f" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">深汕第一条：2018-09-10 17:10 · 台风白 · 「深汕特别合作区」</text>
+<text x="52" y="320" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">距 2018-12-16 正式揭牌，早 97 天。</text>
+<text x="52" y="356" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">二、106 条台风过程记录，105 条先挂白</text>
+<text x="52" y="376" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">两本账各按「解除到下次发布 &gt;12 小时」分过程：60 + 46 = 106 条</text>
+<circle cx="64.0" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="64.0" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="73.2" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="73.2" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="82.4" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="82.4" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="91.6" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="91.6" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="100.8" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="100.8" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="110.0" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="110.0" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="119.19999999999999" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="119.19999999999999" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="128.39999999999998" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="128.39999999999998" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="137.6" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="137.6" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="146.8" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="146.8" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="156.0" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="156.0" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="165.2" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="165.2" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="174.39999999999998" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="174.39999999999998" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="183.6" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="183.6" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="192.79999999999998" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="192.79999999999998" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="202.0" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="202.0" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="211.2" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="211.2" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="220.39999999999998" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="220.39999999999998" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="229.6" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="229.6" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="238.79999999999998" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="238.79999999999998" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="248.0" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="248.0" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="257.2" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="257.2" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="266.4" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="266.4" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="275.6" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="275.6" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="284.79999999999995" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="284.79999999999995" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="294.0" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="294.0" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="303.2" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="303.2" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="312.4" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="312.4" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="321.59999999999997" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="321.59999999999997" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="330.79999999999995" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="330.79999999999995" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="340.0" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="340.0" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="349.2" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="349.2" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="358.4" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="358.4" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="367.59999999999997" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="367.59999999999997" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="376.79999999999995" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="376.79999999999995" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="386.0" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="386.0" cy="412" r="4.6" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="1" opacity="1"/>
+<circle cx="395.2" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="395.2" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="404.4" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="404.4" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="413.59999999999997" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="413.59999999999997" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="422.79999999999995" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="422.79999999999995" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="432.0" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="432.0" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="441.2" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="441.2" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="450.4" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="450.4" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="459.59999999999997" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="459.59999999999997" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="468.79999999999995" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="468.79999999999995" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="477.99999999999994" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="477.99999999999994" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="487.2" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="487.2" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="496.4" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="496.4" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="505.59999999999997" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="505.59999999999997" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="514.8" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="514.8" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="524.0" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="524.0" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="533.2" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="533.2" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="542.4" cy="394" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<circle cx="542.4" cy="412" r="4.1" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1"/>
+<text x="64" y="432" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2f6f8f" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">蓝点 = 深汕 2022-08-03 18:30 直接蓝（同一分钟深圳挂白）</text>
+<text x="52" y="450" font-family="Songti SC, STSong, Georgia, serif" font-size="10.1" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">白 64 条 / 46 次（深汕） · 72 条 / 60 次（深圳）；同一次过程最多连发 5 条白。</text>
+<text x="52" y="482" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">三、账上的地名在长</text>
+<circle cx="62" cy="502.5" r="3" fill="#2f6f8f" stroke="none" stroke-width="1" opacity="1"/>
+<text x="72" y="506" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2018.09.10</text>
+<text x="140" y="506" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">「深汕特别合作区」——第一条，台风白</text>
+<circle cx="62" cy="523.5" r="3" fill="#2f6f8f" stroke="none" stroke-width="1" opacity="1"/>
+<text x="72" y="527" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2023.12.21</text>
+<text x="140" y="527" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">第一次写「深汕特别合作区、深汕海域」</text>
+<circle cx="62" cy="544.5" r="3" fill="#2f6f8f" stroke="none" stroke-width="1" opacity="1"/>
+<text x="72" y="548" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2024.04.28</text>
+<text x="140" y="548" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">05:40 「深汕海域」单独一条暴雨红；陆地暴雨黄</text>
+<circle cx="62" cy="565.5" r="3" fill="#2f6f8f" stroke="none" stroke-width="1" opacity="1"/>
+<text x="72" y="569" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2024.05.24</text>
+<text x="140" y="569" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">14:10 拆成「小漠镇、鲘门镇、鹅埠镇、赤石镇、深汕海域」</text>
+<circle cx="62" cy="586.5" r="3" fill="#2f6f8f" stroke="none" stroke-width="1" opacity="1"/>
+<text x="72" y="590" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2025.06.27</text>
+<text x="140" y="590" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">02:45 四镇换成四「办事处」+ 深汕海域</text>
+<rect x="52" y="606" width="504" height="44" fill="#fbf7ec" stroke="#d8d0bd" stroke-width="1" rx="4" opacity="1"/>
+<text x="64" y="624" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">深汕账里带深圳区名的记录：52 条，全部是地质灾害预警</text>
+<text x="64" y="641" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">从 2019-08-03 09:30 到 2026-08-27 09:00；台风的区域几乎只写深汕自己。</text>
+<text x="600" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">四、两本账并排八年的小时账</text>
+<text x="600" y="176" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">任一方有台风预警生效的小时数</text>
+<text x="600" y="244" font-family="Songti SC, STSong, Georgia, serif" font-size="76" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">40.2%</text>
+<text x="865" y="208" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">颜色不同</text>
+<text x="865" y="230" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">2,822.2 小时里</text>
+<text x="865" y="248" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">59.8% 同色</text>
+<rect x="600" y="268" width="106.38000000000001" height="26" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="706.38" y="268" width="322.91999999999996" height="26" fill="#cfc7b4" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="1029.3" y="268" width="110.69999999999999" height="26" fill="#c86a25" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="600" y="262" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">19.7%</text>
+<text x="867.8399999999999" y="262" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">59.8%</text>
+<text x="1140" y="262" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#c86a25" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">20.5%</text>
+<rect x="600" y="306" width="10" height="10" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="616" y="315" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">深汕挂得高 19.7% · 556.2 小时</text>
+<rect x="600" y="324" width="10" height="10" fill="#cfc7b4" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="616" y="333" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">同色 59.8% · 1,686.9 小时</text>
+<rect x="870" y="324" width="10" height="10" fill="#c86a25" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="886" y="333" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">深圳挂得高 20.5% · 579.1 小时</text>
+<text x="600" y="354" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">只比颜色等级（白&lt;蓝&lt;黄&lt;橙&lt;红），不比风雨；窗口 2018-09-10—2026-09-03。</text>
+<text x="600" y="388" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">五、三个夜晚：同一天，两本账各写各的</text>
+<text x="600" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2018 山竹</text>
+<text x="860" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#a83a32" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">白早 17h50 / 红晚 8h32</text>
+<text x="600" y="422" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">深汕</text>
+<text x="640" y="422" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">白色 9/10 17:10 → 红色 9/16 04:32</text>
+<text x="600" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7c7364" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">深圳</text>
+<text x="640" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">白色 9/11 11:00 → 红色 9/15 20:00</text>
+<text x="600" y="458" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2023 苏拉</text>
+<text x="860" y="458" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#a83a32" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">橙早 10h / 红早 3h</text>
+<text x="600" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">深汕</text>
+<text x="640" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">黄色 8/31 10:00 → 红色 9/1 11:00</text>
+<text x="600" y="490" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7c7364" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">深圳</text>
+<text x="640" y="490" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">蓝色 8/31 06:00 → 红色 9/1 14:00</text>
+<text x="600" y="510" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2025 米娜</text>
+<text x="860" y="510" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#a83a32" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">白早 18h25 / 高一级</text>
+<text x="600" y="526" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">深汕</text>
+<text x="640" y="526" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">白色 9/17 16:35 → 黄色 9/18 23:00 → 橙色 9/19 11:15</text>
+<text x="600" y="542" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7c7364" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">深圳</text>
+<text x="640" y="542" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">白色 9/18 11:00 → 蓝色 9/18 23:00</text>
+<path d="M 900 620 L 955 580 L 995 602 L 1040 566 L 1110 620 Z" fill="#efe7d4" stroke="#d8d0bd" stroke-width="1.2" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1040 566 L 1060 590 L 1022 590 Z" fill="#fffdf7" stroke="#23201b" stroke-width="1.2" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1027 568 A 14 14 0 0 1 1055 568 Z" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="1.0" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1026" y="568" width="30" height="12" fill="#fffdf7" stroke="#23201b" stroke-width="1.2" rx="0" opacity="1"/>
+<line x1="1041" y1="566" x2="1041" y2="548" stroke="#23201b" stroke-width="1.2" opacity="1"/>
+<circle cx="1041" cy="546" r="3.2" fill="#c99a2e" stroke="#c99a2e" stroke-width="1" opacity="1"/>
+<circle cx="950" cy="545" r="1.2" fill="#7c7364" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="985" cy="530" r="1.2" fill="#7c7364" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="1090" cy="548" r="1.2" fill="#7c7364" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="1120" cy="580" r="1.2" fill="#7c7364" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="930" cy="590" r="1.2" fill="#7c7364" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="1010" cy="548" r="1.2" fill="#7c7364" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="1070" cy="540" r="1.2" fill="#7c7364" stroke="none" stroke-width="1" opacity="1"/>
+<text x="600" y="582" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">六、烟墩山上的工程</text>
+<text x="600" y="606" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">深汕气象灾害监测预警工程</text>
+<text x="600" y="624" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">占地 1,711㎡ · 总建筑面积 2,570㎡</text>
+<text x="600" y="642" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">2024 年市气象局工作总结：开工建设；11 月还在招标</text>
+<text x="52" y="692" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">口径：上一条解除到下一条发布隔 &gt;12 小时算一次过程；两本账各数各的，再相加（同场台风两边都记的，会各算一次）。并排只比颜色等级，任一方有预警的小时都计入。</text>
+<text x="52" y="708" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">数据：深圳市气象局历史预警查询，深圳 4,830 条 / 深汕 1,974 条；2026-12-19 13:47 抓取，最后一条 12-18 21:00。</text>
+<line x1="70" y1="744" x2="1130" y2="744" stroke="#23201b" stroke-width="1.1" opacity="1"/>
+<circle cx="100" cy="744" r="4" fill="#2f6f8f" stroke="none" stroke-width="1" opacity="1"/>
+<text x="100" y="730" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2018.09.10</text>
+<text x="100" y="762" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">第一条</text>
+<circle cx="300" cy="744" r="4" fill="#2f6f8f" stroke="none" stroke-width="1" opacity="1"/>
+<text x="300" y="730" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2018.12.16</text>
+<text x="300" y="762" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">揭牌</text>
+<circle cx="500" cy="744" r="4" fill="#2f6f8f" stroke="none" stroke-width="1" opacity="1"/>
+<text x="500" y="730" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2022.08.03</text>
+<text x="500" y="762" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">唯一蓝开场</text>
+<circle cx="700" cy="744" r="4" fill="#2f6f8f" stroke="none" stroke-width="1" opacity="1"/>
+<text x="700" y="730" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2023.09.01</text>
+<text x="700" y="762" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">苏拉红</text>
+<circle cx="900" cy="744" r="4" fill="#2f6f8f" stroke="none" stroke-width="1" opacity="1"/>
+<text x="900" y="730" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2025.09.18</text>
+<text x="900" y="762" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">米娜黄</text>
+<circle cx="1100" cy="744" r="4" fill="#2f6f8f" stroke="none" stroke-width="1" opacity="1"/>
+<text x="1100" y="730" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">2026.09.03</text>
+<text x="1100" y="762" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">最后解除</text>
+</svg>

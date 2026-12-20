@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#d5cbb4" stroke-width="1.5"/>
+<g font-family="Songti SC, STSong, Georgia, serif" fill="#26303a">
+<text x="60" y="92" font-size="31" font-weight="700">一棵树要走，先贴七天</text>
+<text x="60" y="122" font-size="14" fill="#6b6357">2024.04—2025.11 · 深圳 · 210 条公示 · 19,498 株树</text>
+<text x="60" y="146" font-size="11.5" fill="#6b6357">迁移 13,976 · 砍伐 5,522 · 永久占绿地 5.16 公顷 · 唯一一条反对意见，写在一句话里</text>
+<path d="M 60 166 L 1140 166" stroke="#d5cbb4" stroke-width="1.2"/>
+
+<!-- 左：树与价 -->
+<text x="60" y="200" font-size="15" font-weight="700">一棵树的价格</text>
+<text x="60" y="220" font-size="10.5" fill="#6b6357">2001 年的表，按胸径算，25 年没改过</text>
+
+<!-- 树 -->
+<path d="M 172 540 L 172 410" stroke="#26303a" stroke-width="7"/>
+<path d="M 172 458 L 142 430 M 172 482 L 203 452" stroke="#26303a" stroke-width="4"/>
+<path d="M 172 500 C 150 500 138 484 140 468 C 128 464 126 444 136 436 C 128 424 134 406 148 402 C 148 386 162 376 176 380 C 186 366 206 366 216 378 C 230 374 244 384 244 398 C 258 404 260 424 250 434 C 258 446 252 464 238 468 C 238 486 220 500 200 498" fill="none" stroke="#26303a" stroke-width="1.8"/>
+<path d="M 150 500 C 150 520 156 532 172 538 C 188 532 194 520 194 500" fill="none" stroke="#26303a" stroke-width="1.4" stroke-dasharray="5 4"/>
+<path d="M 150 500 L 194 500" stroke="#26303a" stroke-width="1"/>
+<path d="M 170 512 l -6 8 M 172 512 l 6 8 M 182 514 l -5 7 M 158 514 l 5 7" stroke="#6b6357" stroke-width="0.9"/>
+<path d="M 120 450 L 120 500" stroke="#8a7f6d" stroke-width="0.9"/>
+<path d="M 116 450 L 124 450 M 116 500 L 124 500" stroke="#8a7f6d" stroke-width="0.9"/>
+<text x="108" y="480" font-size="10" fill="#6b6357" text-anchor="end">胸径</text>
+<text x="108" y="494" font-size="10" fill="#6b6357" text-anchor="end">67 cm</text>
+<text x="172" y="568" font-size="10" fill="#6b6357" text-anchor="middle">根球，一起挖走</text>
+<text x="172" y="584" font-size="9.5" fill="#8c3b2e" text-anchor="middle">人民路一棵高山榕</text>
+
+<!-- 价目阶梯 -->
+<g font-size="11">
+<text x="286" y="248" font-size="10.5" fill="#6b6357">第二类乔木（榕、樟、木棉、杧果、阴香…）</text>
+<text x="286" y="272">5 厘米以下</text><text x="540" y="272" text-anchor="end">552.66 元</text>
+<path d="M 286 280 L 540 280" stroke="#e0d7c3"/>
+<text x="286" y="302">11—20 厘米</text><text x="540" y="302" text-anchor="end">2,170.47 元</text>
+<path d="M 286 310 L 540 310" stroke="#e0d7c3"/>
+<text x="286" y="332">31—40 厘米</text><text x="540" y="332" text-anchor="end">4,614.07 元</text>
+<path d="M 286 340 L 540 340" stroke="#e0d7c3"/>
+<text x="286" y="362">71—79 厘米</text><text x="540" y="362" text-anchor="end">8,733.68 元</text>
+<path d="M 286 370 L 540 370" stroke="#e0d7c3"/>
+<text x="286" y="396" font-size="10.5" fill="#6b6357">换一种算法：</text>
+<text x="286" y="420" fill="#8c3b2e">擅自迁移</text><text x="540" y="420" text-anchor="end" fill="#8c3b2e">5,000 元 / 株</text>
+<text x="286" y="442" fill="#8c3b2e">擅自砍伐</text><text x="540" y="442" text-anchor="end" fill="#8c3b2e">10,000 元 / 株</text>
+<text x="286" y="464" fill="#8c3b2e">古树名木</text><text x="540" y="464" text-anchor="end" fill="#8c3b2e">30—50 万元 / 株</text>
+<text x="286" y="492" font-size="10.5" fill="#6b6357">可要是政府投资项目——</text>
+<text x="286" y="510" font-size="10.5" fill="#6b6357">条例第 39 条：免交恢复绿化补偿费。</text>
+</g>
+
+<!-- 左下：附件清单 -->
+<path d="M 60 604 L 540 604" stroke="#d5cbb4"/>
+<text x="60" y="626" font-size="13" font-weight="700">树的名字在附件里</text>
+<text x="60" y="646" font-size="10" fill="#6b6357">正文只有「树木」两个字。清单一行一棵：路段 · 绿地类别 ·</text>
+<text x="60" y="662" font-size="10" fill="#6b6357">植物名称 · 胸径 · 迁移（砍伐）原因。</text>
+<text x="60" y="682" font-size="10" fill="#26303a">非洲楝　小叶榕　木棉　高山榕　阴香　杧果</text>
+<text x="60" y="696" font-size="10" fill="#26303a">海南蒲桃　大花紫薇　蓝花楹　火焰木　黄花风铃木</text>
+
+<path d="M 572 190 L 572 592" stroke="#e0d7c3" stroke-width="1"/>
+
+<!-- 右上：七天 -->
+<text x="604" y="200" font-size="15" font-weight="700">七天，一个电话，一个邮箱</text>
+<text x="604" y="220" font-size="10.5" fill="#6b6357">185 条征询里，177 条的窗口正好七天</text>
+<g stroke="#26303a" fill="none">
+<rect x="604" y="238" width="60" height="46" stroke-width="1.2"/>
+<rect x="674" y="238" width="60" height="46" stroke-width="1.2"/>
+<rect x="744" y="238" width="60" height="46" stroke-width="1.2"/>
+<rect x="814" y="238" width="60" height="46" stroke-width="1.2"/>
+<rect x="884" y="238" width="60" height="46" stroke-width="1.2"/>
+<rect x="954" y="238" width="60" height="46" stroke-width="1.2"/>
+<rect x="1024" y="238" width="60" height="46" stroke-width="1.2"/>
+</g>
+<g font-size="10" fill="#6b6357" text-anchor="middle">
+<text x="634" y="266">第 1 天</text><text x="704" y="266">2</text><text x="774" y="266">3</text>
+<text x="844" y="266">4</text><text x="914" y="266">5</text><text x="984" y="266">6</text>
+<text x="1054" y="266">第 7 天</text>
+</g>
+<text x="1100" y="266" font-size="10" fill="#6b6357">收工</text>
+<text x="604" y="306" font-size="10.5" fill="#6b6357">钱不用交，名字不用写。附件之外，一棵树在这套账里</text>
+<text x="604" y="324" font-size="10.5" fill="#6b6357">只是「1 株」——连它是行道树还是老树，都得看运气。</text>
+
+<!-- 右中：两条柱 -->
+<text x="604" y="368" font-size="15" font-weight="700">二十一个月，一万九千四百九十八株</text>
+<text x="604" y="390" font-size="10.5" fill="#6b6357">210 条公示，2024 年 133 条、2025 年 77 条</text>
+<g font-size="11">
+<text x="604" y="420">迁移</text>
+<rect x="650" y="408" width="350" height="16" fill="#7f9a86"/>
+<text x="1012" y="421" font-size="12" font-weight="700">13,976</text>
+<text x="604" y="450">砍伐</text>
+<rect x="650" y="438" width="138" height="16" fill="#b07a5e"/>
+<text x="800" y="451" font-size="12" font-weight="700">5,522</text>
+</g>
+<text x="604" y="482" font-size="10" fill="#6b6357">绿地永久占 5.16 公顷、临时占 25.75 公顷；全市 101,592 公顷，</text>
+<text x="604" y="498" font-size="10" fill="#6b6357">合起来是万分之三点一。</text>
+<text x="604" y="518" font-size="10" fill="#6b6357">最多的一条：沈海高速龙华段，1,169 株，写在一张纸上。</text>
+<text x="604" y="534" font-size="10" fill="#6b6357">最远的一条：南头古城站 4 株，种去深汕的苗圃。</text>
+
+<!-- 右下：意见 -->
+<text x="604" y="566" font-size="15" font-weight="700">二十五份回执，二十四份空白</text>
+<g>
+<circle cx="612" cy="588" r="4.5" fill="none" stroke="#26303a"/>
+<circle cx="630" cy="588" r="4.5" fill="none" stroke="#26303a"/>
+<circle cx="648" cy="588" r="4.5" fill="none" stroke="#26303a"/>
+<circle cx="666" cy="588" r="4.5" fill="none" stroke="#26303a"/>
+<circle cx="684" cy="588" r="4.5" fill="none" stroke="#26303a"/>
+<circle cx="702" cy="588" r="4.5" fill="none" stroke="#26303a"/>
+<circle cx="720" cy="588" r="4.5" fill="none" stroke="#26303a"/>
+<circle cx="738" cy="588" r="4.5" fill="none" stroke="#26303a"/>
+<circle cx="756" cy="588" r="4.5" fill="none" stroke="#26303a"/>
+<circle cx="774" cy="588" r="4.5" fill="none" stroke="#26303a"/>
+<circle cx="792" cy="588" r="4.5" fill="none" stroke="#26303a"/>
+<circle cx="810" cy="588" r="4.5" fill="none" stroke="#26303a"/>
+<circle cx="828" cy="588" r="4.5" fill="#8c3b2e" stroke="#8c3b2e"/>
+<circle cx="846" cy="588" r="4.5" fill="none" stroke="#26303a"/>
+<circle cx="864" cy="588" r="4.5" fill="none" stroke="#26303a"/>
+<circle cx="882" cy="588" r="4.5" fill="none" stroke="#26303a"/>
+<circle cx="900" cy="588" r="4.5" fill="none" stroke="#26303a"/>
+<circle cx="918" cy="588" r="4.5" fill="none" stroke="#26303a"/>
+<circle cx="936" cy="588" r="4.5" fill="none" stroke="#26303a"/>
+<circle cx="954" cy="588" r="4.5" fill="none" stroke="#26303a"/>
+<circle cx="972" cy="588" r="4.5" fill="none" stroke="#26303a"/>
+<circle cx="990" cy="588" r="4.5" fill="none" stroke="#26303a"/>
+<circle cx="1008" cy="588" r="4.5" fill="none" stroke="#26303a"/>
+<circle cx="1026" cy="588" r="4.5" fill="none" stroke="#26303a"/>
+<circle cx="1044" cy="588" r="4.5" fill="none" stroke="#26303a"/>
+</g>
+<path d="M 828 596 L 828 616" stroke="#8c3b2e" stroke-width="1"/>
+<text x="828" y="632" font-size="10" fill="#8c3b2e">「收到公众反对意见 1 条，经区建筑工务署</text>
+<text x="828" y="646" font-size="10" fill="#8c3b2e">沟通解释，投诉人已表示理解，并支持项目建设。」</text>
+<text x="604" y="672" font-size="10.5" fill="#6b6357">其余二十四份的开头一样：「期间未收到公众反对意见。」</text>
+
+<!-- 底：时间轴 -->
+<path d="M 60 716 L 1140 716" stroke="#26303a" stroke-width="1.2"/>
+<g font-size="10">
+<circle cx="90" cy="716" r="4" fill="#26303a"/>
+<text x="90" y="736" text-anchor="middle">2001</text><text x="90" y="750" text-anchor="middle" fill="#6b6357">价目表</text>
+<circle cx="300" cy="716" r="4" fill="#26303a"/>
+<text x="300" y="736" text-anchor="middle">2016</text><text x="300" y="750" text-anchor="middle" fill="#6b6357">绿化条例</text>
+<circle cx="520" cy="716" r="4" fill="#26303a"/>
+<text x="520" y="736" text-anchor="middle">2022</text><text x="520" y="750" text-anchor="middle" fill="#6b6357">纳入重大决策</text>
+<circle cx="760" cy="716" r="4" fill="#26303a"/>
+<text x="760" y="736" text-anchor="middle">2024.04</text><text x="760" y="750" text-anchor="middle" fill="#6b6357">第一棵</text>
+<circle cx="1080" cy="716" r="4" fill="#8c3b2e"/>
+<text x="1080" y="736" text-anchor="middle">2025.11</text><text x="1080" y="750" text-anchor="middle" fill="#6b6357">最后一棵</text>
+</g>
+<text x="604" y="688" font-size="10" fill="#6b6357"> </text>
+</g>
+</svg>
