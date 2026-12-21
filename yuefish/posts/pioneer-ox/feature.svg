@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="24" y="24" width="1152" height="752" rx="0" fill="none" stroke="#cfc7b4" stroke-width="1" opacity="1.0"/>
+<text x="52" y="56" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">深圳 · 市委大院门口 · 一头铜牛 · 1984—2026</text>
+<text x="52" y="100" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">一头牛，三个名字，两个生日</text>
+<text x="52" y="128" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">开荒牛 · 孺子牛 · 拓荒牛，落成在七月二十七还是二十八</text>
+<text x="1148" y="88" font-family="Songti SC, STSong, Georgia, serif" font-size="40" fill="#8a6b2f" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">15,487 天</text>
+<text x="1148" y="114" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">1984-07-27 → 2026-12-21</text>
+<text x="1148" y="136" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">约 42.4 年 · 4 吨铜</text>
+<line x1="52" y1="146" x2="1148" y2="146" stroke="#d9d0bc" stroke-width="1" opacity="0.9"/>
+<rect x="44" y="158" width="604" height="286" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="186" font-family="Songti SC, STSong, Georgia, serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">一、那头牛，和它身后的树根</text>
+<rect x="64" y="198" width="128" height="48" rx="5" fill="#fbf8ee" stroke="#8a6b2f" stroke-width="1.4" opacity="1.0"/>
+<text x="76" y="220" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#8a6b2f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">4 吨</text>
+<text x="76" y="238" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">长 5.6m · 高 2m</text>
+<rect x="72" y="382" width="552" height="20" rx="0" fill="#efe9d8" stroke="#cfc7b4" stroke-width="1.0" opacity="1.0"/>
+<line x1="72" y1="402" x2="624" y2="402" stroke="#23201b" stroke-width="1.2" opacity="0.55"/>
+<path d="M 185 356 C 165 346 148 352 132 344 C 116 336 104 344 94 336" fill="none" stroke="#8a6b2f" stroke-width="2.4" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 178 366 C 158 368 148 360 132 364 C 116 368 108 376 94 372" fill="none" stroke="#8a6b2f" stroke-width="2.4" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 138 354 L 134 374 M 116 360 L 110 378 M 104 356 L 98 370 M 152 362 L 148 376" fill="none" stroke="#8a6b2f" stroke-width="1.8" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 185 356 C 195 352 202 350 210 348" fill="none" stroke="#8a6b2f" stroke-width="1.8" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 208 306 C 212 274 250 260 308 260 C 358 260 398 269 423 291 C 438 304 452 311 470 319 C 489 327 505 335 512 347 C 514 353 510 359 501 361 C 487 364 469 357 453 349 C 442 343 432 337 422 333 C 405 343 381 349 350 349 L 282 349 C 261 349 246 343 233 333 C 223 325 211 316 208 306 Z" fill="#fbf8ee" stroke="#23201b" stroke-width="2.2" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 474 322 C 480 310 488 304 498 302 C 492 310 489 316 488 326" fill="none" stroke="#23201b" stroke-width="2.0" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 462 324 C 463 313 467 306 474 300 C 470 310 470 317 471 325" fill="none" stroke="#23201b" stroke-width="2.0" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="481" cy="338" r="2.4" fill="#23201b" stroke="#23201b" stroke-width="1.0" opacity="1.0"/>
+<path d="M 503 353 C 507 351 510 352 511 355" fill="none" stroke="#23201b" stroke-width="1.4" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 462 330 C 456 331 454 336 458 339" fill="none" stroke="#23201b" stroke-width="1.4" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 242 344 C 236 356 232 368 232 380 L 247 380 C 247 368 251 356 258 348" fill="#fbf8ee" stroke="#23201b" stroke-width="2.2" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 275 349 C 271 360 270 370 270 380 L 285 380 C 285 370 288 360 293 350" fill="#fbf8ee" stroke="#23201b" stroke-width="2.2" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 386 346 C 394 354 400 360 410 364 L 413 380 L 428 380 L 426 360 C 414 354 405 346 398 338" fill="#fbf8ee" stroke="#23201b" stroke-width="2.2" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 416 338 C 423 352 429 366 432 380 L 448 380 C 444 366 438 350 433 334" fill="#fbf8ee" stroke="#23201b" stroke-width="2.2" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 232 380 L 247 380 M 270 380 L 285 380 M 413 380 L 428 380 M 432 380 L 448 380" fill="none" stroke="#23201b" stroke-width="2.6" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 211 304 C 194 310 184 328 186 346 C 188 354 194 360 200 356" fill="none" stroke="#23201b" stroke-width="2.0" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 300 270 C 320 284 342 288 368 284 M 246 300 C 258 310 276 316 298 314" fill="none" stroke="#cfc7b4" stroke-width="1.1" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="208" y1="414" x2="512" y2="414" stroke="#8a6b2f" stroke-width="1.0" opacity="0.9"/>
+<line x1="208" y1="408" x2="208" y2="420" stroke="#8a6b2f" stroke-width="1.0" opacity="0.9"/>
+<line x1="512" y1="408" x2="512" y2="420" stroke="#8a6b2f" stroke-width="1.0" opacity="0.9"/>
+<text x="360" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#8a6b2f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">长 5.6 米</text>
+<line x1="566" y1="260" x2="566" y2="382" stroke="#8a6b2f" stroke-width="1.0" opacity="0.9"/>
+<line x1="560" y1="260" x2="572" y2="260" stroke="#8a6b2f" stroke-width="1.0" opacity="0.9"/>
+<line x1="560" y1="382" x2="572" y2="382" stroke="#8a6b2f" stroke-width="1.0" opacity="0.9"/>
+<text x="578" y="320" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#8a6b2f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">高 2 米</text>
+<line x1="566" y1="382" x2="566" y2="402" stroke="#8a6b2f" stroke-width="1.0" opacity="0.9"/>
+<line x1="560" y1="402" x2="572" y2="402" stroke="#8a6b2f" stroke-width="1.0" opacity="0.9"/>
+<text x="578" y="398" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#8a6b2f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">基座 1.2 米</text>
+<text x="72" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">树根：宝安农舍旁，8 块钱</text>
+<rect x="664" y="158" width="484" height="286" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="684" y="186" font-family="Songti SC, STSong, Georgia, serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">二、三个名字</text>
+<rect x="684" y="198" width="444" height="52" rx="5" fill="#fbf8ee" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="698" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">开荒牛</text>
+<text x="786" y="218" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">最初命名</text>
+<text x="786" y="234" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">潘鹤设计时的名字</text>
+<rect x="684" y="258" width="444" height="88" rx="5" fill="#fbf8ee" stroke="#a83a32" stroke-width="1.5" opacity="1.0"/>
+<text x="698" y="290" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#a83a32" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">孺子牛</text>
+<text x="786" y="278" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">刻在基座上 · 取「俯首甘为孺子牛」</text>
+<text x="786" y="294" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">「将来开完荒后，还要不要做牛呢？」</text>
+<text x="786" y="312" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#a83a32" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">「人民公仆就是人民的牛，人民的孺子牛。」</text>
+<text x="786" y="330" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">——潘鹤与当时市领导的对话</text>
+<rect x="684" y="354" width="444" height="58" rx="5" fill="#fbf8ee" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="698" y="382" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">拓荒牛</text>
+<text x="786" y="374" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">民间的叫法</text>
+<text x="786" y="390" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1982-01 北海公园摄影展先用了这个词（单源）</text>
+<text x="684" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">广东省志·文化卷 另一种说法：「城徽」（单源）</text>
+<rect x="44" y="454" width="604" height="146" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="482" font-family="Songti SC, STSong, Georgia, serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">三、两个生日</text>
+<rect x="64" y="494" width="286" height="90" rx="5" fill="#fbf8ee" stroke="#a83a32" stroke-width="1.5" opacity="1.0"/>
+<text x="78" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#a83a32" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1984-07-27</text>
+<text x="78" y="542" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">落成 · 梁湘揭幕剪彩</text>
+<text x="78" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">广东省第二批革命文物名录</text>
+<text x="78" y="571" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">《福田区志》表 6-4-135</text>
+<text x="78" y="584" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">《中国经济特区的精神文明建设》</text>
+<rect x="366" y="494" width="262" height="90" rx="5" fill="#fbf8ee" stroke="#8a6b2f" stroke-width="1.5" opacity="1.0"/>
+<text x="380" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#8a6b2f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1984-07-28</text>
+<text x="380" y="542" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">落成 · 同日摆出《艰苦岁月》</text>
+<text x="380" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">《福田区志》上册第四章正文</text>
+<text x="380" y="573" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">同一本区志：正文 28，表里 27</text>
+<text x="64" y="596" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">能确定的是 1984 年 7 月；没见到当天的报纸或照片说明。</text>
+<rect x="664" y="454" width="484" height="146" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="684" y="482" font-family="Songti SC, STSong, Georgia, serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">四、为什么是牛</text>
+<rect x="684" y="492" width="144" height="40" rx="5" fill="#fbf8ee" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="694" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">大鹏</text>
+<text x="694" y="526" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">像关进笼里</text>
+<rect x="834" y="492" width="144" height="40" rx="5" fill="#fbf8ee" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="844" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">莲花</text>
+<text x="844" y="526" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">淤泥是谁？</text>
+<rect x="984" y="492" width="144" height="40" rx="5" fill="#fbf8ee" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="994" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">狮子</text>
+<text x="994" y="526" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">摆架子</text>
+<text x="684" y="552" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">→ 牛：推土机、拖拉机、建设者，都是一群牛</text>
+<text x="684" y="568" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">树根：宝安农舍旁花 8 块钱买下；要拔的是官僚意识、小农意识</text>
+<text x="684" y="583" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">一只前脚跪着：这一代人「鞠躬尽瘁」</text>
+<text x="684" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#a83a32" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">存疑：文史博览说 1983 夏莲花是市花；市志写 1986-09-30 定簕杜鹃</text>
+<rect x="44" y="610" width="1104" height="144" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="636" font-family="Songti SC, STSong, Georgia, serif" font-size="13.4" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">五、时间线：从 1982 到 2026</text>
+<line x1="96" y1="692" x2="1128" y2="692" stroke="#23201b" stroke-width="1.4" opacity="0.75"/>
+<circle cx="136" cy="692" r="4.2" fill="#e6eef1" stroke="#23201b" stroke-width="1.8" opacity="1.0"/>
+<text x="136" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1982-01</text>
+<text x="136" y="714" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">「拓荒牛」叫法</text>
+<text x="136" y="730" font-family="Songti SC, STSong, Georgia, serif" font-size="8.1" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">北海公园摄影展（单源）</text>
+<circle cx="330" cy="692" r="5.2" fill="#a83a32" stroke="#a83a32" stroke-width="1.8" opacity="1.0"/>
+<text x="330" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#a83a32" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1984-07-27</text>
+<text x="330" y="714" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#a83a32" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">落成 · 揭幕</text>
+<text x="330" y="730" font-family="Songti SC, STSong, Georgia, serif" font-size="8.1" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">区志正文又写 07-28</text>
+<circle cx="520" cy="692" r="4.2" fill="#e6eef1" stroke="#23201b" stroke-width="1.8" opacity="1.0"/>
+<text x="520" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1986-10</text>
+<text x="520" y="714" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">鲁迅文艺奖</text>
+<text x="520" y="730" font-family="Songti SC, STSong, Georgia, serif" font-size="8.1" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">美术类 13 件之一</text>
+<circle cx="710" cy="692" r="5.2" fill="#a83a32" stroke="#a83a32" stroke-width="1.8" opacity="1.0"/>
+<text x="710" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#a83a32" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1999-02-06</text>
+<text x="710" y="714" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#a83a32" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">迁至大门口</text>
+<text x="710" y="730" font-family="Songti SC, STSong, Georgia, serif" font-size="8.1" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">牛头由朝西改朝东</text>
+<circle cx="900" cy="692" r="4.2" fill="#e6eef1" stroke="#23201b" stroke-width="1.8" opacity="1.0"/>
+<text x="900" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">2008-01-08</text>
+<text x="900" y="714" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">定稿原样进馆</text>
+<text x="900" y="730" font-family="Songti SC, STSong, Georgia, serif" font-size="8.1" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">改革开放 30 周年</text>
+<circle cx="1080" cy="692" r="4.2" fill="#e6eef1" stroke="#23201b" stroke-width="1.8" opacity="1.0"/>
+<text x="1080" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">2026-12-21</text>
+<text x="1080" y="714" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">今天</text>
+<text x="1080" y="730" font-family="Songti SC, STSong, Georgia, serif" font-size="8.1" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">15,487 天</text>
+<text x="64" y="746" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">4 吨 · 长 5.6 米 · 高 2 米 · 基座 1.2 米 · 平均 714 公斤/米 · 总高 3.2 米</text>
+<text x="52" y="778" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">本鱼算的：15,487 天 / 42.4 年 · 5,307 天 · 795 天</text>
+<text x="1148" y="778" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">来源：福田区志 · 深圳年鉴 2009 · 广东省情网 · 南方网 · 深圳发布</text>
+</svg>

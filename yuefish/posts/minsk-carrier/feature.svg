@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="24" y="24" width="1152" height="752" rx="0" fill="none" stroke="#cfc7b4" stroke-width="1" opacity="1.0"/>
+<text x="52" y="56" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="12.5" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">深圳 · 沙头角 · 明思克航母世界</text>
+<text x="52" y="100" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="34" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">明斯克到了深圳，改名叫明思克</text>
+<text x="52" y="128" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.5" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">一艘四万吨退役航母，从 2000 年停到 2016 年；2024 年在南通烧了</text>
+<text x="1148" y="88" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="42" fill="#8a6b2f" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">16 载</text>
+<text x="1148" y="114" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="12" fill="#23201b" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">看了 5,806 天的海</text>
+<text x="1148" y="136" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">2000-05-10 → 2016-04-02</text>
+<line x1="52" y1="150" x2="1148" y2="150" stroke="#d9d0bc" stroke-width="1" opacity="0.9"/>
+<rect x="44" y="164" width="580" height="392" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="192" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">一、船：明斯克（1978—1993）</text>
+<path d="M 64 440 Q 84 434 104 440 T 144 440 T 184 440 T 224 440 T 264 440 T 304 440 T 344 440 T 384 440 T 424 440 T 464 440 T 504 440 T 544 440 T 584 440 T 604 440" fill="none" stroke="#6aa3b8" stroke-width="1.4" opacity="0.85"/>
+<path d="M 84 452 Q 104 447 124 452 T 164 452 T 204 452 T 244 452 T 284 452 T 324 452 T 364 452 T 404 452 T 444 452 T 484 452 T 524 452 T 564 452 T 604 452" fill="none" stroke="#6aa3b8" stroke-width="1.0" opacity="0.55"/>
+<path d="M 88 440 L 104 402 L 556 402 L 574 414 L 578 440 Z" fill="#e6eef1" stroke="#23201b" stroke-width="2.2" opacity="1.0"/>
+<path d="M 96 402 L 126 378 Q 100 372 90 354 L 104 342 Q 122 362 160 362 L 548 362 L 566 394 L 556 402 Z" fill="#fffdf7" stroke="#23201b" stroke-width="2.2" opacity="1.0"/>
+<line x1="160" y1="371" x2="548" y2="371" stroke="#23201b" stroke-width="0.9" opacity="0.5"/>
+<line x1="110" y1="360" x2="150" y2="383" stroke="#2f6f8f" stroke-width="1.0" opacity="0.7"/>
+<line x1="520" y1="362" x2="520" y2="402" stroke="#23201b" stroke-width="1.0" opacity="0.6"/>
+<line x1="532" y1="362" x2="532" y2="402" stroke="#23201b" stroke-width="1.0" opacity="0.6"/>
+<rect x="356" y="296" width="94" height="66" rx="2" fill="#fffdf7" stroke="#23201b" stroke-width="2.0" opacity="1.0"/>
+<rect x="372" y="276" width="56" height="22" rx="2" fill="#fffdf7" stroke="#23201b" stroke-width="1.8" opacity="1.0"/>
+<rect x="378" y="282" width="8" height="6" rx="0" fill="#6aa3b8" stroke="#23201b" stroke-width="0.6" opacity="1.0"/>
+<rect x="390" y="282" width="8" height="6" rx="0" fill="#6aa3b8" stroke="#23201b" stroke-width="0.6" opacity="1.0"/>
+<rect x="402" y="282" width="8" height="6" rx="0" fill="#6aa3b8" stroke="#23201b" stroke-width="0.6" opacity="1.0"/>
+<rect x="414" y="282" width="8" height="6" rx="0" fill="#6aa3b8" stroke="#23201b" stroke-width="0.6" opacity="1.0"/>
+<line x1="404" y1="276" x2="404" y2="232" stroke="#23201b" stroke-width="2.0" opacity="1.0"/>
+<line x1="388" y1="250" x2="420" y2="250" stroke="#23201b" stroke-width="1.2" opacity="1.0"/>
+<line x1="392" y1="240" x2="416" y2="240" stroke="#23201b" stroke-width="1.0" opacity="1.0"/>
+<line x1="404" y1="232" x2="440" y2="238" stroke="#23201b" stroke-width="1.0" opacity="0.7"/>
+<circle cx="404" cy="232" r="5" fill="#a83a32" stroke="#23201b" stroke-width="1.0" opacity="1.0"/>
+<line x1="430" y1="300" x2="430" y2="360" stroke="#23201b" stroke-width="1.0" opacity="0.5"/>
+<path d="M 196 355 l 12 5 l -3 4 l -9 -2 l -9 2 l -3 -4 Z" fill="#2f6f8f" stroke="none" opacity="0.85"/>
+<path d="M 238 355 l 12 5 l -3 4 l -9 -2 l -9 2 l -3 -4 Z" fill="#2f6f8f" stroke="none" opacity="0.85"/>
+<path d="M 280 355 l 12 5 l -3 4 l -9 -2 l -9 2 l -3 -4 Z" fill="#2f6f8f" stroke="none" opacity="0.85"/>
+<text x="438" y="232" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.4" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">桅顶到龙骨 22 层楼高</text>
+<line x1="428" y1="236" x2="456" y2="230" stroke="#d9d0bc" stroke-width="0.8" opacity="0.8"/>
+<text x="92" y="324" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.4" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">飞行甲板 3 个足球场大</text>
+<line x1="160" y1="330" x2="178" y2="350" stroke="#d9d0bc" stroke-width="0.8" opacity="0.8"/>
+<text x="236" y="429" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="16" fill="#a83a32" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="2">明 斯 克</text>
+<text x="64" y="476" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.3" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">全长 274 m · 型宽 47.2 m · 满载 4.35 万吨 · 12 架雅克-38M</text>
+<text x="64" y="496" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.0" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">2600 个舱室 · 编制 2000+ 人 · 4 台蒸汽轮机 · 最大航速 32 节</text>
+<rect x="64" y="508" width="540" height="38" rx="5" fill="#fbf8ee" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="78" y="533" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="13.2" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">「明斯克」</text>
+<text x="150" y="533" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="13.2" fill="#a83a32" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">→</text>
+<text x="170" y="533" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="13.2" fill="#a83a32" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">「明思克」</text>
+<text x="260" y="533" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.4" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">工商登记不得用外国城市名（盐田年鉴 2017）</text>
+<rect x="644" y="164" width="512" height="206" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="664" y="192" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">二、账：它火过，也欠过债</text>
+<rect x="664" y="204" width="236" height="72" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="678" y="236" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="23" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">3.2 万人</text>
+<text x="678" y="260" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.4" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">开业第一天游客（盐田年鉴 2017）</text>
+<rect x="912" y="204" width="228" height="72" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="926" y="234" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="23" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">40 万+</text>
+<text x="926" y="252" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.4" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">2000 年 10 月客流 · 门票 4000 万+</text>
+<text x="926" y="266" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">约 100 元/人次（本鱼粗算）</text>
+<rect x="664" y="284" width="236" height="72" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="678" y="316" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="23" fill="#a83a32" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">8000 人</text>
+<text x="678" y="336" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.4" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">2002 年站上甲板 → 右倾 15°</text>
+<text x="678" y="350" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">左舷平衡舱注水才扶正</text>
+<rect x="912" y="284" width="228" height="72" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="926" y="316" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="23" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1.6 亿元</text>
+<text x="926" y="336" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.4" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">2004 年抵押借贷官司标的额</text>
+<text x="926" y="350" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">2005 年「破产」（深圳年鉴 2006）</text>
+<rect x="644" y="380" width="512" height="176" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="664" y="408" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">三、日子的打架</text>
+<text x="664" y="432" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">开业</text>
+<text x="712" y="432" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.3" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">9 月 27 日（深圳年鉴 2001 旅游业 / 盐田年鉴）</text>
+<text x="712" y="446" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.1" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">对 8 月试业 · 10 月正式开业（省志 / 大事记）</text>
+<text x="664" y="472" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">名字</text>
+<text x="712" y="472" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.3" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">盐田年鉴：明斯克 → 明思克（不得用外国城市名）</text>
+<text x="712" y="486" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.1" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">深圳市志·基础建设卷：沿用航母原名</text>
+<text x="664" y="512" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">接手</text>
+<text x="712" y="512" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.3" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">大连永嘉：2012 收购 vs 2015-01 敲定</text>
+<text x="712" y="526" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.1" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">离港：13 时（盐田年鉴） vs 下午两点（羊城派）</text>
+<rect x="44" y="566" width="1112" height="176" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="594" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="13.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">四、时间线：从一艘舰，到一句「拆除改造时发生火灾」</text>
+<line x1="86" y1="652" x2="1124" y2="652" stroke="#23201b" stroke-width="1.4" opacity="0.75"/>
+<circle cx="100" cy="652" r="4.5" fill="#f6f2e6" stroke="#23201b" stroke-width="2" opacity="1.0"/>
+<text x="100" y="640" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1978</text>
+<text x="100" y="674" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">下水服役</text>
+<circle cx="211" cy="652" r="4.5" fill="#f6f2e6" stroke="#23201b" stroke-width="2" opacity="1.0"/>
+<text x="211" y="640" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1995</text>
+<text x="211" y="674" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">韩国大宇买下</text>
+<circle cx="322" cy="652" r="4.5" fill="#f6f2e6" stroke="#23201b" stroke-width="2" opacity="1.0"/>
+<text x="322" y="640" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1998</text>
+<text x="322" y="674" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">转手（买家几说）</text>
+<circle cx="433" cy="652" r="4.5" fill="#f6f2e6" stroke="#23201b" stroke-width="2" opacity="1.0"/>
+<text x="433" y="640" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1999</text>
+<text x="433" y="674" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">广州文冲改装</text>
+<circle cx="544" cy="652" r="4.5" fill="#e6eef1" stroke="#2f6f8f" stroke-width="2" opacity="1.0"/>
+<text x="544" y="640" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">2000-05-10</text>
+<text x="544" y="674" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#2f6f8f" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">拖抵沙头角</text>
+<circle cx="655" cy="652" r="4.5" fill="#e6eef1" stroke="#2f6f8f" stroke-width="2" opacity="1.0"/>
+<text x="655" y="640" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">2000-09-27</text>
+<text x="655" y="674" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#2f6f8f" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">开业</text>
+<text x="655" y="688" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.8" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">另有 8 月 / 10 月说</text>
+<circle cx="766" cy="652" r="4.5" fill="#f6f2e6" stroke="#23201b" stroke-width="2" opacity="1.0"/>
+<text x="766" y="640" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">2004—2005</text>
+<text x="766" y="674" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">抵押案 · 破产</text>
+<circle cx="877" cy="652" r="4.5" fill="#f6f2e6" stroke="#23201b" stroke-width="2" opacity="1.0"/>
+<text x="877" y="640" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">2012</text>
+<text x="877" y="674" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">大连永嘉收购</text>
+<circle cx="988" cy="652" r="4.5" fill="#f6f2e6" stroke="#23201b" stroke-width="2" opacity="1.0"/>
+<text x="988" y="640" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">2016-04-02</text>
+<text x="988" y="674" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">闭园 2/14 · 离港</text>
+<circle cx="1099" cy="652" r="5.5" fill="#a83a32" stroke="#a83a32" stroke-width="2" opacity="1.0"/>
+<text x="1099" y="640" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#a83a32" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">2024-08-16</text>
+<text x="1099" y="674" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#a83a32" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">南通拆除改造起火</text>
+<path d="M 1099 626 q -5 8 0 13 q 5 -5 0 -13 Z" fill="#a83a32" opacity="0.9"/>
+<text x="52" y="764" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">本鱼算的：2000-05-10 → 2016-04-02 = 5,806 天（≈ 15 年 10 个月 23 天，差 25 天满 16 年）</text>
+<text x="1148" y="764" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">530 万美元 × 8.28 ≈ 4,388 万元 · 40 万人次 / 4000 万元 ≈ 100 元/人次</text>
+</svg>

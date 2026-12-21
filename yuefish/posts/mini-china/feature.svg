@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="24" y="24" width="1152" height="752" rx="0" fill="none" stroke="#cfc7b4" stroke-width="1" opacity="1.0"/>
+<text x="52" y="56" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="12.5" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">深圳 · 华侨城 · 锦绣中华微缩景区</text>
+<text x="52" y="100" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="34" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">一座缩小的中国，六个开业日</text>
+<text x="52" y="128" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.5" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">82 个景点、1 亿元投资、1989 年的三个日子：试营业、国庆开放、开幕典礼</text>
+<text x="1148" y="88" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="42" fill="#8a6b2f" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">62 天</text>
+<text x="1148" y="114" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="12" fill="#23201b" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">9 月 21 日 → 11 月 22 日</text>
+<text x="1148" y="136" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">三个日子，六种写法</text>
+<line x1="52" y1="150" x2="1148" y2="150" stroke="#d9d0bc" stroke-width="1" opacity="0.9"/>
+<rect x="44" y="164" width="600" height="330" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="192" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">一、开业：三个日子，六种写法</text>
+<text x="64" y="220" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.4" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1:15 的长城 · 1000 多米 · 砖 600 / 650 万块（两说）</text>
+<text x="624" y="220" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.4" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">82 处景点按中国版图摆放</text>
+<path d="M 64 292 Q 110 250 160 270 T 250 258 T 340 275 T 430 250 T 520 268 T 624 255 L 624 292 Z" fill="#e6eef1" stroke="#9bb8c4" stroke-width="1.2" opacity="1.0"/>
+<path d="M 84 280 L 120 268 L 158 274 L 198 258 L 236 265 L 274 250 L 310 258" fill="none" stroke="#8a6b2f" stroke-width="2.2" opacity="1.0"/>
+<rect x="91" y="270" width="6" height="6" fill="#f6f2e6" stroke="#8a6b2f" stroke-width="1.0"/>
+<rect x="109" y="264" width="6" height="6" fill="#f6f2e6" stroke="#8a6b2f" stroke-width="1.0"/>
+<rect x="127" y="264" width="6" height="6" fill="#f6f2e6" stroke="#8a6b2f" stroke-width="1.0"/>
+<rect x="145" y="267" width="6" height="6" fill="#f6f2e6" stroke="#8a6b2f" stroke-width="1.0"/>
+<rect x="163" y="257" width="6" height="6" fill="#f6f2e6" stroke="#8a6b2f" stroke-width="1.0"/>
+<rect x="181" y="253" width="6" height="6" fill="#f6f2e6" stroke="#8a6b2f" stroke-width="1.0"/>
+<rect x="199" y="250" width="6" height="6" fill="#f6f2e6" stroke="#8a6b2f" stroke-width="1.0"/>
+<rect x="217" y="255" width="6" height="6" fill="#f6f2e6" stroke="#8a6b2f" stroke-width="1.0"/>
+<rect x="235" y="256" width="6" height="6" fill="#f6f2e6" stroke="#8a6b2f" stroke-width="1.0"/>
+<rect x="253" y="251" width="6" height="6" fill="#f6f2e6" stroke="#8a6b2f" stroke-width="1.0"/>
+<rect x="271" y="245" width="6" height="6" fill="#f6f2e6" stroke="#8a6b2f" stroke-width="1.0"/>
+<rect x="289" y="249" width="6" height="6" fill="#f6f2e6" stroke="#8a6b2f" stroke-width="1.0"/>
+<rect x="204" y="242" width="16" height="16" fill="#fffdf7" stroke="#8a6b2f" stroke-width="1.6"/>
+<path d="M 200 242 L 212 234 L 224 242 Z" fill="#fffdf7" stroke="#8a6b2f" stroke-width="1.4" opacity="1.0"/>
+<rect x="344" y="262" width="44" height="28" fill="#fffdf7" stroke="#23201b" stroke-width="1.5"/>
+<rect x="354" y="252" width="24" height="10" fill="#fffdf7" stroke="#23201b" stroke-width="1.3"/>
+<rect x="350" y="270" width="5" height="7" fill="#e6eef1" stroke="#23201b" stroke-width="0.6"/>
+<rect x="360" y="270" width="5" height="7" fill="#e6eef1" stroke="#23201b" stroke-width="0.6"/>
+<rect x="370" y="270" width="5" height="7" fill="#e6eef1" stroke="#23201b" stroke-width="0.6"/>
+<rect x="380" y="270" width="5" height="7" fill="#e6eef1" stroke="#23201b" stroke-width="0.6"/>
+<path d="M 466 290 L 498 290 L 494 278 L 490 278 L 490 268 L 486 268 L 486 258 L 482 258 L 482 248 L 478 248 L 478 238 L 474 238 L 474 248 L 470 248 L 470 258 L 466 258 L 466 268 L 462 268 L 462 278 L 458 278 Z" fill="#fffdf7" stroke="#23201b" stroke-width="1.4" opacity="1.0"/>
+<line x1="454" y1="278" x2="510" y2="278" stroke="#23201b" stroke-width="1.2" opacity="1.0"/>
+<line x1="458" y1="268" x2="506" y2="268" stroke="#23201b" stroke-width="1.2" opacity="1.0"/>
+<line x1="462" y1="258" x2="502" y2="258" stroke="#23201b" stroke-width="1.2" opacity="1.0"/>
+<line x1="466" y1="248" x2="498" y2="248" stroke="#23201b" stroke-width="1.2" opacity="1.0"/>
+<circle cx="560" cy="232" r="9" fill="#fbf8ee" stroke="#8a6b2f" stroke-width="1.2" opacity="1.0"/>
+<path d="M 64 290 Q 90 287 116 290 T 168 290 T 220 290 T 272 290 T 324 290 T 376 290 T 428 290 T 480 290 T 532 290 T 584 290 T 624 290" fill="none" stroke="#6aa3b8" stroke-width="1.1" opacity="0.6"/>
+<rect x="64" y="302" width="172" height="104" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="76" y="330" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="18" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1989-09-21</text>
+<text x="76" y="352" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">建成 · 试营业</text>
+<text x="76" y="372" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.0" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">首日入园 &gt;3000 人</text>
+<text x="76" y="387" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.0" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">吴学谦当天视察</text>
+<text x="76" y="402" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.0" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">创新图文志 / 粤旅游卷</text>
+<rect x="248" y="302" width="172" height="104" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="260" y="330" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="18" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1989-10-01</text>
+<text x="260" y="352" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">国庆开放</text>
+<text x="260" y="372" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.0" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">首日 3 万人</text>
+<text x="260" y="387" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.0" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">深南大道封一半车道停车</text>
+<text x="260" y="402" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.0" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">南山区志</text>
+<rect x="432" y="302" width="172" height="104" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="444" y="330" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="18" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1989-11-22</text>
+<text x="444" y="352" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">正式开业</text>
+<text x="444" y="372" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.0" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">深圳旅游洽谈会</text>
+<text x="444" y="387" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.0" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">开幕典礼</text>
+<text x="444" y="402" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.0" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">粤旅游卷 / 创新图文志</text>
+<text x="64" y="426" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.6" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">只写月份：9 月（粤旅游卷） · 10 月（南山区志） · 11 月（市志·经济管理卷）</text>
+<text x="64" y="446" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">长城砖：600 余万 / 650 余万块（两说）· 陶塑小人 1 万 / 65,000 个</text>
+<text x="64" y="470" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.8" fill="#a83a32" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">9-21→10-1＝10 天 · 9-21→11-22＝62 天 · 9-21→12-31＝102 天</text>
+<rect x="664" y="164" width="492" height="150" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="684" y="192" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">二、数字：三个景点数，五个面积口径</text>
+<rect x="684" y="202" width="144" height="56" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="696" y="234" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="23" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">82 个</text>
+<text x="696" y="252" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">景点（南山区志）</text>
+<rect x="842" y="202" width="144" height="56" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="854" y="234" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="23" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">81 个</text>
+<text x="854" y="252" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">景点（深圳年鉴 2012）</text>
+<rect x="1000" y="202" width="144" height="56" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="1012" y="234" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="23" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">80 个</text>
+<text x="1012" y="252" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">景点（南山区志·旅游章）</text>
+<text x="684" y="278" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.7" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">面积：31.5 / 30 / 32 / 33 / 34.6 万㎡（五说）</text>
+<text x="684" y="294" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.7" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">投资：8000 万元 vs 1 亿元（另有 1 亿港元说）</text>
+<text x="684" y="310" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.7" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">年游客量：75 万（市志基础） vs 首年 300 万（深圳故事）</text>
+<rect x="664" y="326" width="492" height="168" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="684" y="354" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">三、账本：收回投资，五种说法</text>
+<rect x="684" y="366" width="86" height="30" rx="5" fill="#fbf8ee" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="727" y="386" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">当年</text>
+<rect x="778" y="366" width="86" height="30" rx="5" fill="#fbf8ee" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="821" y="386" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">一年</text>
+<rect x="872" y="366" width="86" height="30" rx="5" fill="#fbf8ee" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="915" y="386" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">一年多</text>
+<rect x="966" y="366" width="86" height="30" rx="5" fill="#fbf8ee" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="1009" y="386" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">一年半</text>
+<rect x="1060" y="366" width="86" height="30" rx="5" fill="#fbf8ee" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="1103" y="386" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">不到两年</text>
+<text x="684" y="418" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.7" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1989 年营收 2677 万元 ÷ 100 多万人次 ≈ 26.8 元/人次</text>
+<text x="684" y="438" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.7" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1989 门票：甲 60/80 港元 · 乙 15/20 元；1997-07 并轨 70/80 元</text>
+<text x="684" y="458" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.7" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1991-10-01 民俗村开业 · 2003-01-01 两园合一</text>
+<text x="684" y="478" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.7" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1997-09-10 华侨城 A（000069）上市 · 1998-12 通过 ISO 9002</text>
+<rect x="44" y="510" width="1112" height="230" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="538" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="13.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">四、时间线：从荒坡上的微缩中国，到今天</text>
+<line x1="86" y1="606" x2="1124" y2="606" stroke="#23201b" stroke-width="1.4" opacity="0.75"/>
+<circle cx="100" cy="606" r="4.5" fill="#f6f2e6" stroke="#23201b" stroke-width="2" opacity="1.0"/>
+<text x="100" y="594" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1987-09</text>
+<text x="100" y="628" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">动工</text>
+<circle cx="245" cy="606" r="4.5" fill="#e6eef1" stroke="#2f6f8f" stroke-width="2" opacity="1.0"/>
+<text x="245" y="594" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1989-09-21</text>
+<text x="245" y="628" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#2f6f8f" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">试营业</text>
+<text x="245" y="642" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.8" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">首日 &gt;3000 人</text>
+<circle cx="390" cy="606" r="4.5" fill="#e6eef1" stroke="#2f6f8f" stroke-width="2" opacity="1.0"/>
+<text x="390" y="594" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1989-10-01</text>
+<text x="390" y="628" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#2f6f8f" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">国庆开放</text>
+<text x="390" y="642" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.8" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">首日 3 万人</text>
+<circle cx="535" cy="606" r="4.5" fill="#e6eef1" stroke="#2f6f8f" stroke-width="2" opacity="1.0"/>
+<text x="535" y="594" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1989-11-22</text>
+<text x="535" y="628" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#2f6f8f" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">正式开幕</text>
+<text x="535" y="642" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.8" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">旅游洽谈会</text>
+<circle cx="680" cy="606" r="4.5" fill="#f6f2e6" stroke="#23201b" stroke-width="2" opacity="1.0"/>
+<text x="680" y="594" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1991-10-01</text>
+<text x="680" y="628" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">民俗村开业</text>
+<circle cx="825" cy="606" r="4.5" fill="#f6f2e6" stroke="#23201b" stroke-width="2" opacity="1.0"/>
+<text x="825" y="594" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1997-09-10</text>
+<text x="825" y="628" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">华侨城 A 上市</text>
+<circle cx="970" cy="606" r="4.5" fill="#f6f2e6" stroke="#23201b" stroke-width="2" opacity="1.0"/>
+<text x="970" y="594" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">2003-01-01</text>
+<text x="970" y="628" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">两园合一</text>
+<circle cx="1115" cy="606" r="5.5" fill="#a83a32" stroke="#a83a32" stroke-width="2" opacity="1.0"/>
+<text x="1115" y="594" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#a83a32" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">2026-12-21</text>
+<text x="1115" y="628" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#a83a32" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">今天</text>
+<text x="1115" y="642" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.8" fill="#a83a32" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">本鱼写这篇</text>
+<rect x="64" y="672" width="344" height="54" rx="5" fill="#fbf8ee" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="78" y="698" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="19" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">13,605 天</text>
+<text x="78" y="716" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.0" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1989-09-21 → 今天（约 37 年 3 个月）</text>
+<rect x="424" y="672" width="344" height="54" rx="5" fill="#fbf8ee" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="438" y="698" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="19" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">730 天</text>
+<text x="438" y="716" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.0" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1989-10-01 → 1991-10-01（正好两年）</text>
+<rect x="792" y="672" width="344" height="54" rx="5" fill="#fbf8ee" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="806" y="698" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="19" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">102 天</text>
+<text x="806" y="716" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.0" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">9-21→12-31（含首尾）· 约 9,804 人/天</text>
+<text x="52" y="764" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">本鱼算的：34.6 ÷ 30 万㎡＝+15.3% · 2677 万 ÷ 1 亿＝26.8% · 15 元 ÷ 0.2 元＝75 倍</text>
+<text x="1148" y="764" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.2" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">来源：南山区志 / 深圳市志 / 广东省志·旅游卷 / 深圳年鉴 / 南山年鉴 / 深圳创新图文志 / 深圳故事</text>
+</svg>

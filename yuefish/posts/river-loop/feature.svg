@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="24" y="24" width="1152" height="752" rx="0" fill="none" stroke="#cfc7b4" stroke-width="1" opacity="1.0"/>
+<text x="52" y="60" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="12.5" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">深圳 · 深圳河 · 落马洲河套</text>
+<text x="52" y="104" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="34" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">一条界河裁了一个弯</text>
+<text x="52" y="132" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="11.5" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">多出 87 公顷，后来叫河套深港科技创新合作区</text>
+<text x="1148" y="92" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="42" fill="#8a6b2f" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">87 公顷</text>
+<text x="1148" y="118" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="14" fill="#23201b" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">= 0.87 km²</text>
+<text x="1148" y="140" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">占合作区 3.89 km² 的 22.4%</text>
+<line x1="52" y1="154" x2="1148" y2="154" stroke="#d9d0bc" stroke-width="1" opacity="0.9"/>
+<rect x="44" y="166" width="560" height="388" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="194" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">一、1997 年一期：两段裁弯取直（示意，不按比例）</text>
+<rect x="60" y="204" width="528" height="236" rx="5" fill="#fbf8ee" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="72" y="222" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.5" fill="#7c7364" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">福田（深圳侧）</text>
+<text x="572" y="432" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.5" fill="#7c7364" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">香港（落马洲）</text>
+<rect x="78" y="232" width="172" height="50" rx="0" fill="#eef5f7" stroke="#2f6f8f" stroke-width="1" opacity="1.0"/>
+<text x="88" y="251" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">福田保税区</text>
+<text x="88" y="269" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1.35 km²</text>
+<rect x="262" y="232" width="190" height="50" rx="0" fill="#eef5f7" stroke="#2f6f8f" stroke-width="1" opacity="1.0"/>
+<text x="272" y="251" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.8" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">皇岗口岸片区</text>
+<text x="272" y="269" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1.67 km²</text>
+<line x1="78" y1="290" x2="452" y2="290" stroke="#2f6f8f" stroke-width="1.2" opacity="0.8"/>
+<line x1="78" y1="290" x2="78" y2="284" stroke="#2f6f8f" stroke-width="1.2" opacity="0.8"/>
+<line x1="452" y1="290" x2="452" y2="284" stroke="#2f6f8f" stroke-width="1.2" opacity="0.8"/>
+<text x="265" y="305" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.6" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">深圳园区 3.02 km²（1.35 + 1.67）</text>
+<path d="M 84 320 L 158 320 L 166 350 L 152 370 L 96 376 L 82 350 Z" fill="#e3eedc" stroke="#4f8a5b" stroke-width="1.2" opacity="0.95"/>
+<text x="94" y="341" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.4" fill="#4f8a5b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">河套湿地</text>
+<text x="94" y="357" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.4" fill="#4f8a5b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">123.8 公顷</text>
+<path d="M 520 326 C 440 326 390 356 310 356 C 240 356 180 362 80 384" fill="none" stroke="#2f6f8f" stroke-width="3.4" opacity="0.95"/>
+<path d="M 430 334 C 430 390 380 420 310 420 C 240 420 200 405 170 372 C 220 364 260 356 310 356 C 360 356 400 345 430 334 Z" fill="#f2e2bd" stroke="#8a6b2f" stroke-width="1.2" opacity="0.9"/>
+<path d="M 430 334 C 430 390 380 420 310 420 C 240 420 200 405 170 372" fill="none" stroke="#2f6f8f" stroke-width="2.2" opacity="0.6" stroke-dasharray="5 4"/>
+<text x="300" y="390" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.2" fill="#8a6b2f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">落马洲河套</text>
+<text x="300" y="407" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.0" fill="#8a6b2f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">87 公顷 = 0.87 km²</text>
+<line x1="500" y1="316" x2="470" y2="330" stroke="#7c7364" stroke-width="0.9" opacity="1.0"/>
+<text x="504" y="314" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.8" fill="#2f6f8f" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">新河道（1997）</text>
+<line x1="76" y1="408" x2="168" y2="398" stroke="#7c7364" stroke-width="0.9" opacity="1.0"/>
+<text x="72" y="412" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">旧河道（裁掉）</text>
+<text x="572" y="222" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.4" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">示意，不按比例</text>
+<text x="60" y="462" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1997-04-18 一期竣工：治理 3.2 km，耗资 2.79 亿港元，比 2 年合同期早 31 天。</text>
+<text x="60" y="482" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.0" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">落马洲段裁弯：新、旧河道在皇岗-落马洲口岸东侧回合，围出约 87 公顷；主要纳入香港边界禁区。</text>
+<text x="60" y="502" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.0" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">87 公顷 = 870,000 m²；深港各付一半 → 一期每家 1.395 亿港元；后来这块地成了香港园区。</text>
+<text x="60" y="522" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.0" fill="#4f8a5b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">福田区志另记：深圳河在福田的出海口有「河套区域」123.8 公顷，属生态保护湿地，不适宜开发利用。</text>
+<text x="60" y="542" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.0" fill="#8a6b2f" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">两个「河套」差 36.8 公顷（123.8 比 87 多 42.3%）；是不是同一旧河弯的两岸，志书没连起来写。</text>
+<rect x="620" y="166" width="536" height="388" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="640" y="194" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">二、面积账：87、123.8、3.02、3.89</text>
+<rect x="640" y="210" width="250" height="88" rx="5" fill="#fbf7ea" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<rect x="640" y="210" width="5" height="88" rx="0" fill="#8a6b2f" stroke="#8a6b2f" stroke-width="0" opacity="1.0"/>
+<text x="656" y="242" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="21" fill="#8a6b2f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">87 公顷</text>
+<text x="656" y="262" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.9" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">0.87 km² · 落马洲河套（香港园区）</text>
+<text x="656" y="280" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.7" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">占 3.89 km² 的 22.4%</text>
+<rect x="904" y="210" width="252" height="88" rx="5" fill="#f2f7ef" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<rect x="904" y="210" width="5" height="88" rx="0" fill="#4f8a5b" stroke="#4f8a5b" stroke-width="0" opacity="1.0"/>
+<text x="920" y="242" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="21" fill="#4f8a5b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">123.8 公顷</text>
+<text x="920" y="262" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.9" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1.238 km² · 福田辖区河套湿地</text>
+<text x="920" y="280" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.7" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">比 87 多 36.8 公顷（+42.3%）</text>
+<rect x="640" y="310" width="250" height="96" rx="5" fill="#eef5f7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<rect x="640" y="310" width="5" height="96" rx="0" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0" opacity="1.0"/>
+<text x="656" y="342" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="21" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">3.02 km²</text>
+<text x="656" y="362" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.9" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">深圳园区 = 福田保税区 1.35</text>
+<text x="656" y="377" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.9" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">+ 皇岗口岸片区 1.67</text>
+<text x="656" y="395" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.7" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">占 3.89 km² 的 77.6%</text>
+<rect x="904" y="310" width="252" height="96" rx="5" fill="#f6f2e6" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<rect x="904" y="310" width="5" height="96" rx="0" fill="#23201b" stroke="#23201b" stroke-width="0" opacity="1.0"/>
+<text x="920" y="342" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="21" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">3.89 km²</text>
+<text x="920" y="362" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.9" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">合作区（国发〔2023〕12 号）</text>
+<text x="920" y="377" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.9" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">= 0.87 + 3.02</text>
+<text x="920" y="395" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.7" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">2019 年鉴写「约 4 平方千米」</text>
+<text x="640" y="432" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="10.0" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">合作区 3.89 km² 的构成</text>
+<rect x="640" y="442" width="172.133676092545" height="34" rx="0" fill="#2f6f8f" stroke="#ffffff" stroke-width="1" opacity="1.0"/>
+<rect x="812.133676092545" y="442" width="212.9357326478149" height="34" rx="0" fill="#6aa3b8" stroke="#ffffff" stroke-width="1" opacity="1.0"/>
+<rect x="1025.06940874036" y="442" width="110.9305912596401" height="34" rx="0" fill="#8a6b2f" stroke="#ffffff" stroke-width="1" opacity="1.0"/>
+<text x="726.0668380462726" y="463" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.2" fill="#ffffff" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">福田保税区 1.35</text>
+<text x="918.6015424164524" y="463" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.2" fill="#ffffff" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">皇岗口岸 1.67</text>
+<text x="1080.53470437018" y="463" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.2" fill="#ffffff" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">香港 0.87</text>
+<text x="726.0668380462726" y="492" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="7.8" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">占 3.02 的 44.7%</text>
+<text x="918.6015424164524" y="492" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="7.8" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">占 3.02 的 55.3%</text>
+<text x="1080.53470437018" y="492" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="7.8" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">占 3.89 的 22.4%</text>
+<text x="640" y="520" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">2019 年鉴：0.87 + 约 3 = 3.87，四舍五入到「约 4 平方千米」；2023 年精确成 3.89。</text>
+<text x="640" y="538" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">2019-02-18 大湾区纲要：支持落马洲河套港深创新及科技园和毗邻的深方科创园区建设。</text>
+<rect x="44" y="566" width="1112" height="186" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="594" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">三、时间轴：1995—2026，从一期到条例</text>
+<line x1="64" y1="656" x2="1136" y2="656" stroke="#b8ad97" stroke-width="1.4" opacity="1.0"/>
+<circle cx="90" cy="656" r="4.2" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="1" opacity="1.0"/>
+<line x1="90" y1="650" x2="90" y2="640" stroke="#2f6f8f" stroke-width="1.0" opacity="0.7"/>
+<text x="90" y="606" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.8" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1995-05-19</text>
+<text x="90" y="624" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.4" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">一期开工｜2.79 亿港元</text>
+<circle cx="215" cy="656" r="4.2" fill="#8a6b2f" stroke="#8a6b2f" stroke-width="1" opacity="1.0"/>
+<line x1="215" y1="662" x2="215" y2="674" stroke="#8a6b2f" stroke-width="1.0" opacity="0.7"/>
+<text x="215" y="690" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.8" fill="#8a6b2f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1997-04-18</text>
+<text x="215" y="708" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.4" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">一期竣工｜3.2 km｜早 31 天</text>
+<circle cx="340" cy="656" r="4.2" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="1" opacity="1.0"/>
+<line x1="340" y1="650" x2="340" y2="640" stroke="#2f6f8f" stroke-width="1.0" opacity="0.7"/>
+<text x="340" y="606" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.8" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">2002-07</text>
+<text x="340" y="624" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.4" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">三期全线动工｜7.2 亿港元</text>
+<circle cx="465" cy="656" r="4.2" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="1" opacity="1.0"/>
+<line x1="465" y1="662" x2="465" y2="674" stroke="#2f6f8f" stroke-width="1.0" opacity="0.7"/>
+<text x="465" y="690" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.8" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">2007-04-24</text>
+<text x="465" y="708" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.4" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">三期完工庆典｜历时 11 年</text>
+<circle cx="590" cy="656" r="4.2" fill="#4f8a5b" stroke="#4f8a5b" stroke-width="1" opacity="1.0"/>
+<line x1="590" y1="650" x2="590" y2="640" stroke="#4f8a5b" stroke-width="1.0" opacity="0.7"/>
+<text x="590" y="606" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.8" fill="#4f8a5b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">2007-12</text>
+<text x="590" y="624" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.4" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">专责小组｜共同研究河套</text>
+<circle cx="715" cy="656" r="4.2" fill="#4f8a5b" stroke="#4f8a5b" stroke-width="1" opacity="1.0"/>
+<line x1="715" y1="662" x2="715" y2="674" stroke="#4f8a5b" stroke-width="1.0" opacity="0.7"/>
+<text x="715" y="690" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.8" fill="#4f8a5b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">2017-01-03</text>
+<text x="715" y="708" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.4" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">合作备忘录｜香港园区 0.87</text>
+<circle cx="840" cy="656" r="4.2" fill="#4f8a5b" stroke="#4f8a5b" stroke-width="1" opacity="1.0"/>
+<line x1="840" y1="650" x2="840" y2="640" stroke="#4f8a5b" stroke-width="1.0" opacity="0.7"/>
+<text x="840" y="606" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.8" fill="#4f8a5b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">2017-12</text>
+<text x="840" y="624" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.4" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">四期完工｜前后 35 年</text>
+<circle cx="965" cy="656" r="4.2" fill="#23201b" stroke="#23201b" stroke-width="1" opacity="1.0"/>
+<line x1="965" y1="662" x2="965" y2="674" stroke="#23201b" stroke-width="1.0" opacity="0.7"/>
+<text x="965" y="690" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.8" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">2023-08-08</text>
+<text x="965" y="708" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.4" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">国发 12 号｜合作区 3.89 km²</text>
+<circle cx="1090" cy="656" r="4.2" fill="#a83a32" stroke="#a83a32" stroke-width="1" opacity="1.0"/>
+<line x1="1090" y1="650" x2="1090" y2="640" stroke="#a83a32" stroke-width="1.0" opacity="0.7"/>
+<text x="1090" y="606" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="9.8" fill="#a83a32" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">2025-12-26</text>
+<text x="1090" y="624" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.4" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">条例通过｜2026-03-01 施行</text>
+<text x="640" y="742" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="8.6" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">1997-04-18 → 2026-03-01 = 10,544 天 ≈ 28.9 年；1997-04-18 → 2026-12-21 = 10,839 天 ≈ 29.7 年</text>
+<text x="52" y="774" font-family="Noto Sans CJK SC, Droid Sans Fallback, sans-serif" font-size="7.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">出处：深圳市志（基础建设卷 / 改革开放卷）、深圳市福田区志、深圳年鉴 2007 / 2008 / 2019、执政深圳 2013 / 2017、国发〔2023〕12 号、深圳政府在线、粤港澳大湾区发展规划纲要。</text>
+</svg>

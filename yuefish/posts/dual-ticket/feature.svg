@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="24" y="24" width="1152" height="752" rx="0" fill="none" stroke="#cfc7b4" stroke-width="1" opacity="1.0"/>
+<text x="52" y="56" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">深圳 · 华侨城 · 门票 · 1989—1997</text>
+<text x="52" y="100" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">甲种六十港元，乙种十五元</text>
+<text x="52" y="128" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">同一座园子，两套价目表：一套企业自定、收港元；一套政府定价、收人民币</text>
+<text x="1148" y="88" font-family="Songti SC, STSong, Georgia, serif" font-size="42" fill="#8a6b2f" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">2,778 天</text>
+<text x="1148" y="114" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#23201b" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">1989-11-22 → 1997-07-01</text>
+<text x="1148" y="136" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">两个价目表并成一张</text>
+<line x1="52" y1="150" x2="1148" y2="150" stroke="#d9d0bc" stroke-width="1" opacity="0.9"/>
+<rect x="44" y="164" width="560" height="270" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="192" font-family="Songti SC, STSong, Georgia, serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">一、两张票，两套定价权</text>
+<rect x="64" y="192" width="240" height="118" rx="6" fill="#fbf8ee" stroke="#8a6b2f" stroke-width="1.6" opacity="1.0"/>
+<circle cx="278" cy="200" r="6" fill="#f6f2e6" stroke="none"/>
+<circle cx="278" cy="302" r="6" fill="#f6f2e6" stroke="none"/>
+<line x1="278" y1="202" x2="278" y2="300" stroke="#8a6b2f" stroke-width="1" opacity="0.7" stroke-dasharray="4 4"/>
+<text x="78" y="214" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#8a6b2f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">甲种票</text>
+<text x="78" y="244" font-family="Songti SC, STSong, Georgia, serif" font-size="23" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">60 / 80 港元</text>
+<text x="78" y="261" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">平日 / 节假日</text>
+<text x="78" y="278" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">港澳台及外国游客</text>
+<text x="78" y="291" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">企业自定 · 报市价格主管部门备案</text>
+<text x="78" y="304" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1989-11 锦绣中华</text>
+<rect x="320" y="192" width="240" height="118" rx="6" fill="#fbf8ee" stroke="#2f6f8f" stroke-width="1.6" opacity="1.0"/>
+<circle cx="534" cy="200" r="6" fill="#f6f2e6" stroke="none"/>
+<circle cx="534" cy="302" r="6" fill="#f6f2e6" stroke="none"/>
+<line x1="534" y1="202" x2="534" y2="300" stroke="#2f6f8f" stroke-width="1" opacity="0.7" stroke-dasharray="4 4"/>
+<text x="334" y="214" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">乙种票</text>
+<text x="334" y="244" font-family="Songti SC, STSong, Georgia, serif" font-size="23" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">15 / 20 元</text>
+<text x="334" y="261" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">平日 / 节假日</text>
+<text x="334" y="278" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">国内游客</text>
+<text x="334" y="291" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">政府定价</text>
+<text x="334" y="304" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1989-11 锦绣中华</text>
+<text x="64" y="330" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1990 仙湖植物园：国内 2 元 · 港澳台及外国 5 港元</text>
+<text x="64" y="350" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1991 民俗村 20/25 元 · 1994 野生动物园 50/60 元</text>
+<text x="64" y="370" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1995 世界之窗 80/90 元（均为乙种票，甲种由企业自定）</text>
+<text x="64" y="396" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#a83a32" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">差别不止两个数字：定价权、币种、身份，都在票面上。</text>
+<text x="64" y="420" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">甲种：报备案  ·  乙种：政府定价</text>
+<rect x="624" y="164" width="532" height="270" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="644" y="192" font-family="Songti SC, STSong, Georgia, serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">二、并轨：1997 年 7 月</text>
+<rect x="644" y="204" width="240" height="104" rx="6" fill="#f4f8f9" stroke="#2f6f8f" stroke-width="1.8" opacity="1.0"/>
+<circle cx="858" cy="212" r="6" fill="#f6f2e6" stroke="none"/>
+<circle cx="858" cy="300" r="6" fill="#f6f2e6" stroke="none"/>
+<line x1="858" y1="214" x2="858" y2="298" stroke="#2f6f8f" stroke-width="1" opacity="0.7" stroke-dasharray="4 4"/>
+<text x="658" y="228" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">并轨后门票</text>
+<text x="658" y="262" font-family="Songti SC, STSong, Georgia, serif" font-size="25" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">70 / 80 元</text>
+<text x="658" y="280" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">平日 / 节假日</text>
+<text x="658" y="296" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">统一由市价格主管部门制定</text>
+<text x="904" y="222" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1996-08-15  深圳发文</text>
+<text x="904" y="242" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1996-12-31  国家计委 2992 号</text>
+<text x="904" y="262" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1997-01-01  施行（五类价费）</text>
+<text x="904" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#a83a32" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1997-07      门票真的并轨</text>
+<text x="904" y="302" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">139 天 + 181 天 = 320 天</text>
+<text x="644" y="332" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">锦绣中华</text>
+<text x="760" y="332" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">15 → 70 元</text>
+<text x="880" y="332" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">4.67 倍</text>
+<text x="644" y="351" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">民俗村</text>
+<text x="760" y="351" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">20 → 70 元</text>
+<text x="880" y="351" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">3.5 倍</text>
+<text x="644" y="370" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">世界之窗</text>
+<text x="760" y="370" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">80 → 100 元</text>
+<text x="880" y="370" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1.25 倍</text>
+<text x="644" y="389" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">野生动物园</text>
+<text x="760" y="389" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">80 → 80 元</text>
+<text x="880" y="389" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7c7364" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">不变</text>
+<line x1="644" y1="404" x2="1136" y2="404" stroke="#d9d0bc" stroke-width="1" opacity="0.8"/>
+<text x="644" y="416" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">节假日乙种票：80/20→4 倍、80/25→3.2 倍、110/90→1.22 倍</text>
+<text x="644" y="429" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">港元硬折人民币：60 港元≈64.3 元 → 70 元（+8.8%）；80 港元≈85.8 元 → 80 元（−6.7%）</text>
+<rect x="44" y="450" width="560" height="170" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="478" font-family="Songti SC, STSong, Georgia, serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">三、并轨之前，先松动的缝</text>
+<text x="64" y="506" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1990：外国人 vs 华侨、港澳台同胞，旅游报价先并轨</text>
+<text x="64" y="528" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1992：在华外国文教专家买门票，与中国公民同一标准</text>
+<text x="64" y="550" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1993-12-06：国家计委调整国家级特殊参观点甲种门票（2412 号）</text>
+<text x="64" y="572" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1995-07-31：广东转发国家通知——一律人民币标价，不得再设中外两种价</text>
+<text x="64" y="596" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#a83a32" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">「对已存在的中外两种价格（尤其是参观游览点门票）……实行并轨，做到内外同价」</text>
+<text x="64" y="614" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">先并的是境外客人内部，再并的是中外。</text>
+<rect x="624" y="450" width="532" height="170" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="644" y="478" font-family="Songti SC, STSong, Georgia, serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">四、账本与日子</text>
+<rect x="644" y="492" width="226" height="48" rx="5" fill="#fbf8ee" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="654" y="515" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">2,778 天</text>
+<text x="654" y="532" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1989-11-22 → 1997-07-01</text>
+<rect x="898" y="492" width="226" height="48" rx="5" fill="#fbf8ee" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="908" y="515" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">320 天</text>
+<text x="908" y="532" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1996-08-15 → 1997-07-01</text>
+<rect x="644" y="550" width="226" height="48" rx="5" fill="#fbf8ee" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="654" y="573" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">10,765 天</text>
+<text x="654" y="590" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1997-07-01 → 2026-12-21</text>
+<rect x="898" y="550" width="226" height="48" rx="5" fill="#fbf8ee" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="908" y="573" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">7,282 天</text>
+<text x="908" y="590" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1996-12-31 → 2016-12-08</text>
+<text x="644" y="612" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">通知比它管的事多活约 19 年 11 个月（到 2016 年 12 月失效目录）</text>
+<rect x="44" y="636" width="1112" height="120" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="13.0" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">五、时间线：从两张票，到一张票，再到一份失效目录</text>
+<line x1="92" y1="704" x2="1124" y2="704" stroke="#23201b" stroke-width="1.4" opacity="0.75"/>
+<circle cx="110" cy="704" r="4.5" fill="#f6f2e6" stroke="#23201b" stroke-width="2" opacity="1.0"/>
+<text x="110" y="692" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1989-11</text>
+<text x="110" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">锦绣中华</text>
+<text x="110" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">甲 60/80 港元 · 乙 15/20 元</text>
+<circle cx="310" cy="704" r="4.5" fill="#f6f2e6" stroke="#23201b" stroke-width="2" opacity="1.0"/>
+<text x="310" y="692" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1995-07-31</text>
+<text x="310" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">广东转发</text>
+<text x="310" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">清理中外两种价 · 内外同价</text>
+<circle cx="510" cy="704" r="5.5" fill="#e6eef1" stroke="#2f6f8f" stroke-width="2" opacity="1.0"/>
+<text x="510" y="692" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1996-08-15</text>
+<text x="510" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#2f6f8f" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">深圳发文</text>
+<text x="510" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">逐步实行国民待遇</text>
+<circle cx="710" cy="704" r="4.5" fill="#f6f2e6" stroke="#23201b" stroke-width="2" opacity="1.0"/>
+<text x="710" y="692" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1996-12-31</text>
+<text x="710" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">国家计委</text>
+<text x="710" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">计价费〔1996〕2992 号</text>
+<circle cx="910" cy="704" r="5.5" fill="#e6eef1" stroke="#2f6f8f" stroke-width="2" opacity="1.0"/>
+<text x="910" y="692" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1997-07</text>
+<text x="910" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#2f6f8f" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">门票并轨</text>
+<text x="910" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">70/80 · 100/110 · 80/90 元</text>
+<circle cx="1100" cy="704" r="5.5" fill="#a83a32" stroke="#a83a32" stroke-width="2" opacity="1.0"/>
+<text x="1100" y="692" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#a83a32" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">2016-12</text>
+<text x="1100" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#a83a32" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">目录失效</text>
+<text x="1100" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a83a32" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">1996 年通知列第 334 项</text>
+<text x="52" y="776" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">本鱼算的：70 ÷ 15＝4.67 倍 · 100 港元＝107.23 元 · 60 港元≈64.3 元</text>
+<text x="1148" y="776" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">来源：深圳市志 / 广东省志·旅游卷 / 深圳年鉴 / 国家发展改革委 2016 失效目录</text>
+</svg>
