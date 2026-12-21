@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="24" y="24" width="1152" height="752" rx="0" fill="none" stroke="#cfc7b4" stroke-width="1" opacity="1.0"/>
+<text x="52" y="56" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">深圳 · 罗湖 · 笋岗 · 三趟快车 · 1962—2010</text>
+<text x="52" y="99" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">三趟快车，三座城，差了 266 天还是 8 年</text>
+<text x="52" y="127" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">621 → 751 · 湖北江岸 / 上海新龙华 / 河南郑州北 · 首趟 1962-03-20 零时</text>
+<text x="1148" y="80" font-family="Songti SC, STSong, Georgia, serif" font-size="24" fill="#8a6b2f" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">41,100 多列</text>
+<text x="1148" y="103" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">1962-03-20 → 2010-06-16</text>
+<text x="1148" y="124" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">48.24 年 / 17,620 天</text>
+<line x1="52" y1="146" x2="1148" y2="146" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<rect x="44" y="156" width="552" height="296" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">一、三趟车，三座城（车次 → 始发）</text>
+<text x="64" y="202" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">志书：海关卷 /79 · 罗湖志 /304 · 交通卷 /106</text>
+<rect x="64" y="214" width="52" height="26" rx="4" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="1.4"/>
+<rect x="96" y="208" width="18" height="8" rx="2" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="1.2"/>
+<rect x="68" y="207" width="9" height="8" rx="1" fill="#2f6f8f" stroke="none"/>
+<rect x="102" y="218" width="9" height="9" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1"/>
+<circle cx="75" cy="241" r="4.2" fill="#fffdf7" stroke="#23201b" stroke-width="1.2"/>
+<circle cx="88" cy="241" r="4.2" fill="#fffdf7" stroke="#23201b" stroke-width="1.2"/>
+<circle cx="104" cy="241" r="4.2" fill="#fffdf7" stroke="#23201b" stroke-width="1.2"/>
+<rect x="124" y="216" width="44" height="22" rx="2" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1.2"/>
+<rect x="129" y="221" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<rect x="141" y="221" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<rect x="153" y="221" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<circle cx="135" cy="240" r="3.6" fill="#fffdf7" stroke="#23201b" stroke-width="1.0"/>
+<circle cx="157" cy="240" r="3.6" fill="#fffdf7" stroke="#23201b" stroke-width="1.0"/>
+<line x1="168" y1="229" x2="174" y2="229" stroke="#2f6f8f" stroke-width="1.2" opacity="1.0"/>
+<rect x="174" y="216" width="44" height="22" rx="2" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1.2"/>
+<rect x="179" y="221" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<rect x="191" y="221" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<rect x="203" y="221" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<circle cx="185" cy="240" r="3.6" fill="#fffdf7" stroke="#23201b" stroke-width="1.0"/>
+<circle cx="207" cy="240" r="3.6" fill="#fffdf7" stroke="#23201b" stroke-width="1.0"/>
+<line x1="218" y1="229" x2="224" y2="229" stroke="#2f6f8f" stroke-width="1.2" opacity="1.0"/>
+<rect x="224" y="216" width="44" height="22" rx="2" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1.2"/>
+<rect x="229" y="221" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<rect x="241" y="221" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<rect x="253" y="221" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<circle cx="235" cy="240" r="3.6" fill="#fffdf7" stroke="#23201b" stroke-width="1.0"/>
+<circle cx="257" cy="240" r="3.6" fill="#fffdf7" stroke="#23201b" stroke-width="1.0"/>
+<line x1="116" y1="229" x2="124" y2="229" stroke="#2f6f8f" stroke-width="1.2" opacity="1.0"/>
+<line x1="276" y1="228" x2="292" y2="228" stroke="#2f6f8f" stroke-width="1.4" opacity="1.0"/>
+<path d="M 292 222 L 302 228 L 292 234 Z" fill="#2f6f8f"/>
+<text x="326" y="220" font-family="Songti SC, STSong, Georgia, serif" font-size="15.5" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">751 · 湖北江岸（今武汉）</text>
+<text x="326" y="238" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">首趟 621 改号；单日江岸、双日长沙北</text>
+<text x="326" y="255" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#9a3d2f" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">2004 长沙东 751 停运</text>
+<rect x="64" y="284" width="52" height="26" rx="4" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="1.4"/>
+<rect x="96" y="278" width="18" height="8" rx="2" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="1.2"/>
+<rect x="68" y="277" width="9" height="8" rx="1" fill="#2f6f8f" stroke="none"/>
+<rect x="102" y="288" width="9" height="9" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1"/>
+<circle cx="75" cy="311" r="4.2" fill="#fffdf7" stroke="#23201b" stroke-width="1.2"/>
+<circle cx="88" cy="311" r="4.2" fill="#fffdf7" stroke="#23201b" stroke-width="1.2"/>
+<circle cx="104" cy="311" r="4.2" fill="#fffdf7" stroke="#23201b" stroke-width="1.2"/>
+<rect x="124" y="286" width="44" height="22" rx="2" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1.2"/>
+<rect x="129" y="291" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<rect x="141" y="291" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<rect x="153" y="291" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<circle cx="135" cy="310" r="3.6" fill="#fffdf7" stroke="#23201b" stroke-width="1.0"/>
+<circle cx="157" cy="310" r="3.6" fill="#fffdf7" stroke="#23201b" stroke-width="1.0"/>
+<line x1="168" y1="299" x2="174" y2="299" stroke="#2f6f8f" stroke-width="1.2" opacity="1.0"/>
+<rect x="174" y="286" width="44" height="22" rx="2" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1.2"/>
+<rect x="179" y="291" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<rect x="191" y="291" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<rect x="203" y="291" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<circle cx="185" cy="310" r="3.6" fill="#fffdf7" stroke="#23201b" stroke-width="1.0"/>
+<circle cx="207" cy="310" r="3.6" fill="#fffdf7" stroke="#23201b" stroke-width="1.0"/>
+<line x1="218" y1="299" x2="224" y2="299" stroke="#2f6f8f" stroke-width="1.2" opacity="1.0"/>
+<rect x="224" y="286" width="44" height="22" rx="2" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1.2"/>
+<rect x="229" y="291" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<rect x="241" y="291" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<rect x="253" y="291" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<circle cx="235" cy="310" r="3.6" fill="#fffdf7" stroke="#23201b" stroke-width="1.0"/>
+<circle cx="257" cy="310" r="3.6" fill="#fffdf7" stroke="#23201b" stroke-width="1.0"/>
+<line x1="116" y1="299" x2="124" y2="299" stroke="#2f6f8f" stroke-width="1.2" opacity="1.0"/>
+<line x1="276" y1="298" x2="292" y2="298" stroke="#2f6f8f" stroke-width="1.4" opacity="1.0"/>
+<path d="M 292 292 L 302 298 L 292 304 Z" fill="#2f6f8f"/>
+<text x="326" y="290" font-family="Songti SC, STSong, Georgia, serif" font-size="15.5" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">753 · 上海新龙华</text>
+<text x="326" y="308" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1962-12-11 增开；志书另说 1970-12</text>
+<rect x="64" y="354" width="52" height="26" rx="4" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="1.4"/>
+<rect x="96" y="348" width="18" height="8" rx="2" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="1.2"/>
+<rect x="68" y="347" width="9" height="8" rx="1" fill="#2f6f8f" stroke="none"/>
+<rect x="102" y="358" width="9" height="9" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1"/>
+<circle cx="75" cy="381" r="4.2" fill="#fffdf7" stroke="#23201b" stroke-width="1.2"/>
+<circle cx="88" cy="381" r="4.2" fill="#fffdf7" stroke="#23201b" stroke-width="1.2"/>
+<circle cx="104" cy="381" r="4.2" fill="#fffdf7" stroke="#23201b" stroke-width="1.2"/>
+<rect x="124" y="356" width="44" height="22" rx="2" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1.2"/>
+<rect x="129" y="361" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<rect x="141" y="361" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<rect x="153" y="361" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<circle cx="135" cy="380" r="3.6" fill="#fffdf7" stroke="#23201b" stroke-width="1.0"/>
+<circle cx="157" cy="380" r="3.6" fill="#fffdf7" stroke="#23201b" stroke-width="1.0"/>
+<line x1="168" y1="369" x2="174" y2="369" stroke="#2f6f8f" stroke-width="1.2" opacity="1.0"/>
+<rect x="174" y="356" width="44" height="22" rx="2" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1.2"/>
+<rect x="179" y="361" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<rect x="191" y="361" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<rect x="203" y="361" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<circle cx="185" cy="380" r="3.6" fill="#fffdf7" stroke="#23201b" stroke-width="1.0"/>
+<circle cx="207" cy="380" r="3.6" fill="#fffdf7" stroke="#23201b" stroke-width="1.0"/>
+<line x1="218" y1="369" x2="224" y2="369" stroke="#2f6f8f" stroke-width="1.2" opacity="1.0"/>
+<rect x="224" y="356" width="44" height="22" rx="2" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1.2"/>
+<rect x="229" y="361" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<rect x="241" y="361" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<rect x="253" y="361" width="8" height="8" fill="#e9f0f3" stroke="#2f6f8f" stroke-width="0.8"/>
+<circle cx="235" cy="380" r="3.6" fill="#fffdf7" stroke="#23201b" stroke-width="1.0"/>
+<circle cx="257" cy="380" r="3.6" fill="#fffdf7" stroke="#23201b" stroke-width="1.0"/>
+<line x1="116" y1="369" x2="124" y2="369" stroke="#2f6f8f" stroke-width="1.2" opacity="1.0"/>
+<line x1="276" y1="368" x2="292" y2="368" stroke="#2f6f8f" stroke-width="1.4" opacity="1.0"/>
+<path d="M 292 362 L 302 368 L 292 374 Z" fill="#2f6f8f"/>
+<text x="326" y="360" font-family="Songti SC, STSong, Georgia, serif" font-size="15.5" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">755 · 河南郑州北</text>
+<text x="326" y="378" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">2010-06-16 最后一列 82755（即 755）</text>
+<text x="64" y="414" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#9a3d2f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">人民日报导语：751 / 753 / 755 分别从上海、郑州、武汉</text>
+<text x="64" y="431" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">同篇正文与大事记站：751 武汉、753 上海、755 郑州北</text>
+<rect x="604" y="156" width="552" height="296" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="624" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">二、另外两趟：1962-12-11，还是 1970-12？</text>
+<rect x="620" y="196" width="252" height="86" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<rect x="886" y="196" width="252" height="86" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="634" y="218" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1962-12-11</text>
+<text x="634" y="236" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">深圳故事 / 人民日报海外版</text>
+<text x="634" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">753 上海 + 755 郑州</text>
+<text x="634" y="270" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">距首趟 266 天（8.7 个月）</text>
+<text x="900" y="218" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#9a3d2f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1970-12</text>
+<text x="900" y="236" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">深圳市志·改革开放卷</text>
+<text x="900" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">罗湖区志 /53 /299 同写</text>
+<text x="900" y="270" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">距首趟 3,178 天（8.7 年）</text>
+<text x="624" y="306" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">交通卷 /106、罗湖志 /304：三趟都在 1962 年</text>
+<text x="624" y="323" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">海关卷：「三趟快车」开通于 1962 年 3 月</text>
+<text x="624" y="343" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1982-03 杭州：开行 20 周年经验总结会</text>
+<text x="624" y="360" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1997-05 北京：开行 35 周年纪念表彰会</text>
+<text x="624" y="377" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1997-03-20 题词，也在 35 周年纪念日前</text>
+<text x="624" y="400" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#9a3d2f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">20 周年、35 周年都从 1962 年算</text>
+<text x="624" y="419" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">若 1970 年 12 月才开 → 1997 年只有 27 年</text>
+<text x="624" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">本鱼倾向：1970-12 是 1962-12 的笔误（无原件）</text>
+<rect x="44" y="468" width="552" height="136" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="495" font-family="Songti SC, STSong, Georgia, serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">三、停在哪个站：笋岗 → 深圳北站</text>
+<text x="64" y="516" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1962 增设笋岗站（布吉—深圳间，专营货运）</text>
+<text x="64" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1965-07-01 罗湖志：笋岗列车货运站启用</text>
+<text x="64" y="552" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1971-08-01 三趟直达笋岗；1977 改名深圳北站</text>
+<text x="64" y="570" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1983 九龙海关驻笋岗办事处 → 1991 笋岗海关</text>
+<text x="64" y="588" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#9a3d2f" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">2011-12-26 广深港高铁终到深圳北站 —— 同名，两座</text>
+<rect x="604" y="468" width="552" height="136" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="624" y="495" font-family="Songti SC, STSong, Georgia, serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">四、海关账本，和第一座出口监管仓</text>
+<text x="624" y="516" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1979 先编组、后报关 → 1988 先预报、再编组、每月集中报关</text>
+<text x="624" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1991 每旬报关 +「活口报关」窗口；2000 解决留站压车</text>
+<text x="624" y="552" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1997-03-20 题词：开好港澳三趟快车，促进港澳稳定繁荣</text>
+<text x="624" y="570" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1988-06-01 公布管理办法；09-01 笋岗 825 仓</text>
+<text x="624" y="588" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#9a3d2f" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">全国第一家出口监管仓（1995 年获「最早最大」）</text>
+<rect x="44" y="620" width="1112" height="132" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="646" font-family="Songti SC, STSong, Georgia, serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">五、48 年的账 / 本鱼算的</text>
+<text x="64" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">35 年（1997 九龙海关）：3.7 万列 · 活猪 8,700 多万头 · 活牛 520 多万头</text>
+<text x="64" y="684" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">48 年（2010 人民日报）：41,100 多列 · 活猪 9,800 多万头 · 活牛 580 多万头 · 冻肉 795 多万吨</text>
+<text x="64" y="702" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">列速：前 35 年 1,057 列/年 → 后 13 年 310 列/年；48 年总计约 852 列/年（约 2.33 列/日）</text>
+<text x="64" y="720" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">长度：南极到北极约 20,004 km ÷ 41,100 列 ≈ 每列 &gt; 487 m；3 趟/日 × 48 年 ≈ 5.3 万列，实跑约 78%</text>
+<text x="64" y="738" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#2f6f8f" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">2010-06-16 最后一列 82755（755）→ 2022-03-02 铁路援港班列 18 箱：4,277 天（11.7 年）</text>
+<line x1="52" y1="758" x2="1148" y2="758" stroke="#d9d0bc" stroke-width="0.8" opacity="1.0"/>
+<text x="52" y="774" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">深圳 · 罗湖 · 出自《广东省志（1979—2000）·交通卷／海关·检验检疫卷》《罗湖区志》《深圳市志·改革开放卷》《深圳改革开放实录（第二辑）》等</text>
+</svg>

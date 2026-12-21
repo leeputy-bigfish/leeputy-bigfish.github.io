@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="24" y="24" width="1152" height="752" rx="0" fill="none" stroke="#cfc7b4" stroke-width="1" opacity="1.0"/>
+<text x="52" y="56" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">深圳 · 赤湾 · 宋少帝陵 · 1279—2026</text>
+<text x="52" y="100" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">始建年代不详，重修记了三次</text>
+<text x="52" y="128" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">道光十九年 · 宣统三年 · 1982：同一本区志里，正文和表差一个「民国」</text>
+<text x="1148" y="88" font-family="Songti SC, STSong, Georgia, serif" font-size="38" fill="#8a6b2f" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">273,154 天</text>
+<text x="1148" y="114" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">1279-02-06 → 2026-12-21</text>
+<text x="1148" y="136" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">约 747.9 年 · 50.6㎡ → 4400㎡</text>
+<line x1="52" y1="146" x2="1148" y2="146" stroke="#d9d0bc" stroke-width="1" opacity="0.9"/>
+<rect x="44" y="156" width="604" height="428" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">一、小南山下，一座说不清始建的陵</text>
+<path d="M 64 472 C 130 430 170 408 222 416 C 268 422 300 450 338 460 C 392 438 448 410 498 408 C 552 406 602 438 632 468" fill="none" stroke="#9fb3a8" stroke-width="2.0" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 64 472 L 64 512 L 632 512 L 632 472" fill="none" stroke="none" stroke-width="0" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 64 512 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0" fill="none" stroke="#7fa8bd" stroke-width="1.2" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 64 526 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0" fill="none" stroke="#7fa8bd" stroke-width="1.2" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 64 540 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0 q 13 -8 26 0 q 13 8 26 0" fill="none" stroke="#7fa8bd" stroke-width="1.2" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="604" y="470" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#5d7f8f" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">伶仃洋</text>
+<path d="M 84 430 L 128 402 L 172 430 Z" fill="#fbf8ee" stroke="#23201b" stroke-width="1.6" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 92 430 L 164 430 L 164 470 L 92 470 Z" fill="#fbf8ee" stroke="#23201b" stroke-width="1.6" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 128 402 L 128 390 M 118 396 L 138 396" fill="none" stroke="#23201b" stroke-width="1.4" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128" y="488" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">赤湾天后宫</text>
+<line x1="178" y1="446" x2="392" y2="446" stroke="#8a6b2f" stroke-width="1.2" opacity="0.95" stroke-dasharray="5 4"/>
+<path d="M 392 446 L 384 441 M 392 446 L 384 451" fill="none" stroke="#8a6b2f" stroke-width="1.2" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="222" y="420" width="168" height="22" rx="4" fill="#fbf8ee" stroke="#8a6b2f" stroke-width="0.9" opacity="1.0"/>
+<text x="306" y="435" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#8a6b2f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">近百米？ 还是 约 500 米？</text>
+<path d="M 334 500 C 334 428 396 374 466 374 C 536 374 598 428 598 500" fill="none" stroke="#8a6b2f" stroke-width="2.4" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 356 500 C 356 442 408 398 466 398 C 524 398 576 442 576 500" fill="none" stroke="#8a6b2f" stroke-width="1.6" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 408 500 C 418 466 444 450 466 450 C 488 450 514 466 524 500 Z" fill="#efe9d8" stroke="#23201b" stroke-width="1.6" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="438" y="318" width="56" height="118" rx="3" fill="#fffdf7" stroke="#23201b" stroke-width="1.8" opacity="1.0"/>
+<text x="466" y="338.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">宋</text>
+<text x="466" y="352.8" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">祥</text>
+<text x="466" y="367.6" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">兴</text>
+<text x="466" y="382.4" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">少</text>
+<text x="466" y="397.2" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">帝</text>
+<text x="466" y="412.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">之</text>
+<text x="466" y="426.8" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">陵</text>
+<rect x="430" y="436" width="72" height="12" rx="2" fill="#e6dfcc" stroke="#23201b" stroke-width="1.2" opacity="1.0"/>
+<path d="M 392 500 C 384 490 386 478 392 474 C 398 478 400 490 392 500 Z" fill="#e6dfcc" stroke="#23201b" stroke-width="1.4" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="390" cy="482" r="1.2" fill="#23201b" stroke="#23201b" stroke-width="0.8" opacity="1.0"/>
+<circle cx="394" cy="482" r="1.2" fill="#23201b" stroke="#23201b" stroke-width="0.8" opacity="1.0"/>
+<path d="M 538 500 C 530 490 532 478 538 474 C 544 478 546 490 538 500 Z" fill="#e6dfcc" stroke="#23201b" stroke-width="1.4" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="536" cy="482" r="1.2" fill="#23201b" stroke="#23201b" stroke-width="0.8" opacity="1.0"/>
+<circle cx="540" cy="482" r="1.2" fill="#23201b" stroke="#23201b" stroke-width="0.8" opacity="1.0"/>
+<text x="466" y="548" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">2 只灰沙镇墓兽 · 灰沙砌筑 · 凸字形 · 长 10m × 宽 6m</text>
+<path d="M 294 500 L 294 438" fill="none" stroke="#23201b" stroke-width="2.0" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="294" cy="428" r="8" fill="#fbf8ee" stroke="#23201b" stroke-width="1.4" opacity="1.0"/>
+<path d="M 286 446 L 278 478 M 302 446 L 310 478" fill="none" stroke="#23201b" stroke-width="1.8" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 294 448 C 304 440 314 444 318 452" fill="none" stroke="#23201b" stroke-width="2.0" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="319" cy="443" r="5" fill="#fbf8ee" stroke="#23201b" stroke-width="1.2" opacity="1.0"/>
+<path d="M 286 452 L 278 448" fill="none" stroke="#23201b" stroke-width="1.2" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="294" y="516" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">陆秀夫负帝像</text>
+<rect x="452" y="176" width="178" height="46" rx="5" fill="#fbf8ee" stroke="#8a6b2f" stroke-width="1.3" opacity="1.0"/>
+<text x="464" y="197" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#8a6b2f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">50.6㎡ → 4400多㎡</text>
+<text x="464" y="214" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1982 深水港动工复发现 · ≈87 倍</text>
+<rect x="64" y="502" width="58" height="42" rx="4" fill="#fbf8ee" stroke="#cfc7b4" stroke-width="1.0" opacity="1.0"/>
+<text x="93" y="526" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">7 岁</text>
+<text x="93" y="540" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">即位</text>
+<rect x="130" y="502" width="58" height="42" rx="4" fill="#fbf8ee" stroke="#cfc7b4" stroke-width="1.0" opacity="1.0"/>
+<text x="159" y="526" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">8 岁</text>
+<text x="159" y="540" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">投海</text>
+<rect x="196" y="502" width="58" height="42" rx="4" fill="#fbf8ee" stroke="#cfc7b4" stroke-width="1.0" opacity="1.0"/>
+<text x="225" y="526" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">9 岁</text>
+<text x="225" y="540" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">虚岁/圣寿</text>
+<text x="272" y="528" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">同一个人，三把尺：周岁 / 周岁 / 虚岁</text>
+<rect x="664" y="156" width="484" height="228" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="684" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">二、三次重修，和一个「民国初」</text>
+<rect x="684" y="196" width="210" height="44" rx="4" fill="#fbf8ee" stroke="#cfc7b4" stroke-width="1.1" opacity="1.0"/>
+<text x="694" y="214" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1839</text>
+<text x="694" y="228" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">道光十九年 · 重修 · 建茶亭（早已无存）</text>
+<rect x="906" y="196" width="210" height="44" rx="4" fill="#fbf3ef" stroke="#8a6b2f" stroke-width="1.1" opacity="1.0"/>
+<text x="916" y="214" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#a83a32" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1911</text>
+<text x="916" y="228" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">宣统三年 · 赵氏三派 · 仿清风格 · 灰沙凸字形</text>
+<rect x="684" y="248" width="210" height="44" rx="4" fill="#fbf8ee" stroke="#cfc7b4" stroke-width="1.1" opacity="1.0"/>
+<text x="694" y="266" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1982</text>
+<text x="694" y="280" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">深水港动工 · 复发现 · 扩至 4400 多㎡</text>
+<rect x="906" y="248" width="210" height="44" rx="4" fill="#fbf8ee" stroke="#cfc7b4" stroke-width="1.1" opacity="1.0"/>
+<text x="916" y="266" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1983-05-30</text>
+<text x="916" y="280" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">第一批市保 · 与南头古城南门、北城墙、左炮台同批</text>
+<rect x="684" y="300" width="210" height="44" rx="4" fill="#fbf8ee" stroke="#cfc7b4" stroke-width="1.1" opacity="1.0"/>
+<text x="694" y="318" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1984 初</text>
+<text x="694" y="332" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">《晶报》说法 · 赵氏宗亲会捐 40 多万港元</text>
+<rect x="906" y="300" width="210" height="44" rx="4" fill="#fbf3ef" stroke="#8a6b2f" stroke-width="1.1" opacity="1.0"/>
+<text x="916" y="318" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#a83a32" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">表 29-9-405</text>
+<text x="916" y="332" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">形成时期 · 「始建年代不详，民国初重修」</text>
+<text x="684" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#a83a32" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">正文写宣统三年（1911），表写「民国初」——宣统三年是清朝最后一年</text>
+<text x="684" y="378" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#a83a32" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1982 发现（区志/深圳新闻网） vs 1983 农民挖地（晶报）；工程档案未见</text>
+<rect x="664" y="396" width="484" height="188" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="684" y="424" font-family="Songti SC, STSong, Georgia, serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">三、碑、联、距离：两套说法</text>
+<rect x="684" y="440" width="66" height="23" rx="3" fill="#eef4f6" stroke="#cfc7b4" stroke-width="0.8" opacity="1.0"/>
+<text x="717" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">碑名</text>
+<text x="758" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">志书/官方：宋祥兴少帝之陵</text>
+<text x="966" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">晶报：大宋祥庆少帝之陵（疑误）</text>
+<rect x="684" y="467" width="66" height="23" rx="3" fill="#eef4f6" stroke="#cfc7b4" stroke-width="0.8" opacity="1.0"/>
+<text x="717" y="483" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">碑阴</text>
+<text x="758" y="483" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">崖海潜龙，赤湾延帝（8 字）</text>
+<text x="966" y="483" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">秦尊生 书 / 秦萼生 题笔</text>
+<rect x="684" y="494" width="66" height="23" rx="3" fill="#eef4f6" stroke="#cfc7b4" stroke-width="0.8" opacity="1.0"/>
+<text x="717" y="510" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">书者</text>
+<text x="758" y="510" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">志书：商承祚书主碑</text>
+<text x="966" y="510" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">晶报：商承祚书侧碑《宋帝昺陵墓碑记》</text>
+<rect x="684" y="521" width="66" height="23" rx="3" fill="#eef4f6" stroke="#cfc7b4" stroke-width="0.8" opacity="1.0"/>
+<text x="717" y="537" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">楹联</text>
+<text x="758" y="537" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">黄裔于今延宗祀，赤湾长此执皇陵</text>
+<text x="966" y="537" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">黄裔于今延宋祀，赤湾长此巩皇陵</text>
+<rect x="684" y="548" width="66" height="23" rx="3" fill="#eef4f6" stroke="#cfc7b4" stroke-width="0.8" opacity="1.0"/>
+<text x="717" y="564" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">距离</text>
+<text x="758" y="564" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">《南山区志》：距天后宫近百米</text>
+<text x="966" y="564" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">区政府页/实录：约 500 米</text>
+<rect x="684" y="575" width="66" height="23" rx="3" fill="#eef4f6" stroke="#cfc7b4" stroke-width="0.8" opacity="1.0"/>
+<text x="717" y="591" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">墓前</text>
+<text x="758" y="591" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">新立泉州白石墓碑（宽 1m、高 2m 多）</text>
+<text x="966" y="591" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">辛亥岁赵氏三派裔孙重修（1911）</text>
+<rect x="44" y="600" width="1104" height="156" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="626" font-family="Songti SC, STSong, Georgia, serif" font-size="13.4" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">四、时间线：从崖山海战到今天</text>
+<line x1="96" y1="676" x2="1128" y2="676" stroke="#23201b" stroke-width="1.4" opacity="0.75"/>
+<circle cx="116" cy="676" r="4.2" fill="#e6eef1" stroke="#23201b" stroke-width="1.8" opacity="1.0"/>
+<text x="116" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1279-02</text>
+<text x="116" y="698" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">崖山海战</text>
+<text x="116" y="714" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">今天江门新会；传说遗骸漂到赤湾</text>
+<circle cx="316" cy="676" r="5.0" fill="#a83a32" stroke="#a83a32" stroke-width="1.8" opacity="1.0"/>
+<text x="316" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#a83a32" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1839</text>
+<text x="316" y="698" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#a83a32" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">道光十九年重修</text>
+<text x="316" y="714" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">建茶亭，早已无存</text>
+<circle cx="516" cy="676" r="5.0" fill="#a83a32" stroke="#a83a32" stroke-width="1.8" opacity="1.0"/>
+<text x="516" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#a83a32" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1911</text>
+<text x="516" y="698" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#a83a32" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">宣统三年重修</text>
+<text x="516" y="714" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">赵氏三派；同书表作「民国初」</text>
+<circle cx="716" cy="676" r="5.0" fill="#a83a32" stroke="#a83a32" stroke-width="1.8" opacity="1.0"/>
+<text x="716" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#a83a32" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1982</text>
+<text x="716" y="698" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#a83a32" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">深水港动工复发现</text>
+<text x="716" y="714" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">50.6㎡ → 4400多㎡</text>
+<circle cx="916" cy="676" r="4.2" fill="#e6eef1" stroke="#23201b" stroke-width="1.8" opacity="1.0"/>
+<text x="916" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1983-05-30</text>
+<text x="916" y="698" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">深圳市第一批文保</text>
+<text x="916" y="714" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">4 处之一；15,911 天</text>
+<circle cx="1094" cy="676" r="4.2" fill="#e6eef1" stroke="#23201b" stroke-width="1.8" opacity="1.0"/>
+<text x="1094" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">2026-12-21</text>
+<text x="1094" y="698" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">今天</text>
+<text x="1094" y="714" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">本鱼还没去过赤湾</text>
+<text x="64" y="746" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">按计算器：1279-02-06 → 2026-12-21 = 273,154 天 · 1983-05-30 → 今 = 15,911 天 · 4400÷50.6≈86.96 倍 · 500÷100=5 倍</text>
+<text x="52" y="778" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">本鱼算的：50.6㎡ → 4400多㎡ ≈ 87 倍 · 1839→2026 187 年 · 1911→1982 71 年</text>
+<text x="1148" y="778" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">来源：南山区志 · 经济特区志 · 南山区政府 · 深圳故事 · 深圳新闻网 · 晶报</text>
+</svg>

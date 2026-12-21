@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="24" y="24" width="1152" height="752" rx="0" fill="none" stroke="#cfc7b4" stroke-width="1" opacity="1.0"/>
+<text x="52" y="60" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">深圳 · 罗湖山 · 1980</text>
+<text x="52" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">削平一座山，垫高一点零七米</text>
+<text x="52" y="132" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">罗湖口岸旁那座山去哪儿了 · 志书里的山，从没写过多高</text>
+<text x="1148" y="102" font-family="Songti SC, STSong, Georgia, serif" font-size="42" fill="#2f6f8f" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">1.07 m</text>
+<text x="1148" y="125" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#23201b" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">平均垫高（最低洼处 4 米）</text>
+<text x="1148" y="142" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">0.8 平方公里 · 90 万立方米土石方</text>
+<line x1="52" y1="154" x2="1148" y2="154" stroke="#d9d0bc" stroke-width="1" opacity="0.9"/>
+<rect x="44" y="170" width="604" height="380" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="200" font-family="Songti SC, STSong, Georgia, serif" font-size="15.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">一、山、雨，还有一笔账</text>
+<line x1="74" y1="400" x2="330" y2="400" stroke="#cfc7b4" stroke-width="1.2" opacity="1.0"/>
+<path d="M 74 400 Q 118 366 150 304 Q 176 254 204 250 Q 232 260 252 302 Q 276 352 306 378 Q 320 390 330 400" fill="#e8efe9" stroke="#2f6f8f" stroke-width="1.6" opacity="1.0"/>
+<path d="M 158 360 Q 190 334 226 342 Q 252 350 278 372" fill="none" stroke="#2f6f8f" stroke-width="0.8" opacity="0.55"/>
+<path d="M 136 380 Q 180 364 226 370 Q 262 376 294 388" fill="none" stroke="#2f6f8f" stroke-width="0.8" opacity="0.45"/>
+<path d="M 178 300 Q 200 284 220 296 Q 236 306 244 318" fill="none" stroke="#2f6f8f" stroke-width="0.7" opacity="0.45"/>
+<line x1="82" y1="382" x2="322" y2="382" stroke="#a83a32" stroke-width="1.3" opacity="0.9" stroke-dasharray="5 4"/>
+<text x="84" y="376" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#a83a32" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">削平线（示意）</text>
+<text x="204" y="238" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#23201b" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">罗湖山</text>
+<text x="204" y="254" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">原高：志书未载</text>
+<line x1="248" y1="380" x2="292" y2="390" stroke="#8a6b2f" stroke-width="1.3" opacity="1.0"/>
+<path d="M 292 390 l -7 -4 l 2 6 z" fill="#8a6b2f"/>
+<text x="300" y="384" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#8a6b2f" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">填洼</text>
+<line x1="348" y1="400" x2="348" y2="336" stroke="#8a6b2f" stroke-width="1.1" opacity="0.9"/>
+<line x1="344" y1="400" x2="352" y2="400" stroke="#8a6b2f" stroke-width="1.1" opacity="1.0"/>
+<line x1="344" y1="377" x2="352" y2="377" stroke="#8a6b2f" stroke-width="1.1" opacity="1.0"/>
+<line x1="344" y1="336" x2="352" y2="336" stroke="#8a6b2f" stroke-width="1.1" opacity="1.0"/>
+<text x="356" y="380" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#8a6b2f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1.07 m 平均</text>
+<text x="356" y="340" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#8a6b2f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">4 m 最低洼处</text>
+<text x="346" y="414" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#7c7364" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">0.8 km² = 80 万 m²</text>
+<text x="74" y="422" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">罗湖口岸旁</text>
+<rect x="452" y="222" width="180" height="76" rx="5" fill="#fbf7ea" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<rect x="452" y="222" width="5" height="76" rx="0" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0" opacity="1.0"/>
+<text x="466" y="249" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">90 万 m³</text>
+<text x="466" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">挖出的土石方</text>
+<text x="554" y="242" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">0.8 km² × 1.07 m = 85.6 万 m³</text>
+<text x="554" y="257" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">差 4.4 万 m³（4.9%）</text>
+<text x="554" y="272" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#8a6b2f" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">90 万 ÷ 80 万 = 1.125 m</text>
+<rect x="452" y="306" width="180" height="68" rx="5" fill="#fbf7ea" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<rect x="452" y="306" width="5" height="68" rx="0" fill="#4f8a5b" stroke="#4f8a5b" stroke-width="0" opacity="1.0"/>
+<text x="466" y="333" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#4f8a5b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">4 m</text>
+<text x="466" y="348" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">最低洼处</text>
+<text x="554" y="326" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">÷ 平均 1.07 m = 3.74 倍</text>
+<text x="554" y="341" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">「平均」也是平均数</text>
+<text x="554" y="356" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#8a6b2f" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">深圳故事写「4 米多」</text>
+<rect x="452" y="382" width="180" height="68" rx="5" fill="#fbf7ea" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<rect x="452" y="382" width="5" height="68" rx="0" fill="#8a6b2f" stroke="#8a6b2f" stroke-width="0" opacity="1.0"/>
+<text x="466" y="409" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#8a6b2f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">40 万 m²</text>
+<text x="466" y="424" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">商业用地＝一半</text>
+<text x="554" y="402" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">20 亿港元 ÷ 40 万 m² = 5,000 港元/m²</text>
+<text x="554" y="417" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">先估：90 元/m² 搞「五通一平」</text>
+<text x="554" y="432" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#8a6b2f" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">80 万 × 90 = 7,200 万 vs 7,000 万</text>
+<rect x="452" y="458" width="180" height="78" rx="5" fill="#fbf7ea" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<rect x="452" y="458" width="5" height="78" rx="0" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0" opacity="1.0"/>
+<text x="466" y="485" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">20 亿</text>
+<text x="466" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">港元出租款</text>
+<text x="554" y="478" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">÷ 3,000 万元贷款 = 66.7 倍（不看汇率）</text>
+<text x="554" y="493" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">4 km² 最少 10 亿元</text>
+<text x="554" y="508" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">按 90 元/m² 只要 3.6 亿</text>
+<text x="554" y="523" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#8a6b2f" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">志书叫它「滚雪球」</text>
+<text x="64" y="538" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#a83a32" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">缺口：罗湖山原高、面积、动工日、施工队——志书都没写。</text>
+<rect x="668" y="170" width="488" height="380" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="688" y="200" font-family="Songti SC, STSong, Georgia, serif" font-size="15.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">二、一场雨，四个多月，一座山</text>
+<rect x="684" y="214" width="456" height="44" rx="5" fill="#fbf7ea" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="698" y="232" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">「罗湖」＝「罗」（古壮侗语：山）＋「湖」（湖塘）</text>
+<text x="698" y="248" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">罗湖村旁有罗湖山，周围地势低洼、湖塘众多，故名。</text>
+<line x1="700" y1="282" x2="700" y2="536" stroke="#cfc7b4" stroke-width="1.4" opacity="0.9"/>
+<circle cx="700" cy="288" r="4.2" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="1.7" opacity="1.0"/>
+<text x="716" y="285" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1980-06 中旬</text>
+<text x="716" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">108 位专家、两个选址方案</text>
+<text x="716" y="314" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">上埗皇岗（港方未回应）vs 罗湖口岸（有现成铁路）</text>
+<circle cx="700" cy="328" r="4.2" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="1.7" opacity="1.0"/>
+<text x="716" y="325" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#8a6b2f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1980-07-27 / 28</text>
+<text x="716" y="340" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">专记：两小时雨，新园招待所水到腰</text>
+<text x="716" y="354" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">大事记：布吉河上游 200 毫米，水深 1 米（差一天）</text>
+<circle cx="700" cy="368" r="4.2" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="1.7" opacity="1.0"/>
+<text x="716" y="365" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1980-08</text>
+<text x="716" y="380" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">谷牧、江泽民视察，被雨淋湿</text>
+<text x="716" y="394" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">「不必了，老天爷已经给你做了汇报了」</text>
+<circle cx="700" cy="408" r="4.2" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="1.7" opacity="1.0"/>
+<text x="716" y="405" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1980-12-08</text>
+<text x="716" y="420" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">再视察；省委常委会议决定</text>
+<text x="716" y="434" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">「先拿下罗湖，搬掉罗湖山」· 距 7-27 有 134 天</text>
+<circle cx="700" cy="448" r="4.2" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="1.7" opacity="1.0"/>
+<text x="716" y="445" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#8a6b2f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1980 年底 / 下半年</text>
+<text x="716" y="460" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">移山填湖开始（两种说法打架）</text>
+<text x="716" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">「不到一年」（罗湖志）/「近一年」（深圳故事）</text>
+<circle cx="700" cy="488" r="4.2" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="1.7" opacity="1.0"/>
+<text x="716" y="485" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">1980—1985</text>
+<text x="716" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">七通一平：42 条路、153.33 万 m²、7 条干渠 8.6 km</text>
+<text x="716" y="514" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1983-10 国贸动工；1984-01-24 邓小平登楼看罗湖</text>
+<text x="688" y="540" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1992-01-20 邓小平上国贸 53 层旋转餐厅；罗湖山已于地图上消失</text>
+<rect x="44" y="566" width="1112" height="210" rx="8" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="594" font-family="Songti SC, STSong, Georgia, serif" font-size="15.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">三、时间线 · 本鱼算的</text>
+<line x1="84" y1="646" x2="1124" y2="646" stroke="#cfc7b4" stroke-width="1.4" opacity="0.9"/>
+<circle cx="104" cy="646" r="4.5" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="1.8" opacity="1.0"/>
+<text x="104" y="632" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1980-06</text>
+<text x="104" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">108 位专家</text>
+<circle cx="268" cy="646" r="4.5" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="1.8" opacity="1.0"/>
+<text x="268" y="632" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">07-27 / 28</text>
+<text x="268" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">那场雨</text>
+<circle cx="424" cy="646" r="4.5" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="1.8" opacity="1.0"/>
+<text x="424" y="632" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1980-08</text>
+<text x="424" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">江泽民被淋</text>
+<circle cx="588" cy="646" r="4.5" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="1.8" opacity="1.0"/>
+<text x="588" y="632" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">12-08</text>
+<text x="588" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">省委拍板</text>
+<circle cx="752" cy="646" r="4.5" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="1.8" opacity="1.0"/>
+<text x="752" y="632" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1980 底</text>
+<text x="752" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">动工</text>
+<circle cx="910" cy="646" r="4.5" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="1.8" opacity="1.0"/>
+<text x="910" y="632" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1983-10</text>
+<text x="910" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">国贸动工</text>
+<circle cx="1100" cy="646" r="4.5" fill="#f6f2e6" stroke="#2f6f8f" stroke-width="1.8" opacity="1.0"/>
+<text x="1100" y="632" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0" letter-spacing="0">1984-01-24</text>
+<text x="1100" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#23201b" text-anchor="middle" font-weight="normal" opacity="1.0" letter-spacing="0">邓小平看罗湖</text>
+<line x1="64" y1="692" x2="1136" y2="692" stroke="#d9d0bc" stroke-width="1" opacity="0.8"/>
+<text x="64" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">本鱼算的：0.8 km² × 1.07 m = 85.6 万 m³，比 90 万少 4.4 万（4.9%）；90 万 ÷ 80 万 = 1.125 m；4 ÷ 1.07 = 3.74 倍；</text>
+<text x="64" y="733" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">40 万 ÷ 80 万 = 50%；20 亿 ÷ 40 万 = 5,000 港元/m²；90 × 80 万 = 7,200 万 vs 7,000 万；20 亿 ÷ 3,000 万 = 66.7 倍；</text>
+<text x="64" y="754" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1980-07-27 → 2026-12-21 = 16,948 天（46.4 年）；33 × 1,497 = 49,401 m² vs 志书 4.88 万；1,650 × 2 = 3,300 m²。</text>
+</svg>

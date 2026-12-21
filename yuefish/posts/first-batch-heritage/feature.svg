@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="24" y="24" width="1152" height="752" rx="0" fill="none" stroke="#cfc7b4" stroke-width="1" opacity="1.0"/>
+<text x="52" y="56" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">深圳 · 市级文物保护单位 · 1983—2026</text>
+<text x="52" y="99" font-family="Songti SC, STSong, Georgia, serif" font-size="33" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">第一批五处，文号写着「简报第六期」</text>
+<text x="52" y="127" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">2007 年附表里五处的公布文号只有四个字；志书里 1983 年 5 月还站着四个城门</text>
+<text x="1148" y="84" font-family="Songti SC, STSong, Georgia, serif" font-size="27" fill="#8a6b2f" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">简报第六期</text>
+<text x="1148" y="110" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#23201b" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">1983-05-30 · 五处 · 市级</text>
+<text x="1148" y="132" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">1983-05-30 → 2026-12-21 ＝ 15,911 天</text>
+<line x1="52" y1="146" x2="1148" y2="146" stroke="#d9d0bc" stroke-width="1" opacity="0.9"/>
+<rect x="44" y="156" width="600" height="424" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">一、2025 年官方名录：第一批五处</text>
+<text x="624" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">市级 38 处</text>
+<rect x="64" y="204" width="58" height="48" rx="4" fill="#fbf8ee" stroke="#cfc7b4" stroke-width="0.9" opacity="1.0"/>
+<rect x="86" y="213" width="14" height="22" rx="2" fill="#fffdf7" stroke="#23201b" stroke-width="1.2" opacity="1.0"/>
+<path d="M 75 240 C 79 230 85 226 93 226 C 101 226 107 230 111 240" fill="none" stroke="#8a6b2f" stroke-width="1.4" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="89" y1="218" x2="97" y2="218" stroke="#8a6b2f" stroke-width="1" opacity="1.0"/>
+<text x="142" y="220" font-family="Songti SC, STSong, Georgia, serif" font-size="13.2" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">刘起龙墓</text>
+<text x="142" y="240" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">大鹏新区 · 古墓葬 · 清</text>
+<line x1="64" y1="264" x2="624" y2="264" stroke="#e6dfcc" stroke-width="0.8" opacity="0.9"/>
+<rect x="64" y="272" width="58" height="48" rx="4" fill="#fbf8ee" stroke="#cfc7b4" stroke-width="0.9" opacity="1.0"/>
+<path d="M 75 292 L 103 281 L 107 287 L 87 300" fill="#fffdf7" stroke="#23201b" stroke-width="1.3" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="78" cy="295" r="4" fill="#fbf8ee" stroke="#8a6b2f" stroke-width="1.2" opacity="1.0"/>
+<line x1="79" y1="308" x2="111" y2="308" stroke="#23201b" stroke-width="1.4" opacity="1.0"/>
+<line x1="89" y1="300" x2="87" y2="308" stroke="#23201b" stroke-width="1.1" opacity="1.0"/>
+<line x1="97" y1="297" x2="95" y2="308" stroke="#23201b" stroke-width="1.1" opacity="1.0"/>
+<text x="142" y="288" font-family="Songti SC, STSong, Georgia, serif" font-size="13.2" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">赤湾左炮台</text>
+<text x="142" y="308" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">南山区 · 古建筑 · 清</text>
+<line x1="64" y1="332" x2="624" y2="332" stroke="#e6dfcc" stroke-width="0.8" opacity="0.9"/>
+<rect x="64" y="340" width="58" height="48" rx="4" fill="#fbf8ee" stroke="#cfc7b4" stroke-width="0.9" opacity="1.0"/>
+<path d="M 76 377 C 76 360 84 350 93 350 C 102 350 110 360 110 377" fill="none" stroke="#8a6b2f" stroke-width="1.5" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="89" y="354" width="8" height="17" rx="1.5" fill="#fffdf7" stroke="#23201b" stroke-width="1.1" opacity="1.0"/>
+<line x1="79" y1="377" x2="107" y2="377" stroke="#23201b" stroke-width="1.2" opacity="1.0"/>
+<text x="142" y="356" font-family="Songti SC, STSong, Georgia, serif" font-size="13.2" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">宋少帝陵</text>
+<text x="142" y="376" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">南山区 · 古墓葬 · 清</text>
+<line x1="64" y1="400" x2="624" y2="400" stroke="#e6dfcc" stroke-width="0.8" opacity="0.9"/>
+<rect x="64" y="408" width="58" height="48" rx="4" fill="#fbf8ee" stroke="#cfc7b4" stroke-width="0.9" opacity="1.0"/>
+<path d="M 75 430 q 3 -4 6 0 q 3 4 6 0 q 3 -4 6 0 q 3 4 6 0 q 3 -4 6 0 q 3 4 6 0" fill="none" stroke="#5d8fa8" stroke-width="1.2" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 75 438 q 3 -4 6 0 q 3 4 6 0 q 3 -4 6 0 q 3 4 6 0 q 3 -4 6 0 q 3 4 6 0" fill="none" stroke="#5d8fa8" stroke-width="1.2" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 93 419 C 102 423 102 433 93 435 C 84 433 84 423 93 419 Z" fill="#fffdf7" stroke="#8a6b2f" stroke-width="1.1" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="93" y1="420" x2="93" y2="434" stroke="#8a6b2f" stroke-width="0.8" opacity="1.0"/>
+<line x1="88" y1="428" x2="98" y2="428" stroke="#8a6b2f" stroke-width="0.7" opacity="1.0"/>
+<text x="142" y="424" font-family="Songti SC, STSong, Georgia, serif" font-size="13.2" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">大梅沙古遗址</text>
+<text x="142" y="444" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">盐田区 · 古遗址 · 史前</text>
+<line x1="64" y1="468" x2="624" y2="468" stroke="#e6dfcc" stroke-width="0.8" opacity="0.9"/>
+<rect x="64" y="476" width="58" height="48" rx="4" fill="#fbf8ee" stroke="#cfc7b4" stroke-width="0.9" opacity="1.0"/>
+<path d="M 78 513 L 78 496 L 93 486 L 108 496 L 108 513 Z" fill="#fffdf7" stroke="#23201b" stroke-width="1.2" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="89" y="502" width="8" height="11" rx="1" fill="#e6dfcc" stroke="#23201b" stroke-width="0.9" opacity="1.0"/>
+<line x1="103" y1="494" x2="103" y2="482" stroke="#23201b" stroke-width="1.1" opacity="1.0"/>
+<path d="M 103 482 L 112 485 L 103 488 Z" fill="#c4a35a" stroke="#8a6b2f" stroke-width="0.9" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="142" y="492" font-family="Songti SC, STSong, Georgia, serif" font-size="13.2" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">东江游击队指挥部旧址</text>
+<text x="142" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">罗湖区 · 近现代重要史迹 · 抗战时期</text>
+<text x="64" y="566" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">2007 年附表 2 也是这五个名字：公布时间「83.5.30」，市级 32 处（全表 191 处）。</text>
+<rect x="656" y="156" width="500" height="174" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="676" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">二、志书里，1983 年 5 月是九处</text>
+<text x="676" y="208" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">南山 4：南头古城南门、北城墙、赤湾左炮台、宋少帝陵</text>
+<text x="676" y="228" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">大鹏 3：刘起龙墓、大鹏所城东门、南门</text>
+<text x="676" y="248" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">盐田 1：大梅沙古遗址    罗湖 1：东江游击队指挥部旧址</text>
+<rect x="676" y="262" width="458" height="50" rx="4" fill="#fbf8ee" stroke="#d9d0bc" stroke-width="0.9" opacity="1.0"/>
+<text x="690" y="294" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#8a6b2f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">4 ＋ 3 ＋ 1 ＋ 1</text>
+<text x="846" y="294" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">＝</text>
+<text x="882" y="294" font-family="Songti SC, STSong, Georgia, serif" font-size="25" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">9 处</text>
+<text x="1124" y="292" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7c7364" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">其中 4 个是城门／城墙</text>
+<rect x="656" y="342" width="500" height="138" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="676" y="370" font-family="Songti SC, STSong, Georgia, serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">三、四个城门，被更大的名字收走</text>
+<rect x="672" y="382" width="222" height="40" rx="4" fill="#fbf8ee" stroke="#d9d0bc" stroke-width="0.9" opacity="1.0"/>
+<text x="684" y="399" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">南城门 ＋ 北城墙</text>
+<text x="684" y="414" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1983 市级 · 南头古城</text>
+<path d="M 902 402 L 930 402" fill="none" stroke="#8a6b2f" stroke-width="1.4" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 930 402 L 922 397 M 930 402 L 922 407" fill="none" stroke="#8a6b2f" stroke-width="1.4" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="942" y="394" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">南头古城址</text>
+<text x="942" y="408" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1988 市级（第三批）</text>
+<text x="942" y="421" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">2002 省级 · 南头古城垣</text>
+<rect x="672" y="432" width="222" height="40" rx="4" fill="#fbf8ee" stroke="#d9d0bc" stroke-width="0.9" opacity="1.0"/>
+<text x="684" y="449" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">东门 ＋ 南门</text>
+<text x="684" y="464" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1983 市级 · 大鹏所城</text>
+<path d="M 902 452 L 930 452" fill="none" stroke="#8a6b2f" stroke-width="1.4" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 930 452 L 922 447 M 930 452 L 922 457" fill="none" stroke="#8a6b2f" stroke-width="1.4" opacity="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="942" y="444" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">大鹏所城</text>
+<text x="942" y="458" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1988 市级 → 1989 省级</text>
+<text x="942" y="471" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">2001-06-25 第五批国保</text>
+<rect x="656" y="490" width="500" height="90" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="676" y="517" font-family="Songti SC, STSong, Georgia, serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">四、同一件事，两个数</text>
+<text x="676" y="543" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">2007 附表、2025 名录：第一批 5 处（现存口径）</text>
+<text x="676" y="562" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">志书逐条相加：9 处（含 4 个城门／城墙）</text>
+<text x="1128" y="562" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#9a3d2f" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">差 4</text>
+<rect x="44" y="592" width="604" height="152" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="64" y="620" font-family="Songti SC, STSong, Georgia, serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">五、公布文号这一列</text>
+<text x="64" y="640" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">第一批</text>
+<text x="116" y="640" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1983-05-30</text>
+<text x="206" y="640" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#9a3d2f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">简报第六期</text>
+<text x="624" y="640" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#8a6b2f" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">＋465 天</text>
+<text x="64" y="664" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">第二批</text>
+<text x="116" y="664" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1984-09-06</text>
+<text x="206" y="664" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">深府〔1984〕114号</text>
+<text x="624" y="664" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#8a6b2f" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">＋1,420 天</text>
+<text x="64" y="688" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">第三批</text>
+<text x="116" y="688" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1988-07-27</text>
+<text x="206" y="688" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">深府〔1988〕1048号</text>
+<text x="624" y="688" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#8a6b2f" text-anchor="end" font-weight="normal" opacity="1.0" letter-spacing="0">＋3,640 天</text>
+<text x="64" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">第四批</text>
+<text x="116" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">1998-07-15</text>
+<text x="206" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#23201b" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">深府〔1998〕158号</text>
+<rect x="664" y="592" width="492" height="152" rx="5" fill="#fffdf7" stroke="#d9d0bc" stroke-width="1" opacity="1.0"/>
+<text x="684" y="620" font-family="Songti SC, STSong, Georgia, serif" font-size="14.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0" letter-spacing="0">六、对不齐的日子与一处手滑</text>
+<text x="684" y="643" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">大梅沙：5 月 20 日（盐田）vs 5 月 30 日（2007 附表、南山志）</text>
+<text x="684" y="663" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">刘起龙墓：1983 年 5 月 vs 1984 年 9 月（龙岗区志）</text>
+<text x="684" y="683" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">大鹏所城：1983-05／1983-06／1988-07 三种写完</text>
+<text x="684" y="703" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">附表 2：两处 88.7.27 却写「深府〔1998〕1048号」</text>
+<text x="684" y="723" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#23201b" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">2025 名录：市级从第四批直接跳到第六批</text>
+<text x="52" y="766" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7c7364" text-anchor="start" font-weight="normal" opacity="1.0" letter-spacing="0">「简报第六期」是什么简报、谁编的、原件在哪，本鱼没查到。</text>
+<text x="1148" y="766" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#23201b" text-anchor="end" font-weight="bold" opacity="1.0" letter-spacing="0">第一批到底几处，得看数的是哪一年的名单。</text>
+</svg>

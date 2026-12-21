@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#2b2b2b"/></marker></defs>
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="60" y="84" font-family="Songti SC, STSong, Georgia, serif" font-size="38" fill="#2b2b2b" text-anchor="start" font-weight="bold">救出来的是三百还是八百</text>
+<text x="60" y="118" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#7a7468" text-anchor="start" font-weight="normal">1942 年香港秘密大营救  ·  四笔账  ·  香港 → 深圳白石龙 / 惠州 / 龙川</text>
+<line x1="60" y1="136" x2="1140" y2="136" stroke="#2b2b2b" stroke-width="1"/>
+<rect x="972" y="46" width="168" height="64" fill="none" stroke="#a0502d" stroke-width="1.5" rx="3"/>
+<text x="1056" y="74" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#a0502d" text-anchor="middle" font-weight="bold">300 / 800 / 2000</text>
+<text x="1056" y="98" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#a0502d" text-anchor="middle" font-weight="normal">一场营救，几本账</text>
+<text x="60" y="178" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">两条陆路，一条水路</text>
+<text x="60" y="232" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2f6f8f" text-anchor="start" font-weight="bold">西线</text>
+<line x1="106" y1="228" x2="550" y2="228" stroke="#2f6f8f" stroke-width="2" marker-end="url(#arr)"/>
+<circle cx="132" cy="228" r="4.5" fill="#2f6f8f"/>
+<text x="132" y="216" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="middle" font-weight="normal">九龙</text>
+<circle cx="216" cy="228" r="4.5" fill="#2f6f8f"/>
+<text x="216" y="248" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="middle" font-weight="normal">荃湾</text>
+<circle cx="306" cy="228" r="4.5" fill="#2f6f8f"/>
+<text x="306" y="216" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="middle" font-weight="normal">大帽山</text>
+<circle cx="398" cy="228" r="4.5" fill="#2f6f8f"/>
+<text x="398" y="248" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="middle" font-weight="normal">元朗</text>
+<circle cx="474" cy="228" r="4.5" fill="#2f6f8f"/>
+<text x="474" y="216" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="middle" font-weight="normal">深圳河</text>
+<circle cx="542" cy="228" r="4.5" fill="#2f6f8f"/>
+<text x="542" y="248" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="middle" font-weight="normal">白石龙</text>
+<text x="60" y="270" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="start" font-weight="normal">黄高阳、曾鸿文带队 · 何鼎华管陆路</text>
+<text x="60" y="314" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#3f7a55" text-anchor="start" font-weight="bold">东线</text>
+<line x1="106" y1="310" x2="550" y2="310" stroke="#3f7a55" stroke-width="2" marker-end="url(#arr)"/>
+<circle cx="128" cy="310" r="4.5" fill="#3f7a55"/>
+<text x="128" y="298" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="middle" font-weight="normal">九龙</text>
+<circle cx="196" cy="310" r="4.5" fill="#3f7a55"/>
+<text x="196" y="330" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="middle" font-weight="normal">牛池湾</text>
+<circle cx="262" cy="310" r="4.5" fill="#3f7a55"/>
+<text x="262" y="298" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="middle" font-weight="normal">西贡</text>
+<circle cx="342" cy="310" r="4.5" fill="#3f7a55"/>
+<text x="342" y="330" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="middle" font-weight="normal">大鹏湾</text>
+<circle cx="420" cy="310" r="4.5" fill="#3f7a55"/>
+<text x="420" y="298" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="middle" font-weight="normal">沙鱼涌</text>
+<circle cx="486" cy="310" r="4.5" fill="#3f7a55"/>
+<text x="486" y="330" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="middle" font-weight="normal">田心</text>
+<circle cx="545" cy="310" r="4.5" fill="#3f7a55"/>
+<text x="545" y="298" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="middle" font-weight="normal">惠州</text>
+<text x="60" y="352" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="start" font-weight="normal">蔡国梁、黄冠芳带队 · 蔡国梁管水路</text>
+<text x="60" y="389" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#7a7468" text-anchor="start" font-weight="bold">水路</text>
+<line x1="106" y1="386" x2="550" y2="386" stroke="#7a7468" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<circle cx="130" cy="386" r="4.5" fill="#7a7468"/>
+<text x="130" y="374" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="middle" font-weight="normal">长洲</text>
+<circle cx="228" cy="386" r="4.5" fill="#7a7468"/>
+<text x="228" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="middle" font-weight="normal">澳门</text>
+<circle cx="352" cy="386" r="4.5" fill="#7a7468"/>
+<text x="352" y="374" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="middle" font-weight="normal">台山 / 中山 / 江门</text>
+<circle cx="470" cy="386" r="4.5" fill="#7a7468"/>
+<text x="470" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="middle" font-weight="normal">西江</text>
+<circle cx="545" cy="386" r="4.5" fill="#7a7468"/>
+<text x="545" y="374" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="middle" font-weight="normal">桂林</text>
+<text x="60" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="start" font-weight="normal">何香凝、柳亚子等另乘民船去汕尾</text>
+<rect x="60" y="448" width="500" height="70" fill="#efe8d8" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="74" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">邹韬奋、茅盾这一批：01-09 夜离港 → 01-11 过大帽山 → 01-12 过深圳河</text>
+<text x="74" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#a0502d" text-anchor="start" font-weight="bold">→ 01-13 翻梅林坳到白石龙。本鱼算：离港后 4 天，沦陷后 19 天。</text>
+<text x="60" y="562" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">七个日子</text>
+<line x1="80" y1="578" x2="80" y2="752" stroke="#7a7468" stroke-width="1.5"/>
+<circle cx="80" cy="591" r="4.5" fill="#a0502d"/>
+<text x="98" y="596" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="normal">1941-12-08  日军进攻香港，中央当天急电</text>
+<circle cx="80" cy="617" r="4.5" fill="#a0502d"/>
+<text x="98" y="622" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="normal">1941-12-25  香港总督杨慕琦投降，香港沦陷</text>
+<circle cx="80" cy="643" r="4.5" fill="#2f6f8f"/>
+<text x="98" y="648" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="normal">1942-01-05  晚，开始分批护送，分东西两线</text>
+<circle cx="80" cy="669" r="4.5" fill="#2f6f8f"/>
+<text x="98" y="674" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="normal">1942-01-09  夜，邹韬奋、茅盾夫妇等离港</text>
+<circle cx="80" cy="695" r="4.5" fill="#2f6f8f"/>
+<text x="98" y="700" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="normal">1942-01-13  翻梅林坳到白石龙（离港后 4 天）</text>
+<circle cx="80" cy="721" r="4.5" fill="#2b2b2b"/>
+<text x="98" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="normal">1942-02  刘少文致电：韬奋、茅盾等百余人已到东江</text>
+<circle cx="80" cy="747" r="4.5" fill="#2b2b2b"/>
+<text x="98" y="752" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="normal">1942-03  底，惠州交通站送走最后一批文化人</text>
+<text x="600" y="178" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">四笔账，先拆开</text>
+<text x="600" y="208" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2b2b2b" text-anchor="start" font-weight="bold">被营救者：800 多人</text>
+<rect x="600" y="222" width="180" height="44" fill="#2f6f8f" opacity="0.9"/>
+<rect x="780" y="222" width="300" height="44" fill="#a0502d" opacity="0.9"/>
+<text x="690" y="241" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="normal">文化界 + 民主人士</text>
+<text x="690" y="259" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">300 多</text>
+<text x="930" y="241" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="normal">其他人士</text>
+<text x="930" y="259" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">500 多</text>
+<text x="600" y="290" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="normal">其中：国际友人 100 多 · 国民党官员及家属 10 多</text>
+<text x="600" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#7a7468" text-anchor="start" font-weight="normal">300 + 500 = 800（本鱼算）· 800 是 300 的 2.67 倍</text>
+<rect x="600" y="332" width="500" height="54" fill="#efe8d8" stroke="#a0502d" stroke-width="1.2"/>
+<text x="616" y="357" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#a0502d" text-anchor="start" font-weight="bold">接应：2000 多名华侨和港澳青年</text>
+<text x="616" y="380" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="start" font-weight="normal">到内地参加抗战，不是被营救的滞港名人——另一本账</text>
+<text x="600" y="420" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#2b2b2b" text-anchor="start" font-weight="bold">时间也有三把尺</text>
+<text x="600" y="452" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="bold">3 个多月</text>
+<rect x="700" y="436" width="144" height="19" fill="#2f6f8f" opacity="0.85"/>
+<text x="852.0" y="452" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="start" font-weight="normal">惠州市志第三册</text>
+<text x="600" y="482" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="bold">6 个多月</text>
+<rect x="700" y="466" width="288" height="19" fill="#3f7a55" opacity="0.85"/>
+<text x="996.0" y="482" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="start" font-weight="normal">福田史 / 盐田 / 惠州志</text>
+<text x="600" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="bold">近 200 天</text>
+<rect x="700" y="496" width="320" height="19" fill="#a0502d" opacity="0.85"/>
+<text x="1028.0" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="start" font-weight="normal">龙华年鉴 2020</text>
+<text x="600" y="540" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="start" font-weight="normal">本鱼算：01-05 → 03-31 = 85 天；01-05 → 07-24 = 200 天</text>
+<rect x="600" y="556" width="540" height="208" fill="none" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="616" y="584" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2b2b2b" text-anchor="start" font-weight="bold">存疑 / 对不上的地方</text>
+<text x="616" y="606" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">· 800 = 300 多 + 500 多；「其他人士」没列细目</text>
+<text x="616" y="626" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">· 龙华年鉴 2020 说 800 多全是文化民主人士及家属</text>
+<text x="616" y="646" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">· 3 个多月 / 6 个多月 / 近 200 天，起止未写</text>
+<text x="616" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">· 惠州志：3 月底最后一批；全部营救 6 个多月</text>
+<text x="616" y="686" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">· 坪山年鉴 2018：廖承志、乔冠华元旦之夜走东线</text>
+<text x="616" y="706" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">· 国际友人 100 多 vs 近百；美军上校中校少校各 1</text>
+<text x="616" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">· 纪念馆三个名字、三个地址，未见最早批复</text>
+<text x="616" y="746" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">· 白石龙教堂 76.7 m² · 纪念馆 2019-07-01 重开</text>
+</svg>
