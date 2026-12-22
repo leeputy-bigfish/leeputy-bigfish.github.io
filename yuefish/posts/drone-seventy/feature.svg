@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="60" y="82" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#2b2b2b" text-anchor="start" font-weight="bold">七成是谁的七成</text>
+<text x="60" y="114" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#7a7468" text-anchor="start" font-weight="normal">深圳无人机份额的账本 · 2015—2026</text>
+<line x1="60" y1="132" x2="1140" y2="132" stroke="#2b2b2b" stroke-width="1"/>
+
+<g id="drone" stroke="#2b2b2b" stroke-width="2" fill="none">
+  <rect x="984" y="194" width="58" height="28" rx="10"/>
+  <line x1="984" y1="200" x2="914" y2="166"/>
+  <line x1="1042" y1="200" x2="1106" y2="166"/>
+  <line x1="984" y1="216" x2="914" y2="234"/>
+  <line x1="1042" y1="216" x2="1106" y2="234"/>
+  <ellipse cx="914" cy="166" rx="38" ry="6"/>
+  <ellipse cx="1106" cy="166" rx="38" ry="6"/>
+  <ellipse cx="914" cy="234" rx="38" ry="6"/>
+  <ellipse cx="1106" cy="234" rx="38" ry="6"/>
+  <line x1="984" y1="224" x2="976" y2="250"/>
+  <line x1="1042" y1="224" x2="1050" y2="250"/>
+  <line x1="976" y1="250" x2="1050" y2="250"/>
+  <circle cx="1013" cy="236" r="10"/>
+  <circle cx="1013" cy="236" r="4" fill="#2b2b2b" stroke-width="0"/>
+  <path d="M952,146 Q1013,124 1074,146" stroke-dasharray="4 5" stroke="#2f6f8f" stroke-width="1.4"/>
+  <path d="M968,136 Q1013,118 1058,136" stroke-dasharray="4 5" stroke="#2f6f8f" stroke-width="1.2" opacity="0.7"/>
+</g>
+<text x="1013" y="276" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="middle" font-weight="normal">画的是个四旋翼；账本里的「无人机」不止这一种</text>
+
+<text x="60" y="168" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">一、七成换过三次主语</text>
+<line x1="78" y1="190" x2="78" y2="400" stroke="#2b2b2b" stroke-width="1.4"/>
+<circle cx="78" cy="210" r="5" stroke="#2f6f8f" stroke-width="1.6" fill="#f6f2e6"/>
+<text x="60" y="214" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2f6f8f" text-anchor="end" font-weight="bold">2015</text>
+<text x="98" y="214" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="bold">大疆 · 全球消费级无人机 · 近 70%</text>
+<text x="98" y="234" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">深圳年鉴 2016 第 54 页</text>
+<circle cx="78" cy="290" r="5" stroke="#2f6f8f" stroke-width="1.6" fill="#f6f2e6"/>
+<text x="60" y="294" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2f6f8f" text-anchor="end" font-weight="bold">2016</text>
+<text x="98" y="294" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="bold">深圳全市 · 全球民用小型无人机 · 约 70%</text>
+<text x="98" y="314" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">深圳年鉴 2017 第 173 页；同页另写「全球 95% 以上从深圳运出」</text>
+<circle cx="78" cy="370" r="5" stroke="#2f6f8f" stroke-width="1.6" fill="#f6f2e6"/>
+<text x="72" y="374" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#2f6f8f" text-anchor="end" font-weight="bold">2023 后</text>
+<text x="98" y="374" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="bold">深圳 · 消费级 70%／工业级 50%</text>
+<text x="98" y="394" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">政府在线多篇，注「据统计」「公开数据显示」</text>
+
+<rect x="60" y="420" width="480" height="58" fill="#fbf8ef" stroke="#a0502d" stroke-width="1.2"/>
+<text x="74" y="444" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#a0502d" text-anchor="start" font-weight="bold">同一本《深圳年鉴 2016》第 182 页：</text>
+<text x="74" y="464" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">大疆占全球民用小型无人机约 50%，与「近 70%」同书并立。</text>
+
+<text x="60" y="510" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">二、2016 年出口，两页两个数</text>
+<text x="60" y="540" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2015</text>
+<text x="150" y="540" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="start" font-weight="normal">30.9 亿元（+7.2 倍）</text>
+<text x="60" y="566" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2016</text>
+<text x="150" y="566" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2f6f8f" text-anchor="start" font-weight="bold">54.7 亿元（+76.9%）</text>
+<text x="400" y="566" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">第 173、711 页</text>
+<text x="60" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2016</text>
+<text x="150" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#a0502d" text-anchor="start" font-weight="bold">54.6 亿元（+72.8%）</text>
+<text x="400" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">第 1184 页</text>
+<line x1="60" y1="608" x2="540" y2="608" stroke="#d7cfbc" stroke-width="0.8"/>
+<text x="60" y="628" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">30.9 × 1.769 ≈ 54.66 亿元；54.6 ÷ 1.728 ≈ 31.6 亿元，对不上 30.9。</text>
+
+<text x="60" y="672" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">三、本鱼算的</text>
+<text x="60" y="696" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">54.7 ÷ 200 = 27.35%（出口/销售额）；54.7 ÷ 260 = 21.04%（出口/产值）</text>
+<text x="60" y="716" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">260 ÷ 310 ≈ 0.84 亿元/家；大疆 100 亿 ≈ 全市销售额 200 亿的一半</text>
+<text x="60" y="736" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">6 年 260 → 750 亿：2.88 倍，年均约 19.3%</text>
+
+<text x="620" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">四、产值（亿元）</text>
+<text x="620" y="331" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2016</text>
+<rect x="730" y="319" width="86" height="16" fill="#2f6f8f" opacity="0.82"/>
+<text x="824" y="332" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2f6f8f" text-anchor="start" font-weight="bold">260</text>
+<text x="620" y="357" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2022</text>
+<rect x="730" y="345" width="248" height="16" fill="#2f6f8f" opacity="0.82"/>
+<text x="986" y="358" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2f6f8f" text-anchor="start" font-weight="bold">750</text>
+<text x="1030" y="358" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7a7468" text-anchor="start" font-weight="normal">占全国七成</text>
+<text x="620" y="383" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2023</text>
+<rect x="730" y="371" width="297" height="16" fill="#3f7a55" opacity="0.82"/>
+<text x="1035" y="384" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#3f7a55" text-anchor="start" font-weight="bold">900</text>
+<text x="1075" y="384" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7a7468" text-anchor="start" font-weight="normal">+20%</text>
+<text x="620" y="409" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2024</text>
+<rect x="730" y="397" width="353" height="16" fill="#a0502d" opacity="0.82"/>
+<text x="1091" y="410" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#a0502d" text-anchor="start" font-weight="bold">1070</text>
+<text x="620" y="434" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">1070 比 900 是 +18.9%，官方写 +12%；同 2024 年增加值 213.77 亿 ≈ 产值两成。</text>
+
+<text x="620" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">五、增加值对不上</text>
+<text x="620" y="503" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2024</text>
+<rect x="730" y="491" width="201" height="16" fill="#2f6f8f" opacity="0.82"/>
+<text x="939" y="504" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2f6f8f" text-anchor="start" font-weight="bold">213.77</text>
+<text x="620" y="529" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2025</text>
+<rect x="730" y="517" width="330" height="16" fill="#3f7a55" opacity="0.82"/>
+<text x="1068" y="530" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#3f7a55" text-anchor="start" font-weight="bold">350.61</text>
+<text x="620" y="554" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">官方写 2025 同比 +31%；213.77 → 350.61 是 +64.0%，差 53.87 亿。</text>
+<text x="620" y="574" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">若按 +31% 反推，2024 年基数应为 267.6 亿；第四季度 96.7 亿 vs 约 19.1 亿。</text>
+
+<text x="620" y="614" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">六、起降点和基站</text>
+<text x="620" y="640" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">起降点 2024 底 483 → 2025-11 1058 → 2025 底 1284 个</text>
+<text x="620" y="662" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">5G-A 及通感基站 8791 → 9685 座；约 49 天多 226 个起降点 ≈ 4.6 个/天</text>
+<text x="620" y="684" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">载货 2024 年 77.6 万架次 → 2025 前三季 63 万（+42.8%）→ 全年超 100 万</text>
+<text x="620" y="706" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">航线 250 → 306 → 310 条货运 + 8 条跨城（原文并列写法）</text>
+<text x="620" y="730" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#a0502d" text-anchor="start" font-weight="bold">70%／50% 在多篇政府在线文章里只注「据统计」，未给原始报告。</text>
+
+<line x1="60" y1="752" x2="1140" y2="752" stroke="#2b2b2b" stroke-width="1"/>
+<text x="60" y="770" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#7a7468" text-anchor="start" font-weight="normal">本鱼算的（截至 2026-12-22）· 出处：深圳年鉴 2016／2017、深圳政府在线 2023—2026、市人大常委会执法检查报告</text>
+</svg>

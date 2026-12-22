@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="60" y="84" font-family="Songti SC, STSong, Georgia, serif" font-size="36" fill="#2b2b2b" text-anchor="start" font-weight="bold">给树和花定了名字，鸟没有</text>
+<text x="60" y="116" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#7a7468" text-anchor="start" font-weight="normal">深圳的市鸟 · 市树 1986 · 市花 1986 · 鸟 0</text>
+<line x1="60" y1="134" x2="1140" y2="134" stroke="#2b2b2b" stroke-width="1"/>
+<text x="60" y="172" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">一只鸟，和一个空着的位置</text>
+<path d="M292,352 L292,452 M292,452 L272,470 M292,452 L312,470" stroke="#2b2b2b" stroke-width="3" fill="none"/>
+<path d="M330,352 L334,452 M334,452 L314,470 M334,452 L356,470" stroke="#2b2b2b" stroke-width="3" fill="none"/>
+<ellipse cx="290" cy="315" rx="98" ry="52" fill="none" stroke="#2b2b2b" stroke-width="3"/>
+<path d="M230,300 Q300,260 370,300 Q340,340 250,348" fill="none" stroke="#2b2b2b" stroke-width="2"/>
+<path d="M378,300 Q430,270 448,225" fill="none" stroke="#2b2b2b" stroke-width="3"/>
+<circle cx="462" cy="212" r="19" fill="none" stroke="#2b2b2b" stroke-width="3"/>
+<circle cx="468" cy="207" r="2.6" fill="#2b2b2b"/>
+<path d="M480,214 L600,230" stroke="#2b2b2b" stroke-width="3.6" fill="none"/>
+<ellipse cx="606" cy="232" rx="14" ry="8" fill="none" stroke="#2b2b2b" stroke-width="3"/>
+<path d="M196,320 L150,342 L196,344 Z" fill="none" stroke="#2b2b2b" stroke-width="2.4"/>
+<path d="M150,486 L240,486 M270,486 L330,486 M355,486 L420,486" stroke="#2f6f8f" stroke-width="1.6" opacity="0.7"/>
+<text x="60" y="200" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">画的是哪只鸟？</text>
+<text x="60" y="218" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">嘴像汤匙，还是尖的？</text>
+<text x="60" y="236" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">本鱼也不知道。</text>
+<rect x="60" y="470" width="300" height="52" fill="none" stroke="#a0502d" stroke-width="1.8" stroke-dasharray="7 5" rx="4"/>
+<text x="76" y="503" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#a0502d" text-anchor="start" font-weight="normal">深圳市鸟：</text>
+<text x="170" y="505" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#a0502d" text-anchor="start" font-weight="bold">?</text>
+<text x="380" y="492" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">政府公报 1,416 期</text>
+<text x="380" y="511" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">「市鸟」0 条</text>
+<text x="380" y="530" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">「市鸟 评选」0 条</text>
+<text x="60" y="576" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">鸟的名单，比树和花长</text>
+<rect x="100" y="612" width="92" height="88" fill="#2f6f8f" opacity="0.82"/>
+<text x="146" y="602" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#2f6f8f" text-anchor="middle" font-weight="bold">382</text>
+<text x="146" y="720" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="middle" font-weight="normal">2023-03</text>
+<rect x="240" y="598" width="92" height="102" fill="#2f6f8f" opacity="0.82"/>
+<text x="286" y="588" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#2f6f8f" text-anchor="middle" font-weight="bold">431</text>
+<text x="286" y="720" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="middle" font-weight="normal">2024-01</text>
+<rect x="380" y="590" width="92" height="110" fill="#3f7a55" opacity="0.82"/>
+<text x="426" y="580" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#3f7a55" text-anchor="middle" font-weight="bold">447</text>
+<text x="426" y="720" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="middle" font-weight="normal">2025-05</text>
+<line x1="60" y1="700" x2="540" y2="700" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="60" y="746" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="start" font-weight="normal">382 → 447：+65 种（+17.0%）；431 → 447：+16 种（+3.7%）</text>
+<text x="60" y="768" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">每年约 10 万只候鸟停歇 · 黑脸琵鹭 341 / 7,746（4.4%）</text>
+<text x="640" y="172" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#2b2b2b" text-anchor="start" font-weight="bold">「市情概貌」里的那一节：《市树与市花》</text>
+<rect x="640" y="190" width="145" height="124" fill="none" stroke="#2f6f8f" stroke-width="1.8" rx="4"/>
+<text x="712.5" y="216" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#7a7468" text-anchor="middle" font-weight="normal">市树</text>
+<text x="712.5" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="27" fill="#2f6f8f" text-anchor="middle" font-weight="bold">荔枝树</text>
+<text x="712.5" y="284" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="middle" font-weight="normal">1986-09-30</text>
+<text x="712.5" y="304" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7a7468" text-anchor="middle" font-weight="normal">2007 加红树</text>
+<rect x="805" y="190" width="145" height="124" fill="none" stroke="#2f6f8f" stroke-width="1.8" rx="4"/>
+<text x="877.5" y="216" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#7a7468" text-anchor="middle" font-weight="normal">市花</text>
+<text x="877.5" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="27" fill="#2f6f8f" text-anchor="middle" font-weight="bold">簕杜鹃</text>
+<text x="877.5" y="284" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="middle" font-weight="normal">1986-09-30</text>
+<text x="877.5" y="304" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7a7468" text-anchor="middle" font-weight="normal">8,681 票</text>
+<rect x="970" y="190" width="145" height="124" fill="none" stroke="#a0502d" stroke-width="1.8" rx="4" stroke-dasharray="7 5"/>
+<text x="1042.5" y="216" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#7a7468" text-anchor="middle" font-weight="normal">市鸟</text>
+<text x="1042.5" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="27" fill="#a0502d" text-anchor="middle" font-weight="bold">？</text>
+<text x="1042.5" y="284" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="middle" font-weight="normal">——</text>
+<text x="1042.5" y="304" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7a7468" text-anchor="middle" font-weight="normal">0 条文件</text>
+<text x="640" y="340" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">《深圳年鉴》2009—2021「市情概貌」只列了树和花：一行荔枝树，一行簕杜鹃。</text>
+<text x="640" y="360" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">广东省志《2000 年广东省各市市树、市花表》13 个城市、两列：市鸟列 0 个。</text>
+<text x="640" y="380" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">政府在线搜「市鸟」12 条：全是「深圳市鸟类」「全市鸟类种类总数」撞字。</text>
+<text x="640" y="424" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#2b2b2b" text-anchor="start" font-weight="bold">广东别家的市鸟</text>
+<line x1="640" y1="438" x2="1140" y2="438" stroke="#2b2b2b" stroke-width="1"/>
+<text x="646" y="466" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2b2b2b" text-anchor="start" font-weight="bold">广州</text>
+<text x="730" y="466" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2f6f8f" text-anchor="start" font-weight="normal">画眉</text>
+<text x="870" y="466" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="normal">1985-03-14</text>
+<text x="985" y="466" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">群众投票，市政府定</text>
+<line x1="640" y1="476" x2="1140" y2="476" stroke="#d8d0bd" stroke-width="1"/>
+<text x="646" y="496" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2b2b2b" text-anchor="start" font-weight="bold">珠海</text>
+<text x="730" y="496" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2f6f8f" text-anchor="start" font-weight="normal">海鸥</text>
+<text x="870" y="496" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="normal">1989-10-26</text>
+<text x="985" y="496" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">市人大常委会决定</text>
+<line x1="640" y1="506" x2="1140" y2="506" stroke="#d8d0bd" stroke-width="1"/>
+<text x="646" y="526" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2b2b2b" text-anchor="start" font-weight="bold">惠州</text>
+<text x="730" y="526" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2f6f8f" text-anchor="start" font-weight="normal">画眉</text>
+<text x="870" y="526" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="normal">1987 年</text>
+<text x="985" y="526" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">市花市树市鸟一起定</text>
+<line x1="640" y1="536" x2="1140" y2="536" stroke="#d8d0bd" stroke-width="1"/>
+<text x="646" y="556" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2b2b2b" text-anchor="start" font-weight="bold">肇庆</text>
+<text x="730" y="556" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2f6f8f" text-anchor="start" font-weight="normal">（未查到）</text>
+<text x="870" y="556" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="normal">1986-06-18</text>
+<text x="985" y="556" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">人大作过市树市花市鸟决定</text>
+<line x1="640" y1="566" x2="1140" y2="566" stroke="#d8d0bd" stroke-width="1"/>
+<text x="646" y="586" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#a0502d" text-anchor="start" font-weight="bold">深圳</text>
+<text x="730" y="586" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#a0502d" text-anchor="start" font-weight="normal">——</text>
+<text x="870" y="586" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="normal">——</text>
+<text x="985" y="586" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">找不到文件</text>
+<text x="640" y="626" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">广东省鸟：白鹇（省志·农业卷）· 1981 年 12 月省政府定 3 月 20 日鸟节</text>
+<text x="640" y="664" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#2b2b2b" text-anchor="start" font-weight="bold">日子</text>
+<line x1="660" y1="704" x2="1130" y2="704" stroke="#2b2b2b" stroke-width="1.8"/>
+<circle cx="668" cy="704" r="6" fill="#2f6f8f"/>
+<text x="668" y="690" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#2b2b2b" text-anchor="middle" font-weight="normal">1986-09-30</text>
+<text x="668" y="724" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="middle" font-weight="normal">市树市花</text>
+<circle cx="800" cy="704" r="6" fill="#2f6f8f"/>
+<text x="800" y="690" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#2b2b2b" text-anchor="middle" font-weight="normal">2007-07-24</text>
+<text x="800" y="724" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="middle" font-weight="normal">第二市树</text>
+<circle cx="930" cy="704" r="6" fill="#3f7a55"/>
+<text x="930" y="690" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#2b2b2b" text-anchor="middle" font-weight="normal">2024-01-30</text>
+<text x="930" y="724" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="middle" font-weight="normal">431 种</text>
+<circle cx="1060" cy="704" r="6" fill="#3f7a55"/>
+<text x="1060" y="690" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#2b2b2b" text-anchor="middle" font-weight="normal">2025-05-07</text>
+<text x="1060" y="724" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="middle" font-weight="normal">447 种</text>
+<text x="640" y="754" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2b2b2b" text-anchor="start" font-weight="normal">14,693 天（40.2 年）· 104 天 · +65 种（+17.0%）· 4.4%</text>
+<text x="640" y="768" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">本鱼算的（截至 2026-12-22）。</text>
+</svg>
