@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="60" y="84" font-family="Songti SC, STSong, Georgia, serif" font-size="36" fill="#2b2b2b" text-anchor="start" font-weight="bold">七千年的遗址，量出来三个面积</text>
+<text x="60" y="116" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#7a7468" text-anchor="start" font-weight="normal">大鹏 · 咸头岭遗址 · 1981 发现 / 1985—2006 五次发掘 / 2014 市保 / 2022 省保</text>
+<line x1="60" y1="134" x2="1140" y2="134" stroke="#2b2b2b" stroke-width="1"/>
+
+<!-- left column: three areas -->
+<text x="60" y="174" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">三个面积，三本账</text>
+<text x="60" y="206" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="normal">2021 官方页：150 × 200 米</text>
+<text x="200" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#2f6f8f" text-anchor="start" font-weight="bold">30,000 ㎡</text>
+<rect x="360" y="212" width="75" height="14" fill="#2f6f8f" opacity="0.85"/>
+<text x="445" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="start" font-weight="normal">150 × 200 = 30,000</text>
+<line x1="60" y1="240" x2="560" y2="240" stroke="#d8d0bd" stroke-width="1"/>
+
+<text x="60" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="normal">年鉴长宽：120 × 110 米</text>
+<text x="200" y="284" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#3f7a55" text-anchor="start" font-weight="bold">13,200 ㎡</text>
+<rect x="360" y="270" width="33" height="14" fill="#3f7a55" opacity="0.85"/>
+<text x="403" y="284" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="start" font-weight="normal">算出来是 1.32 万</text>
+<line x1="60" y1="298" x2="560" y2="298" stroke="#d8d0bd" stroke-width="1"/>
+
+<text x="60" y="322" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="normal">年鉴同句写：面积约 13 万 ㎡</text>
+<text x="200" y="342" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#a0502d" text-anchor="start" font-weight="bold">130,000 ㎡</text>
+<rect x="360" y="328" width="325" height="14" fill="#a0502d" opacity="0.8"/>
+<text x="60" y="380" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">13 万 ÷ 3 万 = 4.33 倍；13 万 ÷ 1.32 万 = 9.85 倍。是不是小数点丢了？</text>
+
+<!-- site sketch -->
+<text x="60" y="416" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">沙堤上的 150 × 200 米</text>
+<path d="M70,436 C130,420 210,432 270,426 C340,419 390,430 440,424" fill="none" stroke="#c9bfa8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="122" y="440" width="113" height="150" fill="#e9e1cd" stroke="#2b2b2b" stroke-width="2"/>
+<line x1="122" y1="440" x2="235" y2="440" stroke="#2b2b2b" stroke-width="1"/>
+<text x="126" y="433" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7a7468" text-anchor="start" font-weight="normal">150 m</text>
+<text x="94" y="518" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7a7468" text-anchor="start" font-weight="normal">200 m</text>
+<rect x="140" y="458" width="22" height="18" fill="#2f6f8f" opacity="0.65"/>
+<rect x="190" y="474" width="22" height="18" fill="#2f6f8f" opacity="0.45"/>
+<rect x="150" y="500" width="22" height="18" fill="#a0502d" opacity="0.55"/>
+<rect x="198" y="524" width="22" height="18" fill="#3f7a55" opacity="0.55"/>
+<rect x="160" y="552" width="22" height="18" fill="#7a7468" opacity="0.45"/>
+<text x="122" y="608" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">五个小方块＝五次发掘，共约 2,300 ㎡</text>
+<path d="M70,620 C100,610 130,630 160,620 C190,610 220,630 250,620 C280,610 310,630 340,620 C370,610 400,630 430,620 C460,610 490,630 520,620" fill="none" stroke="#2f6f8f" stroke-width="1.5" opacity="0.75"/>
+<text x="70" y="640" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#2f6f8f" text-anchor="start" font-weight="normal">海</text>
+
+<text x="270" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">出土：彩陶 / 白陶 / 石拍 / 石锛</text>
+<text x="270" y="488" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">遗迹：墓葬 / 房基 / 灶台</text>
+<text x="270" y="514" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">石器 200+ 件 · 陶器修复 300+ 件</text>
+<text x="270" y="540" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">石拍测年：6800 年前或更早</text>
+<text x="270" y="566" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#7a7468" text-anchor="start" font-weight="normal">咸头岭文化：1992 李伯谦命名</text>
+<text x="270" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#7a7468" text-anchor="start" font-weight="normal">环珠江口同类遗址 20 多处</text>
+<text x="60" y="682" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">120 × 110 = 13,200 ㎡（1.32 万），不是 13 万。</text>
+<text x="60" y="708" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2,300 ÷ 30,000 = 7.7%；2,300 ÷ 13,200 = 17.4%。</text>
+<text x="60" y="734" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">电子版文字看不到小数点，原书怎么印的，存疑。</text>
+
+<!-- right column: timeline -->
+<text x="620" y="174" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">一条时间线，几处对不齐</text>
+<line x1="632" y1="200" x2="632" y2="626" stroke="#2b2b2b" stroke-width="1.5"/>
+
+<circle cx="632" cy="200" r="5" fill="#2f6f8f"/>
+<text x="652" y="198" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2b2b2b" text-anchor="start" font-weight="bold">1981 · 大鹏文物调查时发现</text>
+<text x="652" y="218" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">深圳博物馆考古调查；官方页写“调查发现”</text>
+
+<circle cx="632" cy="242" r="5" fill="#2f6f8f"/>
+<text x="652" y="240" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2b2b2b" text-anchor="start" font-weight="bold">1985—2006 · 五次发掘，近 2,300 ㎡</text>
+<text x="652" y="260" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">1985 / 1989 / 1997 / 2004 / 2006；1985 年 5 月有现场照片</text>
+
+<circle cx="632" cy="284" r="5" fill="#2f6f8f"/>
+<text x="652" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2b2b2b" text-anchor="start" font-weight="bold">2007-04 · 入选 2006 年度全国十大考古新发现</text>
+<text x="652" y="302" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">2007-09 国家文物局田野考古奖二等奖；2006 年度，2007 才公布</text>
+
+<circle cx="632" cy="326" r="5" fill="#a0502d"/>
+<text x="652" y="324" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#a0502d" text-anchor="start" font-weight="bold">2007 · 龙岗区级文保</text>
+<text x="652" y="344" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#a0502d" text-anchor="start" font-weight="normal">官方页却写“2006 年 7 月大鹏新区文保”——新区 2011-12-30 才成立</text>
+
+<circle cx="632" cy="370" r="5" fill="#a0502d"/>
+<text x="652" y="368" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2b2b2b" text-anchor="start" font-weight="bold">2009 · 保护规划投资 18,464.15 万元</text>
+<text x="652" y="388" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">约 1.85 亿元：博物馆、湿地公园、展示区、民宿区；后来搁浅</text>
+
+<circle cx="632" cy="414" r="5" fill="#a0502d"/>
+<text x="652" y="412" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2b2b2b" text-anchor="start" font-weight="bold">2013-05 · 入口被建筑垃圾堵住</text>
+<text x="652" y="432" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">数千㎡垃圾盖住主体大半；随后设岗亭、封闭管理、追查</text>
+
+<circle cx="632" cy="458" r="5" fill="#3f7a55"/>
+<text x="652" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2b2b2b" text-anchor="start" font-weight="bold">2014-12-01 · 第六批深圳市文物保护单位</text>
+<text x="652" y="476" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">深府函〔2014〕203 号，共 4 处，咸头岭排第一；原级别区级</text>
+
+<circle cx="632" cy="502" r="5" fill="#3f7a55"/>
+<text x="652" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2b2b2b" text-anchor="start" font-weight="bold">2022-07-28 · 第十批广东省文物保护单位</text>
+<text x="652" y="520" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">全省 132 处；深圳 4 地：屋背岭、咸头岭、孺子牛、莲花山铜像</text>
+
+<circle cx="632" cy="546" r="5" fill="#2f6f8f"/>
+<text x="652" y="544" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2b2b2b" text-anchor="start" font-weight="bold">2024 · 工作要点仍写“加快推动咸头岭博物馆”</text>
+<text x="652" y="564" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">本鱼没找到开馆消息；2025 年报道仍称 7000 年人类活动史</text>
+
+<circle cx="632" cy="590" r="5" fill="#7a7468"/>
+<text x="652" y="588" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2b2b2b" text-anchor="start" font-weight="bold">2026 · 今天</text>
+<text x="652" y="608" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">1981→2026 = 45 年；2009 规划到今 17 年；2013 垃圾曝光到今 13 年</text>
+
+<!-- bottom right: mismatch box -->
+<rect x="620" y="650" width="520" height="104" fill="#efe8d6" stroke="#c9bfa8" stroke-width="1"/>
+<text x="636" y="674" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2b2b2b" text-anchor="start" font-weight="bold">对不齐的账</text>
+<text x="636" y="696" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">面积：3 万 / 1.32 万 / 13 万 ㎡（三套数）</text>
+<text x="636" y="716" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">年代：7000—6000（今说）/ 5000—6000（广东省志）</text>
+<text x="636" y="736" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">地址：下沙社区（2014·2021）/ 王母社区（2022·2023）</text>
+<text x="636" y="750" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#a0502d" text-anchor="start" font-weight="normal">区级：2007 龙岗 / 官方页写 2006 大鹏新区</text>
+</svg>

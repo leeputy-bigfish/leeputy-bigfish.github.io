@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#2b2b2b" stroke-width="1.5"/>
+
+<text x="60" y="70" font-family="Songti SC, STSong, Georgia, serif" font-size="32" fill="#2b2b2b" text-anchor="start" font-weight="bold">三十三户人家，一九八〇还是一九八一</text>
+<text x="60" y="102" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#7a7468" text-anchor="start" font-weight="normal">深圳 · 罗湖 · 渔民村｜1953 买鱼塘 → 1981/1980 万元户村 → 2002 旧改 → 2004 新村</text>
+<line x1="60" y1="122" x2="1140" y2="122" stroke="#2b2b2b" stroke-width="1"/>
+
+<!-- left timeline -->
+<text x="60" y="154" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">一条村，几次搬家，一串对不齐的日子</text>
+<line x1="74" y1="172" x2="74" y2="678" stroke="#2b2b2b" stroke-width="1.5"/>
+
+<circle cx="74" cy="180" r="4.5" fill="#7a7468"/>
+<text x="94" y="180" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">1953 · 8 户买 2 个鱼塘，30.69 亩，150 万元</text>
+<text x="94" y="197" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7a7468" text-anchor="start" font-weight="normal">约 20,460 ㎡；币值没写新旧（旧币则合 150 元）</text>
+
+<circle cx="74" cy="228" r="4.5" fill="#7a7468"/>
+<text x="94" y="228" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">1958 · 附城公社渔民生产队</text>
+<text x="94" y="245" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7a7468" text-anchor="start" font-weight="normal">1978 年全村人平收入只有 531 元</text>
+
+<circle cx="74" cy="276" r="4.5" fill="#2f6f8f"/>
+<text x="94" y="276" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2f6f8f" text-anchor="start" font-weight="bold">1980 / 1981 · 「万元户村」，33 户</text>
+<text x="94" y="293" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7a7468" text-anchor="start" font-weight="normal">第三辑：1981 户均 10,588 元、人均 2,571 元</text>
+
+<circle cx="74" cy="324" r="4.5" fill="#3f7a55"/>
+<text x="94" y="324" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#3f7a55" text-anchor="start" font-weight="bold">1982 春 · 33 栋米色两层小洋楼</text>
+<text x="94" y="341" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7a7468" text-anchor="start" font-weight="normal">每栋 130 还是 180 ㎡？大队拨 70 万元</text>
+
+<circle cx="74" cy="372" r="5.5" fill="#a0502d"/>
+<text x="94" y="372" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#a0502d" text-anchor="start" font-weight="bold">1984-01-25 · 邓小平视察渔民村</text>
+<text x="94" y="389" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7a7468" text-anchor="start" font-weight="normal">39 户 147 人；户均纯收 11,833，人平 3,056</text>
+
+<circle cx="74" cy="420" r="4.5" fill="#7a7468"/>
+<text x="94" y="420" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">1985-03-25 · 村集体企业公司</text>
+<text x="94" y="437" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7a7468" text-anchor="start" font-weight="normal">每户集资 2 万元，共投资 500 多万元</text>
+
+<circle cx="74" cy="468" r="4.5" fill="#7a7468"/>
+<text x="94" y="468" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">1992-11-01 / 28 · 渔丰实业股份有限公司</text>
+<text x="94" y="485" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7a7468" text-anchor="start" font-weight="normal">总资产 300 多万 → 800 多万 → 1.8 / 1.9 亿</text>
+
+<circle cx="74" cy="516" r="4.5" fill="#2f6f8f"/>
+<text x="94" y="516" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2f6f8f" text-anchor="start" font-weight="bold">2002-04-21 · 主体开工；2004-02-10 竣工</text>
+<text x="94" y="533" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7a7468" text-anchor="start" font-weight="normal">恰好 660 天；第三辑另写 2001-08-01 开工</text>
+
+<circle cx="74" cy="564" r="5.5" fill="#3f7a55"/>
+<text x="94" y="564" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#3f7a55" text-anchor="start" font-weight="bold">2004-08-18 · 渔民新村落成庆典</text>
+<text x="94" y="581" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7a7468" text-anchor="start" font-weight="normal">188 桌大盆菜；8-22 文化艺术长廊落成</text>
+
+<circle cx="74" cy="612" r="4.5" fill="#7a7468"/>
+<text x="94" y="612" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">2010-09-05 / 2012-12-08 · 两任总书记视察</text>
+<text x="94" y="629" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7a7468" text-anchor="start" font-weight="normal">胡锦涛、习近平；距离 1984 年已 9,720 / 10,545 天</text>
+
+<circle cx="74" cy="660" r="4.5" fill="#7a7468"/>
+<text x="94" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">2026 · 户籍 200 多人，总资产 1.8 亿元</text>
+<text x="94" y="677" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7a7468" text-anchor="start" font-weight="normal">本鱼没找到 2024—2026 年新的公开账目</text>
+
+<!-- right top: income -->
+<text x="620" y="154" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">同一笔钱，几套算法</text>
+<text x="620" y="176" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="bold">收入账：1981 / 1984</text>
+
+<text x="620" y="200" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">1981：33 户 × 10,588 元 = 34.94 万元</text>
+<rect x="620" y="208" width="146" height="12" fill="#2f6f8f" opacity="0.85"/>
+<rect x="766" y="208" width="104" height="12" fill="none" stroke="#2f6f8f" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="876" y="219" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">同句写「集体收入 60 多万元」</text>
+
+<text x="620" y="242" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">1984：39 户 × 11,833 元 = 46.15 万元</text>
+<rect x="620" y="250" width="192" height="12" fill="#3f7a55" opacity="0.85"/>
+<rect x="812" y="250" width="58" height="12" fill="none" stroke="#3f7a55" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="876" y="261" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">同句写「纯收入 60.2 万元」</text>
+
+<text x="620" y="286" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">1984 邓小平问：户均 3.3 万元、人均 5,970 元（第二辑）</text>
+<text x="620" y="306" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">同一年特区年鉴：户均 11,833 元、人平 3,056 元（39 户 147 人）</text>
+<text x="620" y="326" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#a0502d" text-anchor="start" font-weight="normal">60.2 万 ÷ 39 ≈ 15,436 元/户；÷ 147 ≈ 4,095 元/人</text>
+<line x1="620" y1="342" x2="1140" y2="342" stroke="#d8d0bd" stroke-width="1"/>
+
+<!-- right middle: rebuild money -->
+<text x="620" y="368" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="bold">旧改账：每户 260 万还是 350 万</text>
+
+<text x="620" y="394" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">260 万 × 33 户 = 8,580 万元</text>
+<rect x="620" y="402" width="198" height="12" fill="#2f6f8f" opacity="0.8"/>
+<rect x="818" y="402" width="24" height="12" fill="none" stroke="#2f6f8f" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="848" y="413" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">第三辑：约 9,600 万（差 1,020 万）</text>
+
+<text x="620" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">350 万 × 33 户 = 11,550 万元</text>
+<rect x="620" y="446" width="266" height="12" fill="#a0502d" opacity="0.8"/>
+<rect x="620" y="446" width="300" height="12" fill="none" stroke="#a0502d" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="620" y="476" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">区志：每单元（约 2 户）350 万，总投资 1.3 亿；合同总造价 9,005.8 万</text>
+
+<text x="620" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#a0502d" text-anchor="start" font-weight="normal">若真每单元 2 户：16.5 × 350 万 = 5,775 万，只占 1.3 亿的 44.4%</text>
+<line x1="620" y1="516" x2="1140" y2="516" stroke="#d8d0bd" stroke-width="1"/>
+
+<!-- right bottom: schedule & units -->
+<text x="620" y="542" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="bold">工期与套数：哪个日子算数</text>
+
+<text x="640" y="568" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">2001-08-01 开工（第三辑）</text>
+<rect x="640" y="574" width="270" height="12" fill="#2f6f8f" opacity="0.8"/>
+<text x="640" y="602" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">2002-04-21 主体开工（罗湖区志）</text>
+<rect x="717" y="608" width="193" height="12" fill="#3f7a55" opacity="0.85"/>
+<line x1="910" y1="570" x2="910" y2="622" stroke="#2b2b2b" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="916" y="582" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2004-02-10 竣工</text>
+<text x="916" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">923 天 / 660 天</text>
+
+<text x="620" y="646" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">套数：总 1,360 / 1,300 多 / 出租 1,213；1,360 − 1,213 = 147</text>
+<text x="620" y="668" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">拆除：42,542 ㎡ / 约 4.3 万 ㎡ / 4,677.63 ㎡（集体物业？）</text>
+<text x="620" y="690" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#a0502d" text-anchor="start" font-weight="normal">自用 240 ㎡ × 33 = 7,920 ㎡ vs 11,280 ㎡（÷240 = 47 套）</text>
+<text x="620" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#a0502d" text-anchor="start" font-weight="normal">建筑占地 700 多 ㎡？6.5 万 ÷ 700 ≈ 92.9，疑漏一个 0</text>
+
+<line x1="60" y1="720" x2="1140" y2="720" stroke="#2b2b2b" stroke-width="0.8"/>
+<text x="60" y="748" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7a7468" text-anchor="start" font-weight="normal">来源：广东省情网电子志书（《罗湖区志》《深圳改革开放实录》《深圳经济特区年鉴 1985》《深圳创新图文志》《罗湖年鉴 2012》）；详细页码见正文。</text>
+</svg>

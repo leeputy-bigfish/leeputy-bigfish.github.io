@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="60" y="84" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#2b2b2b" text-anchor="start" font-weight="bold">一个深圳，六个总面积，五个特区</text>
+<text x="60" y="116" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#7a7468" text-anchor="start" font-weight="normal">深圳 · 1979—2021 年鉴里的面积账 · 单位：平方公里</text>
+<line x1="60" y1="134" x2="1140" y2="134" stroke="#2b2b2b" stroke-width="1"/>
+<text x="60" y="170" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">全市陆地总面积：六个数</text>
+<text x="60" y="200" font-family="Songti SC, STSong, Georgia, serif" font-size="25" fill="#2b2b2b" text-anchor="start" font-weight="bold">2,020</text>
+<text x="200" y="194" font-family="Songti SC, STSong, Georgia, serif" font-size="15.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">1979 建市：原宝安县面积</text>
+<text x="200" y="214" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">宝安 2,020.5，后略计 2,020；特区 327.5</text>
+<line x1="60" y1="227" x2="575" y2="227" stroke="#d8d0bd" stroke-width="1"/>
+<text x="60" y="248" font-family="Songti SC, STSong, Georgia, serif" font-size="25" fill="#2b2b2b" text-anchor="start" font-weight="bold">1,948.69</text>
+<text x="200" y="242" font-family="Songti SC, STSong, Georgia, serif" font-size="15.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">1995 土地详查：陆地面积</text>
+<text x="200" y="262" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">基础建设卷脚注；后填海至 2000 年 1,952.84</text>
+<line x1="60" y1="275" x2="575" y2="275" stroke="#d8d0bd" stroke-width="1"/>
+<text x="60" y="296" font-family="Songti SC, STSong, Georgia, serif" font-size="25" fill="#2b2b2b" text-anchor="start" font-weight="bold">1,952.84</text>
+<text x="200" y="290" font-family="Songti SC, STSong, Georgia, serif" font-size="15.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">1992—1995 详查：全市辖区</text>
+<text x="200" y="310" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">不含内伶仃岛 4.73、争议地 7.31；2007—2010 年鉴</text>
+<line x1="60" y1="323" x2="575" y2="323" stroke="#d8d0bd" stroke-width="1"/>
+<text x="60" y="344" font-family="Songti SC, STSong, Georgia, serif" font-size="25" fill="#a0502d" text-anchor="start" font-weight="bold">1,991.64</text>
+<text x="200" y="338" font-family="Songti SC, STSong, Georgia, serif" font-size="15.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2011—2012 年鉴</text>
+<text x="200" y="358" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">比上一年少 38.80（−1.99%）</text>
+<line x1="60" y1="371" x2="575" y2="371" stroke="#d8d0bd" stroke-width="1"/>
+<text x="60" y="392" font-family="Songti SC, STSong, Georgia, serif" font-size="25" fill="#3f7a55" text-anchor="start" font-weight="bold">1,996.85</text>
+<text x="200" y="386" font-family="Songti SC, STSong, Georgia, serif" font-size="15.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2013、2017 年鉴</text>
+<text x="200" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">十个区相加正好（大鹏用 295.06）</text>
+<line x1="60" y1="419" x2="575" y2="419" stroke="#d8d0bd" stroke-width="1"/>
+<text x="60" y="440" font-family="Songti SC, STSong, Georgia, serif" font-size="25" fill="#2f6f8f" text-anchor="start" font-weight="bold">1,997.47</text>
+<text x="200" y="434" font-family="Songti SC, STSong, Georgia, serif" font-size="15.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2019—2021 年鉴 · 现行</text>
+<text x="200" y="454" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">十个区相加 1,999.19，多 1.72</text>
+<text x="60" y="496" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#2b2b2b" text-anchor="start" font-weight="bold">换数与对账</text>
+<text x="60" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">1,952.84 → 1,991.64：−38.80（−1.99%）</text>
+<text x="60" y="548" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">1,991.64 → 1,996.85：+5.21；1,996.85 → 1,997.47：+0.62</text>
+<text x="60" y="572" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2,020 → 1,997.47：−22.53（−1.13%）；→ 1,948.69：−71.31</text>
+<text x="60" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">2013 十个区相加（大鹏用 295.06）：</text>
+<text x="60" y="620" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">78.66+78.76+185.49+74.64+398.38+387.82</text>
+<text x="60" y="640" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">+155.45+167.01+175.58+295.06 = 1,996.85</text>
+<text x="60" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#a0502d" text-anchor="start" font-weight="normal">用 295.32 则 = 1,997.11（同页写了两遍）</text>
+<text x="60" y="694" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2021 十个区相加 = 1,999.19；同卷全市 1,997.47</text>
+<text x="60" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">差 1.72（0.09%）；年鉴没写为什么</text>
+<text x="60" y="746" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7a7468" text-anchor="start" font-weight="normal">1980-08-26 → 2010-07-01：10,901 天；→ 今 6,019 天</text>
+<text x="640" y="170" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">经济特区面积：五个数，再扩到全市</text>
+<text x="640" y="200" font-family="Songti SC, STSong, Georgia, serif" font-size="24" fill="#2b2b2b" text-anchor="start" font-weight="bold">327.5</text>
+<text x="760" y="194" font-family="Songti SC, STSong, Georgia, serif" font-size="15.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">1980／1981 法定</text>
+<text x="760" y="214" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">1981-12-24 暂行规定；五区相加 327.5</text>
+<line x1="640" y1="227" x2="1140" y2="227" stroke="#d8d0bd" stroke-width="1"/>
+<text x="640" y="248" font-family="Songti SC, STSong, Georgia, serif" font-size="24" fill="#3f7a55" text-anchor="start" font-weight="bold">391.71</text>
+<text x="760" y="242" font-family="Songti SC, STSong, Georgia, serif" font-size="15.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">1995 详查</text>
+<text x="760" y="262" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">比法定多 64.21；327.5+64.21=391.71</text>
+<line x1="640" y1="275" x2="1140" y2="275" stroke="#d8d0bd" stroke-width="1"/>
+<text x="640" y="296" font-family="Songti SC, STSong, Georgia, serif" font-size="24" fill="#2b2b2b" text-anchor="start" font-weight="bold">395.82</text>
+<text x="760" y="290" font-family="Songti SC, STSong, Georgia, serif" font-size="15.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2007—2008 年鉴</text>
+<text x="760" y="310" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">比 391.71 多 4.11</text>
+<line x1="640" y1="323" x2="1140" y2="323" stroke="#d8d0bd" stroke-width="1"/>
+<text x="640" y="344" font-family="Songti SC, STSong, Georgia, serif" font-size="24" fill="#a0502d" text-anchor="start" font-weight="bold">395.81</text>
+<text x="760" y="338" font-family="Songti SC, STSong, Georgia, serif" font-size="15.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2009—2012 年鉴</text>
+<text x="760" y="358" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">比 395.82 少 0.01（1 公顷）</text>
+<line x1="640" y1="371" x2="1140" y2="371" stroke="#d8d0bd" stroke-width="1"/>
+<text x="640" y="392" font-family="Songti SC, STSong, Georgia, serif" font-size="24" fill="#2f6f8f" text-anchor="start" font-weight="bold">395.99</text>
+<text x="760" y="386" font-family="Songti SC, STSong, Georgia, serif" font-size="15.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2013、2017 年鉴</text>
+<text x="760" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">注「补更／补充更新数据」；比 395.81 多 0.18</text>
+<text x="640" y="440" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#2b2b2b" text-anchor="start" font-weight="bold">2010-07-01：特区扩到全市</text>
+<text x="640" y="466" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#a0502d" text-anchor="start" font-weight="bold">特区 395.81</text>
+<text x="712" y="466" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2f6f8f" text-anchor="start" font-weight="bold">全市 1,997.47</text>
+<rect x="640" y="474" width="58" height="42" fill="#a0502d" opacity="0.85"/>
+<rect x="712" y="474" width="292" height="42" fill="#2f6f8f" opacity="0.80"/>
+<text x="669" y="501" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#f6f2e6" text-anchor="middle" font-weight="bold">×1</text>
+<text x="858" y="501" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#f6f2e6" text-anchor="middle" font-weight="bold">6.1 倍</text>
+<text x="640" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#a0502d" text-anchor="start" font-weight="normal">2010-07-01 前</text>
+<text x="712" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2010-07-01 后：1,952.84 / 1,991.64 /</text>
+<text x="712" y="550" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">1,996.85 / 1,997.47</text>
+<text x="640" y="578" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2010-05-27 国务院批复（深圳年鉴／实录）</text>
+<text x="640" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">《广东年鉴 2012》写 2010-05-31 中央批准</text>
+<text x="640" y="618" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">101 项特区法规 + 41 项政府规章适用于全市</text>
+<text x="640" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#2b2b2b" text-anchor="start" font-weight="bold">深汕特别合作区：单列 468.3</text>
+<rect x="640" y="674" width="130" height="54" fill="none" stroke="#3f7a55" stroke-width="1.6" rx="3"/>
+<text x="705" y="704" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#3f7a55" text-anchor="middle" font-weight="bold">468.3</text>
+<text x="705" y="722" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7a7468" text-anchor="middle" font-weight="normal">平方千米</text>
+<text x="790" y="690" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2021 年鉴把深汕单列；全市陆域 1,997.47</text>
+<text x="790" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">1,997.47 + 468.3 = 2,465.77</text>
+<text x="790" y="734" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">十区相加 1,999.19 + 468.3 = 2,467.49</text>
+<text x="790" y="756" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#a0502d" text-anchor="start" font-weight="normal">若 1,997.47 已含深汕：十区只剩 1,529.17</text>
+</svg>
