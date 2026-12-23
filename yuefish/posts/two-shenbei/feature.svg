@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="0"/>
+<rect x="24" y="24" width="1152" height="752" rx="0" fill="none" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="56" y="74" font-family="Songti SC, STSong, Georgia, serif" font-size="29" fill="#2b2b2b" text-anchor="start" font-weight="bold">两个深圳北站，一个在笋岗，一个在龙华</text>
+<text x="56" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="15.5" fill="#7a7468" text-anchor="start" font-weight="normal">深圳火车站的名字与开通日 · 1911—2018 · 志书、年鉴与算术</text>
+<text x="1144" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-24</text>
+<line x1="56" y1="122" x2="1144" y2="122" stroke="#2b2b2b" stroke-width="1.0"/>
+<text x="56" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#2b2b2b" text-anchor="start" font-weight="bold">一条时间线（志书上的日期）</text>
+<line x1="150" y1="174" x2="150" y2="738" stroke="#2b2b2b" stroke-width="1.1"/>
+<text x="138" y="184.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="end" font-weight="normal">1911-10-08</text>
+<circle cx="150" cy="180" r="3.2" fill="#7a7468" stroke="#7a7468" stroke-width="1.4"/>
+<text x="166" y="184.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">广九铁路通车，深圳站设于解放路口</text>
+<text x="138" y="239.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="end" font-weight="normal">1962-02</text>
+<circle cx="150" cy="235" r="3.2" fill="#7a7468" stroke="#7a7468" stroke-width="1.4"/>
+<text x="166" y="239.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">笋岗站建成，四等小站</text>
+<text x="138" y="294.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#a0502d" text-anchor="end" font-weight="bold">1977 / 1982</text>
+<circle cx="150" cy="290" r="5.2" fill="#f6f2e6" stroke="#a0502d" stroke-width="2.2"/>
+<text x="166" y="294.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#a0502d" text-anchor="start" font-weight="bold">笋岗改名深圳北站（另一本写 1982-01）</text>
+<text x="138" y="349.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="end" font-weight="normal">1989-11-23</text>
+<circle cx="150" cy="345" r="3.2" fill="#7a7468" stroke="#7a7468" stroke-width="1.4"/>
+<text x="166" y="349.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">炸掉旧深圳站站房</text>
+<text x="138" y="404.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#3f7a55" text-anchor="end" font-weight="bold">1991-10-12</text>
+<circle cx="150" cy="400" r="5.2" fill="#f6f2e6" stroke="#3f7a55" stroke-width="2.2"/>
+<text x="166" y="404.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#3f7a55" text-anchor="start" font-weight="bold">深圳新客站建成投产，邓小平题名</text>
+<text x="138" y="459.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="end" font-weight="normal">2005-12-18</text>
+<circle cx="150" cy="455" r="3.2" fill="#7a7468" stroke="#7a7468" stroke-width="1.4"/>
+<text x="166" y="459.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">广深港高铁广深段开工</text>
+<text x="138" y="514.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="end" font-weight="normal">2008-08-20</text>
+<circle cx="150" cy="510" r="3.2" fill="#7a7468" stroke="#7a7468" stroke-width="1.4"/>
+<text x="166" y="514.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">福田站动工（同年鉴又写 10 月）</text>
+<text x="138" y="569.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#a0502d" text-anchor="end" font-weight="bold">2011-12-26</text>
+<circle cx="150" cy="565" r="5.2" fill="#f6f2e6" stroke="#a0502d" stroke-width="2.2"/>
+<text x="166" y="569.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#a0502d" text-anchor="start" font-weight="bold">广深港高铁广深段通车，新深圳北站开门</text>
+<text x="138" y="624.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="end" font-weight="normal">2012-12-21</text>
+<circle cx="150" cy="620" r="3.2" fill="#7a7468" stroke="#7a7468" stroke-width="1.4"/>
+<text x="166" y="624.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">布吉站改造完成，深圳东站全面开通</text>
+<text x="138" y="679.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#3f7a55" text-anchor="end" font-weight="bold">2015-12-30</text>
+<circle cx="150" cy="675" r="5.2" fill="#f6f2e6" stroke="#3f7a55" stroke-width="2.2"/>
+<text x="166" y="679.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#3f7a55" text-anchor="start" font-weight="bold">福田站通车，亚洲最大地下火车站</text>
+<text x="138" y="734.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="end" font-weight="normal">2018-09-23</text>
+<circle cx="150" cy="730" r="3.2" fill="#7a7468" stroke="#7a7468" stroke-width="1.4"/>
+<text x="166" y="734.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">广深港高铁香港段开通</text>
+<rect x="628" y="142" width="516" height="198" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="648" y="170" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#2b2b2b" text-anchor="start" font-weight="bold">旧深圳北站 · 笋岗</text>
+<text x="648" y="197" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">1962-02 建站（笋岗站，四等小站）</text>
+<text x="648" y="220" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">1977-01-01 vs 1982-01 改名：差 1,826 天</text>
+<text x="648" y="243" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">1987 年站线 47 股 20.17 公里</text>
+<text x="648" y="266" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">1992 → 2000 货运：发 170.8→78 万吨（−54.3%）</text>
+<text x="648" y="289" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">到达 715.4→235.1 万吨（−67.1%）</text>
+<text x="648" y="312" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">1987 年等级：罗湖志写一等，铁路志写二等</text>
+<rect x="628" y="352" width="516" height="198" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="648" y="380" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#2b2b2b" text-anchor="start" font-weight="bold">新深圳北站 · 龙华</text>
+<text x="648" y="407" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2005-12-18 广深港高铁广深段开工</text>
+<text x="648" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">纸面 2010-07 → 实际 2011-12-26</text>
+<text x="648" y="453" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">晚了 513—543 天（约一年半）</text>
+<text x="648" y="476" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2015 年 188 对、日均总客流 46 万+</text>
+<text x="648" y="499" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">最大总客流 70 万+、高铁 24 万+</text>
+<text x="648" y="522" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">厦深铁路 2013-12-28 再接进来（+733 天）</text>
+<rect x="628" y="562" width="516" height="208" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="648" y="590" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#2b2b2b" text-anchor="start" font-weight="bold">深圳站 / 福田站 / 香港段</text>
+<text x="648" y="616" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">1911-10-08 → 1991-10-12：29,224 天</text>
+<text x="648" y="639" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">1991 新客站 → 2011 新北站：7,380 天</text>
+<text x="648" y="662" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2011 新北站 → 2015 福田站：1,465 天</text>
+<text x="648" y="685" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">纸面 2012-09 → 2015-12-30：晚 1,186—1,215 天</text>
+<text x="648" y="708" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">纸面 2014 底 → 2018-09-23：晚 1,362 天</text>
+<text x="648" y="731" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">新客站 9.6 万 vs 65,976 平方米（+45.5%）</text>
+<text x="648" y="754" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">9.3 万 × 365 = 3,394.5 万 vs 每年 2,000 万</text>
+<g fill="none" stroke="#4a6f8a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M58 758 q14 -12 30 -4 q8 4 14 1 l8 -5 l-2 7 l6 5 l-10 0 q-8 9 -24 7 q-16 -1 -22 -11 z"/>
+<circle cx="70" cy="755" r="1.4" fill="#4a6f8a" stroke="none"/>
+</g>
+</svg>

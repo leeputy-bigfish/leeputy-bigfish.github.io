@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="0"/>
+<rect x="24" y="24" width="1152" height="752" rx="0" fill="none" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="56" y="74" font-family="Songti SC, STSong, Georgia, serif" font-size="29" fill="#2b2b2b" text-anchor="start" font-weight="bold">从新区到区，龙华 115 天，光明 222 天</text>
+<text x="56" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="15.5" fill="#7a7468" text-anchor="start" font-weight="normal">深圳九个行政区的批复日与揭牌日 · 1990—2018 · 志书、年鉴与算术</text>
+<text x="1144" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-24</text>
+<line x1="56" y1="122" x2="1144" y2="122" stroke="#2b2b2b" stroke-width="1.0"/>
+<text x="56" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#2b2b2b" text-anchor="start" font-weight="bold">一条时间线（批复 / 成立 / 挂牌）</text>
+<line x1="160" y1="176" x2="160" y2="734" stroke="#2b2b2b" stroke-width="1.1"/>
+<text x="148" y="184.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#a0502d" text-anchor="end" font-weight="bold">1990-01-04</text>
+<circle cx="160" cy="180" r="5.0" fill="#f6f2e6" stroke="#a0502d" stroke-width="2.2"/>
+<text x="174" y="184.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#a0502d" text-anchor="start" font-weight="bold">福田、罗湖、南山三区设立（民行批〔1990〕2号）</text>
+<text x="148" y="226.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#2b2b2b" text-anchor="end" font-weight="normal">1992-11-11</text>
+<circle cx="160" cy="222" r="3.0" fill="#7a7468" stroke="#7a7468" stroke-width="1.3"/>
+<text x="174" y="226.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">宝安、龙岗两区设立（民行批〔1992〕140号）</text>
+<text x="148" y="268.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#2b2b2b" text-anchor="end" font-weight="normal">1993-01-01</text>
+<circle cx="160" cy="264" r="3.0" fill="#7a7468" stroke="#7a7468" stroke-width="1.3"/>
+<text x="174" y="268.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">宝安、龙岗挂牌（+51 天）</text>
+<text x="148" y="310.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#2b2b2b" text-anchor="end" font-weight="normal">1997-10-21</text>
+<circle cx="160" cy="306" r="3.0" fill="#7a7468" stroke="#7a7468" stroke-width="1.3"/>
+<text x="174" y="310.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">盐田区设立（国函〔1997〕97号）</text>
+<text x="148" y="352.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#2b2b2b" text-anchor="end" font-weight="normal">1998-03-30</text>
+<circle cx="160" cy="348" r="3.0" fill="#7a7468" stroke="#7a7468" stroke-width="1.3"/>
+<text x="174" y="352.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">盐田区挂牌（+160 天）</text>
+<text x="148" y="394.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#2b2b2b" text-anchor="end" font-weight="normal">2007-05-31</text>
+<circle cx="160" cy="390" r="3.0" fill="#7a7468" stroke="#7a7468" stroke-width="1.3"/>
+<text x="174" y="394.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">光明新区成立</text>
+<text x="148" y="436.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#2b2b2b" text-anchor="end" font-weight="normal">2007-08-19</text>
+<circle cx="160" cy="432" r="3.0" fill="#7a7468" stroke="#7a7468" stroke-width="1.3"/>
+<text x="174" y="436.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">光明新区挂牌（+80 天）</text>
+<text x="148" y="478.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#2b2b2b" text-anchor="end" font-weight="normal">2009-06-30</text>
+<circle cx="160" cy="474" r="3.0" fill="#7a7468" stroke="#7a7468" stroke-width="1.3"/>
+<text x="174" y="478.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">坪山新区设立</text>
+<text x="148" y="520.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#2b2b2b" text-anchor="end" font-weight="normal">2011-12-30</text>
+<circle cx="160" cy="516" r="3.0" fill="#7a7468" stroke="#7a7468" stroke-width="1.3"/>
+<text x="174" y="520.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">龙华新区、大鹏新区设立</text>
+<text x="148" y="562.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#a0502d" text-anchor="end" font-weight="bold">2016-09-14</text>
+<circle cx="160" cy="558" r="5.0" fill="#f6f2e6" stroke="#a0502d" stroke-width="2.2"/>
+<text x="174" y="562.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#a0502d" text-anchor="start" font-weight="bold">龙华区、坪山区获批（国函〔2016〕159号）</text>
+<text x="148" y="604.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#3f7a55" text-anchor="end" font-weight="bold">2017-01-07</text>
+<circle cx="160" cy="600" r="5.0" fill="#f6f2e6" stroke="#3f7a55" stroke-width="2.2"/>
+<text x="174" y="604.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#3f7a55" text-anchor="start" font-weight="bold">龙华区、坪山区揭牌（+115 天）</text>
+<text x="148" y="646.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#a0502d" text-anchor="end" font-weight="bold">2018-02-09</text>
+<circle cx="160" cy="642" r="5.0" fill="#f6f2e6" stroke="#a0502d" stroke-width="2.2"/>
+<text x="174" y="646.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#a0502d" text-anchor="start" font-weight="bold">光明区获批（国函〔2018〕25号）</text>
+<text x="148" y="688.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#3f7a55" text-anchor="end" font-weight="bold">2018-09-19</text>
+<circle cx="160" cy="684" r="5.0" fill="#f6f2e6" stroke="#3f7a55" stroke-width="2.2"/>
+<text x="174" y="688.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#3f7a55" text-anchor="start" font-weight="bold">光明区揭牌（+222 天）</text>
+<text x="148" y="730.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#7a7468" text-anchor="end" font-weight="normal">2018-12-16</text>
+<circle cx="160" cy="726" r="3.0" fill="#7a7468" stroke="#7a7468" stroke-width="1.3"/>
+<text x="174" y="730.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#7a7468" text-anchor="start" font-weight="normal">深汕特别合作区挂牌（第「10+1」区）</text>
+<rect x="636" y="142" width="508" height="184" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="656" y="170" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#2b2b2b" text-anchor="start" font-weight="bold">老六区：九本书九种写法</text>
+<text x="656" y="197" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">福田 1990-01-04 / 01-20（差 16 天）</text>
+<text x="656" y="215" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">罗湖 区政府 1990-07 / 09-21</text>
+<text x="656" y="233" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">南山 1990-01-04 / 01-20；1990-09 成立</text>
+<text x="656" y="251" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">盐田 1997-10-21 批复；1998-03-30 挂牌</text>
+<text x="656" y="269" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">宝安 1992-11-11 批复；1993-01-01 挂牌</text>
+<text x="656" y="287" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">龙岗 1992-11-11 / 12-11 / 12 月</text>
+<text x="656" y="305" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">民政部《行政区划简册》给的准数：</text>
+<text x="656" y="323" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">1990-01-04 / 1992-11-11 / 1997-10-21</text>
+<rect x="636" y="338" width="508" height="184" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="656" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#2b2b2b" text-anchor="start" font-weight="bold">新区到区：批复→揭牌</text>
+<text x="656" y="393" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">光明新区 2007-05-31 → 2007-08-19：80 天</text>
+<text x="656" y="411" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">龙华区、坪山区 2016-09-14 → 2017-01-07：115 天</text>
+<text x="656" y="429" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">光明区 2018-02-09 → 2018-09-19：222 天</text>
+<text x="656" y="447" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">光明 省政府通知 2018-05-24（+104 天）</text>
+<text x="656" y="465" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">光明 筹备组通知 2018-08-30（揭牌前 20 天）</text>
+<text x="656" y="483" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">坪山新区 → 坪山区：2,748 天</text>
+<text x="656" y="501" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">龙华新区 → 龙华区：1,835 天</text>
+<text x="656" y="519" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">光明新区挂牌 → 光明区：4,049 天</text>
+<rect x="636" y="534" width="508" height="200" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="656" y="562" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#2b2b2b" text-anchor="start" font-weight="bold">龙华区 39 个单位的两个日期</text>
+<text x="656" y="589" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">38 个单位「成立」写 2016-12-30（97.4%）</text>
+<text x="656" y="606" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">1 个（会计核算中心）写 2017-06-20</text>
+<text x="656" y="623" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">区本级揭牌：2017-01-07（周六）</text>
+<text x="656" y="640" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">五个单位同一天揭牌：纪委、人大、政协、法院、检察院</text>
+<text x="656" y="657" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">六个街道办揭牌：2017-01-09</text>
+<text x="656" y="674" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">最晚揭牌：会计核算中心 2017-10-12（晚 278 天）</text>
+<text x="656" y="691" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">最怪：教育局揭牌 2016-11-03</text>
+<text x="656" y="708" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">比自己的成立日早 57 天，比区揭牌早 65 天</text>
+<text x="656" y="725" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">两个单位没写揭牌日：审计局、机关事务管理局</text>
+<g fill="none" stroke="#4a6f8a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M62 756 q14 -12 30 -4 q8 4 14 1 l8 -5 l-2 7 l6 5 l-10 0 q-8 9 -24 7 q-16 -1 -22 -11 z"/>
+<circle cx="74" cy="753" r="1.4" fill="#4a6f8a" stroke="none"/>
+</g>
+</svg>

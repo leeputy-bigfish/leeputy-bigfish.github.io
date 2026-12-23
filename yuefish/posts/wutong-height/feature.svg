@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="60" y="84" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#2b2b2b" text-anchor="start" font-weight="bold">深圳第一峰，四个海拔，六个面积</text>
+<text x="60" y="116" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#7a7468" text-anchor="start" font-weight="normal">梧桐山 · 志书、年鉴与政府在线上的高度和范围 · 米／平方公里</text>
+<text x="1140" y="116" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="end" font-weight="normal">2026-12-23</text>
+<line x1="60" y1="134" x2="1140" y2="134" stroke="#2b2b2b" stroke-width="1"/>
+<text x="60" y="170" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">海拔：四个数</text>
+<text x="60" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="25" fill="#2f6f8f" text-anchor="start" font-weight="bold">943.7</text>
+<text x="200" y="198" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">现行：多数志书、年鉴 2019—2021、政府在线</text>
+<text x="200" y="217" font-family="Songti SC, STSong, Georgia, serif" font-size="11.3" fill="#7a7468" text-anchor="start" font-weight="normal">大梧桐；深圳第一高峰</text>
+<line x1="60" y1="229" x2="570" y2="229" stroke="#d8d0bd" stroke-width="1"/>
+<text x="60" y="248" font-family="Songti SC, STSong, Georgia, serif" font-size="25" fill="#3f7a55" text-anchor="start" font-weight="bold">943.89</text>
+<text x="200" y="242" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">罗湖区志 /56；盐田年鉴 2012—2018</text>
+<text x="200" y="261" font-family="Songti SC, STSong, Georgia, serif" font-size="11.3" fill="#7a7468" text-anchor="start" font-weight="normal">2015 同卷：地形段 943.70，旅游段 943.89</text>
+<line x1="60" y1="273" x2="570" y2="273" stroke="#d8d0bd" stroke-width="1"/>
+<text x="60" y="292" font-family="Songti SC, STSong, Georgia, serif" font-size="25" fill="#a0502d" text-anchor="start" font-weight="bold">944</text>
+<text x="200" y="286" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">粤府〔1993〕66 号；基础建设卷 /203</text>
+<text x="200" y="305" font-family="Songti SC, STSong, Georgia, serif" font-size="11.3" fill="#7a7468" text-anchor="start" font-weight="normal">「最高峰达海拔九百四十四米」</text>
+<line x1="60" y1="317" x2="570" y2="317" stroke="#d8d0bd" stroke-width="1"/>
+<text x="60" y="336" font-family="Songti SC, STSong, Georgia, serif" font-size="25" fill="#7a7468" text-anchor="start" font-weight="bold">885</text>
+<text x="200" y="330" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">盐田年鉴 2009—2012 位置面积段</text>
+<text x="200" y="349" font-family="Songti SC, STSong, Georgia, serif" font-size="11.3" fill="#7a7468" text-anchor="start" font-weight="normal">深圳年鉴 2019 盐田区概况也照用（同卷市情写 943.7）</text>
+<text x="60" y="392" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#2b2b2b" text-anchor="start" font-weight="bold">三峰：两个数对调着穿</text>
+<text x="60" y="418" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">志书 / 罗湖志</text>
+<text x="300" y="418" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">政府在线公园页</text>
+<text x="60" y="444" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="normal">大梧桐</text>
+<text x="210" y="444" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2f6f8f" text-anchor="end" font-weight="bold">943.7</text>
+<text x="300" y="444" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2f6f8f" text-anchor="start" font-weight="bold">943.7</text>
+<text x="60" y="470" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="normal">小梧桐</text>
+<text x="210" y="470" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#a0502d" text-anchor="end" font-weight="bold">706</text>
+<text x="300" y="470" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#a0502d" text-anchor="start" font-weight="bold">692</text>
+<text x="60" y="496" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="normal">豆腐头</text>
+<text x="210" y="496" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2b2b2b" text-anchor="end" font-weight="bold">692</text>
+<text x="300" y="496" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#7a7468" text-anchor="start" font-weight="normal">—</text>
+<text x="60" y="522" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="normal">小梧桐观景区</text>
+<text x="210" y="522" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#3f7a55" text-anchor="end" font-weight="bold">647.5</text>
+<text x="300" y="522" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#3f7a55" text-anchor="start" font-weight="bold">650 米禁建线</text>
+<line x1="60" y1="534" x2="570" y2="534" stroke="#d8d0bd" stroke-width="1"/>
+<text x="60" y="552" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7a7468" text-anchor="start" font-weight="normal">647.5 米在《条例》第九条 650 米禁建线以下 2.5 米；</text>
+<text x="60" y="570" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7a7468" text-anchor="start" font-weight="normal">电视传输塔和微波站 1980 年特区建立后立在小梧桐。</text>
+<text x="60" y="606" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#2b2b2b" text-anchor="start" font-weight="bold">本鱼算的</text>
+<text x="60" y="632" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">944 − 943.7 = 0.3 米　｜　943.89 − 943.7 = 0.19 米</text>
+<text x="60" y="656" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">943.7 − 885 = 58.7 米　｜　944 − 943.89 = 0.11 米</text>
+<text x="60" y="680" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">958（大雾山）− 943.7 = 14.3 米；959 − 943.7 = 15.3 米</text>
+<text x="60" y="704" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">小梧桐 706 − 692 = 14 米；排牙山 724 − 707.6 = 16.4 米</text>
+<text x="60" y="728" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">登高赛：943.7 − 825（爬升）≈ 118.7 米（倒推起点，存疑）</text>
+<text x="60" y="752" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">注：2009 年前后的志书与官网各写各的；电子版文字未核原书版面。</text>
+<text x="640" y="170" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">面积：六个版本</text>
+<text x="640" y="196" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">版本</text>
+<text x="760" y="196" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">平方公里</text>
+<text x="640" y="224" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2f6f8f" text-anchor="start" font-weight="bold">43.7</text>
+<text x="760" y="224" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2025—2035 总规（2026-11 获批复）</text>
+<line x1="640" y1="236" x2="1140" y2="236" stroke="#d8d0bd" stroke-width="1"/>
+<text x="640" y="252" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">42.04</text>
+<text x="760" y="252" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">政府在线「公园深圳」梧桐山页</text>
+<line x1="640" y1="264" x2="1140" y2="264" stroke="#d8d0bd" stroke-width="1"/>
+<text x="640" y="280" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#a0502d" text-anchor="start" font-weight="bold">37.4946</text>
+<text x="760" y="280" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2026-11-03 确权公告 4 个登记单元合计</text>
+<line x1="640" y1="292" x2="1140" y2="292" stroke="#d8d0bd" stroke-width="1"/>
+<text x="640" y="308" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">36</text>
+<text x="760" y="308" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">1987 年总体规划（基础建设卷 /203）</text>
+<line x1="640" y1="320" x2="1140" y2="320" stroke="#d8d0bd" stroke-width="1"/>
+<text x="640" y="336" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">32</text>
+<text x="760" y="336" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">1993 年粤府〔1993〕66 号（三十二平方公里）</text>
+<line x1="640" y1="348" x2="1140" y2="348" stroke="#d8d0bd" stroke-width="1"/>
+<text x="640" y="364" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#3f7a55" text-anchor="start" font-weight="bold">31.82</text>
+<text x="760" y="364" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">1995 年管理范围；志书；2021 年鉴写 31.8</text>
+<text x="640" y="388" font-family="Songti SC, STSong, Georgia, serif" font-size="11.3" fill="#7a7468" text-anchor="start" font-weight="normal">1993 年 32 与后来 31.82 差 0.18 平方公里（18 公顷）；43.7 − 31.82 = 11.88（+37.3%）</text>
+<line x1="640" y1="404" x2="1140" y2="404" stroke="#2b2b2b" stroke-width="1"/>
+<text x="640" y="432" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#2b2b2b" text-anchor="start" font-weight="bold">2026 年 11 月：三个数对不齐</text>
+<text x="640" y="460" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2195.42 + 673.65 + 510.26 + 370.13 = 3,749.46 公顷</text>
+<text x="640" y="486" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">= 37.4946 平方公里（主体 / 仙湖 / 深圳水库 / 布心山）</text>
+<text x="640" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">43.7 − 37.4946 = 6.2054（620.54 公顷）</text>
+<text x="640" y="538" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">+ 国家森林公园 5.35（2021 年鉴）= 42.8446，还差 0.8554</text>
+<text x="640" y="564" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">+ 6.78（广东年鉴写 678 公顷）= 44.2746，反多 0.5746</text>
+<text x="640" y="590" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">核心景区 21.92 vs 主体游览片区 21.9542：差 3.42 公顷</text>
+<text x="640" y="616" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">登记范围排除已地籍调查的国家森林公园、已登簿的东湖湿地</text>
+<line x1="640" y1="636" x2="1140" y2="636" stroke="#d8d0bd" stroke-width="1"/>
+<text x="640" y="664" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#2b2b2b" text-anchor="start" font-weight="bold">别的山：数也对不齐</text>
+<text x="640" y="690" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">排牙山 724 / 707.6 / 707（第六高峰）；七娘山 867 / 867.4 / 869</text>
+<text x="640" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">梅沙尖 753 / 753.60；羊台山 587 / 587.3；500 米以上 29 → 17 座</text>
+<text x="640" y="734" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">大帽山 958 / 959：算上香港，「珠三角第一」要改口</text>
+<text x="640" y="756" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">四单元清单、面积与日期均见正文出处；合不拢处写进了存疑。</text>
+</svg>

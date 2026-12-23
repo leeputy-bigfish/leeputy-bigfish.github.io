@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="56" y="74" font-family="Songti SC, STSong, Georgia, serif" font-size="29" fill="#2b2b2b" text-anchor="start" font-weight="bold">1985 年批的台，1990 年才正式出声</text>
+<text x="56" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="15.5" fill="#7a7468" text-anchor="start" font-weight="normal">深圳广播电台的日子 · 1956—1998 · 转播台、有线喇叭、呼号试播、正式开播</text>
+<text x="1144" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-24</text>
+<line x1="56" y1="122" x2="1144" y2="122" stroke="#2b2b2b" stroke-width="1"/>
+<text x="56" y="154" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#2b2b2b" text-anchor="start" font-weight="bold">一条时间线（志书上的日期）</text>
+<line x1="168" y1="176" x2="168" y2="658" stroke="#2b2b2b" stroke-width="1.1"/>
+<text x="156" y="190.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="end" font-weight="normal">1956-01</text>
+<circle cx="168" cy="186" r="3.2" fill="#7a7468" stroke="#7a7468" stroke-width="1.4"/>
+<text x="184" y="190.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">宝安县有线广播站设立</text>
+<text x="156" y="232.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="end" font-weight="normal">1963-07-01</text>
+<circle cx="168" cy="228" r="3.2" fill="#7a7468" stroke="#7a7468" stroke-width="1.4"/>
+<text x="184" y="232.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">633 台正式转播（1963-03 建台）</text>
+<text x="156" y="274.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="end" font-weight="normal">1982-03</text>
+<circle cx="168" cy="270" r="3.2" fill="#7a7468" stroke="#7a7468" stroke-width="1.4"/>
+<text x="184" y="274.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">市广播电视中心成立（另一本写 5 月）</text>
+<text x="156" y="316.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="end" font-weight="normal">1983</text>
+<circle cx="168" cy="312" r="3.2" fill="#7a7468" stroke="#7a7468" stroke-width="1.4"/>
+<text x="184" y="316.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">决定筹建深圳广播电台</text>
+<text x="156" y="358.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="end" font-weight="normal">1985-01</text>
+<circle cx="168" cy="354" r="3.2" fill="#7a7468" stroke="#7a7468" stroke-width="1.4"/>
+<text x="184" y="358.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">成立广播电台筹建小组</text>
+<text x="156" y="400.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#a0502d" text-anchor="end" font-weight="bold">1985-03</text>
+<circle cx="168" cy="396" r="5.2" fill="#f6f2e6" stroke="#a0502d" stroke-width="2.2"/>
+<text x="184" y="400.5" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#a0502d" text-anchor="start" font-weight="bold">批准成立，尚未正式广播</text>
+<text x="156" y="442.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="end" font-weight="normal">1985-10</text>
+<circle cx="168" cy="438" r="3.2" fill="#7a7468" stroke="#7a7468" stroke-width="1.4"/>
+<text x="184" y="442.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">呼号试播（普通话、粤语）</text>
+<text x="156" y="484.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="end" font-weight="normal">1986-10</text>
+<circle cx="168" cy="480" r="3.2" fill="#7a7468" stroke="#7a7468" stroke-width="1.4"/>
+<text x="184" y="484.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">电台成立 · 编制暂定 60 名</text>
+<text x="156" y="526.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="end" font-weight="normal">1986-10-12</text>
+<circle cx="168" cy="522" r="3.2" fill="#7a7468" stroke="#7a7468" stroke-width="1.4"/>
+<text x="184" y="526.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">开始试播 · 每天 4 小时 30 分</text>
+<text x="156" y="568.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#3f7a55" text-anchor="end" font-weight="bold">1990-06-18</text>
+<circle cx="168" cy="564" r="5.2" fill="#f6f2e6" stroke="#3f7a55" stroke-width="2.2"/>
+<text x="184" y="568.5" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#3f7a55" text-anchor="start" font-weight="bold">改版后正式开播 · 16 个主持人版块 · 14 小时 30 分</text>
+<text x="156" y="610.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="end" font-weight="normal">1994-12-28</text>
+<circle cx="168" cy="606" r="3.2" fill="#7a7468" stroke="#7a7468" stroke-width="1.4"/>
+<text x="184" y="610.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">经济广播电台 FM97.1 开始试播</text>
+<text x="156" y="652.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="end" font-weight="normal">1998-06-01</text>
+<circle cx="168" cy="648" r="3.2" fill="#7a7468" stroke="#7a7468" stroke-width="1.4"/>
+<text x="184" y="652.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">交通台开始试播（FM105.2、AM1287）</text>
+<line x1="708" y1="142" x2="708" y2="746" stroke="#d8d0bd" stroke-width="1.2"/>
+<text x="730" y="154" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#2b2b2b" text-anchor="start" font-weight="bold">本鱼算的几笔</text>
+<rect x="730" y="174" width="414" height="190" fill="#f6f2e6" stroke="#d8d0bd" stroke-width="1.3" rx="7"/>
+<text x="746" y="200" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">从批准到正式开播</text>
+<text x="746" y="221" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">1985-03-01 → 1990-06-18</text>
+<text x="746" y="252" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#a0502d" text-anchor="start" font-weight="bold">1935 天</text>
+<text x="1130" y="252" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#a0502d" text-anchor="end" font-weight="bold">约 5 年 3 个月</text>
+<text x="746" y="276" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">按 3 月 31 日起算为 1905 天</text>
+<text x="746" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">1963-07-01 → 1990-06-18：9849 天</text>
+<text x="746" y="322" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">1986-10-12 → 1990-06-18：1345 天</text>
+<text x="746" y="344" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">1986-10-12 → 2026-12-24：14,683 天</text>
+<rect x="730" y="380" width="414" height="138" fill="#f6f2e6" stroke="#d8d0bd" stroke-width="1.3" rx="7"/>
+<text x="746" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">同一个月，两个时长</text>
+<text x="746" y="432" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#2f6f8f" text-anchor="start" font-weight="bold">14 小时</text>
+<text x="842" y="432" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">省志《经济特区志》</text>
+<text x="746" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#3f7a55" text-anchor="start" font-weight="bold">14 小时 30 分</text>
+<text x="900" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">市志《教科文卫卷》</text>
+<text x="746" y="492" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">870 分钟 ÷ 27 档新闻 = 32.2 分钟一档</text>
+<text x="746" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">16 个主持人版块，平均每块 54.4 分钟</text>
+<rect x="730" y="534" width="414" height="150" fill="#f6f2e6" stroke="#d8d0bd" stroke-width="1.3" rx="7"/>
+<text x="746" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">1994 年那笔账</text>
+<text x="746" y="588" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#a0502d" text-anchor="start" font-weight="bold">6600 小时 ÷ 365 天 = 18.08 小时/天</text>
+<text x="746" y="612" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">书里写「平均每天 19 小时」</text>
+<text x="746" y="634" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">19 × 365 = 6935 小时，比 6600 多 335 小时</text>
+<text x="746" y="656" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">6600 ÷ 19 = 347.4 天，也不够一年</text>
+<text x="746" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">（1994 年不是闰年，365 天）</text>
+<text x="730" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">日期以电子版志书页为据，详见正文「出处」。</text>
+<text x="730" y="732" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">有的日子只精确到月，天数给的是范围。</text>
+</svg>

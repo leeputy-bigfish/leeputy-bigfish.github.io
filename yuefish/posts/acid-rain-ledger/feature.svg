@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="60" y="84" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#2b2b2b" text-anchor="start" font-weight="bold">四十二年，最酸的一年 4.48，最不酸的一年 6.13</text>
+<text x="60" y="116" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#7a7468" text-anchor="start" font-weight="normal">深圳降水 pH 与酸雨频率 · 1984—2025 · 酸雨线 pH 5.6</text>
+<text x="1140" y="116" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-23</text>
+<line x1="60" y1="134" x2="1140" y2="134" stroke="#2b2b2b" stroke-width="1"/>
+<text x="60" y="166" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">pH 年均值（1984—2025）</text>
+<line x1="90" y1="405.0" x2="620" y2="405.0" stroke="#d8d0bd" stroke-width="0.8"/>
+<text x="82" y="409.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="end" font-weight="normal">4.2</text>
+<line x1="90" y1="375.9545454545455" x2="620" y2="375.9545454545455" stroke="#d8d0bd" stroke-width="0.8"/>
+<text x="82" y="379.9545454545455" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="end" font-weight="normal">4.5</text>
+<line x1="90" y1="327.54545454545456" x2="620" y2="327.54545454545456" stroke="#d8d0bd" stroke-width="0.8"/>
+<text x="82" y="331.54545454545456" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="end" font-weight="normal">5.0</text>
+<line x1="90" y1="269.4545454545455" x2="620" y2="269.4545454545455" stroke="#a0502d" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="624" y="273.4545454545455" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#a0502d" text-anchor="start" font-weight="bold">5.6</text>
+<line x1="90" y1="230.72727272727278" x2="620" y2="230.72727272727278" stroke="#d8d0bd" stroke-width="0.8"/>
+<text x="82" y="234.72727272727278" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="end" font-weight="normal">6.0</text>
+<line x1="90.0" y1="405" x2="90.0" y2="409" stroke="#7a7468" stroke-width="0.8"/>
+<text x="90.0" y="423" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="middle" font-weight="normal">1984</text>
+<line x1="167.5609756097561" y1="405" x2="167.5609756097561" y2="409" stroke="#7a7468" stroke-width="0.8"/>
+<text x="167.5609756097561" y="423" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="middle" font-weight="normal">1990</text>
+<line x1="296.82926829268297" y1="405" x2="296.82926829268297" y2="409" stroke="#7a7468" stroke-width="0.8"/>
+<text x="296.82926829268297" y="423" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="middle" font-weight="normal">2000</text>
+<line x1="426.0975609756098" y1="405" x2="426.0975609756098" y2="409" stroke="#7a7468" stroke-width="0.8"/>
+<text x="426.0975609756098" y="423" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="middle" font-weight="normal">2010</text>
+<line x1="555.3658536585366" y1="405" x2="555.3658536585366" y2="409" stroke="#7a7468" stroke-width="0.8"/>
+<text x="555.3658536585366" y="423" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="middle" font-weight="normal">2020</text>
+<line x1="620.0" y1="405" x2="620.0" y2="409" stroke="#7a7468" stroke-width="0.8"/>
+<text x="620.0" y="423" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="middle" font-weight="normal">2025</text>
+<line x1="90.0" y1="254.9" x2="102.9" y2="306.2" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="102.9" y1="306.2" x2="115.9" y2="253.0" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="115.9" y1="253.0" x2="128.8" y2="296.6" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="128.8" y1="296.6" x2="141.7" y2="329.5" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="141.7" y1="329.5" x2="154.6" y2="289.8" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="154.6" y1="289.8" x2="167.6" y2="296.6" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="167.6" y1="296.6" x2="180.5" y2="315.0" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="180.5" y1="315.0" x2="193.4" y2="340.1" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="193.4" y1="340.1" x2="206.3" y2="303.3" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="206.3" y1="303.3" x2="219.3" y2="325.6" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="219.3" y1="325.6" x2="232.2" y2="313.0" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="232.2" y1="313.0" x2="245.1" y2="310.1" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="245.1" y1="310.1" x2="258.0" y2="336.3" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="258.0" y1="336.3" x2="271.0" y2="361.4" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="271.0" y1="361.4" x2="283.9" y2="322.7" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="283.9" y1="322.7" x2="296.8" y2="340.1" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="296.8" y1="340.1" x2="335.6" y2="334.3" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="335.6" y1="334.3" x2="348.5" y2="377.9" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="348.5" y1="377.9" x2="361.5" y2="367.2" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="361.5" y1="367.2" x2="374.4" y2="375.0" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="374.4" y1="375.0" x2="387.3" y2="353.7" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="387.3" y1="353.7" x2="400.2" y2="347.9" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="400.2" y1="347.9" x2="413.2" y2="346.9" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="413.2" y1="346.9" x2="426.1" y2="346.9" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="426.1" y1="346.9" x2="490.7" y2="330.5" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="490.7" y1="330.5" x2="503.7" y2="324.6" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="503.7" y1="324.6" x2="516.6" y2="367.2" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="516.6" y1="367.2" x2="555.4" y2="284.0" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="555.4" y1="284.0" x2="568.3" y2="218.1" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="568.3" y1="218.1" x2="581.2" y2="231.7" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="581.2" y1="231.7" x2="607.1" y2="317.9" stroke="#2f6f8f" stroke-width="1.6"/>
+<line x1="607.1" y1="317.9" x2="620.0" y2="284.9" stroke="#2f6f8f" stroke-width="1.6"/>
+<circle cx="90.0" cy="254.93181818181822" r="2.8" fill="#3f7a55" stroke="#3f7a55" stroke-width="1"/>
+<circle cx="102.92682926829268" cy="306.2454545454546" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="115.85365853658537" cy="252.9954545454546" r="2.8" fill="#3f7a55" stroke="#3f7a55" stroke-width="1"/>
+<circle cx="128.78048780487805" cy="296.56363636363636" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="141.70731707317074" cy="329.4818181818182" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="154.6341463414634" cy="289.7863636363637" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="167.5609756097561" cy="296.56363636363636" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="180.4878048780488" cy="314.95909090909095" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="193.41463414634148" cy="340.1318181818182" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="206.34146341463415" cy="303.3409090909091" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="219.2682926829268" cy="325.609090909091" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="232.19512195121953" cy="313.02272727272725" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="245.1219512195122" cy="310.1181818181819" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="258.0487804878049" cy="336.2590909090909" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="270.9756097560976" cy="361.4318181818182" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="283.9024390243902" cy="322.7045454545455" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="296.82926829268297" cy="340.1318181818182" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="335.609756097561" cy="334.3227272727273" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="348.5365853658536" cy="377.8909090909091" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="361.4634146341464" cy="367.2409090909091" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="374.39024390243907" cy="374.9863636363637" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="387.31707317073176" cy="353.68636363636364" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="400.2439024390244" cy="347.8772727272727" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="413.1707317073171" cy="346.90909090909093" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="426.0975609756098" cy="346.90909090909093" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="490.7317073170732" cy="330.45000000000005" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="503.6585365853659" cy="324.6409090909091" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="516.5853658536586" cy="367.2409090909091" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="555.3658536585366" cy="283.97727272727275" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="568.2926829268292" cy="218.14090909090913" r="2.8" fill="#3f7a55" stroke="#3f7a55" stroke-width="1"/>
+<circle cx="581.219512195122" cy="231.69545454545457" r="2.8" fill="#3f7a55" stroke="#3f7a55" stroke-width="1"/>
+<circle cx="607.0731707317073" cy="317.86363636363643" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<circle cx="620.0" cy="284.94545454545454" r="2.8" fill="#a0502d" stroke="#a0502d" stroke-width="1"/>
+<text x="348" y="402" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#a0502d" text-anchor="middle" font-weight="bold">2004 · 4.48</text>
+<text x="568" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#3f7a55" text-anchor="middle" font-weight="bold">2021 · 6.13</text>
+<text x="516" y="344" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#a0502d" text-anchor="middle" font-weight="bold">2017 · 4.59</text>
+<text x="618" y="292" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#a0502d" text-anchor="end" font-weight="bold">2025 · 5.44</text>
+<text x="90" y="440" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">蓝线连已知年份；红点 pH 低于 5.6，绿点高于 5.6。2025 年 pH 均值又落到线下方。</text>
+<rect x="660" y="150" width="480" height="268" fill="#f6f2e6" stroke="#d8d0bd" stroke-width="1.2" rx="8"/>
+<text x="680" y="178" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">四个数</text>
+<text x="680" y="224" font-family="Songti SC, STSong, Georgia, serif" font-size="36" fill="#a0502d" text-anchor="start" font-weight="bold">4.48</text>
+<text x="680" y="246" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2004 年 · 表内最低年均</text>
+<text x="680" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">最酸的一年</text>
+<text x="920" y="224" font-family="Songti SC, STSong, Georgia, serif" font-size="36" fill="#3f7a55" text-anchor="start" font-weight="bold">6.13</text>
+<text x="920" y="246" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2021 年 · 表内最高年均</text>
+<text x="920" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">最不酸的一年</text>
+<text x="680" y="340" font-family="Songti SC, STSong, Georgia, serif" font-size="36" fill="#a0502d" text-anchor="start" font-weight="bold">3.75</text>
+<text x="680" y="362" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2025 年测到的范围下限</text>
+<text x="680" y="380" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">单次最低值</text>
+<text x="920" y="340" font-family="Songti SC, STSong, Georgia, serif" font-size="36" fill="#a0502d" text-anchor="start" font-weight="bold">5.44</text>
+<text x="920" y="362" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">2025 年 · 低于 5.6</text>
+<text x="920" y="380" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#7a7468" text-anchor="start" font-weight="normal">又回到酸雨线下方</text>
+<text x="60" y="480" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">酸雨频率（部分年份，%）</text>
+<rect x="76" y="689.6" width="26" height="16.4" fill="#2f6f8f" opacity="0.85"/>
+<text x="89.0" y="684.632" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#2b2b2b" text-anchor="middle" font-weight="normal">8.8</text>
+<text x="89.0" y="722" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#7a7468" text-anchor="middle" font-weight="normal">1984</text>
+<rect x="121" y="621.2" width="26" height="84.8" fill="#2f6f8f" opacity="0.85"/>
+<text x="134.0" y="616.184" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#2b2b2b" text-anchor="middle" font-weight="normal">45.6</text>
+<text x="134.0" y="722" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#7a7468" text-anchor="middle" font-weight="normal">1988</text>
+<rect x="166" y="609.7" width="26" height="96.3" fill="#a0502d" opacity="0.85"/>
+<text x="179.0" y="604.652" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#2b2b2b" text-anchor="middle" font-weight="normal">51.8</text>
+<text x="179.0" y="722" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#7a7468" text-anchor="middle" font-weight="normal">1992</text>
+<rect x="211" y="598.3" width="26" height="107.7" fill="#a0502d" opacity="0.85"/>
+<text x="224.0" y="593.306" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#2b2b2b" text-anchor="middle" font-weight="normal">57.9</text>
+<text x="224.0" y="722" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#7a7468" text-anchor="middle" font-weight="normal">1998</text>
+<rect x="256" y="559.2" width="26" height="146.8" fill="#a0502d" opacity="0.85"/>
+<text x="269.0" y="554.246" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#2b2b2b" text-anchor="middle" font-weight="normal">78.9</text>
+<text x="269.0" y="722" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#7a7468" text-anchor="middle" font-weight="normal">2004</text>
+<rect x="301" y="555.2" width="26" height="150.8" fill="#a0502d" opacity="0.85"/>
+<text x="314.0" y="550.154" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#2b2b2b" text-anchor="middle" font-weight="normal">81.1</text>
+<text x="314.0" y="722" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#7a7468" text-anchor="middle" font-weight="normal">2006</text>
+<rect x="346" y="586.2" width="26" height="119.8" fill="#a0502d" opacity="0.85"/>
+<text x="359.0" y="581.216" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#2b2b2b" text-anchor="middle" font-weight="normal">64.4</text>
+<text x="359.0" y="722" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#7a7468" text-anchor="middle" font-weight="normal">2008</text>
+<rect x="391" y="588.1" width="26" height="117.9" fill="#a0502d" opacity="0.85"/>
+<text x="404.0" y="583.076" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#2b2b2b" text-anchor="middle" font-weight="normal">63.4</text>
+<text x="404.0" y="722" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#7a7468" text-anchor="middle" font-weight="normal">2010</text>
+<rect x="436" y="621.4" width="26" height="84.6" fill="#2f6f8f" opacity="0.85"/>
+<text x="449.0" y="616.37" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#2b2b2b" text-anchor="middle" font-weight="normal">45.5</text>
+<text x="449.0" y="722" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#7a7468" text-anchor="middle" font-weight="normal">2016</text>
+<rect x="481" y="656.5" width="26" height="49.5" fill="#2f6f8f" opacity="0.85"/>
+<text x="494.0" y="651.524" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#2b2b2b" text-anchor="middle" font-weight="normal">26.6</text>
+<text x="494.0" y="722" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#7a7468" text-anchor="middle" font-weight="normal">2020</text>
+<rect x="526" y="691.7" width="26" height="14.3" fill="#3f7a55" opacity="0.85"/>
+<text x="539.0" y="686.678" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#2b2b2b" text-anchor="middle" font-weight="normal">7.7</text>
+<text x="539.0" y="722" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#7a7468" text-anchor="middle" font-weight="normal">2021</text>
+<rect x="571" y="693.9" width="26" height="12.1" fill="#3f7a55" opacity="0.85"/>
+<text x="584.0" y="688.91" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#2b2b2b" text-anchor="middle" font-weight="normal">6.5</text>
+<text x="584.0" y="722" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#7a7468" text-anchor="middle" font-weight="normal">2022</text>
+<line x1="76" y1="706" x2="608" y2="706" stroke="#2b2b2b" stroke-width="1"/>
+<line x1="72" y1="706.0" x2="608" y2="706.0" stroke="#d8d0bd" stroke-width="0.8"/>
+<text x="68" y="710.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7a7468" text-anchor="end" font-weight="normal">0</text>
+<line x1="72" y1="613.0" x2="608" y2="613.0" stroke="#d8d0bd" stroke-width="0.8"/>
+<text x="68" y="617.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7a7468" text-anchor="end" font-weight="normal">50</text>
+<line x1="72" y1="520.0" x2="608" y2="520.0" stroke="#d8d0bd" stroke-width="0.8"/>
+<text x="68" y="524.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7a7468" text-anchor="end" font-weight="normal">100</text>
+<text x="60" y="750" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#7a7468" text-anchor="start" font-weight="normal">1984—2000 采自省志表；2004 起采自年鉴与公报；2020 年为 2021 公报同比倒推。2017 年只知重酸雨区，频率未给。</text>
+<rect x="680" y="450" width="460" height="300" fill="#f6f2e6" stroke="#d8d0bd" stroke-width="1.2" rx="8"/>
+<text x="700" y="480" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">本鱼按计算器</text>
+<text x="700" y="514" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="start" font-weight="normal">·</text>
+<text x="714" y="514" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">pH 每差 1，H⁺ 浓度差 10 倍。</text>
+<text x="700" y="545" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="start" font-weight="normal">·</text>
+<text x="714" y="545" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">2004 年 4.48 ↔ 2021 年 6.13：差 1.65 → 44.7 倍</text>
+<text x="700" y="576" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="start" font-weight="normal">·</text>
+<text x="714" y="576" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">2006 年 4.51 ↔ 2021 年 6.13：差 1.62 → 41.7 倍</text>
+<text x="700" y="607" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="start" font-weight="normal">·</text>
+<text x="714" y="607" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">2017 年 4.59 ↔ 2021 年 6.13：差 1.54 → 34.7 倍</text>
+<text x="700" y="638" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="start" font-weight="normal">·</text>
+<text x="714" y="638" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">2025 年 5.44 ↔ 2021 年 6.13：差 0.69 → 4.9 倍</text>
+<text x="700" y="669" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="start" font-weight="normal">·</text>
+<text x="714" y="669" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#a0502d" text-anchor="start" font-weight="bold">2025 年最低 3.75 ↔ 临界值 5.6：差 1.85 → 70.8 倍</text>
+<text x="700" y="700" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="start" font-weight="normal">·</text>
+<text x="714" y="700" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">1999 年对账：频率降幅 24.6 个百分点，年鉴写 22.9</text>
+<text x="700" y="731" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="start" font-weight="normal">·</text>
+<text x="714" y="731" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#a0502d" text-anchor="start" font-weight="normal">2025 年公报只报 pH，没报酸雨频率</text>
+</svg>

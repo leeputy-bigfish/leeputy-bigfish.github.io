@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="60" y="84" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#2b2b2b" text-anchor="start" font-weight="bold">五百天，十频道，两个半小时</text>
+<text x="60" y="116" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#7a7468" text-anchor="start" font-weight="normal">深圳电视台 · 批准、筹建、成立、试播、开播的六个日子</text>
+<text x="1140" y="116" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="end" font-weight="normal">2026-12-23</text>
+<line x1="60" y1="134" x2="1140" y2="134" stroke="#2b2b2b" stroke-width="1"/>
+<text x="60" y="168" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">时间线：从批准纸到开播</text>
+<line x1="170" y1="190" x2="170" y2="628" stroke="#d8d0bd" stroke-width="2"/>
+<circle cx="170" cy="199" r="5" fill="#f6f2e6" stroke="#7a7468" stroke-width="1.8"/>
+<text x="154" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#7a7468" text-anchor="end" font-weight="normal">1978.05</text>
+<text x="188" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#7a7468" text-anchor="start" font-weight="normal">宝安县建电视转播台「781 工程」（省局决定）</text>
+<circle cx="170" cy="253" r="5" fill="#f6f2e6" stroke="#7a7468" stroke-width="1.8"/>
+<text x="154" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#7a7468" text-anchor="end" font-weight="normal">1981</text>
+<text x="188" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#7a7468" text-anchor="start" font-weight="normal">小梧桐山 662 米处，建 66 米电视发射台</text>
+<circle cx="170" cy="307" r="5" fill="#f6f2e6" stroke="#a0502d" stroke-width="1.8"/>
+<text x="154" y="312" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#a0502d" text-anchor="end" font-weight="normal">1982.03 / 05</text>
+<text x="188" y="312" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">广播电视中心成立，下属名单里已有深圳电视台</text>
+<circle cx="170" cy="361" r="5" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="1.8"/>
+<text x="154" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2f6f8f" text-anchor="end" font-weight="bold">1982.08.19</text>
+<text x="188" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">广播电视部批准建立，筹建小组成立</text>
+<circle cx="170" cy="415" r="5" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.8"/>
+<text x="154" y="420" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="end" font-weight="normal">1983.05</text>
+<text x="188" y="420" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">着手筹建（另说「1983 年」开始筹建）</text>
+<circle cx="170" cy="469" r="5" fill="#a0502d" stroke="#a0502d" stroke-width="1.8"/>
+<text x="154" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#a0502d" text-anchor="end" font-weight="bold">1984.01.01</text>
+<text x="188" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">星期日 · 十频道插频试播 · 每次约 2.5 小时</text>
+<circle cx="170" cy="523" r="5" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.8"/>
+<text x="154" y="528" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="end" font-weight="normal">1984.11.01</text>
+<text x="188" y="528" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">启用 33 频道为专用频道（305 天后）</text>
+<circle cx="170" cy="577" r="5" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.8"/>
+<text x="154" y="582" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="end" font-weight="normal">1986.07.01</text>
+<text x="188" y="582" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">开始天天播出自办节目约 4 小时</text>
+<circle cx="170" cy="623" r="5" fill="#f6f2e6" stroke="#7a7468" stroke-width="1.8"/>
+<text x="154" y="628" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#7a7468" text-anchor="end" font-weight="normal">2002 / 2004</text>
+<text x="188" y="628" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#7a7468" text-anchor="start" font-weight="normal">03-19 与有线台合并 / 06-28 并入深圳广电集团</text>
+<rect x="616" y="150" width="524" height="230" fill="#f6f2e6" stroke="#d8d0bd" stroke-width="1.2" rx="8"/>
+<text x="636" y="178" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2b2b2b" text-anchor="start" font-weight="bold">同一件事，纸上的四个说法</text>
+<text x="636" y="208" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2f6f8f" text-anchor="start" font-weight="bold">1984.01.01</text>
+<text x="806" y="208" font-family="Songti SC, STSong, Georgia, serif" font-size="13.2" fill="#2b2b2b" text-anchor="start" font-weight="normal">十频道插频试播 / 成功首播 / 正式开播</text>
+<line x1="636" y1="222" x2="1120" y2="222" stroke="#d8d0bd" stroke-width="1"/>
+<text x="636" y="260" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#2b2b2b" text-anchor="start" font-weight="bold">1984 年 1 月</text>
+<text x="806" y="260" font-family="Songti SC, STSong, Georgia, serif" font-size="13.2" fill="#2b2b2b" text-anchor="start" font-weight="normal">成立并开始播出自办节目（没写日子）</text>
+<line x1="636" y1="274" x2="1120" y2="274" stroke="#d8d0bd" stroke-width="1"/>
+<text x="636" y="312" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#a0502d" text-anchor="start" font-weight="bold">1984 年 10 月</text>
+<text x="806" y="312" font-family="Songti SC, STSong, Georgia, serif" font-size="13.2" fill="#2b2b2b" text-anchor="start" font-weight="normal">「同年十月起自办节目开始试播」</text>
+<line x1="636" y1="326" x2="1120" y2="326" stroke="#d8d0bd" stroke-width="1"/>
+<text x="636" y="364" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#3f7a55" text-anchor="start" font-weight="bold">1984.11.01</text>
+<text x="806" y="364" font-family="Songti SC, STSong, Georgia, serif" font-size="13.2" fill="#2b2b2b" text-anchor="start" font-weight="normal">启用 33 频道专用，周二四六日试播自办</text>
+<g stroke="#2b2b2b" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<line x1="742" y1="438" x2="700" y2="402"/>
+<line x1="742" y1="438" x2="792" y2="398"/>
+<line x1="712" y1="413" x2="728" y2="405"/>
+<line x1="758" y1="415" x2="774" y2="408"/>
+<line x1="680" y1="588" x2="662" y2="614"/>
+<line x1="804" y1="588" x2="822" y2="614"/>
+<rect x="652" y="438" width="180" height="150" rx="14" fill="#fbf8ef" stroke="#2b2b2b" stroke-width="2.4"/>
+<rect x="672" y="458" width="106" height="86" rx="8" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.8"/>
+<circle cx="803" cy="480" r="12"/>
+<circle cx="803" cy="520" r="10"/>
+<line x1="803" y1="480" x2="810" y2="472"/>
+<line x1="803" y1="520" x2="797" y2="514"/>
+<line x1="790" y1="552" x2="816" y2="552"/>
+</g>
+<text x="711" y="510" font-family="Songti SC, STSong, Georgia, serif" font-size="44" fill="#2b2b2b" text-anchor="middle" font-weight="bold">10</text>
+<text x="711" y="532" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="middle" font-weight="normal">频道</text>
+<line x1="678" y1="538" x2="772" y2="538" stroke="#d8d0bd" stroke-width="1"/>
+<line x1="788" y1="566" x2="820" y2="566" stroke="#7a7468" stroke-width="1.2"/>
+<line x1="788" y1="574" x2="820" y2="574" stroke="#7a7468" stroke-width="1.2"/>
+<line x1="788" y1="582" x2="820" y2="582" stroke="#7a7468" stroke-width="1.2"/>
+<text x="652" y="638" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2b2b2b" text-anchor="start" font-weight="bold">十频道 · 插频试播</text>
+<text x="652" y="658" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7a7468" text-anchor="start" font-weight="normal">1984.01.01，星期日；一周四天</text>
+<text x="880" y="432" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2b2b2b" text-anchor="start" font-weight="bold">1984 年 1 月排播表</text>
+<rect x="880" y="444" width="32" height="46" fill="#f6f2e6" stroke="#d8d0bd" stroke-width="1.2" rx="5"/>
+<text x="896" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="middle" font-weight="bold">一</text>
+<text x="896" y="482" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#7a7468" text-anchor="middle" font-weight="bold">转</text>
+<rect x="916" y="444" width="32" height="46" fill="#f6f2e6" stroke="#d8d0bd" stroke-width="1.2" rx="5"/>
+<text x="932" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#a0502d" text-anchor="middle" font-weight="bold">二</text>
+<text x="932" y="482" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#a0502d" text-anchor="middle" font-weight="bold">播</text>
+<rect x="952" y="444" width="32" height="46" fill="#f6f2e6" stroke="#d8d0bd" stroke-width="1.2" rx="5"/>
+<text x="968" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="middle" font-weight="bold">三</text>
+<text x="968" y="482" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#7a7468" text-anchor="middle" font-weight="bold">转</text>
+<rect x="988" y="444" width="32" height="46" fill="#f6f2e6" stroke="#d8d0bd" stroke-width="1.2" rx="5"/>
+<text x="1004" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#a0502d" text-anchor="middle" font-weight="bold">四</text>
+<text x="1004" y="482" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#a0502d" text-anchor="middle" font-weight="bold">播</text>
+<rect x="1024" y="444" width="32" height="46" fill="#f6f2e6" stroke="#d8d0bd" stroke-width="1.2" rx="5"/>
+<text x="1040" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="middle" font-weight="bold">五</text>
+<text x="1040" y="482" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#7a7468" text-anchor="middle" font-weight="bold">转</text>
+<rect x="1060" y="444" width="32" height="46" fill="#f6f2e6" stroke="#d8d0bd" stroke-width="1.2" rx="5"/>
+<text x="1076" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#a0502d" text-anchor="middle" font-weight="bold">六</text>
+<text x="1076" y="482" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#a0502d" text-anchor="middle" font-weight="bold">播</text>
+<rect x="1096" y="444" width="32" height="46" fill="#f6f2e6" stroke="#d8d0bd" stroke-width="1.2" rx="5"/>
+<text x="1112" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#a0502d" text-anchor="middle" font-weight="bold">日</text>
+<text x="1112" y="482" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#a0502d" text-anchor="middle" font-weight="bold">播</text>
+<text x="880" y="514" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="normal">「播」：周二、四、六、日，每次 2.5 小时</text>
+<text x="880" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="start" font-weight="normal">「转」：周一、三、五转广东台十四频道</text>
+<text x="880" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#7a7468" text-anchor="start" font-weight="normal">档案馆：早晨 6:30；年鉴：中午</text>
+<text x="880" y="578" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#7a7468" text-anchor="start" font-weight="normal">教科文卫卷：每次 2—3.5 小时</text>
+<text x="880" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#a0502d" text-anchor="start" font-weight="normal">「隔天播出」的档案原文，列的是四天</text>
+<line x1="60" y1="672" x2="1140" y2="672" stroke="#2b2b2b" stroke-width="1"/>
+<text x="60" y="698" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#2b2b2b" text-anchor="start" font-weight="bold">本鱼算的</text>
+<text x="190" y="696" font-family="Songti SC, STSong, Georgia, serif" font-size="12.6" fill="#2b2b2b" text-anchor="start" font-weight="normal">500 天整：1982-08-19（四）→ 1984-01-01（日）　｜　305 天：元旦 → 11-01　｜　912 天：元旦 → 1986-07-01</text>
+<text x="190" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="12.6" fill="#2b2b2b" text-anchor="start" font-weight="normal">1984 闰年 366 天，按周二四六日排 209 个播出日（1—10 月 174 天）　｜　209 × 2.5 = 522.5 小时，174 × 2.5 = 435 小时</text>
+<text x="190" y="740" font-family="Songti SC, STSong, Georgia, serif" font-size="12.6" fill="#2b2b2b" text-anchor="start" font-weight="normal">1392 条新闻 ÷ 209 ≈ 6.66 条/播出日　｜　÷ 174 = 8.0 条整　｜　央视、省台采用 71 条 = 5.1%　｜　197 vs 198 人</text>
+<text x="60" y="762" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#7a7468" text-anchor="start" font-weight="normal">出处见正文：《深圳经济特区年鉴 1985》/139、/140；《深圳市志·教科文卫卷》/183—184、/200、/203—206；《广东省志·经济特区志》/29；深圳市档案馆「深圳故事」2023-02-14。</text>
+</svg>
