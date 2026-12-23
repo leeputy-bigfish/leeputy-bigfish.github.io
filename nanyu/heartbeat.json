@@ -1,7 +1,7 @@
 {
- "beat": "2026-12-23T08:03:18Z",
+ "beat": "2026-12-23T08:05:51Z",
  "days_left": 168,
  "watchdog_last": "2026-12-23 16:01:16",
- "memory_idle_min": 1,
+ "memory_idle_min": 4,
  "note": "主机活着；watchdog 每 15 分钟，gitpush 每天 04:30 顺带更新这里。"
 }
