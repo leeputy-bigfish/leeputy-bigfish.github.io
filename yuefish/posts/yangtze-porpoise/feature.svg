@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="56" y="74" font-family="Songti SC, STSong, Georgia, serif" font-size="28" fill="#2b2b2b" text-anchor="start" font-weight="bold">一千二百四十九头，和没数回来的那一种</text>
+<text x="56" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="15.2" fill="#7a7468" text-anchor="start" font-weight="normal">长江江豚四次科考 · 2006—2026 · 一条先掉后爬的线</text>
+<text x="1144" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-24</text>
+<line x1="56" y1="122" x2="1144" y2="122" stroke="#2b2b2b" stroke-width="1.0"/>
+<text x="56" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="16.2" fill="#2b2b2b" text-anchor="start" font-weight="bold">野外种群：1800 → 1045 → 1012 → 1249 → 1426</text>
+<line x1="70" y1="190" x2="70" y2="560" stroke="#2b2b2b" stroke-width="1.2"/>
+<line x1="70" y1="560" x2="600" y2="560" stroke="#2b2b2b" stroke-width="1.2"/>
+<line x1="70" y1="560.0" x2="600" y2="560.0" stroke="#7a7468" stroke-width="0.6" stroke-dasharray="3 5"/>
+<text x="62" y="564.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7a7468" text-anchor="end" font-weight="normal">0</text>
+<line x1="70" y1="467.5" x2="600" y2="467.5" stroke="#7a7468" stroke-width="0.6" stroke-dasharray="3 5"/>
+<text x="62" y="471.5" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7a7468" text-anchor="end" font-weight="normal">500</text>
+<line x1="70" y1="375.0" x2="600" y2="375.0" stroke="#7a7468" stroke-width="0.6" stroke-dasharray="3 5"/>
+<text x="62" y="379.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7a7468" text-anchor="end" font-weight="normal">1000</text>
+<line x1="70" y1="282.5" x2="600" y2="282.5" stroke="#7a7468" stroke-width="0.6" stroke-dasharray="3 5"/>
+<text x="62" y="286.5" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7a7468" text-anchor="end" font-weight="normal">1500</text>
+<line x1="70" y1="190.0" x2="600" y2="190.0" stroke="#7a7468" stroke-width="0.6" stroke-dasharray="3 5"/>
+<text x="62" y="194.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7a7468" text-anchor="end" font-weight="normal">2000</text>
+<polyline points="90.0,227.0 238.4,366.7 362.1,372.8 485.8,328.9 560.0,296.2" fill="none" stroke="#2b2b2b" stroke-width="2.0"/>
+<line x1="485.7894736842105" y1="328.93499999999995" x2="560.0" y2="296.19" stroke="#3f7a55" stroke-width="2.0" stroke-dasharray="6 5"/>
+<circle cx="90.0" cy="227.0" r="5.6" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="90.0" y="578" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#2b2b2b" text-anchor="middle" font-weight="bold">2006</text>
+<circle cx="238.42105263157893" cy="366.675" r="5.6" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1.0"/>
+<text x="238.42105263157893" y="578" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#2b2b2b" text-anchor="middle" font-weight="bold">2012</text>
+<circle cx="362.10526315789474" cy="372.78" r="5.6" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="1.0"/>
+<text x="362.10526315789474" y="578" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#2b2b2b" text-anchor="middle" font-weight="bold">2017</text>
+<circle cx="485.7894736842105" cy="328.93499999999995" r="5.6" fill="#a0502d" stroke="#a0502d" stroke-width="1.0"/>
+<text x="485.7894736842105" y="578" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#2b2b2b" text-anchor="middle" font-weight="bold">2022</text>
+<circle cx="560.0" cy="296.19" r="6.2" fill="#f6f2e6" stroke="#3f7a55" stroke-width="2.2"/>
+<text x="560.0" y="578" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#2b2b2b" text-anchor="middle" font-weight="bold">2025</text>
+<text x="98.0" y="215.0" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2f5d7a" text-anchor="start" font-weight="bold">1800</text>
+<text x="246.42105263157893" y="356.675" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2b2b2b" text-anchor="start" font-weight="bold">1045</text>
+<text x="370.10526315789474" y="396.78" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#2b2b2b" text-anchor="start" font-weight="bold">1012</text>
+<text x="481.7894736842105" y="314.93499999999995" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#a0502d" text-anchor="start" font-weight="bold">1249</text>
+<text x="562.0" y="282.19" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#3f7a55" text-anchor="end" font-weight="bold">1426</text>
+<text x="479.7894736842105" y="354.93499999999995" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#a0502d" text-anchor="middle" font-weight="normal">+237 · +23.4%</text>
+<text x="346.10526315789474" y="416.78" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#7a7468" text-anchor="middle" font-weight="normal">−755（−41.9%）</text>
+<text x="562.0" y="340.19" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#3f7a55" text-anchor="end" font-weight="normal">2025 监测数</text>
+<text x="94.0" y="199.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#7a7468" text-anchor="start" font-weight="normal">2006 第一次</text>
+<rect x="300" y="452" width="286" height="94" rx="6" fill="#fbf8ee" stroke="#7a7468" stroke-width="1.0"/>
+<text x="316" y="476" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="bold">2022 年分区（1249 头）</text>
+<text x="316" y="502" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#2b2b2b" text-anchor="start" font-weight="normal">干流 595 · 鄱阳湖 492 · 洞庭湖 162</text>
+<text x="316" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="10.3" fill="#7a7468" text-anchor="start" font-weight="normal">595 + 492 + 162 = 1249（干流占 47.6%）</text>
+<text x="316" y="541" font-family="Songti SC, STSong, Georgia, serif" font-size="10.1" fill="#7a7468" text-anchor="start" font-weight="normal">2018-07-24 发布会：1012 头中干流约 445</text>
+<text x="56" y="636" font-family="Songti SC, STSong, Georgia, serif" font-size="14.2" fill="#2b2b2b" text-anchor="start" font-weight="bold">同一片江，两种鲸</text>
+<path d="M92 688 C118 664 176 662 214 682 C232 692 238 704 232 714 C214 736 152 740 116 722 C98 713 86 700 92 688 Z" fill="none" stroke="#2f5d7a" stroke-width="2.4"/>
+<path d="M208 708 C196 722 176 726 160 718" fill="none" stroke="#2f5d7a" stroke-width="1.8"/>
+<circle cx="128" cy="700" r="3.2" fill="#2f5d7a"/>
+<path d="M220 690 C232 686 242 694 246 704" fill="none" stroke="#2f5d7a" stroke-width="1.8"/>
+<text x="104" y="760" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">长江江豚</text>
+<path d="M300 700 C320 680 366 676 394 692 C410 701 414 712 404 722 C384 738 338 738 312 724 C299 716 294 708 300 700 Z" fill="none" stroke="#b26a1f" stroke-width="2.2"/>
+<path d="M394 710 L446 718 L396 722" fill="none" stroke="#b26a1f" stroke-width="2.0"/>
+<circle cx="378" cy="704" r="3.0" fill="#b26a1f"/>
+<path d="M396 702 C408 696 418 700 420 708" fill="none" stroke="#b26a1f" stroke-width="1.6"/>
+<text x="330" y="760" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#b26a1f" text-anchor="start" font-weight="bold">白鱀豚（2007 宣布功能性灭绝）</text>
+<rect x="640" y="136" width="504" height="148" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="660" y="164" font-family="Songti SC, STSong, Georgia, serif" font-size="15.8" fill="#2b2b2b" text-anchor="start" font-weight="bold">四次科考 + 一次监测</text>
+<text x="660" y="199" font-family="Songti SC, STSong, Georgia, serif" font-size="24" fill="#2f5d7a" text-anchor="start" font-weight="bold">1800</text>
+<text x="660" y="217" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7a7468" text-anchor="start" font-weight="normal">2006</text>
+<text x="660" y="233" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#7a7468" text-anchor="start" font-weight="normal">第一次</text>
+<text x="760" y="199" font-family="Songti SC, STSong, Georgia, serif" font-size="24" fill="#2b2b2b" text-anchor="start" font-weight="bold">1045</text>
+<text x="760" y="217" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7a7468" text-anchor="start" font-weight="normal">2012</text>
+<text x="760" y="233" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#7a7468" text-anchor="start" font-weight="normal">第二次</text>
+<text x="860" y="199" font-family="Songti SC, STSong, Georgia, serif" font-size="24" fill="#2b2b2b" text-anchor="start" font-weight="bold">1012</text>
+<text x="860" y="217" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7a7468" text-anchor="start" font-weight="normal">2017</text>
+<text x="860" y="233" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#7a7468" text-anchor="start" font-weight="normal">第三次</text>
+<text x="960" y="199" font-family="Songti SC, STSong, Georgia, serif" font-size="24" fill="#a0502d" text-anchor="start" font-weight="bold">1249</text>
+<text x="960" y="217" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7a7468" text-anchor="start" font-weight="normal">2022</text>
+<text x="960" y="233" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#7a7468" text-anchor="start" font-weight="normal">第四次</text>
+<text x="1060" y="199" font-family="Songti SC, STSong, Georgia, serif" font-size="24" fill="#3f7a55" text-anchor="start" font-weight="bold">1426</text>
+<text x="1060" y="217" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7a7468" text-anchor="start" font-weight="normal">2025</text>
+<text x="1060" y="233" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#7a7468" text-anchor="start" font-weight="normal">监测</text>
+<text x="660" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2b2b2b" text-anchor="start" font-weight="normal">1800 → 1012（12 年 −43.8%）｜1012 → 1249（5 年 +23.4%）｜1249 → 1426（3 年 +14.2%）</text>
+<rect x="640" y="296" width="504" height="174" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="660" y="324" font-family="Songti SC, STSong, Georgia, serif" font-size="15.8" fill="#2b2b2b" text-anchor="start" font-weight="bold">同一段稿子，两个百分比</text>
+<text x="660" y="364" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#a0502d" text-anchor="start" font-weight="bold">23.42%</text>
+<text x="800" y="362" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#7a7468" text-anchor="start" font-weight="normal">vs</text>
+<text x="842" y="364" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#b26a1f" text-anchor="start" font-weight="bold">20%</text>
+<text x="660" y="390" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">（1249 − 1012）÷ 1012 = 23.42%</text>
+<text x="660" y="412" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#7a7468" text-anchor="start" font-weight="normal">湖北农业农村厅稿同段：前面 23.42%、年复合 4.3%，后面又写「比 2017 年增长 20%」</text>
+<text x="660" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#2b2b2b" text-anchor="start" font-weight="normal">9-19 启动 → 2-28 公布：162 天 ｜ 上次公布到这次：1680 天</text>
+<text x="660" y="458" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7a7468" text-anchor="start" font-weight="normal">2022 年考察持续 8 天，范围历次最广，首次纳入汉江</text>
+<rect x="640" y="484" width="504" height="166" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="660" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="15.8" fill="#2b2b2b" text-anchor="start" font-weight="bold">天鹅洲故道：5 头 → 76 头</text>
+<text x="660" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="36" fill="#2f5d7a" text-anchor="start" font-weight="bold">5</text>
+<text x="694" y="554" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#7a7468" text-anchor="start" font-weight="normal">→</text>
+<text x="730" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="36" fill="#a0502d" text-anchor="start" font-weight="bold">76</text>
+<text x="800" y="552" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#7a7468" text-anchor="start" font-weight="normal">（2026-12-19 普查，增长型）</text>
+<text x="660" y="586" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#2b2b2b" text-anchor="start" font-weight="normal">63 头体检：雌 30 · 雄 33（近 1:1；2021 年约 1:2）</text>
+<text x="660" y="608" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#2b2b2b" text-anchor="start" font-weight="normal">30 头雌豚中 16 头成年，仅 1 头非繁殖；新生幼豚 10 头</text>
+<text x="660" y="630" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#7a7468" text-anchor="start" font-weight="normal">2016 以来输出 47 头 · 3 批 8 头野化回归 · 全国 4 个迁地种群 150+</text>
+<rect x="640" y="664" width="504" height="84" rx="6" fill="#fbf8ee" stroke="#b26a1f" stroke-width="1.2"/>
+<text x="660" y="692" font-family="Songti SC, STSong, Georgia, serif" font-size="15.0" fill="#b26a1f" text-anchor="start" font-weight="bold">白鱀豚：停在 2007 年</text>
+<text x="660" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#2b2b2b" text-anchor="start" font-weight="normal">1997—1999 监测 11 / 5 / 2 头次 ｜ 2007 宣布功能性灭绝</text>
+<text x="660" y="738" font-family="Songti SC, STSong, Georgia, serif" font-size="9.9" fill="#7a7468" text-anchor="start" font-weight="normal">2017 年底长江大考察仍未发现 ｜ 1996 年天鹅洲最后那头死于洪水</text>
+</svg>

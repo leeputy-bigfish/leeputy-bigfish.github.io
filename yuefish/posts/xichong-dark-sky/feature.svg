@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="56" y="72" font-family="Songti SC, STSong, Georgia, serif" font-size="26.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">十八点五到十九点七，三十五天到一百一十天</text>
+<text x="56" y="100" font-family="Songti SC, STSong, Georgia, serif" font-size="14.0" fill="#7a7468" text-anchor="start" font-weight="normal">深圳大鹏西涌国际暗夜社区 · 天光、萤火虫和三本账</text>
+<text x="1144" y="100" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#7a7468" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-25</text>
+<line x1="56" y1="118" x2="1144" y2="118" stroke="#2b2b2b" stroke-width="1.0"/>
+<text x="56" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="15.2" fill="#2b2b2b" text-anchor="start" font-weight="bold">天光背景亮度 18.5 → 19.7 mag/arcsec²</text>
+<text x="622" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#a0502d" text-anchor="end" font-weight="normal">+1.2 等 ≈ 暗 3.0 倍</text>
+<rect x="360.0" y="164" width="140.0" height="82" fill="#ece4cc" stroke="none"/>
+<text x="430.0" y="160" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7a7468" text-anchor="middle" font-weight="normal">标准 19—20</text>
+<rect x="150.0" y="168" width="140.0" height="24" rx="4" fill="#7a7468" stroke="#7a7468" stroke-width="0.9" />
+<text x="282.0" y="185" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#efe7cf" text-anchor="end" font-weight="bold">18.5</text>
+<text x="56" y="185" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">2022 年</text>
+<rect x="150.0" y="204" width="307.9999999999999" height="24" rx="4" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.9" />
+<text x="449.9999999999999" y="221" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#efe7cf" text-anchor="end" font-weight="bold">19.7</text>
+<text x="56" y="221" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">2025 年</text>
+<line x1="150.0" y1="246" x2="570.0" y2="246" stroke="#2b2b2b" stroke-width="1.0"/>
+<line x1="220.0" y1="246" x2="220.0" y2="251" stroke="#2b2b2b" stroke-width="1.0"/>
+<text x="220.0" y="262" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7a7468" text-anchor="middle" font-weight="normal">18</text>
+<line x1="360.0" y1="246" x2="360.0" y2="251" stroke="#2b2b2b" stroke-width="1.0"/>
+<text x="360.0" y="262" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7a7468" text-anchor="middle" font-weight="normal">19</text>
+<line x1="500.0" y1="246" x2="500.0" y2="251" stroke="#2b2b2b" stroke-width="1.0"/>
+<text x="500.0" y="262" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7a7468" text-anchor="middle" font-weight="normal">20</text>
+<text x="56" y="290" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7a7468" text-anchor="start" font-weight="normal">2022 → 2025，晴天无月夜；标准差 ≤3000 K，天顶目视星等 ≥5.0；晴朗无月夜约 2000 颗星。</text>
+<text x="56" y="306" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7a7468" text-anchor="start" font-weight="normal">2024-08 才说布了 3 台天光监测设备；2022 年 18.5 是哪几个点测的，稿子没写。</text>
+<line x1="56" y1="322" x2="622" y2="322" stroke="#2b2b2b" stroke-width="0.7"/>
+<text x="56" y="350" font-family="Songti SC, STSong, Georgia, serif" font-size="15.2" fill="#2b2b2b" text-anchor="start" font-weight="bold">萤火虫：活跃天数 35 → 110 天</text>
+<text x="622" y="350" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#3f7a55" text-anchor="end" font-weight="normal">+75 天 · 3.14 倍</text>
+<text x="56" y="378" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">2022</text>
+<rect x="150.0" y="362" width="87.5" height="22" rx="4" fill="#7a7468" stroke="#7a7468" stroke-width="0.9" />
+<text x="245.5" y="378" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7a7468" text-anchor="start" font-weight="bold">35 天</text>
+<text x="56" y="414" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">2025</text>
+<rect x="150.0" y="398" width="275.0" height="22" rx="4" fill="#3f7a55" stroke="#3f7a55" stroke-width="0.9" />
+<text x="433.0" y="414" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#3f7a55" text-anchor="start" font-weight="bold">110 天</text>
+<text x="56" y="442" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7a7468" text-anchor="start" font-weight="normal">种群数量恢复 +40%；群发点 &gt;10 个；每年 4—7 月 19:00—20:30，新屋村、芽山村河道。</text>
+<text x="56" y="458" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7a7468" text-anchor="start" font-weight="normal">城中村改造：鹤薮村约 11 公顷 + 西贡村约 4.8 公顷；智慧照明、萤火虫栖息地修复。</text>
+<circle cx="566" cy="396" r="11" fill="#f6f2e6" stroke="#b26a1f" stroke-width="1.0" opacity="0.45"/>
+<circle cx="566" cy="396" r="3.4" fill="#b26a1f" stroke="#b26a1f" stroke-width="0.8" />
+<ellipse cx="560" cy="391" rx="7" ry="3.2" fill="none" stroke="#2b2b2b" stroke-width="0.9" transform="rotate(-30 560 391)"/>
+<ellipse cx="572" cy="391" rx="7" ry="3.2" fill="none" stroke="#2b2b2b" stroke-width="0.9" transform="rotate(30 572 391)"/>
+<line x1="548" y1="404" x2="555" y2="401" stroke="#b26a1f" stroke-width="0.8"/>
+<line x1="584" y1="404" x2="577" y2="401" stroke="#b26a1f" stroke-width="0.8"/>
+<line x1="566" y1="408" x2="566" y2="414" stroke="#b26a1f" stroke-width="0.8"/>
+<line x1="56" y1="476" x2="622" y2="476" stroke="#2b2b2b" stroke-width="0.7"/>
+<text x="56" y="502" font-family="Songti SC, STSong, Georgia, serif" font-size="15.2" fill="#2b2b2b" text-anchor="start" font-weight="bold">时间线：从提出到模式输出</text>
+<text x="622" y="502" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#a0502d" text-anchor="end" font-weight="normal">2023-04-10 → 2026-12-25：1,355 天</text>
+<line x1="76" y1="532" x2="76" y2="714" stroke="#2b2b2b" stroke-width="1.2"/>
+<circle cx="76" cy="534" r="4.0" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.4" />
+<text x="96" y="538" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2b2b2b" text-anchor="start" font-weight="bold">2021</text>
+<text x="190" y="538" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">提出“大鹏星空公园”和“暗夜保护区”</text>
+<circle cx="76" cy="564" r="4.0" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.4" />
+<text x="96" y="568" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2b2b2b" text-anchor="start" font-weight="bold">2023-02-17</text>
+<text x="190" y="568" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">《暗夜社区光环境规范》征求意见</text>
+<circle cx="76" cy="594" r="4.0" fill="#b26a1f" stroke="#2b2b2b" stroke-width="1.4" />
+<text x="96" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#b26a1f" text-anchor="start" font-weight="bold">2023-04-10</text>
+<text x="190" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">授牌“国际暗夜社区”（4-17 稿写“近日”）</text>
+<circle cx="76" cy="624" r="4.0" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.4" />
+<text x="96" y="628" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2b2b2b" text-anchor="start" font-weight="bold">2023-06-01</text>
+<text x="190" y="628" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">全国首个《夜间光环境区域限值》发布</text>
+<circle cx="76" cy="654" r="4.0" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.4" />
+<text x="96" y="658" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2b2b2b" text-anchor="start" font-weight="bold">2023</text>
+<text x="190" y="658" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">《暗夜社区光环境规范》发布实施</text>
+<circle cx="76" cy="684" r="4.0" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.4" />
+<text x="96" y="688" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2b2b2b" text-anchor="start" font-weight="bold">2025-04-01</text>
+<text x="190" y="688" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">《天文观测信号制作和发布规范》实施</text>
+<circle cx="76" cy="714" r="4.0" fill="#b26a1f" stroke="#2b2b2b" stroke-width="1.4" />
+<text x="96" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#b26a1f" text-anchor="start" font-weight="bold">2026-10-14</text>
+<text x="190" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">入选广东省标准化创新发展十大创新案例</text>
+<rect x="660" y="132" width="484" height="214" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2" />
+<text x="676" y="158" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">访客和钱：四行数字，不是一本账</text>
+<text x="676" y="186" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#2f5d7a" text-anchor="start" font-weight="bold">2023</text>
+<text x="756" y="186" font-family="Songti SC, STSong, Georgia, serif" font-size="9.7" fill="#2b2b2b" text-anchor="start" font-weight="normal">约 60 万人次观光消费 · 10 个天文文旅项目</text>
+<line x1="676" y1="194" x2="1128" y2="194" stroke="#7a7468" stroke-width="0.4"/>
+<text x="676" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#2f5d7a" text-anchor="start" font-weight="bold">2024</text>
+<text x="756" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="9.7" fill="#2b2b2b" text-anchor="start" font-weight="normal">暗夜天文营收 &gt;6000 万元 · &gt;100 个就业岗位</text>
+<line x1="676" y1="220" x2="1128" y2="220" stroke="#7a7468" stroke-width="0.4"/>
+<text x="676" y="238" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#b26a1f" text-anchor="start" font-weight="bold">2025</text>
+<text x="756" y="238" font-family="Songti SC, STSong, Georgia, serif" font-size="9.7" fill="#2b2b2b" text-anchor="start" font-weight="normal">250 万人次访客 · 集体经济 &gt;3000 万元（+20.63%）</text>
+<line x1="676" y1="246" x2="1128" y2="246" stroke="#7a7468" stroke-width="0.4"/>
+<text x="676" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#b26a1f" text-anchor="start" font-weight="bold">2026 1—5</text>
+<text x="756" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="9.7" fill="#2b2b2b" text-anchor="start" font-weight="normal">126 万人次（+21%）· 旅游集体收入 1400 万元（+10%）</text>
+<text x="676" y="296" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#b26a1f" text-anchor="start" font-weight="normal">本鱼算的：3000 万 ÷ 250 万人次 ＝ 12 元/人次（集体账粗算）</text>
+<text x="676" y="314" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7a7468" text-anchor="start" font-weight="normal">250 万 ÷ 60 万 ＝ 4.17 倍（不同口径，只作粗比）；2026 前 5 月</text>
+<text x="676" y="330" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7a7468" text-anchor="start" font-weight="normal">126 万 ÷ 151 天 ＝ 8,344 人次/天；2025 全年 ÷ 365 ＝ 6,849。</text>
+<rect x="660" y="360" width="484" height="210" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2" />
+<text x="676" y="386" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">灯改了谁：230 家民宿 + 130 余家餐饮</text>
+<text x="676" y="412" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2b2b2b" text-anchor="start" font-weight="bold">民宿</text>
+<rect x="740" y="398" width="207.0" height="18" rx="3" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.9" />
+<text x="955.0" y="412" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#2f5d7a" text-anchor="start" font-weight="bold">230 家</text>
+<text x="676" y="440" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2b2b2b" text-anchor="start" font-weight="bold">餐饮</text>
+<rect x="740" y="426" width="117.0" height="18" rx="3" fill="#b26a1f" stroke="#b26a1f" stroke-width="0.9" />
+<text x="865.0" y="440" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#b26a1f" text-anchor="start" font-weight="bold">130 余家</text>
+<text x="676" y="468" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#2b2b2b" text-anchor="start" font-weight="normal">三年全域灯光整治；2025 年新增 6 家品牌、投资 3500 万元；</text>
+<text x="676" y="486" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#2b2b2b" text-anchor="start" font-weight="normal">星空夜游累计带动本地 200 余个就业岗位，文旅引资超 1 亿元。</text>
+<text x="676" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#2b2b2b" text-anchor="start" font-weight="normal">2024 年入选中国“十大最美星空”推荐地；2025 年光污染治理列入</text>
+<text x="676" y="530" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#2b2b2b" text-anchor="start" font-weight="normal">生态环境部全国首批试点（气象局稿的说法，未见部委原件）。</text>
+<text x="676" y="556" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7a7468" text-anchor="start" font-weight="normal">肯德基也改了灯：低亮度、低色温；观测活动时关非必要户外光源。</text>
+<rect x="660" y="584" width="310" height="154" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2" />
+<text x="676" y="610" font-family="Songti SC, STSong, Georgia, serif" font-size="13.2" fill="#a0502d" text-anchor="start" font-weight="bold">2024 年两会：改过的灯有“回潮”</text>
+<text x="676" y="630" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#2b2b2b" text-anchor="start" font-weight="normal">政协委员点名：沙滩、市政河道、餐饮大排档、</text>
+<text x="676" y="644" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#2b2b2b" text-anchor="start" font-weight="normal">海上私自钓捕鱼船四类明显光污染；部分已改造</text>
+<text x="676" y="658" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#2b2b2b" text-anchor="start" font-weight="normal">的餐饮照明“回潮”。建议制定市政府规章。</text>
+<text x="676" y="672" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#2b2b2b" text-anchor="start" font-weight="normal">气象局答复：已布 3 台监测设备，与武大、广大</text>
+<text x="676" y="686" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#2b2b2b" text-anchor="start" font-weight="normal">合作；指引计划 2024-12 前试行。</text>
+<text x="676" y="700" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#2b2b2b" text-anchor="start" font-weight="normal">另：生态环境部全国首批试点、最高检及省市区</text>
+<text x="676" y="714" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#2b2b2b" text-anchor="start" font-weight="normal">四级检察机关公益诉讼——只见气象局稿转述。</text>
+<text x="676" y="728" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#2b2b2b" text-anchor="start" font-weight="normal">公益诉讼结果、回潮怎么处理，未见公开稿。</text>
+<rect x="986" y="584" width="158" height="154" rx="8" fill="#1c2c3c" stroke="#2b2b2b" stroke-width="1.2" />
+<text x="1065" y="602" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#efe7cf" text-anchor="middle" font-weight="normal">晴天无月夜</text>
+<circle cx="1006" cy="614" r="1.2" fill="#efe7cf" stroke="#efe7cf" stroke-width="0.4" />
+<circle cx="1030" cy="612" r="1.0" fill="#efe7cf" stroke="#efe7cf" stroke-width="0.4" />
+<circle cx="1050" cy="618" r="1.2" fill="#efe7cf" stroke="#efe7cf" stroke-width="0.4" />
+<circle cx="1090" cy="610" r="1.0" fill="#efe7cf" stroke="#efe7cf" stroke-width="0.4" />
+<circle cx="1116" cy="618" r="1.4" fill="#efe7cf" stroke="#efe7cf" stroke-width="0.4" />
+<circle cx="1128" cy="606" r="0.9" fill="#efe7cf" stroke="#efe7cf" stroke-width="0.4" />
+<circle cx="1082" cy="630" r="0.9" fill="#efe7cf" stroke="#efe7cf" stroke-width="0.4" />
+<circle cx="1014" cy="632" r="0.8" fill="#efe7cf" stroke="#efe7cf" stroke-width="0.4" />
+<circle cx="1120" cy="646" r="1.0" fill="#efe7cf" stroke="#efe7cf" stroke-width="0.4" />
+<circle cx="1004" cy="654" r="0.9" fill="#efe7cf" stroke="#efe7cf" stroke-width="0.4" />
+<line x1="1099.8" y1="628" x2="1108.2" y2="628" stroke="#efe7cf" stroke-width="0.9"/>
+<line x1="1104" y1="623.8" x2="1104" y2="632.2" stroke="#efe7cf" stroke-width="0.9"/>
+<line x1="1018.6" y1="644" x2="1025.4" y2="644" stroke="#efe7cf" stroke-width="0.9"/>
+<line x1="1022" y1="640.6" x2="1022" y2="647.4" stroke="#efe7cf" stroke-width="0.9"/>
+<path d="M1031 706 A34 34 0 0 1 1099 706 Z" fill="none" stroke="#efe7cf" stroke-width="1.6"/>
+<rect x="1062" y="674" width="6" height="32" fill="#1c2c3c" stroke="#efe7cf" stroke-width="1.2"/>
+<rect x="1021" y="706" width="88" height="14" fill="none" stroke="#efe7cf" stroke-width="1.4"/>
+<line x1="1050" y1="700" x2="1086" y2="684" stroke="#b26a1f" stroke-width="2.6"/>
+<line x1="1086" y1="684" x2="1092" y2="681" stroke="#b26a1f" stroke-width="1.6"/>
+<circle cx="1048" cy="701" r="2.6" fill="#b26a1f" stroke="#b26a1f" stroke-width="0.6" />
+<path d="M994 738 Q1032 718 1072 728 T1144 720 L1144 738 Z" fill="#131f2b" stroke="none"/>
+<circle cx="1010" cy="692" r="2.8" fill="#b26a1f" stroke="#b26a1f" stroke-width="0.5" />
+<circle cx="1010" cy="692" r="8" fill="#f6f2e6" stroke="#b26a1f" stroke-width="0.8" opacity="0.35"/>
+<ellipse cx="1004" cy="688" rx="5" ry="2.2" fill="none" stroke="#efe7cf" stroke-width="0.8" transform="rotate(-30 1004 688)"/>
+<ellipse cx="1016" cy="688" rx="5" ry="2.2" fill="none" stroke="#efe7cf" stroke-width="0.8" transform="rotate(30 1016 688)"/>
+<text x="56" y="758" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7a7468" text-anchor="start" font-weight="normal">本鱼按公开稿整理；数字口径与未解处见正文「存疑」。</text>
+</svg>

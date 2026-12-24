@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="56" y="74" font-family="Songti SC, STSong, Georgia, serif" font-size="28" fill="#2b2b2b" text-anchor="start" font-weight="bold">同一条有轨电车，三本年鉴三个总价</text>
+<text x="56" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="15.2" fill="#7a7468" text-anchor="start" font-weight="normal">龙华现代有轨电车 · 2015—2026 · 日期、总价与客流</text>
+<text x="1144" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-24</text>
+<line x1="56" y1="122" x2="1144" y2="122" stroke="#2b2b2b" stroke-width="1.0"/>
+<text x="56" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#2b2b2b" text-anchor="start" font-weight="bold">2015—2017：从开工到让乘客上车</text>
+<line x1="172" y1="184" x2="172" y2="606" stroke="#2b2b2b" stroke-width="1.1"/>
+<text x="160" y="194.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#7a7468" text-anchor="end" font-weight="normal">2015-07-01</text>
+<circle cx="172" cy="190" r="3.2" fill="#f6f2e6" stroke="#7a7468" stroke-width="1.3"/>
+<text x="186" y="194.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#7a7468" text-anchor="start" font-weight="normal">中标公示（中铁 + 深铁联合体）</text>
+<text x="160" y="242.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#2f5d7a" text-anchor="end" font-weight="bold">2015-07-30</text>
+<circle cx="172" cy="238" r="5.0" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="2.2"/>
+<text x="186" y="242.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#2f5d7a" text-anchor="start" font-weight="bold">开工启动活动（正式开工）</text>
+<text x="160" y="288.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#7a7468" text-anchor="end" font-weight="normal">2017-01-19</text>
+<circle cx="172" cy="284" r="3.2" fill="#f6f2e6" stroke="#7a7468" stroke-width="1.3"/>
+<text x="186" y="288.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#7a7468" text-anchor="start" font-weight="normal">首列车交车</text>
+<text x="160" y="334.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#7a7468" text-anchor="end" font-weight="normal">2017-03-23</text>
+<circle cx="172" cy="330" r="3.2" fill="#f6f2e6" stroke="#7a7468" stroke-width="1.3"/>
+<text x="186" y="334.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#7a7468" text-anchor="start" font-weight="normal">电通（8 座箱式变电所）</text>
+<text x="160" y="380.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#7a7468" text-anchor="end" font-weight="normal">2017-03-30</text>
+<circle cx="172" cy="376" r="3.2" fill="#f6f2e6" stroke="#7a7468" stroke-width="1.3"/>
+<text x="186" y="380.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#7a7468" text-anchor="start" font-weight="normal">三权移交，列车上线试运行</text>
+<text x="160" y="430.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#b26a1f" text-anchor="end" font-weight="bold">2017-06-29</text>
+<circle cx="172" cy="426" r="5.0" fill="#f6f2e6" stroke="#b26a1f" stroke-width="2.2"/>
+<text x="186" y="430.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#b26a1f" text-anchor="start" font-weight="bold">观城站试运行开通仪式</text>
+<text x="160" y="478.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#7a7468" text-anchor="end" font-weight="normal">2017-09 底</text>
+<circle cx="172" cy="474" r="3.2" fill="#f6f2e6" stroke="#7a7468" stroke-width="1.3"/>
+<text x="186" y="478.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#7a7468" text-anchor="start" font-weight="normal">18 名专家试运营评审</text>
+<text x="160" y="530.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#3f7a55" text-anchor="end" font-weight="bold">2017-10-28</text>
+<circle cx="172" cy="526" r="5.2" fill="#f6f2e6" stroke="#3f7a55" stroke-width="2.2"/>
+<text x="186" y="530.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#3f7a55" text-anchor="start" font-weight="bold">09:38 载客试运营（清湖→下围）</text>
+<line x1="588" y1="426" x2="588" y2="526" stroke="#b26a1f" stroke-width="1.4"/>
+<line x1="582" y1="426" x2="594" y2="426" stroke="#b26a1f" stroke-width="1.4"/>
+<line x1="582" y1="526" x2="594" y2="526" stroke="#b26a1f" stroke-width="1.4"/>
+<text x="602" y="470" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#b26a1f" text-anchor="start" font-weight="bold">121</text>
+<text x="602" y="488" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#b26a1f" text-anchor="start" font-weight="bold">天</text>
+<text x="56" y="620" font-family="Songti SC, STSong, Georgia, serif" font-size="15.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">一条 Y 字线</text>
+<line x1="190" y1="742" x2="190" y2="690" stroke="#3f7a55" stroke-width="3.0"/>
+<line x1="190" y1="690" x2="90" y2="652" stroke="#2f5d7a" stroke-width="3.0"/>
+<line x1="190" y1="690" x2="330" y2="652" stroke="#b26a1f" stroke-width="3.0"/>
+<circle cx="190" cy="742" r="4.2" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.5"/>
+<circle cx="190" cy="716" r="4.2" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.5"/>
+<circle cx="190" cy="690" r="4.2" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.5"/>
+<circle cx="150" cy="675" r="4.2" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.5"/>
+<circle cx="112" cy="662" r="4.2" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.5"/>
+<circle cx="90" cy="652" r="4.2" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.5"/>
+<circle cx="230" cy="675" r="4.2" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.5"/>
+<circle cx="270" cy="662" r="4.2" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.5"/>
+<circle cx="330" cy="652" r="4.2" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.5"/>
+<circle cx="190" cy="742" r="6" fill="#f6f2e6" stroke="#3f7a55" stroke-width="2.2"/>
+<circle cx="90" cy="652" r="5" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="2.0"/>
+<circle cx="330" cy="652" r="5" fill="#f6f2e6" stroke="#b26a1f" stroke-width="2.0"/>
+<text x="202" y="748" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">清湖</text>
+<text x="62" y="646" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2f5d7a" text-anchor="start" font-weight="bold">新澜</text>
+<text x="342" y="646" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#b26a1f" text-anchor="start" font-weight="bold">下围</text>
+<text x="204" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#7a7468" text-anchor="start" font-weight="normal">Y 形分岔</text>
+<rect x="176" y="724" width="28" height="12" rx="3" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.2"/>
+<rect x="180" y="726" width="8" height="5" fill="none" stroke="#2f5d7a" stroke-width="0.9"/>
+<rect x="192" y="726" width="8" height="5" fill="none" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="372" y="652" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#2f5d7a" text-anchor="start" font-weight="bold">主线 清湖—新澜</text>
+<text x="372" y="672" font-family="Songti SC, STSong, Georgia, serif" font-size="10.7" fill="#7a7468" text-anchor="start" font-weight="normal">8.59 km · 15 站 · 间隔 10 分</text>
+<text x="372" y="700" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#b26a1f" text-anchor="start" font-weight="bold">支线 清湖/新澜—下围</text>
+<text x="372" y="720" font-family="Songti SC, STSong, Georgia, serif" font-size="10.7" fill="#7a7468" text-anchor="start" font-weight="normal">3.13 km · 5 站 · 间隔 20 分</text>
+<text x="372" y="748" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#2b2b2b" text-anchor="start" font-weight="bold">合计 11.72 km · 20 站 · 车辆场 1 座</text>
+<text x="372" y="768" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#7a7468" text-anchor="start" font-weight="normal">首末班 6:30 / 23:00 · 单趟 350 人</text>
+<rect x="636" y="140" width="508" height="206" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="656" y="168" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#2b2b2b" text-anchor="start" font-weight="bold">三本年鉴，三个总价</text>
+<text x="656" y="194" font-family="Songti SC, STSong, Georgia, serif" font-size="10.9" fill="#a0502d" text-anchor="start" font-weight="bold">24 亿元 · 龙华年鉴 2016「项目总投资」</text>
+<text x="656" y="216" font-family="Songti SC, STSong, Georgia, serif" font-size="10.9" fill="#b26a1f" text-anchor="start" font-weight="bold">约 21.15 亿 · 2017 摘要：20.3 亿 ÷ 96%</text>
+<text x="656" y="238" font-family="Songti SC, STSong, Georgia, serif" font-size="10.9" fill="#3f7a55" text-anchor="start" font-weight="bold">13.1 亿元 · 龙华年鉴 2018「工程总造价」</text>
+<text x="656" y="260" font-family="Songti SC, STSong, Georgia, serif" font-size="10.9" fill="#2b2b2b" text-anchor="start" font-weight="normal">24 − 13.1 = 10.9 亿元（−45.4%）</text>
+<text x="656" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="10.9" fill="#2f5d7a" text-anchor="start" font-weight="normal">每公里 2.048 / 1.805 / 1.118 亿元</text>
+<text x="656" y="304" font-family="Songti SC, STSong, Georgia, serif" font-size="10.9" fill="#2f5d7a" text-anchor="start" font-weight="normal">每站 1.2 亿 / 1.057 亿 / 6550 万元</text>
+<text x="656" y="326" font-family="Songti SC, STSong, Georgia, serif" font-size="10.9" fill="#7a7468" text-anchor="start" font-weight="normal">平均站距写 550 米；11.72 km ÷ 20 = 586 米</text>
+<rect x="636" y="360" width="508" height="188" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="656" y="388" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#2b2b2b" text-anchor="start" font-weight="bold">日期：821 天，和那个 121 天</text>
+<text x="656" y="414" font-family="Songti SC, STSong, Georgia, serif" font-size="10.9" fill="#2f5d7a" text-anchor="start" font-weight="bold">2015-07-30 → 2017-10-28 = 821 天</text>
+<text x="656" y="436" font-family="Songti SC, STSong, Georgia, serif" font-size="10.9" fill="#b26a1f" text-anchor="start" font-weight="bold">2017-06-29 → 2017-10-28 = 121 天</text>
+<text x="656" y="458" font-family="Songti SC, STSong, Georgia, serif" font-size="10.9" fill="#2b2b2b" text-anchor="start" font-weight="normal">06-29 试运行开通；09 月底 18 名专家评审</text>
+<text x="656" y="480" font-family="Songti SC, STSong, Georgia, serif" font-size="10.9" fill="#3f7a55" text-anchor="start" font-weight="normal">10-28（周六）09:38 首列：清湖 → 下围</text>
+<text x="656" y="502" font-family="Songti SC, STSong, Georgia, serif" font-size="10.9" fill="#2b2b2b" text-anchor="start" font-weight="normal">票价 2 元/人次；可用现金/深圳通/微信/支付宝</text>
+<text x="656" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="10.9" fill="#7a7468" text-anchor="start" font-weight="normal">2017 日均为 1.64 万（另一书 1.5 万）</text>
+<rect x="636" y="562" width="508" height="190" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="656" y="590" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#2b2b2b" text-anchor="start" font-weight="bold">客流：预测 1.92 万，实际走到哪</text>
+<text x="656" y="616" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#7a7468" text-anchor="start" font-weight="normal">2017（65 天） 1.64 万/日 · 强度 1400</text>
+<text x="656" y="638" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#3f7a55" text-anchor="start" font-weight="bold">2018  903 万  2.47 万/日 · 2107  最高 4.04 万</text>
+<text x="656" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#3f7a55" text-anchor="start" font-weight="bold">2019  1093 万  3.00 万/日 · 2559  最高 4.14 万</text>
+<text x="656" y="682" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#b26a1f" text-anchor="start" font-weight="bold">2020  712.41 万  1.95 万/日 · 1660  最高 3.66 万</text>
+<text x="656" y="704" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#2f5d7a" text-anchor="start" font-weight="normal">2026-10  52.68 万/月  1.70 万/日</text>
+<text x="656" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#a0502d" text-anchor="start" font-weight="normal">2019 票款上限 2186 万 = 13.1 亿的 1.67%</text>
+<text x="1144" y="768" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#7a7468" text-anchor="end" font-weight="normal">总价、长度、客流均按公开年鉴与月报</text>
+</svg>

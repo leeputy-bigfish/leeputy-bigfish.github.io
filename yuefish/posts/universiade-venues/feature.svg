@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="56" y="74" font-family="Songti SC, STSong, Georgia, serif" font-size="27" fill="#2b2b2b" text-anchor="start" font-weight="bold">六十三座场馆，三套加法</text>
+<text x="56" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="14.6" fill="#7a7468" text-anchor="start" font-weight="normal">深圳第 26 届世界大运会 · 场馆账、春茧、十二天还是十一天</text>
+<text x="1144" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-25</text>
+<line x1="56" y1="122" x2="1144" y2="122" stroke="#2b2b2b" stroke-width="1.0"/>
+<text x="56" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="15.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">三套加法：每一套都加得出一个数</text>
+<rect x="56" y="164" width="12" height="12" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="1.0" />
+<text x="73" y="175" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#2b2b2b" text-anchor="start" font-weight="normal">新建</text>
+<rect x="107.8" y="164" width="12" height="12" rx="2" fill="#3f7a55" stroke="#3f7a55" stroke-width="1.0" />
+<text x="124.8" y="175" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#2b2b2b" text-anchor="start" font-weight="normal">维修改造</text>
+<rect x="180.39999999999998" y="164" width="12" height="12" rx="2" fill="#b26a1f" stroke="#b26a1f" stroke-width="1.0" />
+<text x="197.39999999999998" y="175" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#2b2b2b" text-anchor="start" font-weight="normal">临时搭建</text>
+<rect x="252.99999999999997" y="164" width="12" height="12" rx="2" fill="#8e8a80" stroke="#8e8a80" stroke-width="1.0" />
+<text x="270.0" y="175" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#2b2b2b" text-anchor="start" font-weight="normal">备用</text>
+<text x="56" y="200" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#2b2b2b" text-anchor="start" font-weight="bold">2008 年鉴</text>
+<text x="56" y="214" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7a7468" text-anchor="start" font-weight="normal">63 个</text>
+<rect x="210.0" y="186" width="103.52941176470588" height="28" rx="3" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="1.0" />
+<text x="261.7647058823529" y="205" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#fbf8ee" text-anchor="middle" font-weight="bold">22</text>
+<rect x="313.52941176470586" y="186" width="169.41176470588235" height="28" rx="3" fill="#3f7a55" stroke="#3f7a55" stroke-width="1.0" />
+<text x="398.235294117647" y="205" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#fbf8ee" text-anchor="middle" font-weight="bold">36</text>
+<rect x="482.9411764705882" y="186" width="23.529411764705884" height="28" rx="3" fill="#b26a1f" stroke="#b26a1f" stroke-width="1.0" />
+<text x="494.7058823529411" y="205" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#fbf8ee" text-anchor="middle" font-weight="bold">5</text>
+<text x="630" y="205" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#a0502d" text-anchor="end" font-weight="bold">22＋36＋5＝63</text>
+<text x="56" y="248" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#2b2b2b" text-anchor="start" font-weight="bold">2010 年鉴</text>
+<text x="56" y="262" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7a7468" text-anchor="start" font-weight="normal">66＋2 备用</text>
+<rect x="210.0" y="234" width="103.52941176470588" height="28" rx="3" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="1.0" />
+<text x="261.7647058823529" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#fbf8ee" text-anchor="middle" font-weight="bold">22</text>
+<rect x="313.52941176470586" y="234" width="169.41176470588235" height="28" rx="3" fill="#3f7a55" stroke="#3f7a55" stroke-width="1.0" />
+<text x="398.235294117647" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#fbf8ee" text-anchor="middle" font-weight="bold">36</text>
+<rect x="482.9411764705882" y="234" width="47.05882352941177" height="28" rx="3" fill="#b26a1f" stroke="#b26a1f" stroke-width="1.0" />
+<text x="506.47058823529403" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#fbf8ee" text-anchor="middle" font-weight="bold">10</text>
+<text x="630" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#a0502d" text-anchor="end" font-weight="bold">22＋36＋10＝68</text>
+<text x="56" y="296" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#2b2b2b" text-anchor="start" font-weight="bold">2011 年鉴</text>
+<text x="56" y="310" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7a7468" text-anchor="start" font-weight="normal">60＋3 备用</text>
+<rect x="210.0" y="282" width="98.82352941176471" height="28" rx="3" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="1.0" />
+<text x="259.4117647058824" y="301" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#fbf8ee" text-anchor="middle" font-weight="bold">21</text>
+<rect x="308.8235294117647" y="282" width="136.47058823529412" height="28" rx="3" fill="#3f7a55" stroke="#3f7a55" stroke-width="1.0" />
+<text x="377.05882352941177" y="301" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#fbf8ee" text-anchor="middle" font-weight="bold">29</text>
+<rect x="445.2941176470588" y="282" width="47.05882352941177" height="28" rx="3" fill="#b26a1f" stroke="#b26a1f" stroke-width="1.0" />
+<text x="468.82352941176464" y="301" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#fbf8ee" text-anchor="middle" font-weight="bold">10</text>
+<rect x="492.35294117647055" y="282" width="14.117647058823529" height="28" rx="3" fill="#8e8a80" stroke="#8e8a80" stroke-width="1.0" />
+<text x="630" y="301" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#a0502d" text-anchor="end" font-weight="bold">21＋29＋10＝60；＋3＝63</text>
+<text x="56" y="332" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7a7468" text-anchor="start" font-weight="normal">2010 年鉴正文写「66 个、备用 2 个」：66＋2 正好 68，跟后面三类（22＋36＋10）撞上了同一个总数。</text>
+<rect x="660" y="140" width="484" height="176" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2" />
+<text x="678" y="166" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">63 个场馆，三种身份</text>
+<line x1="678" y1="176" x2="1126" y2="176" stroke="#7a7468" stroke-width="0.7"/>
+<text x="720" y="210" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#2f5d7a" text-anchor="middle" font-weight="bold">41</text>
+<text x="720" y="228" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#2b2b2b" text-anchor="middle" font-weight="normal">比赛场馆</text>
+<text x="832" y="210" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#2f5d7a" text-anchor="middle" font-weight="bold">19</text>
+<text x="832" y="228" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#2b2b2b" text-anchor="middle" font-weight="normal">训练场馆</text>
+<text x="944" y="210" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#3f7a55" text-anchor="middle" font-weight="bold">3</text>
+<text x="944" y="228" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#2b2b2b" text-anchor="middle" font-weight="normal">备用场馆</text>
+<text x="1060" y="210" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#a0502d" text-anchor="middle" font-weight="bold">65.08%</text>
+<text x="1060" y="228" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#2b2b2b" text-anchor="middle" font-weight="normal">41 ÷ 63</text>
+<text x="678" y="254" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7a7468" text-anchor="start" font-weight="normal">13 个新建场馆（市建筑工务署，2011-04-15 移交，含大运村）</text>
+<text x="678" y="270" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7a7468" text-anchor="start" font-weight="normal">21 个新建里还有 8 个不在名单上；12 个在校园、14 个在原特区外</text>
+<text x="678" y="286" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#a0502d" text-anchor="start" font-weight="normal">12＋14−21＝5：至少 5 个既在校园又在原特区外（本鱼推的）</text>
+<line x1="678" y1="296" x2="1126" y2="296" stroke="#7a7468" stroke-width="0.6"/>
+<text x="678" y="310" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7a7468" text-anchor="start" font-weight="normal">竞赛 3-31 / 训练 4-30 / 临建 6-30 前完工 → 距开幕 134 天</text>
+<line x1="56" y1="342" x2="1144" y2="342" stroke="#2b2b2b" stroke-width="0.8"/>
+<text x="56" y="368" font-family="Songti SC, STSong, Georgia, serif" font-size="15.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">春茧：30.77 万平方米上，盖 25.6 万</text>
+<rect x="56" y="380" width="188" height="66" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.1" />
+<text x="150" y="408" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#2f5d7a" text-anchor="middle" font-weight="bold">30.77 万㎡</text>
+<text x="150" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7a7468" text-anchor="middle" font-weight="normal">占地（2007 立项时选址）</text>
+<rect x="256" y="380" width="188" height="66" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.1" />
+<text x="350" y="408" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#3f7a55" text-anchor="middle" font-weight="bold">25.6 万㎡</text>
+<text x="350" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7a7468" text-anchor="middle" font-weight="normal">总建筑面积</text>
+<rect x="56" y="454" width="188" height="66" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.1" />
+<text x="150" y="482" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#b26a1f" text-anchor="middle" font-weight="bold">21.87 亿元</text>
+<text x="150" y="504" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7a7468" text-anchor="middle" font-weight="normal">项目总投资预算</text>
+<rect x="256" y="454" width="188" height="66" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.1" />
+<text x="350" y="482" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#a0502d" text-anchor="middle" font-weight="bold">52 → 1 家</text>
+<text x="350" y="504" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7a7468" text-anchor="middle" font-weight="normal">应征方案 → 中选（1.92%）</text>
+<text x="56" y="540" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">建面÷用地＝25.6÷30.77＝83.2%</text>
+<text x="56" y="556" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">预算单价＝21.87 亿元÷25.6 万㎡＝8,543 元/㎡</text>
+<text x="56" y="572" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#7a7468" text-anchor="start" font-weight="normal">2007-01 立项 → 2007-12 定方案 → 2008-09 奠基</text>
+<ellipse cx="556" cy="484" rx="70" ry="44" fill="none" stroke="#2b2b2b" stroke-width="1.6"/>
+<line x1="510" y1="450.8342935906281" x2="510" y2="517.1657064093719" stroke="#2b2b2b" stroke-width="0.7"/>
+<line x1="533" y1="442.4429185287494" x2="533" y2="525.5570814712506" stroke="#2b2b2b" stroke-width="0.7"/>
+<line x1="556" y1="440.0" x2="556" y2="528.0" stroke="#2b2b2b" stroke-width="0.7"/>
+<line x1="579" y1="442.4429185287494" x2="579" y2="525.5570814712506" stroke="#2b2b2b" stroke-width="0.7"/>
+<line x1="602" y1="450.8342935906281" x2="602" y2="517.1657064093719" stroke="#2b2b2b" stroke-width="0.7"/>
+<path d="M 497.3 460.0 Q 556 467.0 614.7 460.0" fill="none" stroke="#2b2b2b" stroke-width="0.7"/>
+<path d="M 487.2 476.0 Q 556 483.0 624.8 476.0" fill="none" stroke="#2b2b2b" stroke-width="0.7"/>
+<path d="M 487.2 492.0 Q 556 499.0 624.8 492.0" fill="none" stroke="#2b2b2b" stroke-width="0.7"/>
+<path d="M 497.3 508.0 Q 556 515.0 614.7 508.0" fill="none" stroke="#2b2b2b" stroke-width="0.7"/>
+<line x1="470" y1="528" x2="642" y2="528" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="556" y="550" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7a7468" text-anchor="middle" font-weight="normal">春茧（深圳湾体育中心）线稿</text>
+<text x="556" y="428" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7a7468" text-anchor="middle" font-weight="normal">52 家应征 → 佐藤＋北京院</text>
+<rect x="660" y="352" width="484" height="240" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2" />
+<text x="678" y="378" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">春茧 对 大运中心（龙岗）</text>
+<line x1="678" y1="388" x2="1126" y2="388" stroke="#7a7468" stroke-width="0.7"/>
+<text x="678" y="412" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#2b2b2b" text-anchor="start" font-weight="bold">预算单价（元/㎡）</text>
+<text x="1126" y="412" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7a7468" text-anchor="end" font-weight="normal">0.83 万｜1.41 万</text>
+<text x="678" y="440" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2b2b2b" text-anchor="start" font-weight="normal">春茧</text>
+<rect x="760" y="422" width="169.19224784269346" height="24" rx="3" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="1.0" />
+<text x="935.1922478426934" y="439" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#2f5d7a" text-anchor="start" font-weight="bold">8,543</text>
+<text x="678" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2b2b2b" text-anchor="start" font-weight="normal">大运中心</text>
+<rect x="760" y="456" width="280.0" height="24" rx="3" fill="#b26a1f" stroke="#b26a1f" stroke-width="1.0" />
+<text x="1046.0" y="473" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#b26a1f" text-anchor="start" font-weight="bold">14,138</text>
+<text x="1046" y="439" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#a0502d" text-anchor="start" font-weight="bold">×1.66</text>
+<text x="678" y="504" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#2b2b2b" text-anchor="start" font-weight="bold">建面÷用地</text>
+<text x="678" y="527" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">春茧</text>
+<rect x="760" y="514" width="232.96" height="18" rx="3" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="1.0" />
+<text x="998.96" y="527" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#2f5d7a" text-anchor="start" font-weight="bold">83.2%</text>
+<text x="678" y="553" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">大运中心</text>
+<rect x="760" y="540" width="156.23999999999998" height="18" rx="3" fill="#b26a1f" stroke="#b26a1f" stroke-width="1.0" />
+<text x="922.24" y="553" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#b26a1f" text-anchor="start" font-weight="bold">55.8%</text>
+<text x="678" y="570" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7a7468" text-anchor="start" font-weight="normal">用钢量 1.8 万吨＝鸟巢 40% → 倒推 4.5 万吨（本鱼算的）</text>
+<text x="678" y="584" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7a7468" text-anchor="start" font-weight="normal">大运中心：用地 52 万㎡、建面 29 万㎡、投资 41 亿元、主体育场 6 万座</text>
+<line x1="56" y1="598" x2="1144" y2="598" stroke="#2b2b2b" stroke-width="0.8"/>
+<text x="56" y="624" font-family="Songti SC, STSong, Georgia, serif" font-size="15.2" fill="#2b2b2b" text-anchor="start" font-weight="bold">春茧的日子</text>
+<line x1="80" y1="656" x2="760" y2="656" stroke="#2b2b2b" stroke-width="1.4"/>
+<circle cx="96" cy="656" r="4.6" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="96" y="682" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#2b2b2b" text-anchor="start" font-weight="bold">2007-01</text>
+<text x="96" y="698" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7a7468" text-anchor="start" font-weight="normal">立项</text>
+<circle cx="250" cy="656" r="4.6" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="250" y="682" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#2b2b2b" text-anchor="start" font-weight="bold">2007-12</text>
+<text x="250" y="698" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7a7468" text-anchor="start" font-weight="normal">从 52 家定下「春茧」</text>
+<circle cx="404" cy="656" r="4.6" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="404" y="682" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#2b2b2b" text-anchor="start" font-weight="bold">2008-09</text>
+<text x="404" y="698" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7a7468" text-anchor="start" font-weight="normal">奠基</text>
+<circle cx="556" cy="656" r="4.6" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="556" y="682" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#2b2b2b" text-anchor="start" font-weight="bold">2010-12</text>
+<text x="556" y="698" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7a7468" text-anchor="start" font-weight="normal">计划竣工</text>
+<circle cx="726" cy="656" r="4.6" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="726" y="682" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#2b2b2b" text-anchor="start" font-weight="bold">2011-08-12</text>
+<text x="726" y="698" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7a7468" text-anchor="start" font-weight="normal">大运会开幕</text>
+<text x="56" y="724" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7a7468" text-anchor="start" font-weight="normal">申办成功（2007-01-16）→ 开幕：1,669 天；→ 闭幕：1,680 天。到 2026-12-24，7,282 天。</text>
+<text x="56" y="740" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7a7468" text-anchor="start" font-weight="normal">立项到开幕 55 个月；奠基（按 2008-09-01）到开幕 1,075 天。</text>
+<rect x="780" y="608" width="364" height="146" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2" />
+<text x="798" y="634" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">十二天，还是十一天</text>
+<line x1="798" y1="644" x2="1126" y2="644" stroke="#7a7468" stroke-width="0.7"/>
+<line x1="820" y1="676" x2="1100" y2="676" stroke="#2b2b2b" stroke-width="1.3"/>
+<circle cx="820" cy="676" r="4.2" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.4"/>
+<circle cx="1100" cy="676" r="4.2" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.4"/>
+<path d="M 820 664 L 1100 664" stroke="#a0502d" stroke-width="1" fill="none"/>
+<text x="960" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#a0502d" text-anchor="middle" font-weight="bold">间隔 11 天；连头带尾 12 个日历日</text>
+<text x="820" y="696" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#2b2b2b" text-anchor="middle" font-weight="normal">8-12 开幕</text>
+<text x="1100" y="696" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#2b2b2b" text-anchor="middle" font-weight="normal">8-23 闭幕</text>
+<text x="798" y="716" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7a7468" text-anchor="start" font-weight="normal">基里安 8-12：「接下来 11 天」</text>
+<text x="798" y="730" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7a7468" text-anchor="start" font-weight="normal">许勤 8-23：「11 天前」｜《广东年鉴 2012》：「12 天」</text>
+<text x="798" y="746" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#a0502d" text-anchor="start" font-weight="normal">申办日：1 月 16 日（年鉴 2008）vs 17 日（年鉴 2011）</text>
+<text x="56" y="764" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#7a7468" text-anchor="start" font-weight="normal">数据出自《深圳年鉴 2008/2009/2011/2012》《广东年鉴 2012》《南山年鉴 2009/2011》 · 本鱼算的</text>
+</svg>

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="56" y="74" font-family="Songti SC, STSong, Georgia, serif" font-size="26.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">四周都记了雪，深圳只写了「冬极冷」</text>
+<text x="56" y="102" font-family="Songti SC, STSong, Georgia, serif" font-size="14.8" fill="#7a7468" text-anchor="start" font-weight="normal">深圳最冷的一天与 2016 年 1 月寒潮 · 志书与年鉴</text>
+<text x="1144" y="102" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#7a7468" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-24</text>
+<line x1="56" y1="118" x2="1144" y2="118" stroke="#2b2b2b" stroke-width="1.0"/>
+<text x="56" y="148" font-family="Songti SC, STSong, Georgia, serif" font-size="16.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">几个冷的日子</text>
+<line x1="160" y1="178" x2="160" y2="588" stroke="#2b2b2b" stroke-width="1.1"/>
+<text x="146" y="192.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#7a7468" text-anchor="end" font-weight="normal">1953</text>
+<circle cx="160" cy="188" r="3.2" fill="#f6f2e6" stroke="#7a7468" stroke-width="1.3"/>
+<text x="174" y="192.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.7" fill="#7a7468" text-anchor="start" font-weight="normal">寒潮资料起算：1953—2000 共 18 次</text>
+<text x="146" y="242.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#7a7468" text-anchor="end" font-weight="normal">1954—1982</text>
+<circle cx="160" cy="238" r="3.2" fill="#f6f2e6" stroke="#7a7468" stroke-width="1.3"/>
+<text x="174" y="242.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.7" fill="#7a7468" text-anchor="start" font-weight="normal">观测到 40 个霜日（年均 1.4 天）</text>
+<text x="146" y="292.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#2f5d7a" text-anchor="end" font-weight="bold">1957-02-11</text>
+<circle cx="160" cy="288" r="5.0" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="2.2"/>
+<text x="174" y="292.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.7" fill="#2f5d7a" text-anchor="start" font-weight="bold">0.2℃：历史极端最低（周一）</text>
+<text x="146" y="342.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#7a7468" text-anchor="end" font-weight="normal">1980-08-26</text>
+<circle cx="160" cy="338" r="3.2" fill="#f6f2e6" stroke="#7a7468" stroke-width="1.3"/>
+<text x="174" y="342.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.7" fill="#7a7468" text-anchor="start" font-weight="normal">深圳经济特区建立</text>
+<text x="146" y="392.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#7a7468" text-anchor="end" font-weight="normal">1999-12-22/23</text>
+<circle cx="160" cy="388" r="3.2" fill="#f6f2e6" stroke="#7a7468" stroke-width="1.3"/>
+<text x="174" y="392.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.7" fill="#7a7468" text-anchor="start" font-weight="normal">宝安、龙岗山区霜冻</text>
+<text x="146" y="442.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#b26a1f" text-anchor="end" font-weight="bold">2015/2016 冬</text>
+<circle cx="160" cy="438" r="5.0" fill="#f6f2e6" stroke="#b26a1f" stroke-width="2.2"/>
+<text x="174" y="442.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.7" fill="#b26a1f" text-anchor="start" font-weight="bold">冷冬：最低 1.7℃，日均最低 3.5℃</text>
+<text x="146" y="492.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#7a7468" text-anchor="end" font-weight="normal">2016-01-23</text>
+<circle cx="160" cy="488" r="3.2" fill="#f6f2e6" stroke="#7a7468" stroke-width="1.3"/>
+<text x="174" y="492.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.7" fill="#7a7468" text-anchor="start" font-weight="normal">入冬（周六，比平均晚 10 天）</text>
+<text x="146" y="542.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#3f7a55" text-anchor="end" font-weight="bold">2016-01-24</text>
+<circle cx="160" cy="538" r="5.2" fill="#f6f2e6" stroke="#3f7a55" stroke-width="2.2"/>
+<text x="174" y="542.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.7" fill="#3f7a55" text-anchor="start" font-weight="bold">邻城记雪；深圳年鉴无「雪」字（周日）</text>
+<text x="56" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="38" fill="#2f5d7a" text-anchor="start" font-weight="bold">0.2℃</text>
+<text x="56" y="684" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#7a7468" text-anchor="start" font-weight="normal">历史极端最低 · 1957-02-11 周一</text>
+<text x="56" y="724" font-family="Songti SC, STSong, Georgia, serif" font-size="25" fill="#b26a1f" text-anchor="start" font-weight="bold">1.7℃</text>
+<text x="142" y="720" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">特区建立以来最低 · 2015/2016 冬</text>
+<text x="142" y="740" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#7a7468" text-anchor="start" font-weight="normal">日均 3.5℃，创有气象记录以来新低</text>
+<line x1="438" y1="694" x2="482.0" y2="694.0" stroke="#7a7468" stroke-width="1.3"/>
+<line x1="466.0" y1="694.0" x2="476.6489765757569" y2="686.5435063274364" stroke="#7a7468" stroke-width="1.0"/>
+<line x1="466.0" y1="694.0" x2="476.6489765757569" y2="701.4564936725636" stroke="#7a7468" stroke-width="1.0"/>
+<line x1="438" y1="694" x2="460.0" y2="732.1051177665153" stroke="#7a7468" stroke-width="1.3"/>
+<line x1="452.0" y1="718.2487113059643" x2="463.78200123147644" y2="723.7427487085935" stroke="#7a7468" stroke-width="1.0"/>
+<line x1="452.0" y1="718.2487113059643" x2="450.86697534428043" y2="731.199242381157" stroke="#7a7468" stroke-width="1.0"/>
+<line x1="438" y1="694" x2="416.0" y2="732.1051177665153" stroke="#7a7468" stroke-width="1.3"/>
+<line x1="424.0" y1="718.2487113059643" x2="425.13302465571957" y2="731.199242381157" stroke="#7a7468" stroke-width="1.0"/>
+<line x1="424.0" y1="718.2487113059643" x2="412.21799876852356" y2="723.7427487085935" stroke="#7a7468" stroke-width="1.0"/>
+<line x1="438" y1="694" x2="394.0" y2="694.0" stroke="#7a7468" stroke-width="1.3"/>
+<line x1="410.0" y1="694.0" x2="399.3510234242431" y2="701.4564936725636" stroke="#7a7468" stroke-width="1.0"/>
+<line x1="410.0" y1="694.0" x2="399.3510234242431" y2="686.5435063274364" stroke="#7a7468" stroke-width="1.0"/>
+<line x1="438" y1="694" x2="416.0" y2="655.8948822334847" stroke="#7a7468" stroke-width="1.3"/>
+<line x1="424.0" y1="669.7512886940357" x2="412.21799876852356" y2="664.2572512914065" stroke="#7a7468" stroke-width="1.0"/>
+<line x1="424.0" y1="669.7512886940357" x2="425.13302465571957" y2="656.800757618843" stroke="#7a7468" stroke-width="1.0"/>
+<line x1="438" y1="694" x2="460.0" y2="655.8948822334847" stroke="#7a7468" stroke-width="1.3"/>
+<line x1="452.0" y1="669.7512886940357" x2="450.86697534428043" y2="656.800757618843" stroke="#7a7468" stroke-width="1.0"/>
+<line x1="452.0" y1="669.7512886940357" x2="463.78200123147644" y2="664.2572512914066" stroke="#7a7468" stroke-width="1.0"/>
+<circle cx="438" cy="694" r="4" fill="#f6f2e6" stroke="#7a7468" stroke-width="1.3"/>
+<text x="438" y="764" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#7a7468" text-anchor="middle" font-weight="normal">志书里没找到「雪」字</text>
+<rect x="620" y="136" width="528" height="192" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="640" y="164" font-family="Songti SC, STSong, Georgia, serif" font-size="16.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">两个低点，隔了 21,531 天</text>
+<text x="640" y="190" font-family="Songti SC, STSong, Georgia, serif" font-size="10.7" fill="#2f5d7a" text-anchor="start" font-weight="bold">0.2℃ · 1957-02-11（周一）· 历史极端最低</text>
+<text x="640" y="211" font-family="Songti SC, STSong, Georgia, serif" font-size="10.7" fill="#b26a1f" text-anchor="start" font-weight="bold">1.7℃ · 2015/2016 冬 · 特区建立以来最低</text>
+<text x="640" y="232" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#2b2b2b" text-anchor="start" font-weight="normal">差 1.5℃；1957-02-11 → 2016-01-24 = 21,531 天</text>
+<text x="640" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#2b2b2b" text-anchor="start" font-weight="normal">日均最低 3.5℃ · 创有气象记录以来新低</text>
+<text x="640" y="274" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#2b2b2b" text-anchor="start" font-weight="normal">1980-08-26 → 2016-01-24 = 12,934 天</text>
+<text x="640" y="295" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#7a7468" text-anchor="start" font-weight="normal">气候平均值：旧年鉴 22.4℃ / 气象局现页 23.3℃</text>
+<text x="640" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#7a7468" text-anchor="start" font-weight="normal">差 0.9℃，统计时段未见说明（存疑）</text>
+<rect x="620" y="342" width="528" height="194" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="640" y="370" font-family="Songti SC, STSong, Georgia, serif" font-size="16.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">寒潮 18 次，霜日 40 天</text>
+<text x="640" y="396" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#2b2b2b" text-anchor="start" font-weight="normal">1953—2000：18 次寒潮（18÷47 = 0.383，书取 0.4）</text>
+<text x="640" y="417" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#2b2b2b" text-anchor="start" font-weight="normal">1 月 56% ≈ 10 次 · 12 月 28% ≈ 5 次 · 2 月 3 次</text>
+<text x="640" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#2b2b2b" text-anchor="start" font-weight="normal">1954—1982：40 个霜日（40÷29 = 1.379，书取 1.4）</text>
+<text x="640" y="459" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#2b2b2b" text-anchor="start" font-weight="normal">最多 6 天：1963、1971 年</text>
+<text x="640" y="480" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#3f7a55" text-anchor="start" font-weight="bold">1983—2000：特区内无霜日</text>
+<text x="640" y="501" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#7a7468" text-anchor="start" font-weight="normal">1999-12-22/23：宝安、龙岗山区霜冻</text>
+<text x="640" y="522" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#7a7468" text-anchor="start" font-weight="normal">2015/2016 冬 91 天：寒冷日 22 天（24.2%），低温日 2 天</text>
+<rect x="620" y="550" width="528" height="214" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="640" y="578" font-family="Songti SC, STSong, Georgia, serif" font-size="16.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">同一场寒潮：周围都写了雪</text>
+<text x="640" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#7a7468" text-anchor="start" font-weight="normal">2016-01-24 · 最低气温（℃）· 东莞/南沙/番禺/中山</text>
+<text x="640" y="621" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7a7468" text-anchor="start" font-weight="normal">地方</text>
+<text x="702" y="621" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7a7468" text-anchor="start" font-weight="normal">最低</text>
+<text x="750" y="621" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#7a7468" text-anchor="start" font-weight="normal">年鉴记录</text>
+<text x="640" y="644" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">深圳</text>
+<text x="702" y="644" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#b26a1f" text-anchor="start" font-weight="bold">1.7*</text>
+<text x="750" y="644" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#2b2b2b" text-anchor="start" font-weight="normal">只写「冬极冷」，最低日均 3.5℃</text>
+<text x="640" y="669" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">中山</text>
+<text x="702" y="669" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#b26a1f" text-anchor="start" font-weight="bold">1.9</text>
+<text x="750" y="669" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#2b2b2b" text-anchor="start" font-weight="normal">首次记录到霰、雨夹雪（1954 建站）</text>
+<text x="640" y="694" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">东莞</text>
+<text x="702" y="694" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#b26a1f" text-anchor="start" font-weight="bold">2.0</text>
+<text x="750" y="694" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#2b2b2b" text-anchor="start" font-weight="normal">建站首例「小雨夹雪粒天气」</text>
+<text x="640" y="719" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">南沙</text>
+<text x="702" y="719" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#b26a1f" text-anchor="start" font-weight="bold">2.2</text>
+<text x="750" y="719" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#2b2b2b" text-anchor="start" font-weight="normal">小雨伴霰（冰粒），建站以来最低</text>
+<text x="640" y="744" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">番禺</text>
+<text x="702" y="744" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#b26a1f" text-anchor="start" font-weight="bold">2.7</text>
+<text x="750" y="744" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#2b2b2b" text-anchor="start" font-weight="normal">冰粒 + 短时降雪，1959 年以来首次</text>
+<text x="640" y="764" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7a7468" text-anchor="start" font-weight="normal">* 深圳 1.7℃ 为整个冬季最低，年鉴未写日期</text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="0"/>
+<rect x="24" y="24" width="1152" height="752" rx="0" fill="none" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="56" y="74" font-family="Songti SC, STSong, Georgia, serif" font-size="29" fill="#2b2b2b" text-anchor="start" font-weight="bold">四十六万，是开业那天还是第一个星期天</text>
+<text x="56" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="15.5" fill="#7a7468" text-anchor="start" font-weight="normal">深圳东门光华楼 · 1990—2026 · 日期、收银机与算术</text>
+<text x="1144" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#7a7468" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-24</text>
+<line x1="56" y1="122" x2="1144" y2="122" stroke="#2b2b2b" stroke-width="1.0"/>
+<text x="56" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#2b2b2b" text-anchor="start" font-weight="bold">先把日子钉住</text>
+<line x1="172" y1="178" x2="172" y2="706" stroke="#2b2b2b" stroke-width="1.1"/>
+<text x="160" y="190.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#7a7468" text-anchor="end" font-weight="normal">1990-05-05</text>
+<text x="160" y="206" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7a7468" text-anchor="end" font-weight="normal">六</text>
+<circle cx="172" cy="186" r="3.2" fill="#7a7468" stroke="#7a7468" stroke-width="1.3"/>
+<text x="186" y="190.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#7a7468" text-anchor="start" font-weight="normal">麦当劳餐厅（深圳）有限公司入驻福田（福田区志 p585）</text>
+<text x="160" y="248.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#a0502d" text-anchor="end" font-weight="bold">1990-10-08</text>
+<text x="160" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#a0502d" text-anchor="end" font-weight="normal">一</text>
+<circle cx="172" cy="244" r="5.2" fill="#f6f2e6" stroke="#a0502d" stroke-width="2.2"/>
+<text x="186" y="248.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#a0502d" text-anchor="start" font-weight="bold">9:00 开业仪式；11:00 正式营业（东门光华楼）</text>
+<text x="160" y="306.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#7a7468" text-anchor="end" font-weight="normal">1990-10-13</text>
+<text x="160" y="322" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7a7468" text-anchor="end" font-weight="normal">六</text>
+<circle cx="172" cy="302" r="3.2" fill="#7a7468" stroke="#7a7468" stroke-width="1.3"/>
+<text x="186" y="306.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#7a7468" text-anchor="start" font-weight="normal">开业后的第一个星期六</text>
+<text x="160" y="364.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#3f7a55" text-anchor="end" font-weight="bold">1990-10-14</text>
+<text x="160" y="380" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#3f7a55" text-anchor="end" font-weight="normal">日</text>
+<circle cx="172" cy="360" r="5.2" fill="#f6f2e6" stroke="#3f7a55" stroke-width="2.2"/>
+<text x="186" y="364.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#3f7a55" text-anchor="start" font-weight="bold">第一个星期天：客流高峰，46 万记在这天？</text>
+<text x="160" y="422.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#7a7468" text-anchor="end" font-weight="normal">2026-12-24</text>
+<text x="160" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#7a7468" text-anchor="end" font-weight="normal">四</text>
+<circle cx="172" cy="418" r="3.2" fill="#7a7468" stroke="#7a7468" stroke-width="1.3"/>
+<text x="186" y="422.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#7a7468" text-anchor="start" font-weight="normal">距开业 13,226 天（约 36 年 2 个月）</text>
+<rect x="80" y="610" width="430" height="86" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.1"/>
+<path d="M 106 674 C 106 630, 158 630, 158 674" fill="none" stroke="#a0502d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 138 674 C 138 644, 176 644, 176 674" fill="none" stroke="#a0502d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="198" y="644" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">1990 年 10 月 8 日 · 星期一</text>
+<text x="198" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#7a7468" text-anchor="start" font-weight="normal">队伍从二楼排到外广场，超过 200 米</text>
+<text x="198" y="685" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#7a7468" text-anchor="start" font-weight="normal">报道里的 46 万，多数写在「第一个周末」</text>
+<rect x="636" y="142" width="508" height="190" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="656" y="170" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#2b2b2b" text-anchor="start" font-weight="bold">那天开的那家店</text>
+<text x="656" y="197.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">地点：解放路西华宫光华楼（东门老街）</text>
+<text x="656" y="215.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">座位：约 500 个；楼层：二楼柜台 / 说到三层楼</text>
+<text x="656" y="234.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">收银机 20 台：12 台收人民币，8 台收港币</text>
+<text x="656" y="252.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">排队超过 200 米；临时从香港调约 500 人</text>
+<text x="656" y="271.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">工资 2.5 元/小时；首月约 600 元（240 小时）</text>
+<text x="656" y="289.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">招聘 310 人（10 见习经理 + 300 员工）</text>
+<text x="656" y="308.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">6000 多封应聘信：约 20 人里取 1 个</text>
+<rect x="636" y="346" width="508" height="176" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="656" y="374" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#2b2b2b" text-anchor="start" font-weight="bold">46 万拆开算</text>
+<text x="656" y="401.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">÷ 500 座 = 920 元/座</text>
+<text x="656" y="419.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">÷ 20 台收银机 = 2.3 万元/台</text>
+<text x="656" y="438.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">÷ 13 小时（11:00—24:00）= 1,769 元/小时/台</text>
+<text x="656" y="456.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">按 10 元一单：每台每小时 177 单 ≈ 20 秒一单</text>
+<text x="656" y="475.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">按 15 元一单：每台每小时 118 单 ≈ 30 秒一单</text>
+<text x="656" y="493.5" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">按 9.8 元巨无霸 ≈ 4.69 万个；按 20 元套餐 ≈ 2.3 万份</text>
+<rect x="636" y="536" width="508" height="168" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="656" y="564" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#2b2b2b" text-anchor="start" font-weight="bold">三个投资额，两本区志打架</text>
+<text x="656" y="591.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">3000 万港币（深圳政府在线：总部决定投资）</text>
+<text x="656" y="609.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">2970 万美元（福田区志 p585，入驻 1990-05-05）</text>
+<text x="656" y="627.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">2973 万美元（罗湖区志 p506）</text>
+<text x="656" y="645.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">2970 万美元 × 7.8 ≈ 2.32 亿港币 ≈ 7.7 倍</text>
+<text x="656" y="663.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">公司入驻 → 开业：156 天；开业 → 第一个星期天：6 天</text>
+<text x="656" y="681.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#2b2b2b" text-anchor="start" font-weight="normal">2000 年公司营业额 40,379 万元 = 110.6 万元/天</text>
+<text x="56" y="748" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#7a7468" text-anchor="start" font-weight="normal">存疑：46 万的日期、币种、单日还是周末合计；楼层；巨无霸价格；投资额口径</text>
+<text x="1144" y="748" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#7a7468" text-anchor="end" font-weight="normal">志书 · 年鉴 · 口述 · 报道</text>
+</svg>

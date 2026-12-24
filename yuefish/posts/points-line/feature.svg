@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="56" y="74" font-family="Songti SC, STSong, Georgia, serif" font-size="28" fill="#2b2b2b" text-anchor="start" font-weight="bold">六十分、一百分，后来没有分数线</text>
+<text x="56" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="15.2" fill="#7a7468" text-anchor="start" font-weight="normal">深圳积分入户 · 2010—2026 · 六个版本与一条排名线</text>
+<text x="1144" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-24</text>
+<line x1="56" y1="122" x2="1144" y2="122" stroke="#2b2b2b" stroke-width="1.0"/>
+<text x="56" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="16.5" fill="#2b2b2b" text-anchor="start" font-weight="bold">2010—2026：一条日期线</text>
+<line x1="192" y1="184" x2="192" y2="592" stroke="#2b2b2b" stroke-width="1.1"/>
+<text x="180" y="192.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#2f5d7a" text-anchor="end" font-weight="bold">2010-08-12</text>
+<circle cx="192" cy="188" r="5.0" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="2.2"/>
+<text x="206" y="192.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.7" fill="#2f5d7a" text-anchor="start" font-weight="bold">深府办〔2010〕70 号：积满 60 分可申请，按排名</text>
+<text x="180" y="242.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#7a7468" text-anchor="end" font-weight="normal">2011-06-23</text>
+<circle cx="192" cy="238" r="3.2" fill="#f6f2e6" stroke="#7a7468" stroke-width="1.3"/>
+<text x="206" y="242.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.7" fill="#7a7468" text-anchor="start" font-weight="normal">深府办〔2011〕59 号：还是 60 分，年龄收到 18—50</text>
+<text x="180" y="290.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#a0502d" text-anchor="end" font-weight="bold">2012-04-01</text>
+<circle cx="192" cy="286" r="5.2" fill="#f6f2e6" stroke="#a0502d" stroke-width="2.2"/>
+<text x="206" y="290.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.7" fill="#a0502d" text-anchor="start" font-weight="bold">深府办函〔2012〕40 号：核准分值 100 分</text>
+<text x="180" y="338.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#7a7468" text-anchor="end" font-weight="normal">2013-05-15</text>
+<circle cx="192" cy="334" r="3.2" fill="#f6f2e6" stroke="#7a7468" stroke-width="1.3"/>
+<text x="206" y="338.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.7" fill="#7a7468" text-anchor="start" font-weight="normal">人才引进实施办法：100 分，2012 规定废止</text>
+<text x="180" y="386.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#7a7468" text-anchor="end" font-weight="normal">2016-09-01</text>
+<circle cx="192" cy="382" r="3.2" fill="#f6f2e6" stroke="#7a7468" stroke-width="1.3"/>
+<text x="206" y="386.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.7" fill="#7a7468" text-anchor="start" font-weight="normal">户籍迁入规定：居住社保迁户，另行制定</text>
+<text x="180" y="434.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#3f7a55" text-anchor="end" font-weight="bold">2017-07-12</text>
+<circle cx="192" cy="430" r="5.2" fill="#f6f2e6" stroke="#3f7a55" stroke-width="2.2"/>
+<text x="206" y="434.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.7" fill="#3f7a55" text-anchor="start" font-weight="bold">积分入户（试行）：无固定分数线，分高者得</text>
+<text x="180" y="484.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#b26a1f" text-anchor="end" font-weight="bold">2021—2022</text>
+<circle cx="192" cy="480" r="4.4" fill="#f6f2e6" stroke="#b26a1f" stroke-width="2.2"/>
+<text x="206" y="484.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.7" fill="#b26a1f" text-anchor="start" font-weight="bold">因政策修订，暂停两年</text>
+<text x="180" y="534.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#3f7a55" text-anchor="end" font-weight="bold">2023-02-15</text>
+<circle cx="192" cy="530" r="5.2" fill="#f6f2e6" stroke="#3f7a55" stroke-width="2.2"/>
+<text x="206" y="534.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.7" fill="#3f7a55" text-anchor="start" font-weight="bold">新办法：无固定分数线，2023 年指标 2 万</text>
+<text x="180" y="586.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#2f5d7a" text-anchor="end" font-weight="bold">2026-12-16</text>
+<circle cx="192" cy="582" r="5.0" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="2.2"/>
+<text x="206" y="586.2" font-family="Songti SC, STSong, Georgia, serif" font-size="10.7" fill="#2f5d7a" text-anchor="start" font-weight="bold">公示前 15000 名（12-16 至 12-22）</text>
+<text x="56" y="630" font-family="Songti SC, STSong, Georgia, serif" font-size="14.2" fill="#2b2b2b" text-anchor="start" font-weight="bold">三道门：报名、核准、排名</text>
+<line x1="72" y1="762" x2="548" y2="762" stroke="#7a7468" stroke-width="1.1"/>
+<path d="M96 756 L96 686 Q120 668 144 686 L144 756" fill="none" stroke="#2f5d7a" stroke-width="1.6"/>
+<text x="120" y="714" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#2f5d7a" text-anchor="middle" font-weight="bold">60</text>
+<text x="120" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2f5d7a" text-anchor="middle" font-weight="normal">分</text>
+<path d="M218 756 L218 664 Q246 644 274 664 L274 756" fill="none" stroke="#a0502d" stroke-width="1.6"/>
+<text x="246" y="700" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#a0502d" text-anchor="middle" font-weight="bold">100</text>
+<text x="246" y="728" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#a0502d" text-anchor="middle" font-weight="normal">分</text>
+<path d="M354 756 L354 640 Q390 620 426 640 L426 756" fill="none" stroke="#3f7a55" stroke-width="1.6" stroke-dasharray="6 5"/>
+<text x="390" y="682" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#3f7a55" text-anchor="middle" font-weight="bold">排名</text>
+<text x="390" y="710" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#3f7a55" text-anchor="middle" font-weight="normal">无固定线</text>
+<path d="M470 738 q14 -10 28 0 q-14 10 -28 0 Z" fill="none" stroke="#2b2b2b" stroke-width="1.1"/>
+<path d="M470 738 l-10 -7 l0 14 Z" fill="none" stroke="#2b2b2b" stroke-width="1.1"/>
+<path d="M500 738 q14 -10 28 0 q-14 10 -28 0 Z" fill="none" stroke="#2b2b2b" stroke-width="1.1"/>
+<path d="M500 738 l-10 -7 l0 14 Z" fill="none" stroke="#2b2b2b" stroke-width="1.1"/>
+<path d="M530 738 q14 -10 28 0 q-14 10 -28 0 Z" fill="none" stroke="#2b2b2b" stroke-width="1.1"/>
+<path d="M530 738 l-10 -7 l0 14 Z" fill="none" stroke="#2b2b2b" stroke-width="1.1"/>
+<text x="490" y="770" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#7a7468" text-anchor="start" font-weight="normal">按分值由高到低排队</text>
+<rect x="620" y="136" width="524" height="148" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="640" y="164" font-family="Songti SC, STSong, Georgia, serif" font-size="16.8" fill="#2b2b2b" text-anchor="start" font-weight="bold">分数线只有三段</text>
+<text x="640" y="190" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#2f5d7a" text-anchor="start" font-weight="normal">2010—2011：60 分可申请（年度线按排名另定）</text>
+<text x="640" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#a0502d" text-anchor="start" font-weight="normal">2012—2016：核准分值 100 分</text>
+<text x="640" y="234" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#3f7a55" text-anchor="start" font-weight="normal">2017 起：没有固定分数线，按分值排名 + 年度指标</text>
+<text x="640" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#7a7468" text-anchor="start" font-weight="normal">2021—2022 暂停两年；2023-02-15 恢复</text>
+<rect x="620" y="298" width="524" height="160" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="640" y="326" font-family="Songti SC, STSong, Georgia, serif" font-size="16.8" fill="#2b2b2b" text-anchor="start" font-weight="bold">同样的「满 5 年」，差多少分</text>
+<text x="640" y="351" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">租 5 年（0.2/月）+ 单个险种 5 年（0.3/月）= 30 分</text>
+<text x="640" y="373" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">房 5 年（1/月）+ 五险 5 年（5×0.3/月）= 150 分</text>
+<text x="640" y="396" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#a0502d" text-anchor="start" font-weight="normal">2024 年入围线 321 分（二手汇总）</text>
+<text x="640" y="419" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#3f7a55" text-anchor="start" font-weight="normal">321 − 150 = 171 分；150 ÷ 321 = 46.7%</text>
+<text x="640" y="442" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#7a7468" text-anchor="start" font-weight="normal">2017 年保底：租 5 年 12 + 养老 5 年 90 = 102 分</text>
+<rect x="620" y="472" width="524" height="152" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="640" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="16.8" fill="#2b2b2b" text-anchor="start" font-weight="bold">名额：从 2 万到 1.5 万</text>
+<rect x="652" y="522.0" width="48" height="62.0" fill="none" stroke="#3f7a55" stroke-width="1.5"/>
+<text x="676" y="516.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#3f7a55" text-anchor="middle" font-weight="bold">2 万</text>
+<text x="676" y="602" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2b2b2b" text-anchor="middle" font-weight="normal">2023</text>
+<rect x="764" y="553.0" width="48" height="31.0" fill="none" stroke="#b26a1f" stroke-width="1.5"/>
+<text x="788" y="547.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#b26a1f" text-anchor="middle" font-weight="bold">1 万</text>
+<text x="788" y="602" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2b2b2b" text-anchor="middle" font-weight="normal">2024</text>
+<rect x="876" y="537.5" width="48" height="46.5" fill="none" stroke="#7a7468" stroke-width="1.5"/>
+<text x="900" y="531.5" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7a7468" text-anchor="middle" font-weight="bold">1.5 万</text>
+<text x="900" y="602" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2b2b2b" text-anchor="middle" font-weight="normal">2025</text>
+<rect x="988" y="537.5" width="48" height="46.5" fill="none" stroke="#2f5d7a" stroke-width="1.5"/>
+<text x="1012" y="531.5" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2f5d7a" text-anchor="middle" font-weight="bold">1.5 万</text>
+<text x="1012" y="602" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2b2b2b" text-anchor="middle" font-weight="normal">2026</text>
+<text x="640" y="621" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7a7468" text-anchor="start" font-weight="normal">2017—2020 各 1 万；2025/2024 为二手汇总</text>
+<rect x="620" y="638" width="524" height="126" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="640" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="16.8" fill="#2b2b2b" text-anchor="start" font-weight="bold">2026 年度的时间表</text>
+<text x="640" y="690" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#2f5d7a" text-anchor="start" font-weight="normal">7-27 9:00 → 10-30 18:00 申请（95 天）</text>
+<text x="640" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#2b2b2b" text-anchor="start" font-weight="normal">11-26 起查积分分值</text>
+<text x="640" y="734" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#3f7a55" text-anchor="start" font-weight="normal">12-16 → 12-22 公示前 15000 名</text>
+<text x="640" y="756" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7a7468" text-anchor="start" font-weight="normal">10-30 → 12-16 隔 47 天；12-16 → 12-22 共 6 天</text>
+</svg>

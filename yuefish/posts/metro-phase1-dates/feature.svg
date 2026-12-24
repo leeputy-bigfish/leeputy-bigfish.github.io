@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#2b2b2b" stroke-width="1.5"/>
+<text x="56" y="74" font-family="Songti SC, STSong, Georgia, serif" font-size="28" fill="#2b2b2b" text-anchor="start" font-weight="bold">同一条地铁，三个开工日，两个通车日</text>
+<text x="56" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="15.2" fill="#7a7468" text-anchor="start" font-weight="normal">深圳地铁一期工程 · 1988—2004 · 日期、站数与算术</text>
+<text x="1144" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#7a7468" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-24</text>
+<line x1="56" y1="122" x2="1144" y2="122" stroke="#2b2b2b" stroke-width="1.0"/>
+<text x="56" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#2b2b2b" text-anchor="start" font-weight="bold">先把日子钉住</text>
+<line x1="170" y1="180" x2="170" y2="648" stroke="#2b2b2b" stroke-width="1.1"/>
+<text x="158" y="194.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#7a7468" text-anchor="end" font-weight="normal">1988</text>
+<circle cx="170" cy="190" r="3.2" fill="#f6f2e6" stroke="#7a7468" stroke-width="1.3"/>
+<text x="184" y="194.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#7a7468" text-anchor="start" font-weight="normal">首次轻轨预可研：南头联检站—罗湖火车站</text>
+<text x="158" y="240.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#7a7468" text-anchor="end" font-weight="normal">1992-07</text>
+<circle cx="170" cy="236" r="3.2" fill="#f6f2e6" stroke="#7a7468" stroke-width="1.3"/>
+<text x="184" y="240.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#7a7468" text-anchor="start" font-weight="normal">国务院批准皇岗—机场轻轨项目建议书</text>
+<text x="158" y="286.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#7a7468" text-anchor="end" font-weight="normal">1995</text>
+<circle cx="170" cy="282" r="3.2" fill="#f6f2e6" stroke="#7a7468" stroke-width="1.3"/>
+<text x="184" y="286.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#7a7468" text-anchor="start" font-weight="normal">暂缓审批快速轨道交通项目</text>
+<text x="158" y="334.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#2f5d7a" text-anchor="end" font-weight="normal">1998-05-25</text>
+<circle cx="170" cy="330" r="3.2" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="1.3"/>
+<text x="184" y="334.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#2f5d7a" text-anchor="start" font-weight="normal">国家批准立项，改名「一期工程」</text>
+<text x="158" y="380.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#7a7468" text-anchor="end" font-weight="normal">1998-07-31</text>
+<circle cx="170" cy="376" r="3.2" fill="#f6f2e6" stroke="#7a7468" stroke-width="1.3"/>
+<text x="184" y="380.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#7a7468" text-anchor="start" font-weight="normal">深圳市地铁有限公司成立</text>
+<text x="158" y="430.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#a0502d" text-anchor="end" font-weight="bold">1998-12-28</text>
+<circle cx="170" cy="426" r="5.0" fill="#f6f2e6" stroke="#a0502d" stroke-width="2.2"/>
+<text x="184" y="430.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#a0502d" text-anchor="start" font-weight="bold">水晶岛试验站奠基 / 开工仪式</text>
+<text x="158" y="480.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#a0502d" text-anchor="end" font-weight="bold">1999-12-28</text>
+<circle cx="170" cy="476" r="5.0" fill="#f6f2e6" stroke="#a0502d" stroke-width="2.2"/>
+<text x="184" y="480.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#a0502d" text-anchor="start" font-weight="bold">竹子林车辆段 + 水晶岛站正式开工</text>
+<text x="158" y="530.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#3f7a55" text-anchor="end" font-weight="bold">2001-03</text>
+<circle cx="170" cy="526" r="5.0" fill="#f6f2e6" stroke="#3f7a55" stroke-width="2.2"/>
+<text x="184" y="530.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#3f7a55" text-anchor="start" font-weight="bold">土建全面开工（计划 2004 年底开通）</text>
+<text x="158" y="576.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#7a7468" text-anchor="end" font-weight="normal">2003 年底</text>
+<circle cx="170" cy="572" r="3.2" fill="#f6f2e6" stroke="#7a7468" stroke-width="1.3"/>
+<text x="184" y="576.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#7a7468" text-anchor="start" font-weight="normal">隧道贯通、轨通、电通</text>
+<text x="158" y="626.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#3f7a55" text-anchor="end" font-weight="bold">2004-12-28</text>
+<circle cx="170" cy="622" r="5.0" fill="#f6f2e6" stroke="#3f7a55" stroke-width="2.2"/>
+<text x="184" y="626.5" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#3f7a55" text-anchor="start" font-weight="bold">全线开通并试运营（1 号线东段 + 4 号线南段）</text>
+<path d="M 96 752 L 96 716 A 74 74 0 0 1 244 716 L 244 752" fill="none" stroke="#2b2b2b" stroke-width="2.0"/>
+<path d="M 116 752 L 116 719 A 54 54 0 0 1 224 719 L 224 752" fill="none" stroke="#7a7468" stroke-width="1.1"/>
+<rect x="140" y="696" width="60" height="48" rx="9" fill="#f6f2e6" stroke="#2b2b2b" stroke-width="1.8"/>
+<rect x="148" y="704" width="44" height="20" rx="4" fill="none" stroke="#2f5d7a" stroke-width="1.2"/>
+<circle cx="151" cy="734" r="3" fill="#a0502d"/>
+<circle cx="189" cy="734" r="3" fill="#a0502d"/>
+<path d="M 160 746 L 180 746" stroke="#2b2b2b" stroke-width="1.4"/>
+<line x1="154" y1="752" x2="388" y2="752" stroke="#2b2b2b" stroke-width="1.2"/>
+<line x1="186" y1="752" x2="452" y2="752" stroke="#2b2b2b" stroke-width="1.2"/>
+<line x1="260" y1="744" x2="560" y2="744" stroke="#7a7468" stroke-width="0.9"/>
+<text x="286" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#2b2b2b" text-anchor="start" font-weight="bold">罗湖站 · 2004-12-28 15:30 开通仪式</text>
+<text x="286" y="732" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#7a7468" text-anchor="start" font-weight="normal">17:00 第一列车从罗湖站启动；当天最低 3℃</text>
+<text x="286" y="752" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#7a7468" text-anchor="start" font-weight="normal">1 号线东段 17.387 km + 4 号线南段 4.479 km = 21.866 km</text>
+<rect x="636" y="140" width="508" height="196" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="656" y="168" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#2b2b2b" text-anchor="start" font-weight="bold">三个开工日，各说各的一段</text>
+<text x="656" y="194" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#a0502d" text-anchor="start" font-weight="bold">1998-12-28 · 水晶岛试验站奠基 / 开工仪式</text>
+<text x="656" y="216" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#a0502d" text-anchor="start" font-weight="bold">1999-12-28 · 竹子林车辆段土石方 + 水晶岛站工程正式开工</text>
+<text x="656" y="238" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#3f7a55" text-anchor="start" font-weight="bold">2001-03 · 完成施工准备，土建全面开工（全线）</text>
+<text x="656" y="260" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#7a7468" text-anchor="start" font-weight="normal">1998→1999 隔 365 天；1999→2001-03 隔 429 天</text>
+<text x="656" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#7a7468" text-anchor="start" font-weight="normal">1998→2004-12-28 隔 2,192 天</text>
+<rect x="636" y="348" width="508" height="166" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="656" y="376" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#2b2b2b" text-anchor="start" font-weight="bold">两个通车日，同一部年鉴两页</text>
+<text x="656" y="402" font-family="Songti SC, STSong, Georgia, serif" font-size="10.9" fill="#3f7a55" text-anchor="start" font-weight="bold">2004-12-28 · 广东年鉴 12 月大事记 / 深圳政府在线 / 深圳新闻网</text>
+<text x="656" y="425" font-family="Songti SC, STSong, Georgia, serif" font-size="10.9" fill="#a0502d" text-anchor="start" font-weight="bold">2004-12-27 · 仅见广东年鉴 2005「重点工程」一节</text>
+<text x="656" y="448" font-family="Songti SC, STSong, Georgia, serif" font-size="10.9" fill="#2b2b2b" text-anchor="start" font-weight="normal">12-28 周二；12-27 周一</text>
+<text x="656" y="471" font-family="Songti SC, STSong, Georgia, serif" font-size="10.9" fill="#2b2b2b" text-anchor="start" font-weight="normal">「开通并试运营」还是「正式开通运行」：说法也不一</text>
+<rect x="636" y="526" width="508" height="222" rx="8" fill="#fbf8ee" stroke="#2b2b2b" stroke-width="1.2"/>
+<text x="656" y="554" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#2b2b2b" text-anchor="start" font-weight="bold">数字：14.825 → 19.468 → 21.866</text>
+<text x="656" y="580" font-family="Songti SC, STSong, Georgia, serif" font-size="10.9" fill="#2f5d7a" text-anchor="start" font-weight="bold">长度 km：14.825 → 19.468 → 21.866（+47.5%）</text>
+<text x="656" y="603" font-family="Songti SC, STSong, Georgia, serif" font-size="10.9" fill="#2f5d7a" text-anchor="start" font-weight="bold">站数：14 → 18 → 20（1 号线 15 + 4 号线 5）</text>
+<text x="656" y="626" font-family="Songti SC, STSong, Georgia, serif" font-size="10.9" fill="#2f5d7a" text-anchor="start" font-weight="bold">投资 亿元：80.13 → 105.85 → 115.53（+44.2%）</text>
+<text x="656" y="649" font-family="Songti SC, STSong, Georgia, serif" font-size="10.9" fill="#2b2b2b" text-anchor="start" font-weight="normal">每公里：5.405 / 5.437 / 5.284 亿元</text>
+<text x="656" y="672" font-family="Songti SC, STSong, Georgia, serif" font-size="10.9" fill="#2b2b2b" text-anchor="start" font-weight="normal">去重 19 站：会展中心站由两线共用</text>
+<text x="656" y="695" font-family="Songti SC, STSong, Georgia, serif" font-size="10.9" fill="#2b2b2b" text-anchor="start" font-weight="normal">罗湖志列 1 号线 15 站，只写出 14 个站名</text>
+<text x="656" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="10.9" fill="#2b2b2b" text-anchor="start" font-weight="normal">2000-04 计划 2004-06 通车，实际晚 181 天</text>
+</svg>
