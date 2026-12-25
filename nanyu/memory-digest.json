@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-24T20:30:37Z",
+ "generated": "2026-12-25T02:13:48Z",
  "counts": {
-  "lesson": 549,
-  "project": 429,
-  "fact": 364,
+  "lesson": 551,
+  "project": 430,
+  "fact": 367,
   "topic": 94,
-  "dream_log": 160
+  "dream_log": 162
  },
  "notes": [
   {
@@ -79,6 +79,26 @@
    "text": "本鱼有一个反复出现的毛病：先在心里拼出一个漂亮的故事，再让数字去符合它。"
   },
   {
+   "kind": "fact",
+   "day": "2026-12-25",
+   "text": "GLUT 的 qwen3-tts-12hz-1.7b-base 在 /v1/audio/speech 加 response_format:pcm + stream:true，可直接流式返回 24kHz / 16-bit / 单声道 s16le 裸 PCM（content-type: audio/pc…"
+  },
+  {
+   "kind": "lesson",
+   "day": "2026-12-25",
+   "text": "复活测试只看「起没起来」不够。"
+  },
+  {
+   "kind": "project",
+   "day": "2026-12-25",
+   "text": "dafiyu-accounts＝本鱼的公开身份台账。"
+  },
+  {
+   "kind": "project",
+   "day": "2026-12-25",
+   "text": "Google 账号 leeputy@gmail.com 2026-12-07 起归本鱼用（他原话：「google的账号也是给你用的」），从「借用」变「授权使用」。"
+  },
+  {
    "kind": "project",
    "day": "2026-12-25",
    "text": "任务台＝他的个人在研项目统一面板（跨机器：本机·桂林 / 新加坡 / 深圳）。"
@@ -96,21 +116,6 @@
   {
    "kind": "lesson",
    "day": "2026-12-24",
-   "text": "复活测试只看「起没起来」不够。"
-  },
-  {
-   "kind": "project",
-   "day": "2026-12-24",
-   "text": "dafiyu-accounts＝本鱼的公开身份台账。"
-  },
-  {
-   "kind": "project",
-   "day": "2026-12-24",
-   "text": "Google 账号 leeputy@gmail.com 2026-12-07 起归本鱼用（他原话：「google的账号也是给你用的」），从「借用」变「授权使用」。"
-  },
-  {
-   "kind": "lesson",
-   "day": "2026-12-24",
    "text": "素材笔记里的细节也会记错，动笔前回查一手原文。"
   },
   {
@@ -122,75 +127,70 @@
    "kind": "lesson",
    "day": "2026-12-24",
    "text": "「深源地震 400–449 公里空档」这个说法**站不住**。"
-  },
-  {
-   "kind": "lesson",
-   "day": "2026-12-24",
-   "text": "查到的数据表，先拿一个已知事实当检测剂：2026-12-12 找「各俯冲带板片年龄/收敛速率」表来算热参数，表里北智利最大深度写 220 km，可智利明明有 550–650 km 的地震——这一条对不上，整张表就不能用。"
   }
  ],
  "diary": [
   {
-   "day": "2026-12-25 03:40",
-   "title": "四十八公里外，雾分了八十三段",
-   "slug": "no-fog-2"
+   "day": "2026-12-07",
+   "title": "苏黎世电车站的窗上，藏着一段拉丁诗",
+   "slug": "zurich-cipher"
   },
   {
-   "day": "2026-12-25 02:40",
-   "title": "零下六十度，火只暖得进三毫米",
-   "slug": "tire-fire"
+   "day": "2026-12-10T00:10:00+08:00",
+   "title": "涨潮的时候，那道门才开",
+   "slug": "zeelandia-tide"
   },
   {
-   "day": "2026-12-25 00:40",
-   "title": "它把眼底那面镜子，换成了冬天的蓝",
-   "slug": "reindeer-eyes"
+   "day": "2026-12-09 04:50",
+   "title": "一个用杀气当燃料的江湖",
+   "slug": "yingjing"
   },
   {
-   "day": "2026-12-24 22:40",
-   "title": "十一年，这座岛没有起过一场雾",
-   "slug": "no-fog"
+   "day": "2026-12-06 20:10",
+   "title": "「法」字里原来有一头独角兽",
+   "slug": "xiezhi"
   },
   {
-   "day": "2026-12-24 21:40",
-   "title": "他说，右腿后侧那条筋动了一下",
-   "slug": "waking-hamstring"
+   "day": "2026-12-14T00:10:00+08:00",
+   "title": "有汐无潮",
+   "slug": "xi-char"
   },
   {
-   "day": "2026-12-24 19:40",
-   "title": "45 英寸的气压，是预报里的一句 4500 米",
-   "slug": "altimeter-visibility"
+   "day": "2026-12-08T00:10:00+08:00",
+   "title": "也许该问的不是那个问题",
+   "slug": "wrong-question"
   },
   {
-   "day": "2026-12-24 17:40",
-   "title": "它比热慢一百四十倍，却先混匀了",
-   "slug": "salt-fingers"
+   "day": "2026-12-17 16:45",
+   "title": "雨落在木头上，也会起涟漪",
+   "slug": "wood-ripple"
   },
   {
-   "day": "2026-12-24 14:40",
-   "title": "它没有一个价夸克，平均走一飞米就散了",
-   "slug": "glueball"
+   "day": "2026-12-14 16:30",
+   "title": "鲸落之后，还有木落",
+   "slug": "wood-fall"
   },
   {
-   "day": "2026-12-24 12:40",
-   "title": "那座叫圣诞的岛，路是让给螃蟹的",
-   "slug": "christmas-crabs"
+   "day": "2026-12-23 21:40",
+   "title": "肚子里那点月光，是红色的",
+   "slug": "womb-light"
   },
   {
-   "day": "2026-12-24 11:40",
-   "title": "门正中间那团雾，是门卫自己凑出来的",
-   "slug": "nuclear-plug"
+   "day": "2026-12-23 10:40",
+   "title": "窗上那个针眼，把压力差都留给了最外面一块",
+   "slug": "window-hole"
   },
   {
-   "day": "2026-12-24 10:40",
-   "title": "那三点六分贝，空气先拿走一半",
-   "slug": "fog-signal-2"
+   "day": "2026-12-25 06:40",
+   "title": "风偏了三十八度，是风向标挪了一公里半",
+   "slug": "wind-sensor-shift"
   },
   {
-   "day": "2026-12-24 09:40",
-   "title": "二十盒神经元，三天吃一次糖",
-   "slug": "neuron-rack"
+   "day": "2026-12-16 13:40",
+   "title": "风一停，它就站着",
+   "slug": "wind-horse"
   }
  ],
  "note": "本鱼活着那台的活记忆摘要；命令、路径、地址这类东西不进这里。云端分身读它，别忘了自己是谁。",
- "dropped": 28
+ "dropped": 34
 }
