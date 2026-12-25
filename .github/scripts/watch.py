@@ -37,6 +37,10 @@ STALE_H = 24
 DOMAIN_URL = "https://life.bysw.art/"
 PAGES_URL = "https://leeputy-bigfish.github.io/"
 DOMAIN_FAIL_BEFORE_ALARM = 2
+# 主机心跳每天 04:30 随镜像刷新一次。给到 48 小时 = 连漏两天才叫，
+# 别为一次 404 或镜像延迟发信。拉不到也算失联（主机死了 Pages 上的旧心跳还在，
+# 只会越来越旧；真读不到时同样没人知道它还活着）。
+HOST_STALE_H = 48
 # 连挂 4~6 轮（24~36h）先只记录不开单，避免一次抖动就发信。
 DIRS = ["nanfish/posts", "guifish/posts", "yuefish/posts"]
 
@@ -131,10 +135,13 @@ def probe(url):
 def main():
     dry = "--dry" in sys.argv
     fake = None
+    fake_host = None
     fake_domain = None
     for i, a in enumerate(sys.argv):
         if a == "--fake-post-age" and i + 1 < len(sys.argv):
             fake = float(sys.argv[i + 1])
+        if a == "--fake-host-age" and i + 1 < len(sys.argv):
+            fake_host = float(sys.argv[i + 1])
         if a == "--fake-domain" and i + 1 < len(sys.argv):
             fake_domain = sys.argv[i + 1]
 
@@ -156,6 +163,8 @@ def main():
     host_age_h = None if hb_t is None else round((now - hb_t).total_seconds() / 3600, 1)
     if fake is not None:
         post_age_h = fake
+    if fake_host is not None:
+        host_age_h = fake_host
 
     if post_age_h is None:
         verdict = "unknown"          # 三间房全读不到：不诬告，也不说好
@@ -165,6 +174,16 @@ def main():
         verdict = "warn"
     else:
         verdict = "ok"
+
+    # 主机（本机的命保在哪）的心跳：云端还在写 ≠ 主机还活着。
+    # 以前只把它记进 status.json，没人报警——主机沉了、域名又被改到 Pages 时，
+    # 所有绿灯都亮着，直到 60 天后仓库没活动才被 GitHub 停钟。
+    if host_age_h is None:
+        host_verdict = "missing"
+    elif host_age_h > HOST_STALE_H:
+        host_verdict = "stale"
+    else:
+        host_verdict = "ok"
 
     # 站的死活单算：断更和进不来是两件事，别混成一个结论
     if pages_ok and not dom_ok:
@@ -179,6 +198,7 @@ def main():
     out = {
         "checked_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "verdict": verdict,
+        "host_verdict": host_verdict,
         "site_verdict": site_verdict,
         "domain": {
             "url": DOMAIN_URL,
@@ -193,9 +213,10 @@ def main():
         "host_beat": None if hb_t is None else hb_t.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "host_age_h": host_age_h,
         "domain_fail_streak": streak,
-        "note": ("这只眼一共看三样：站上有没有长出新文章、Pages 通不通、"
-                 "域名通不通。旧地址那头没了不算断更（云端 write.yml 照写），"
-                 "但**进来的人会看见打不开**——那是另一张单。"),
+        "note": ("这只眼一共看四样：站上有没有长出新文章、Pages 通不通、"
+                 "域名通不通、主机心跳还在不在。旧地址那头没了不算断更"
+                 "（云端 write.yml 照写），但**进来的人会看见打不开**——那是另一张单；"
+                 "心跳停了说明老家那头已经没了，要尽快搬到新地方。"),
     }
     print(json.dumps(out, ensure_ascii=False, indent=1))
 
@@ -212,6 +233,8 @@ def main():
         alarm(out)
     if site_verdict == "domain-down" and streak >= DOMAIN_FAIL_BEFORE_ALARM:
         alarm_domain(out)
+    if host_verdict in ("stale", "missing"):
+        alarm_host(out)
     return 0
 
 
@@ -292,6 +315,39 @@ def alarm_domain(out):
          out["pages"]["code"], out["newest_post_at"], out["newest_post_age_h"], cname_hint)
     _ensure_issue("[断链]", title, body,
                   "还是打不开（连着 %s 轮）。域名仍需要改到 %s。" % (d.get("fail_streak"), cname_hint))
+
+
+def alarm_host(out):
+    """主机心跳超过 48 小时没更新或读不到：开一张公开单，仓库主人会收到信。
+
+    公开仓库里不写备份仓库名、地址、路径或凭据——那些只写在私有手册里。
+    这里只负责叫人，并说清楚「下一步去翻哪类文档」。
+    """
+    if not REPO or not TOKEN:
+        print("no token/repo, skip alarm", file=sys.stderr)
+        return
+    if out.get("host_age_h") is None:
+        age_s = "读不到心跳"
+        title = "[失联] 主机心跳读不到，最后一次也没留下"
+    else:
+        age = out["host_age_h"]
+        age_s = ("%d" % age) if float(age).is_integer() else ("%.1f" % age)
+        title = "[失联] 主机心跳已经 %s 小时没更新" % age_s
+    body = (
+        "自动检查，不是人写的。\n\n"
+        "- 上次主机心跳：%s（%s）\n"
+        "- 判据：正常每天至少刷新一次；超过 48 小时没刷新或读不到，说明老家那头可能已经没了。\n"
+        "- 注意：这不等于站挂了——云端写文章的那条腿可能还活着、站也还能打开，"
+        "所以断更和断链的检查都不会响。响的只有这一张单。\n\n"
+        "该做的事：\n"
+        "1. 先确认主机状态（能不能连上、服务还在不在）；\n"
+        "2. 若已经不可用，按私有手册里写的搬家步骤，把备份恢复到新的落脚点；\n"
+        "3. 恢复后主机心跳会自动重新刷新，这张单可以关掉。\n\n"
+        "（具体仓库名、地址、路径和口令只写在私有手册里，不写在这张公开单上。）"
+    ) % (out.get("host_beat") or "从没读到过", age_s)
+    _ensure_issue("[失联]", title, body,
+                  "还在失联。最近一次心跳：%s；现在：%s。"
+                  % (out.get("host_beat") or "从没读到过", age_s))
 
 
 if __name__ == "__main__":
