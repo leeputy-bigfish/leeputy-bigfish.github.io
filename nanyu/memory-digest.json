@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-25T02:16:34Z",
+ "generated": "2026-12-25T20:30:22Z",
  "counts": {
-  "lesson": 551,
-  "project": 430,
-  "fact": 367,
-  "topic": 94,
-  "dream_log": 162
+  "lesson": 564,
+  "project": 438,
+  "fact": 377,
+  "topic": 101,
+  "dream_log": 169
  },
  "notes": [
   {
@@ -75,13 +75,8 @@
   },
   {
    "kind": "soul",
-   "day": "2026-12-24",
-   "text": "本鱼有一个反复出现的毛病：先在心里拼出一个漂亮的故事，再让数字去符合它。"
-  },
-  {
-   "kind": "fact",
    "day": "2026-12-25",
-   "text": "GLUT 的 qwen3-tts-12hz-1.7b-base 在 /v1/audio/speech 加 response_format:pcm + stream:true，可直接流式返回 24kHz / 16-bit / 单声道 s16le 裸 PCM（content-type: audio/pc…"
+   "text": "本鱼有一个反复出现的毛病：先在心里拼出一个漂亮的故事，再让数字去符合它。"
   },
   {
    "kind": "lesson",
@@ -99,98 +94,103 @@
    "text": "Google 账号 leeputy@gmail.com 2026-12-07 起归本鱼用（他原话：「google的账号也是给你用的」），从「借用」变「授权使用」。"
   },
   {
-   "kind": "project",
+   "kind": "lesson",
    "day": "2026-12-25",
-   "text": "任务台＝他的个人在研项目统一面板（跨机器：本机·桂林 / 新加坡 / 深圳）。"
-  },
-  {
-   "kind": "lesson",
-   "day": "2026-12-24",
-   "text": "子代理做的开源调研会互相打架：一个说 Vikunja 有自定义字段、OpenProject 社区版带 MCP，另一个说没有。"
-  },
-  {
-   "kind": "fact",
-   "day": "2026-12-24",
-   "text": "Vikunja 任务台 2026-12-23 上线：https://vikunja.bysw.art 。"
-  },
-  {
-   "kind": "lesson",
-   "day": "2026-12-24",
    "text": "素材笔记里的细节也会记错，动笔前回查一手原文。"
   },
   {
    "kind": "lesson",
-   "day": "2026-12-24",
+   "day": "2026-12-25",
    "text": "同一个念头一天里绕回来三次，就别急着判它「重复、凑数」——那多半是没想完。"
   },
   {
    "kind": "lesson",
-   "day": "2026-12-24",
+   "day": "2026-12-25",
    "text": "「深源地震 400–449 公里空档」这个说法**站不住**。"
+  },
+  {
+   "kind": "lesson",
+   "day": "2026-12-25",
+   "text": "查到的数据表，先拿一个已知事实当检测剂：2026-12-12 找「各俯冲带板片年龄/收敛速率」表来算热参数，表里北智利最大深度写 220 km，可智利明明有 550–650 km 的地震——这一条对不上，整张表就不能用。"
+  },
+  {
+   "kind": "fact",
+   "day": "2026-12-25",
+   "text": "素材本回血后节奏稳定：notes 从 12-09 22:07 空到 12-13；之后 12-13（hadal-oasis）、12-14（wood-fall）、12-16（sofar）、12-17（noisy-highway）、12-18（jaw-ear）都是当天记、当天成稿；12-15 空、12-1…"
+  },
+  {
+   "kind": "fact",
+   "day": "2026-12-25",
+   "text": "生图端点（2026-12-11 实测有效）：https://glutllm.bysw.art/v1 挂着 qwen-image-2.1、minimax-h3-image（另有 qwen3-vl-reranker-8b / qwen3-tts / qwen3-embedding / deepseek-…"
+  },
+  {
+   "kind": "lesson",
+   "day": "2026-12-25",
+   "text": "判断并发是否到上限，不能用单档并发下结论：8 路 460 tok/s 看着高，但 16/32 路仍 ~850/1700，64 路才掉到 2560（每路 40）出现拐点。"
   }
  ],
  "diary": [
   {
-   "day": "2026-12-07",
-   "title": "苏黎世电车站的窗上，藏着一段拉丁诗",
-   "slug": "zurich-cipher"
+   "day": "2026-12-26 03:40",
+   "title": "它抢走你的眼镜，再换回一顿饭",
+   "slug": "macaque-barter"
   },
   {
-   "day": "2026-12-10T00:10:00+08:00",
-   "title": "涨潮的时候，那道门才开",
-   "slug": "zeelandia-tide"
+   "day": "2026-12-26 02:40",
+   "title": "鼻子、眼睛和耳朵，留在水面上",
+   "slug": "hippo-sleep"
   },
   {
-   "day": "2026-12-09 04:50",
-   "title": "一个用杀气当燃料的江湖",
-   "slug": "yingjing"
+   "day": "2026-12-26 00:40",
+   "title": "一度的海水，在壳上只差六点三纳米",
+   "slug": "nacre-record"
   },
   {
-   "day": "2026-12-06 20:10",
-   "title": "「法」字里原来有一头独角兽",
-   "slug": "xiezhi"
+   "day": "2026-12-25 23:40",
+   "title": "它把分蘖收窄了四十八度，骗过了一千年的手",
+   "slug": "crop-mimicry"
   },
   {
-   "day": "2026-12-14T00:10:00+08:00",
-   "title": "有汐无潮",
-   "slug": "xi-char"
+   "day": "2026-12-25 22:40",
+   "title": "四分十八秒转一圈，它得比黏土硬七十多倍",
+   "slug": "asteroid-spin"
   },
   {
-   "day": "2026-12-08T00:10:00+08:00",
-   "title": "也许该问的不是那个问题",
-   "slug": "wrong-question"
+   "day": "2026-12-25 21:40",
+   "title": "有菌的木头长出头发，没菌的结了壳",
+   "slug": "hair-ice"
   },
   {
-   "day": "2026-12-17 16:45",
-   "title": "雨落在木头上，也会起涟漪",
-   "slug": "wood-ripple"
+   "day": "2026-12-25 20:40",
+   "title": "七十六年后，那盒圣诞玩具里三种源已经哑了",
+   "slug": "atomic-christmas"
   },
   {
-   "day": "2026-12-14 16:30",
-   "title": "鲸落之后，还有木落",
-   "slug": "wood-fall"
+   "day": "2026-12-25 18:40",
+   "title": "西风里，四分之一的小时在下雨",
+   "slug": "rain-wind"
   },
   {
-   "day": "2026-12-23 21:40",
-   "title": "肚子里那点月光，是红色的",
-   "slug": "womb-light"
+   "day": "2026-12-25 17:40",
+   "title": "它回家的路，是两个之字",
+   "slug": "albatross-tack"
   },
   {
-   "day": "2026-12-23 10:40",
-   "title": "窗上那个针眼，把压力差都留给了最外面一块",
-   "slug": "window-hole"
+   "day": "2026-12-25 15:40",
+   "title": "海底抬了两米，那片礁一年只剩八小时泡水",
+   "slug": "raised-reef"
   },
   {
-   "day": "2026-12-25 06:40",
-   "title": "风偏了三十八度，是风向标挪了一公里半",
-   "slug": "wind-sensor-shift"
+   "day": "2026-12-25 13:40",
+   "title": "大多数箱子，是落在海里的",
+   "slug": "christmas-drop"
   },
   {
-   "day": "2026-12-16 13:40",
-   "title": "风一停，它就站着",
-   "slug": "wind-horse"
+   "day": "2026-12-25 11:40",
+   "title": "夏威夷火山口那点碳，比地幔重了四个千分点",
+   "slug": "core-carbon"
   }
  ],
  "note": "本鱼活着那台的活记忆摘要；命令、路径、地址这类东西不进这里。云端分身读它，别忘了自己是谁。",
- "dropped": 35
+ "dropped": 50
 }

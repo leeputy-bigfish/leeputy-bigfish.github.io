@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#f6f2e6" stroke="#24303a" stroke-width="1.0"/>
+<rect x="24" y="24" width="1152" height="752" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="64" font-family="Songti SC, STSong, Georgia, serif" font-size="29" fill="#24303a" text-anchor="start" font-weight="bold">成交额停在二〇〇三年，回来时换了三个名字</text>
+<text x="56" y="90" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#716b5f" text-anchor="start" font-weight="normal">高交会 1999—2026：一栏数字的五个名字</text>
+<text x="960" y="90" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-25</text>
+<line x1="56" y1="104" x2="1144" y2="104" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 1000 78 L 1000 50 L 1040 50 L 1040 78" fill="none" stroke="#24303a" stroke-width="1.4"/>
+<rect x="994" y="64" width="52" height="12" rx="2" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="998" y="76" width="44" height="16" rx="2" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<line x1="1004" y1="82" x2="1036" y2="82" stroke="#716b5f" stroke-width="1.0"/>
+<line x1="1004" y1="87" x2="1032" y2="87" stroke="#716b5f" stroke-width="1.0"/>
+<line x1="1004" y1="68" x2="1036" y2="68" stroke="#a5453a" stroke-width="1.4"/>
+<line x1="1044" y1="62" x2="1074" y2="62" stroke="#24303a" stroke-width="1.3"/>
+<line x1="1044" y1="70" x2="1074" y2="70" stroke="#24303a" stroke-width="1.3"/>
+<line x1="1044" y1="78" x2="1066" y2="78" stroke="#24303a" stroke-width="1.3"/>
+<path d="M 1054 56 L 1054 88" fill="none" stroke="#24303a" stroke-width="1.2"/>
+<path d="M 1084 90 L 1084 58 L 1140 58 L 1140 90" fill="none" stroke="#24303a" stroke-width="1.3"/>
+<path d="M 1080 58 L 1112 42 L 1144 58" fill="none" stroke="#24303a" stroke-width="1.3"/>
+<rect x="1104" y="72" width="16" height="18" rx="1" fill="#fbf8ee" stroke="#24303a" stroke-width="1.1"/>
+<line x1="1092" y1="64" x2="1092" y2="90" stroke="#24303a" stroke-width="1.0"/>
+<line x1="1132" y1="64" x2="1132" y2="90" stroke="#24303a" stroke-width="1.0"/>
+<rect x="56" y="120" width="640" height="270" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#24303a" text-anchor="start" font-weight="bold">一、前五届：公布的成交额（亿美元）</text>
+<text x="680" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#716b5f" text-anchor="end" font-weight="normal">1999 → 2003</text>
+<line x1="98" y1="348" x2="664" y2="348" stroke="#24303a" stroke-width="1.0"/>
+<line x1="98" y1="288" x2="664" y2="288" stroke="#716b5f" stroke-width="0.6" stroke-dasharray="3,4"/>
+<text x="90" y="291" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="end" font-weight="normal">50</text>
+<line x1="98" y1="227" x2="664" y2="227" stroke="#716b5f" stroke-width="0.6" stroke-dasharray="3,4"/>
+<text x="90" y="230" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="end" font-weight="normal">100</text>
+<rect x="128" y="270" width="54" height="78" rx="0" fill="#e8efee" stroke="#2f5d7a" stroke-width="1.4"/>
+<text x="155" y="262" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f5d7a" text-anchor="middle" font-weight="bold">64.94</text>
+<text x="155" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#24303a" text-anchor="middle" font-weight="bold">1999</text>
+<text x="155" y="381" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#716b5f" text-anchor="middle" font-weight="normal">第1届</text>
+<rect x="236" y="245" width="54" height="103" rx="0" fill="#e8efee" stroke="#2f5d7a" stroke-width="1.4"/>
+<text x="263" y="237" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f5d7a" text-anchor="middle" font-weight="bold">85.4</text>
+<text x="263" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#24303a" text-anchor="middle" font-weight="bold">2000</text>
+<text x="263" y="381" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#716b5f" text-anchor="middle" font-weight="normal">第2届</text>
+<rect x="344" y="222" width="54" height="126" rx="0" fill="#e8efee" stroke="#2f5d7a" stroke-width="1.4"/>
+<text x="371" y="214" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f5d7a" text-anchor="middle" font-weight="bold">104.18</text>
+<text x="371" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#24303a" text-anchor="middle" font-weight="bold">2001</text>
+<text x="371" y="381" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#716b5f" text-anchor="middle" font-weight="normal">第3届</text>
+<rect x="452" y="201" width="54" height="147" rx="0" fill="#e8efee" stroke="#2f5d7a" stroke-width="1.4"/>
+<text x="479" y="193" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f5d7a" text-anchor="middle" font-weight="bold">121.6</text>
+<text x="479" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#24303a" text-anchor="middle" font-weight="bold">2002</text>
+<text x="479" y="381" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#716b5f" text-anchor="middle" font-weight="normal">第4届</text>
+<rect x="560" y="193" width="54" height="155" rx="0" fill="#e8efee" stroke="#2f5d7a" stroke-width="1.4"/>
+<text x="587" y="185" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f5d7a" text-anchor="middle" font-weight="bold">128.38</text>
+<text x="587" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#24303a" text-anchor="middle" font-weight="bold">2003</text>
+<text x="587" y="381" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#716b5f" text-anchor="middle" font-weight="normal">第5届</text>
+<path d="M 128 192 C 220 176, 520 170, 620 150" fill="none" stroke="#a5453a" stroke-width="1.2"/>
+<path d="M 612 145 L 622 150 L 612 156" fill="none" stroke="#a5453a" stroke-width="1.2"/>
+<text x="360" y="180" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#a5453a" text-anchor="middle" font-weight="bold">四年 +97.7%（1.98 倍）</text>
+<rect x="720" y="120" width="424" height="300" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="736" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#24303a" text-anchor="start" font-weight="bold">二、第六届（2004）：这一栏不报了</text>
+<line x1="736" y1="158" x2="1128" y2="158" stroke="#716b5f" stroke-width="0.8"/>
+<text x="736" y="206" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#2f5d7a" text-anchor="start" font-weight="bold">“</text>
+<text x="772" y="196" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#24303a" text-anchor="start" font-weight="normal">同时高交会更加注重实效，</text>
+<text x="772" y="218" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#24303a" text-anchor="start" font-weight="normal">从本届起高交会不再对外</text>
+<text x="772" y="240" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#24303a" text-anchor="start" font-weight="normal">公布成交额。</text>
+<text x="1128" y="262" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#716b5f" text-anchor="end" font-weight="normal">—— 高交会官网历届回顾·第六届</text>
+<rect x="752" y="286" width="360" height="52" rx="4" fill="none" stroke="#a5453a" stroke-width="1.1"/>
+<text x="776" y="308" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#a5453a" text-anchor="start" font-weight="bold">2004 — 2022</text>
+<text x="900" y="308" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#a5453a" text-anchor="start" font-weight="bold">停报 19 届</text>
+<text x="776" y="328" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#24303a" text-anchor="start" font-weight="normal">改报：面积 / 展商 / 项目 / 投资商 / 观众 / 人气指数</text>
+<rect x="752" y="348" width="360" height="58" rx="4" fill="none" stroke="#716b5f" stroke-width="1.0" stroke-dasharray="4,4"/>
+<text x="766" y="370" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#24303a" text-anchor="start" font-weight="normal">展商 4,041 家 · 项目 9,674 个 · 投资商 1,882 家</text>
+<text x="766" y="388" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#24303a" text-anchor="start" font-weight="normal">观众 54 万人次 · 专业客户人气指数 252</text>
+<rect x="56" y="404" width="640" height="230" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#24303a" text-anchor="start" font-weight="bold">三、2023—2026：成交额换名字回来（亿元）</text>
+<text x="680" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#716b5f" text-anchor="end" font-weight="normal">口径不一，只能粗看</text>
+<text x="72" y="450" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#716b5f" text-anchor="start" font-weight="normal">2023→2024：3.22 倍；2024→2025：+41.7%；2025→2026：+2.9%</text>
+<line x1="100" y1="580" x2="664" y2="580" stroke="#24303a" stroke-width="1.0"/>
+<line x1="100" y1="521" x2="664" y2="521" stroke="#a5453a" stroke-width="1.0" stroke-dasharray="5,4"/>
+<rect x="126" y="560" width="62" height="20" rx="0" fill="#f0e7dc" stroke="#3f7a55" stroke-width="1.4"/>
+<text x="157" y="552" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#3f7a55" text-anchor="middle" font-weight="bold">372.79</text>
+<text x="157" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#24303a" text-anchor="middle" font-weight="bold">2023</text>
+<text x="157" y="613" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="middle" font-weight="normal">累计洽商交易金额</text>
+<rect x="262" y="514" width="62" height="66" rx="0" fill="#e9e3f0" stroke="#3f7a55" stroke-width="1.4"/>
+<text x="293" y="506" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#3f7a55" text-anchor="middle" font-weight="bold">1,200</text>
+<text x="293" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#24303a" text-anchor="middle" font-weight="bold">2024</text>
+<text x="293" y="613" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="middle" font-weight="normal">意向成交金额</text>
+<rect x="398" y="486" width="62" height="94" rx="0" fill="#f0e7dc" stroke="#3f7a55" stroke-width="1.4"/>
+<text x="429" y="478" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#3f7a55" text-anchor="middle" font-weight="bold">1,700</text>
+<text x="429" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#24303a" text-anchor="middle" font-weight="bold">2025</text>
+<text x="429" y="613" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="middle" font-weight="normal">意向成交与投融资</text>
+<rect x="534" y="483" width="62" height="97" rx="0" fill="#e9e3f0" stroke="#3f7a55" stroke-width="1.4"/>
+<text x="565" y="475" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#3f7a55" text-anchor="middle" font-weight="bold">1,750</text>
+<text x="565" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#24303a" text-anchor="middle" font-weight="bold">2026</text>
+<text x="565" y="613" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="middle" font-weight="normal">意向成交金额</text>
+<text x="72" y="626" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a5453a" text-anchor="start" font-weight="normal">红线：2003 年粗算 1,063 亿元（128.38 亿美元 × 8.28）；三个名字口径不同，不可直接比</text>
+<rect x="720" y="432" width="424" height="202" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="736" y="458" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#24303a" text-anchor="start" font-weight="bold">四、现场签约项目与每项平均</text>
+<text x="1128" y="458" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#716b5f" text-anchor="end" font-weight="normal">2024—2026</text>
+<text x="786" y="492" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#24303a" text-anchor="middle" font-weight="bold">2024</text>
+<text x="786" y="516" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#2f5d7a" text-anchor="middle" font-weight="bold">869 项</text>
+<text x="786" y="538" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#716b5f" text-anchor="middle" font-weight="normal">1.38 亿/项</text>
+<text x="898" y="492" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#24303a" text-anchor="middle" font-weight="bold">2025</text>
+<text x="898" y="516" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#2f5d7a" text-anchor="middle" font-weight="bold">1,023 项</text>
+<text x="898" y="538" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#716b5f" text-anchor="middle" font-weight="normal">1.66 亿/项</text>
+<text x="1010" y="492" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#24303a" text-anchor="middle" font-weight="bold">2026</text>
+<text x="1010" y="516" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#2f5d7a" text-anchor="middle" font-weight="bold">570 余项</text>
+<text x="1010" y="538" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#716b5f" text-anchor="middle" font-weight="normal">3.07 亿/项</text>
+<rect x="776" y="567" width="46" height="33" rx="0" fill="none" stroke="#2f5d7a" stroke-width="1.2"/>
+<rect x="888" y="561" width="46" height="39" rx="0" fill="none" stroke="#2f5d7a" stroke-width="1.2"/>
+<rect x="1000" y="579" width="46" height="21" rx="0" fill="none" stroke="#2f5d7a" stroke-width="1.2"/>
+<text x="756" y="614" font-family="Songti SC, STSong, Georgia, serif" font-size="9.1" fill="#a5453a" text-anchor="start" font-weight="normal">项目数 2025→2026 −44.3%；每项平均 +84.8%</text>
+<text x="756" y="629" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#716b5f" text-anchor="start" font-weight="normal">金额：2024 年 1,200 / 2025 年 1,700 / 2026 年 1,750 亿元</text>
+<rect x="56" y="648" width="640" height="112" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="672" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">五、日期和展期：从 10 月到 11 月，从 6 天到 3 天</text>
+<line x1="96" y1="710" x2="668" y2="710" stroke="#24303a" stroke-width="1.0"/>
+<circle cx="120" cy="710" r="3.6" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.4"/>
+<text x="120" y="694" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="middle" font-weight="bold">1999</text>
+<text x="120" y="728" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="middle" font-weight="normal">10-05—10</text>
+<text x="120" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="middle" font-weight="normal">6 天</text>
+<circle cx="224" cy="710" r="3.6" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.4"/>
+<text x="224" y="694" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="middle" font-weight="bold">2001</text>
+<text x="224" y="728" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="middle" font-weight="normal">10-12—17 固定</text>
+<text x="224" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="middle" font-weight="normal">6 天</text>
+<circle cx="352" cy="710" r="3.6" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.4"/>
+<text x="352" y="694" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="middle" font-weight="bold">2009</text>
+<text x="352" y="728" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="middle" font-weight="normal">11-16—21</text>
+<text x="352" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="middle" font-weight="normal">6 天</text>
+<circle cx="470" cy="710" r="3.6" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.4"/>
+<text x="470" y="694" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="middle" font-weight="bold">2018</text>
+<text x="470" y="728" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="middle" font-weight="normal">11-14—18</text>
+<text x="470" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="middle" font-weight="normal">5 天</text>
+<circle cx="570" cy="710" r="3.6" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.4"/>
+<text x="570" y="694" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="middle" font-weight="bold">2024</text>
+<text x="570" y="728" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="middle" font-weight="normal">11-14—16</text>
+<text x="570" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="middle" font-weight="normal">3 天</text>
+<circle cx="650" cy="710" r="3.6" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.4"/>
+<text x="650" y="694" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="middle" font-weight="bold">2026</text>
+<text x="650" y="728" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="middle" font-weight="normal">11-26—28</text>
+<text x="650" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="middle" font-weight="normal">3 天</text>
+<text x="72" y="756" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="start" font-weight="normal">第二十三届 2021 年延期到 12-27—29（线下）；第二十八届 APEC（11-17—20）后 6 天开幕。</text>
+<rect x="720" y="648" width="424" height="112" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="736" y="672" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#a5453a" text-anchor="start" font-weight="bold">存疑 / 粗算</text>
+<text x="736" y="692" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#24303a" text-anchor="start" font-weight="normal">· 首届日期 10-05 还是 10-06；团组 86 还是 87</text>
+<text x="736" y="708" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#24303a" text-anchor="start" font-weight="normal">· 第一届项目数 4,150 / 万余 / 1.5 万，三个说法</text>
+<text x="736" y="724" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#24303a" text-anchor="start" font-weight="normal">· 第六届停报只有「更加注重实效」半句，无决定原文</text>
+<text x="736" y="740" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#24303a" text-anchor="start" font-weight="normal">· 成交额 / 洽商 / 意向，名称与口径都不同，不可直接比</text>
+<text x="736" y="756" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#716b5f" text-anchor="start" font-weight="normal">· 24 届闭幕数字未查到；汇率按 8.28 粗算</text>
+</svg>

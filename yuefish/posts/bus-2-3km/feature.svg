@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="66" font-family="Songti SC, STSong, Georgia, serif" font-size="27.0" fill="#24303a" text-anchor="start" font-weight="bold">一条二点三公里的线，七个人还是十二个人</text>
+<text x="56" y="92" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#716b5f" text-anchor="start" font-weight="normal">1975-12-28 批准组建 · 2 辆 · 1 条线 · 2.3 公里 · 全程 0.2 元</text>
+<text x="1144" y="92" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-25</text>
+<line x1="56" y1="108" x2="1144" y2="108" stroke="#24303a" stroke-width="1.0"/>
+<rect x="56" y="124" width="534" height="224" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" />
+<text x="72" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="13.8" fill="#24303a" text-anchor="start" font-weight="bold">第一年，四本账</text>
+<text x="574" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#716b5f" text-anchor="end" font-weight="normal">《深圳经济特区年鉴》1985 · 《罗湖区志》· 政府在线 2023</text>
+<rect x="72" y="164" width="502" height="52" rx="6" fill="#f6f2e6" stroke="#24303a" stroke-width="0.8" />
+<text x="84" y="183" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#3b4a54" text-anchor="start" font-weight="bold">1985 年鉴</text>
+<text x="84" y="201" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#716b5f" text-anchor="start" font-weight="normal">1975-12-28 批准</text>
+<text x="196" y="183" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#24303a" text-anchor="start" font-weight="bold">2 辆 · 7 人 · 没写线路</text>
+<text x="196" y="201" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#716b5f" text-anchor="start" font-weight="normal">深圳镇的公共汽车公司</text>
+<rect x="72" y="222" width="502" height="52" rx="6" fill="#f6f2e6" stroke="#24303a" stroke-width="0.8" />
+<text x="84" y="241" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#2f5d7a" text-anchor="start" font-weight="bold">罗湖区志</text>
+<text x="84" y="259" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#716b5f" text-anchor="start" font-weight="normal">1975 年成立</text>
+<text x="196" y="241" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#24303a" text-anchor="start" font-weight="bold">2 辆 · 1 条 · 2.3 km · 0.2 元</text>
+<text x="196" y="259" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#716b5f" text-anchor="start" font-weight="normal">宝安县深圳镇人民汽车公司</text>
+<rect x="72" y="280" width="502" height="52" rx="6" fill="#f6f2e6" stroke="#24303a" stroke-width="0.8" />
+<text x="84" y="299" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#a5453a" text-anchor="start" font-weight="bold">政府在线 2023</text>
+<text x="84" y="317" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#716b5f" text-anchor="start" font-weight="normal">1975 年 12 月</text>
+<text x="196" y="299" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#24303a" text-anchor="start" font-weight="bold">2 辆 · 12 人 · 1 条（侨社—东门）</text>
+<text x="196" y="317" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#716b5f" text-anchor="start" font-weight="normal">宝安县深圳镇公共汽车公司</text>
+<text x="72" y="342" font-family="Songti SC, STSong, Georgia, serif" font-size="9.1" fill="#716b5f" text-anchor="start" font-weight="normal">同一个 1975 年：日期差到 12 月底，人数差 5 个（+71.4%），公司名有两种写法。</text>
+<rect x="56" y="362" width="534" height="188" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" />
+<text x="72" y="388" font-family="Songti SC, STSong, Georgia, serif" font-size="13.8" fill="#24303a" text-anchor="start" font-weight="bold">2.3 公里，0.2 元：一辆车的样子</text>
+<line x1="92" y1="498" x2="330" y2="498" stroke="#24303a" stroke-width="2.0"/>
+<circle cx="92" cy="498" r="5" fill="#f6f2e6" stroke="#24303a" stroke-width="1.4" />
+<circle cx="330" cy="498" r="5" fill="#f6f2e6" stroke="#24303a" stroke-width="1.4" />
+<text x="92" y="486" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#24303a" text-anchor="start" font-weight="normal">侨社 / 罗湖口岸</text>
+<text x="330" y="486" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#24303a" text-anchor="end" font-weight="normal">东门运输站</text>
+<text x="211" y="520" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2.3 公里 · 分段收费</text>
+<text x="211" y="538" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#a5453a" text-anchor="middle" font-weight="bold">全程 0.2 元 = 0.087 元 / 公里</text>
+<rect x="376" y="432" width="188" height="74" rx="10" fill="#f6f2e6" stroke="#24303a" stroke-width="1.3" />
+<rect x="388" y="444" width="42" height="24" rx="4" fill="#f6f2e6" stroke="#24303a" stroke-width="0.8" />
+<rect x="438" y="444" width="56" height="24" rx="4" fill="#f6f2e6" stroke="#24303a" stroke-width="0.8" />
+<rect x="502" y="444" width="50" height="24" rx="4" fill="#f6f2e6" stroke="#24303a" stroke-width="0.8" />
+<line x1="376" y1="476" x2="564" y2="476" stroke="#24303a" stroke-width="0.8"/>
+<rect x="520" y="458" width="14" height="12" rx="2" fill="#f6f2e6" stroke="#24303a" stroke-width="0.8" />
+<circle cx="412" cy="510" r="11" fill="#f6f2e6" stroke="#24303a" stroke-width="1.2" />
+<circle cx="522" cy="510" r="11" fill="#f6f2e6" stroke="#24303a" stroke-width="1.2" />
+<circle cx="412" cy="510" r="4" fill="#24303a" stroke="#24303a" stroke-width="0.5" />
+<circle cx="522" cy="510" r="4" fill="#24303a" stroke="#24303a" stroke-width="0.5" />
+<text x="470" y="432" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#716b5f" text-anchor="middle" font-weight="normal">2 辆车的其中一个</text>
+<text x="72" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="start" font-weight="normal">1975 年只有 2 辆、1 条线；1979 年改成深圳市公共汽车公司，增到 12 辆、2 条线。</text>
+<text x="72" y="572" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="start" font-weight="normal">罗湖区志：火车站/侨社—水库（每 2 小时）、—汽车站（7:30—16:00）。</text>
+<rect x="56" y="562" width="534" height="192" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" />
+<text x="72" y="588" font-family="Songti SC, STSong, Georgia, serif" font-size="13.8" fill="#24303a" text-anchor="start" font-weight="bold">对不上的几个数</text>
+<text x="574" y="588" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#716b5f" text-anchor="end" font-weight="normal">同一件事，不同账本</text>
+<rect x="72" y="604" width="156" height="54" rx="5" fill="#f6f2e6" stroke="#24303a" stroke-width="0.8" />
+<text x="82" y="622" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="start" font-weight="bold">7 人</text>
+<text x="82" y="638" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#a5453a" text-anchor="start" font-weight="bold">12 人</text>
+<text x="82" y="652" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="start" font-weight="normal">+5 · +71.4%</text>
+<rect x="240" y="604" width="156" height="54" rx="5" fill="#f6f2e6" stroke="#24303a" stroke-width="0.8" />
+<text x="250" y="622" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="start" font-weight="bold">1979：6 km</text>
+<text x="250" y="638" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#a5453a" text-anchor="start" font-weight="bold">8.6 km</text>
+<text x="250" y="652" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="start" font-weight="normal">+2.6 · +43.3%</text>
+<rect x="408" y="604" width="156" height="54" rx="5" fill="#f6f2e6" stroke="#24303a" stroke-width="0.8" />
+<text x="418" y="622" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="start" font-weight="bold">1980：31 辆</text>
+<text x="418" y="638" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#a5453a" text-anchor="start" font-weight="bold">38 辆</text>
+<text x="418" y="652" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="start" font-weight="normal">-7 · -18.4%</text>
+<rect x="72" y="670" width="156" height="54" rx="5" fill="#f6f2e6" stroke="#24303a" stroke-width="0.8" />
+<text x="82" y="688" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="start" font-weight="bold">1989：362 辆</text>
+<text x="82" y="704" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#a5453a" text-anchor="start" font-weight="bold">402 辆</text>
+<text x="82" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="start" font-weight="normal">+40 · +11.0%</text>
+<rect x="240" y="670" width="156" height="54" rx="5" fill="#f6f2e6" stroke="#24303a" stroke-width="0.8" />
+<text x="250" y="688" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="start" font-weight="bold">1989：348 km</text>
+<text x="250" y="704" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#a5453a" text-anchor="start" font-weight="bold">351 km</text>
+<text x="250" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="start" font-weight="normal">+3 · +0.9%</text>
+<rect x="408" y="670" width="156" height="54" rx="5" fill="#f6f2e6" stroke="#24303a" stroke-width="0.8" />
+<text x="418" y="688" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="start" font-weight="bold">小巴：63 辆</text>
+<text x="418" y="704" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#a5453a" text-anchor="start" font-weight="bold">64 辆</text>
+<text x="418" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="start" font-weight="normal">表里少 1 辆</text>
+<text x="72" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#716b5f" text-anchor="start" font-weight="normal">1975 年批准组建的原文没检到；「6 度公里」的「度」字是 OCR 糊出来的。</text>
+<rect x="630" y="124" width="514" height="250" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" />
+<text x="646" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="13.8" fill="#24303a" text-anchor="start" font-weight="bold">从 3 条线到 102 条线</text>
+<text x="1128" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#716b5f" text-anchor="end" font-weight="normal">《深圳经济特区年鉴》1985 / 1990 / 1993 / 1995</text>
+<text x="646" y="181" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#24303a" text-anchor="start" font-weight="bold">1980</text>
+<text x="696" y="181" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#24303a" text-anchor="start" font-weight="normal">31 辆</text>
+<text x="768" y="181" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#3b4a54" text-anchor="start" font-weight="bold">3 条</text>
+<text x="828" y="181" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#716b5f" text-anchor="start" font-weight="normal">28 km</text>
+<rect x="906" y="169" width="6.0" height="16" rx="3" fill="#3b4a54" stroke="#3b4a54" stroke-width="0.6" />
+<text x="1132" y="181" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#3b4a54" text-anchor="end" font-weight="bold">3</text>
+<text x="646" y="217" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#24303a" text-anchor="start" font-weight="bold">1984</text>
+<text x="696" y="217" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#24303a" text-anchor="start" font-weight="normal">157 辆</text>
+<text x="768" y="217" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#2f5d7a" text-anchor="start" font-weight="bold">14 条</text>
+<text x="828" y="217" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#716b5f" text-anchor="start" font-weight="normal">171.2 km</text>
+<rect x="906" y="205" width="28.000000000000004" height="16" rx="3" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.6" />
+<text x="1132" y="217" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#2f5d7a" text-anchor="end" font-weight="bold">14</text>
+<text x="646" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#24303a" text-anchor="start" font-weight="bold">1989</text>
+<text x="696" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#24303a" text-anchor="start" font-weight="normal">362 辆</text>
+<text x="768" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#6f97ad" text-anchor="start" font-weight="bold">27 条</text>
+<text x="828" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#716b5f" text-anchor="start" font-weight="normal">348 km</text>
+<rect x="906" y="241" width="54.0" height="16" rx="3" fill="#6f97ad" stroke="#6f97ad" stroke-width="0.6" />
+<text x="1132" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#6f97ad" text-anchor="end" font-weight="bold">27</text>
+<text x="646" y="289" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#24303a" text-anchor="start" font-weight="bold">1992</text>
+<text x="696" y="289" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#24303a" text-anchor="start" font-weight="normal">850 标台</text>
+<text x="768" y="289" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#3f7a55" text-anchor="start" font-weight="bold">34 条</text>
+<text x="828" y="289" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#716b5f" text-anchor="start" font-weight="normal">476.8 km</text>
+<rect x="906" y="277" width="68.0" height="16" rx="3" fill="#3f7a55" stroke="#3f7a55" stroke-width="0.6" />
+<text x="1132" y="289" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#3f7a55" text-anchor="end" font-weight="bold">34</text>
+<text x="646" y="325" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#24303a" text-anchor="start" font-weight="bold">1994</text>
+<text x="696" y="325" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#24303a" text-anchor="start" font-weight="normal">1310 辆</text>
+<text x="768" y="325" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#a5453a" text-anchor="start" font-weight="bold">102 条</text>
+<text x="828" y="325" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#716b5f" text-anchor="start" font-weight="normal">—</text>
+<rect x="906" y="313" width="204.0" height="16" rx="3" fill="#a5453a" stroke="#a5453a" stroke-width="0.6" />
+<text x="1132" y="325" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#a5453a" text-anchor="end" font-weight="bold">102</text>
+<text x="646" y="354" font-family="Songti SC, STSong, Georgia, serif" font-size="8.7" fill="#716b5f" text-anchor="start" font-weight="normal">1980-02-23 与港商合作购车 15 台，03-05 正式营业；1989-03-27 取得 38 台公共小巴经营权。</text>
+<text x="646" y="368" font-family="Songti SC, STSong, Georgia, serif" font-size="8.7" fill="#716b5f" text-anchor="start" font-weight="normal">1992 年 850 标台是折算数：同页列铰接 218 台 + 单卡 393 辆 = 611 辆。</text>
+<rect x="630" y="386" width="514" height="206" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" />
+<text x="646" y="412" font-family="Songti SC, STSong, Georgia, serif" font-size="13.8" fill="#24303a" text-anchor="start" font-weight="bold">无人售票：10 路和 203 路</text>
+<text x="1128" y="412" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#716b5f" text-anchor="end" font-weight="normal">《深圳创新图文志》· 1993 年鉴</text>
+<text x="646" y="442" font-family="Songti SC, STSong, Georgia, serif" font-size="19.0" fill="#a5453a" text-anchor="start" font-weight="bold">1992-11-23</text>
+<text x="766" y="441" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#24303a" text-anchor="start" font-weight="bold">全国首创试行（星期一）</text>
+<text x="646" y="460" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="start" font-weight="normal">1993 年鉴写「11 月下旬起」；两条线：10 路、203 专线。</text>
+<line x1="646" y1="472" x2="1128" y2="472" stroke="#24303a" stroke-width="0.6"/>
+<text x="646" y="494" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#2f5d7a" text-anchor="start" font-weight="bold">1994-05-03</text>
+<text x="736" y="494" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="start" font-weight="normal">国家建设部决定：重点科技推广项目，向全国推广</text>
+<text x="646" y="516" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#a5453a" text-anchor="start" font-weight="bold">526 天</text>
+<text x="700" y="516" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#716b5f" text-anchor="start" font-weight="normal">1992-11-23 → 1994-05-03</text>
+<text x="646" y="542" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="start" font-weight="normal">1994 年全市 102 条大巴线，25 条无人售票（24.5%）；1995-06 特区内一票制大巴全面无人售票。</text>
+<text x="646" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#716b5f" text-anchor="start" font-weight="normal">1999 年，深圳又率先推出学校巴士和屋村巴士。</text>
+<text x="646" y="582" font-family="Songti SC, STSong, Georgia, serif" font-size="8.7" fill="#716b5f" text-anchor="start" font-weight="normal">广州 1994-05 首条无轨电车无人售票；珠海 1994-05 2 路、11 路。深圳早约 17 个月。</text>
+<rect x="630" y="604" width="514" height="150" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" />
+<text x="646" y="630" font-family="Songti SC, STSong, Georgia, serif" font-size="13.8" fill="#24303a" text-anchor="start" font-weight="bold">票价的三张脸</text>
+<text x="1128" y="630" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#716b5f" text-anchor="end" font-weight="normal">1975 罗湖区志 · 1981 计委通知 · 1992 年鉴</text>
+<text x="646" y="656" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#24303a" text-anchor="start" font-weight="bold">1975</text>
+<text x="692" y="656" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#24303a" text-anchor="start" font-weight="normal">全程 0.2 元（2.3 公里，分段收费）</text>
+<text x="646" y="680" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#2f5d7a" text-anchor="start" font-weight="bold">1981-01-13</text>
+<text x="720" y="680" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#24303a" text-anchor="start" font-weight="normal">5 条线路，0.05—0.55 元，差 11 倍</text>
+<text x="646" y="704" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#a5453a" text-anchor="start" font-weight="bold">1992</text>
+<text x="692" y="704" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#24303a" text-anchor="start" font-weight="normal">营收 1.0644 亿元 ÷ 2.46478 亿人次 = 0.432 元 / 人次</text>
+<text x="646" y="732" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#716b5f" text-anchor="start" font-weight="normal">1981 年那份通知还写了：深圳汽车站—沙头村、侨社—沙头村、罗湖火车站—沙头村、</text>
+<text x="646" y="746" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#716b5f" text-anchor="start" font-weight="normal">罗湖火车站—深圳水库、侨社—深圳水库。</text>
+</svg>

@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="64" font-family="Songti SC, STSong, Georgia, serif" font-size="27" fill="#24303a" text-anchor="start" font-weight="bold">从八百间到一千五百间，最难的是开着门</text>
+<text x="56" y="90" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#716b5f" text-anchor="start" font-weight="normal">深圳公共场所母婴室 2018—2026：建成一本账，好用另一本账</text>
+<text x="1144" y="90" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-26</text>
+<line x1="56" y1="104" x2="1144" y2="104" stroke="#24303a" stroke-width="1.0"/>
+<rect x="56" y="120" width="620" height="330" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#24303a" text-anchor="start" font-weight="bold">2020-07 底：845 间（十个区）</text>
+<text x="660" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#716b5f" text-anchor="end" font-weight="normal">分区相加 = 845</text>
+<rect x="92" y="172" width="86" height="22" rx="3" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="135" y="187" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="middle" font-weight="bold">母婴室</text>
+<rect x="94" y="200" width="82" height="196" rx="4" fill="#fbf8ee" stroke="#24303a" stroke-width="1.7"/>
+<rect x="102" y="208" width="66" height="180" rx="2" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<circle cx="157" cy="300" r="3.5" fill="#24303a" stroke="#24303a" stroke-width="0.5"/>
+<path d="M135,278 C131,270 120,268 120,278 C120,287 135,295 135,295 C135,295 150,287 150,278 C150,268 139,270 135,278 Z" fill="#fbf8ee" stroke="#a5453a" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M196,300 L196,335" fill="none" stroke="#24303a" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M196,332 Q238,298 286,332" fill="none" stroke="#24303a" stroke-width="1.7" stroke-linecap="round"/>
+<path d="M206,332 L206,366 Q206,376 216,376 L274,376 Q284,376 284,366 L284,350" fill="none" stroke="#24303a" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M196,300 L184,286" fill="none" stroke="#24303a" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="224" cy="386" r="11" fill="#fbf8ee" stroke="#24303a" stroke-width="1.5"/>
+<circle cx="270" cy="386" r="11" fill="#fbf8ee" stroke="#24303a" stroke-width="1.5"/>
+<circle cx="224" cy="386" r="2.5" fill="#24303a" stroke="#24303a" stroke-width="0.5"/>
+<circle cx="270" cy="386" r="2.5" fill="#24303a" stroke="#24303a" stroke-width="0.5"/>
+<line x1="200" y1="330" x2="286" y2="330" stroke="#716b5f" stroke-width="0.8" stroke-dasharray="3,4"/>
+<rect x="330" y="242.0" width="24" height="150.0" fill="#a5453a" stroke="#24303a" stroke-width="0.8"/>
+<text x="342.0" y="238.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#24303a" text-anchor="middle" font-weight="normal">192</text>
+<text x="342.0" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#24303a" text-anchor="middle" font-weight="normal">宝安</text>
+<rect x="362" y="286.5" width="24" height="105.5" fill="#2f5d7a" stroke="#24303a" stroke-width="0.8"/>
+<text x="374.0" y="282.53125" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#24303a" text-anchor="middle" font-weight="normal">135</text>
+<text x="374.0" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#24303a" text-anchor="middle" font-weight="normal">福田</text>
+<rect x="394" y="289.7" width="24" height="102.3" fill="#2f5d7a" stroke="#24303a" stroke-width="0.8"/>
+<text x="406.0" y="285.65625" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#24303a" text-anchor="middle" font-weight="normal">131</text>
+<text x="406.0" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#24303a" text-anchor="middle" font-weight="normal">龙岗</text>
+<rect x="426" y="302.2" width="24" height="89.8" fill="#2f5d7a" stroke="#24303a" stroke-width="0.8"/>
+<text x="438.0" y="298.15625" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#24303a" text-anchor="middle" font-weight="normal">115</text>
+<text x="438.0" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#24303a" text-anchor="middle" font-weight="normal">南山</text>
+<rect x="458" y="326.4" width="24" height="65.6" fill="#2f5d7a" stroke="#24303a" stroke-width="0.8"/>
+<text x="470.0" y="322.375" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#24303a" text-anchor="middle" font-weight="normal">84</text>
+<text x="470.0" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#24303a" text-anchor="middle" font-weight="normal">龙华</text>
+<rect x="490" y="339.7" width="24" height="52.3" fill="#2f5d7a" stroke="#24303a" stroke-width="0.8"/>
+<text x="502.0" y="335.65625" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#24303a" text-anchor="middle" font-weight="normal">67</text>
+<text x="502.0" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#24303a" text-anchor="middle" font-weight="normal">罗湖</text>
+<rect x="522" y="342.0" width="24" height="50.0" fill="#2f5d7a" stroke="#24303a" stroke-width="0.8"/>
+<text x="534.0" y="338.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#24303a" text-anchor="middle" font-weight="normal">64</text>
+<text x="534.0" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#24303a" text-anchor="middle" font-weight="normal">坪山</text>
+<rect x="554" y="369.3" width="24" height="22.7" fill="#2f5d7a" stroke="#24303a" stroke-width="0.8"/>
+<text x="566.0" y="365.34375" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#24303a" text-anchor="middle" font-weight="normal">29</text>
+<text x="566.0" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#24303a" text-anchor="middle" font-weight="normal">光明</text>
+<rect x="586" y="379.5" width="24" height="12.5" fill="#2f5d7a" stroke="#24303a" stroke-width="0.8"/>
+<text x="598.0" y="375.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#24303a" text-anchor="middle" font-weight="normal">16</text>
+<text x="598.0" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#24303a" text-anchor="middle" font-weight="normal">盐田</text>
+<rect x="618" y="382.6" width="24" height="9.4" fill="#2f5d7a" stroke="#24303a" stroke-width="0.8"/>
+<text x="630.0" y="378.625" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#24303a" text-anchor="middle" font-weight="normal">12</text>
+<text x="630.0" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#24303a" text-anchor="middle" font-weight="normal">大鹏</text>
+<text x="330" y="426" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#716b5f" text-anchor="start" font-weight="normal">宝安 192 = 大鹏 12 的 16 倍；福田+龙岗+南山 = 381（45.1%）</text>
+<rect x="692" y="120" width="452" height="156" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="708" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#24303a" text-anchor="start" font-weight="bold">目标线：800 → 845 → 1,080</text>
+<text x="1128" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#716b5f" text-anchor="end" font-weight="normal">2018 计划 → 2020 年底</text>
+<text x="708" y="179" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#24303a" text-anchor="start" font-weight="normal">2018 计划 800 间</text>
+<rect x="800" y="168" width="207" height="15" fill="#716b5f" stroke="#24303a" stroke-width="0.8"/>
+<text x="708" y="211" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#24303a" text-anchor="start" font-weight="normal">2020-07 845 间</text>
+<rect x="800" y="200" width="219" height="15" fill="#2f5d7a" stroke="#24303a" stroke-width="0.8"/>
+<text x="1025" y="211" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#24303a" text-anchor="start" font-weight="normal">105.6%</text>
+<text x="708" y="243" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#24303a" text-anchor="start" font-weight="normal">2020 底 1,080 间</text>
+<rect x="800" y="232" width="280" height="15" fill="#a5453a" stroke="#24303a" stroke-width="0.8"/>
+<text x="1086" y="243" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#24303a" text-anchor="start" font-weight="normal">135%</text>
+<text x="708" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#716b5f" text-anchor="start" font-weight="normal">提前 5 个月过 800；7 月底→年底 +235 间（月均 47 间）</text>
+<rect x="692" y="292" width="452" height="158" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="708" y="318" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">2024 目标 1,500，2026 年才见「超过」</text>
+<line x1="740" y1="353.33333333333337" x2="1112" y2="353.33333333333337" stroke="#a5453a" stroke-width="1.0" stroke-dasharray="5,4"/>
+<text x="1110" y="348.33333333333337" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a5453a" text-anchor="end" font-weight="normal">2024-03 目标 1,500</text>
+<polyline points="790,411.7 930,370.0 1070,353.3" fill="none" stroke="#2f5d7a" stroke-width="1.6"/>
+<circle cx="790" cy="411.6666666666667" r="4" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.5"/>
+<circle cx="930" cy="370.0" r="4" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.5"/>
+<circle cx="1070" cy="353.33333333333337" r="4" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.5"/>
+<text x="790" y="429.6666666666667" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="middle" font-weight="normal">2023-06 1,150 余</text>
+<text x="930" y="361.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="middle" font-weight="normal">2024-11 1,400 多</text>
+<text x="1070" y="371.33333333333337" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="middle" font-weight="normal">2026-06 1,500 余</text>
+<text x="708" y="444" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="start" font-weight="normal">十件实事写「达 1,500」；2024-11 仍 1,400 多；跨线日期未公开</text>
+<rect x="56" y="466" width="620" height="252" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="492" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#24303a" text-anchor="start" font-weight="bold">谁在看门开没开</text>
+<text x="660" y="492" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#716b5f" text-anchor="end" font-weight="normal">2019 年起的监督员</text>
+<rect x="86" y="510" width="120" height="170" rx="6" fill="#fbf8ee" stroke="#24303a" stroke-width="1.5"/>
+<rect x="120" y="502" width="52" height="14" rx="3" fill="#f6f2e6" stroke="#24303a" stroke-width="1.2"/>
+<line x1="102" y1="538" x2="190" y2="538" stroke="#716b5f" stroke-width="0.8"/>
+<path d="M104,534 l4,4 l7,-8" fill="none" stroke="#3f7a55" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="102" y1="562" x2="190" y2="562" stroke="#716b5f" stroke-width="0.8"/>
+<path d="M104,558 l4,4 l7,-8" fill="none" stroke="#3f7a55" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="102" y1="586" x2="190" y2="586" stroke="#716b5f" stroke-width="0.8"/>
+<path d="M104,582 l4,4 l7,-8" fill="none" stroke="#3f7a55" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="102" y1="610" x2="190" y2="610" stroke="#716b5f" stroke-width="0.8"/>
+<line x1="102" y1="634" x2="190" y2="634" stroke="#716b5f" stroke-width="0.8"/>
+<circle cx="180" cy="660" r="18" fill="#f6f2e6" stroke="#b0832e" stroke-width="1.8"/>
+<line x1="194" y1="674" x2="210" y2="690" stroke="#b0832e" stroke-width="2.2"/>
+<text x="225" y="520" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#24303a" text-anchor="start" font-weight="normal">2018《母婴室建设标准指引（试行）》</text>
+<text x="225" y="540" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#24303a" text-anchor="start" font-weight="normal">2019《母婴室评价体系（试行）》</text>
+<text x="225" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#2f5d7a" text-anchor="start" font-weight="normal">2019 起招募社会监督员</text>
+<text x="225" y="596" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#24303a" text-anchor="start" font-weight="bold">600 人次 / 7,000 间次 / 7 年</text>
+<text x="225" y="620" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#24303a" text-anchor="start" font-weight="normal">日均 2.7 间次 · 每间约一年半 1 次</text>
+<text x="225" y="644" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#24303a" text-anchor="start" font-weight="normal">2025：50 人 × 3 个月 × 150 多间 = 10%</text>
+<text x="225" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#716b5f" text-anchor="start" font-weight="normal">一人约 3 间；报告是否抽样，原文没写</text>
+<text x="225" y="694" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#a5453a" text-anchor="start" font-weight="normal">「最大挑战并非建设本身，而是建成后如何长期管好」</text>
+<rect x="692" y="466" width="452" height="132" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="708" y="492" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#24303a" text-anchor="start" font-weight="bold">标准也换了一本</text>
+<text x="1128" y="492" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#716b5f" text-anchor="end" font-weight="normal">地方 → 国家</text>
+<rect x="708" y="510" width="120" height="64" rx="6" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.3"/>
+<text x="768" y="528" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#2f5d7a" text-anchor="middle" font-weight="normal">2022-06-01</text>
+<text x="768" y="545" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#24303a" text-anchor="middle" font-weight="bold">DB4403/T 236</text>
+<text x="768" y="561" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="middle" font-weight="normal">全国首个地方标准</text>
+<line x1="830" y1="542" x2="846" y2="542" stroke="#24303a" stroke-width="1.4"/>
+<path d="M846,542 l-6,-3 l0,6 Z" fill="#24303a"/>
+<rect x="848" y="510" width="118" height="64" rx="6" fill="#fbf8ee" stroke="#b0832e" stroke-width="1.3"/>
+<text x="907" y="528" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#b0832e" text-anchor="middle" font-weight="normal">2026-07-27</text>
+<text x="907" y="548" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#b0832e" text-anchor="middle" font-weight="bold">废止</text>
+<text x="907" y="564" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="middle" font-weight="normal">市监局总表状态</text>
+<line x1="968" y1="542" x2="984" y2="542" stroke="#24303a" stroke-width="1.4"/>
+<path d="M984,542 l-6,-3 l0,6 Z" fill="#24303a"/>
+<rect x="986" y="510" width="146" height="64" rx="6" fill="#fbf8ee" stroke="#3f7a55" stroke-width="1.3"/>
+<text x="1059" y="528" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#3f7a55" text-anchor="middle" font-weight="normal">2026-12-01</text>
+<text x="1059" y="545" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="middle" font-weight="bold">GB/T 47703-2026</text>
+<text x="1059" y="561" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="middle" font-weight="normal">首部推荐性国标</text>
+<text x="708" y="590" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#716b5f" text-anchor="start" font-weight="normal">20 家单位联合起草，9 家来自深圳</text>
+<rect x="692" y="606" width="452" height="112" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="708" y="630" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#24303a" text-anchor="start" font-weight="bold">公园这一头</text>
+<text x="1128" y="630" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#716b5f" text-anchor="end" font-weight="normal">2024 民生实事</text>
+<text x="708" y="659" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#24303a" text-anchor="start" font-weight="normal">目标 40 间</text>
+<rect x="780" y="648" width="120" height="14" fill="#716b5f" stroke="#24303a" stroke-width="0.8"/>
+<text x="708" y="683" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#24303a" text-anchor="start" font-weight="normal">实际 60 间</text>
+<rect x="780" y="672" width="180" height="14" fill="#a5453a" stroke="#24303a" stroke-width="0.8"/>
+<text x="970" y="683" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#a5453a" text-anchor="start" font-weight="bold">150%</text>
+<text x="708" y="706" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="start" font-weight="normal">2025-03：公园 464 间（30.9%）；莲花山 10/10 公厕配建，人民公园 4 间</text>
+<rect x="56" y="730" width="1088" height="44" rx="6" fill="#f6f2e6" stroke="#a5453a" stroke-width="1.2"/>
+<text x="70" y="747" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#a5453a" text-anchor="start" font-weight="normal">存疑：2020 底 1,080 vs 2021-05「1000 多」对不上；1,500 跨线日期没公开；150 间报告是否抽样没写；2018/2019 两份指引正文未公开。</text>
+<text x="70" y="764" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#a5453a" text-anchor="start" font-weight="normal">2024-11 宝安稿「399 间」主语不清；2026-2030 计划仍在征求意见；市政府公报 12,322 条目录中「母婴」「哺乳」0 条。</text>
+</svg>

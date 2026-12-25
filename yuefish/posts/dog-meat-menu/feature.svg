@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="64" font-family="Songti SC, STSong, Georgia, serif" font-size="29.0" fill="#24303a" text-anchor="start" font-weight="bold">菜单上写着狗肉火锅，罚了一万</text>
+<text x="56" y="90" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#716b5f" text-anchor="start" font-weight="normal">深圳禁食野生动物：2003—2026 两份法规、两次修正、一张菜单</text>
+<text x="1144" y="90" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-25</text>
+<line x1="56" y1="104" x2="1144" y2="104" stroke="#24303a" stroke-width="1.0"/>
+<rect x="966" y="48" width="64" height="38" rx="3" fill="#fbf8ee" stroke="#24303a" stroke-width="1.3"/>
+<line x1="976" y1="60" x2="1020" y2="60" stroke="#24303a" stroke-width="1.0"/>
+<line x1="976" y1="70" x2="1010" y2="70" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 1042 62 L 1094 62 L 1088 82 L 1048 82 Z" fill="#fbf8ee" stroke="#24303a" stroke-width="1.3"/>
+<path d="M 1050 55 Q 1058 50 1066 55 M 1062 48 Q 1070 43 1078 48" fill="none" stroke="#716b5f" stroke-width="1.1"/>
+<line x1="1052" y1="86" x2="1084" y2="86" stroke="#24303a" stroke-width="1.3"/>
+<line x1="1030" y1="52" x2="1108" y2="88" stroke="#a5453a" stroke-width="2.0"/>
+<text x="1014" y="64" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#a5453a" text-anchor="middle" font-weight="bold">禁</text>
+<rect x="56" y="120" width="640" height="260" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#24303a" text-anchor="start" font-weight="bold">两张罚单表：从固定数字到按倍数</text>
+<text x="680" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#716b5f" text-anchor="end" font-weight="normal">2003 → 2020</text>
+<text x="72" y="174" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#716b5f" text-anchor="start" font-weight="normal"></text>
+<text x="72" y="174" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#716b5f" text-anchor="start" font-weight="bold">条款</text>
+<text x="180" y="174" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#716b5f" text-anchor="start" font-weight="bold">2003（11 条）</text>
+<text x="410" y="174" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#716b5f" text-anchor="start" font-weight="bold">2020（26 条）</text>
+<line x1="72" y1="182" x2="680" y2="182" stroke="#716b5f" stroke-width="0.8"/>
+<text x="72" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#24303a" text-anchor="start" font-weight="bold">吃</text>
+<text x="180" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#a5453a" text-anchor="start" font-weight="normal">每人 1,000 元</text>
+<text x="410" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#24303a" text-anchor="start" font-weight="normal">国家重点 5—30 倍 / 其他 2—10 倍</text>
+<line x1="72" y1="214" x2="680" y2="214" stroke="#e6e0d0" stroke-width="0.8"/>
+<text x="72" y="235" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#24303a" text-anchor="start" font-weight="bold">卖</text>
+<text x="180" y="235" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#a5453a" text-anchor="start" font-weight="normal">2 万—10 万元</text>
+<text x="410" y="235" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#24303a" text-anchor="start" font-weight="normal">其他 10 万—15 万；国家重点 15 万—20 万</text>
+<line x1="72" y1="245" x2="680" y2="245" stroke="#e6e0d0" stroke-width="0.8"/>
+<text x="72" y="266" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#24303a" text-anchor="start" font-weight="bold">菜谱/招牌</text>
+<text x="180" y="266" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#a5453a" text-anchor="start" font-weight="normal">1,000—5,000 元</text>
+<text x="410" y="266" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#24303a" text-anchor="start" font-weight="normal">1 万—5 万元</text>
+<line x1="72" y1="276" x2="680" y2="276" stroke="#e6e0d0" stroke-width="0.8"/>
+<text x="72" y="297" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#24303a" text-anchor="start" font-weight="bold">组织者</text>
+<text x="180" y="297" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#a5453a" text-anchor="start" font-weight="normal">2,000 元—1 万元</text>
+<text x="410" y="297" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#24303a" text-anchor="start" font-weight="normal">从重处罚</text>
+<line x1="72" y1="307" x2="680" y2="307" stroke="#e6e0d0" stroke-width="0.8"/>
+<rect x="72" y="326" width="286" height="40" rx="5" fill="#f6f2e6" stroke="#716b5f" stroke-width="1.0"/>
+<text x="84" y="342" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#716b5f" text-anchor="start" font-weight="normal">罚款下限跳了多少</text>
+<text x="84" y="358" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#24303a" text-anchor="start" font-weight="normal">卖：2 万→10 万（5 倍）/ 15 万（7.5 倍）· 菜谱：1,000→1 万（10 倍）</text>
+<text x="372" y="342" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="start" font-weight="normal">条数：11 → 26（多 15 条，2.36 倍）</text>
+<text x="372" y="358" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#716b5f" text-anchor="start" font-weight="normal">2003 施行 → 2020 废止：6,057 天（16 年 7 个月）</text>
+<rect x="720" y="120" width="424" height="160" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="736" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#24303a" text-anchor="start" font-weight="bold">条文里没有「狗」字</text>
+<text x="1128" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#716b5f" text-anchor="end" font-weight="normal">2026-08 答复</text>
+<rect x="736" y="160" width="388" height="44" rx="5" fill="#f6f2e6" stroke="#716b5f" stroke-width="1.0"/>
+<text x="748" y="178" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#716b5f" text-anchor="start" font-weight="normal">2026-08-10 市监局：</text>
+<text x="748" y="194" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#a5453a" text-anchor="start" font-weight="bold">狗不在《国家畜禽遗传资源目录》，餐厅、肉档不得经营狗肉食品。</text>
+<text x="736" y="220" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="start" font-weight="bold">官方串法：</text>
+<text x="736" y="236" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#716b5f" text-anchor="start" font-weight="normal">第二条第二款（非食用性利用的动物）＋ 第三条（可食目录）</text>
+<text x="736" y="252" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#716b5f" text-anchor="start" font-weight="normal">＋ 狗不在《国家畜禽遗传资源目录》 → 不得经营</text>
+<text x="736" y="270" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="start" font-weight="normal">猫：两条答复都只答狗，未找到单独口径</text>
+<rect x="56" y="396" width="640" height="190" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="422" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#24303a" text-anchor="start" font-weight="bold">时间线：法规活了多少天</text>
+<text x="680" y="422" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#716b5f" text-anchor="end" font-weight="normal">2003—2026</text>
+<circle cx="81" cy="453" r="3.6" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.4"/>
+<text x="92" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#24303a" text-anchor="start" font-weight="bold">2003-08-27</text>
+<text x="176" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="start" font-weight="normal">旧规定通过</text>
+<circle cx="401" cy="453" r="3.6" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.4"/>
+<text x="412" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#24303a" text-anchor="start" font-weight="bold">2003-10-01</text>
+<text x="496" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="start" font-weight="normal">施行（35 天）</text>
+<circle cx="81" cy="485" r="3.6" fill="#fbf8ee" stroke="#716b5f" stroke-width="1.4"/>
+<text x="92" y="488" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#24303a" text-anchor="start" font-weight="bold">2018-06-27</text>
+<text x="176" y="488" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="start" font-weight="normal">一修（隔 5,392 天）</text>
+<circle cx="401" cy="485" r="3.6" fill="#fbf8ee" stroke="#716b5f" stroke-width="1.4"/>
+<text x="412" y="488" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#24303a" text-anchor="start" font-weight="bold">2019-08-29</text>
+<text x="496" y="488" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="start" font-weight="normal">二修（隔 428 天）</text>
+<circle cx="81" cy="517" r="3.6" fill="#fbf8ee" stroke="#3f7a55" stroke-width="1.4"/>
+<text x="92" y="520" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#24303a" text-anchor="start" font-weight="bold">2020-03-31</text>
+<text x="176" y="520" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="start" font-weight="normal">新条例通过（隔 215 天）</text>
+<circle cx="401" cy="517" r="3.6" fill="#fbf8ee" stroke="#3f7a55" stroke-width="1.4"/>
+<text x="412" y="520" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#24303a" text-anchor="start" font-weight="bold">2020-05-01</text>
+<text x="496" y="520" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="start" font-weight="normal">新条例施行 · 旧规定废止（隔 31 天）</text>
+<circle cx="81" cy="549" r="3.6" fill="#fbf8ee" stroke="#a5453a" stroke-width="1.4"/>
+<text x="92" y="552" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#24303a" text-anchor="start" font-weight="bold">2021-04-07</text>
+<text x="176" y="552" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="start" font-weight="normal">福城案公布</text>
+<circle cx="401" cy="549" r="3.6" fill="#fbf8ee" stroke="#b0832e" stroke-width="1.4"/>
+<text x="412" y="552" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#24303a" text-anchor="start" font-weight="bold">2026-01-15</text>
+<text x="496" y="552" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="start" font-weight="normal">裁量基准发布</text>
+<text x="72" y="568" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="start" font-weight="normal">2018 一修→2019 二修 428 天；2019 二修→2020 通过 215 天；2020 施行至今 2,429 天（至 2026-12-25）</text>
+<rect x="720" y="296" width="424" height="170" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="736" y="322" font-family="Songti SC, STSong, Georgia, serif" font-size="13.2" fill="#24303a" text-anchor="start" font-weight="bold">福城案：菜谱写错，罚一万</text>
+<text x="1128" y="322" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#716b5f" text-anchor="end" font-weight="normal">2021-04-07 公布</text>
+<text x="736" y="346" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="start" font-weight="normal">现场检查：2020-06-01，菜谱「狗肉火锅 时价 4斤送1斤」</text>
+<text x="736" y="364" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="start" font-weight="normal">现场未发现狗肉制品；菜谱使用期 2019-12 至 2020-06-01</text>
+<text x="736" y="382" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="start" font-weight="normal">（按 12-01 算 183 天，按 12-31 算 153 天）</text>
+<rect x="736" y="396" width="150" height="54" rx="5" fill="#f6f2e6" stroke="#a5453a" stroke-width="1.2"/>
+<text x="811" y="432" font-family="Songti SC, STSong, Georgia, serif" font-size="24" fill="#a5453a" text-anchor="middle" font-weight="bold">1 万元</text>
+<text x="898" y="414" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#24303a" text-anchor="start" font-weight="bold">= 第二十条下限</text>
+<text x="898" y="432" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="start" font-weight="normal">引第七条（禁菜谱）＋第二十条（罚则）</text>
+<text x="898" y="448" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="start" font-weight="normal">立案 → 公布：310 天</text>
+<rect x="56" y="602" width="640" height="150" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="628" font-family="Songti SC, STSong, Georgia, serif" font-size="13.2" fill="#24303a" text-anchor="start" font-weight="bold">2026 年菜谱/招牌：一万元的下限，拆成五档</text>
+<rect x="76" y="644" width="108" height="52" rx="5" fill="#f6f2e6" stroke="#716b5f" stroke-width="1.0"/>
+<text x="130" y="668" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#24303a" text-anchor="middle" font-weight="bold">0</text>
+<text x="130" y="686" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="middle" font-weight="normal">不予处罚</text>
+<rect x="194" y="644" width="108" height="52" rx="5" fill="#f6f2e6" stroke="#716b5f" stroke-width="1.0"/>
+<text x="248" y="668" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#24303a" text-anchor="middle" font-weight="bold">0.5 万</text>
+<text x="248" y="686" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="middle" font-weight="normal">减轻</text>
+<rect x="312" y="644" width="108" height="52" rx="5" fill="#f6f2e6" stroke="#716b5f" stroke-width="1.0"/>
+<text x="366" y="668" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#24303a" text-anchor="middle" font-weight="bold">1—2.2 万</text>
+<text x="366" y="686" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="middle" font-weight="normal">一般</text>
+<rect x="430" y="644" width="108" height="52" rx="5" fill="#f6f2e6" stroke="#716b5f" stroke-width="1.0"/>
+<text x="484" y="668" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#24303a" text-anchor="middle" font-weight="bold">2.2—3.8 万</text>
+<text x="484" y="686" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="middle" font-weight="normal">一般偏重</text>
+<rect x="548" y="644" width="108" height="52" rx="5" fill="#f6f2e6" stroke="#a5453a" stroke-width="1.0"/>
+<text x="602" y="668" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#a5453a" text-anchor="middle" font-weight="bold">3.8—5 万</text>
+<text x="602" y="686" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="middle" font-weight="normal">从重</text>
+<text x="72" y="720" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="start" font-weight="normal">时间越长、影响越大、重复次数越多，档位越高；持续 3—6 个月或较大影响落在 2.2—3.8 万</text>
+<text x="72" y="736" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="start" font-weight="normal">2020 年版裁量标准原文未找到，不能把 2026 五档直接套到福城案上</text>
+<rect x="720" y="482" width="424" height="270" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="736" y="508" font-family="Songti SC, STSong, Georgia, serif" font-size="13.2" fill="#24303a" text-anchor="start" font-weight="bold">2020 年执法数字，和没查到的地方</text>
+<text x="736" y="532" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#24303a" text-anchor="start" font-weight="normal">检查各类主体 70 余万家/次 · 立案 50 宗</text>
+<text x="736" y="550" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#24303a" text-anchor="start" font-weight="normal">查获活禽（野生动物）4,150.7 公斤 · 没收销毁 1,063 只</text>
+<text x="736" y="568" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#716b5f" text-anchor="start" font-weight="normal">50 宗平均：83.0 公斤 / 宗，21.3 只 / 宗</text>
+<text x="736" y="586" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#a5453a" text-anchor="start" font-weight="normal">括号里把活禽和野生动物混写，未拆分</text>
+<line x1="736" y1="600" x2="1128" y2="600" stroke="#e6e0d0" stroke-width="0.9"/>
+<text x="736" y="622" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#24303a" text-anchor="start" font-weight="bold">存疑</text>
+<text x="736" y="640" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="start" font-weight="normal">· 2020 年裁量标准原文未在官网找到</text>
+<text x="736" y="656" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="start" font-weight="normal">· 福城案跨 2020-05-01 施行日，未写如何定性</text>
+<text x="736" y="672" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="start" font-weight="normal">· 2020 年以来按第十七条罚狗肉经营案例未找到</text>
+<text x="736" y="688" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="start" font-weight="normal">· 2020 法工委答记者问原文未找到</text>
+<text x="736" y="704" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="start" font-weight="normal">· 猫肉：官方未单独答复</text>
+<text x="736" y="720" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="start" font-weight="normal">· 2003 年立法背景与说明未找到</text>
+<text x="736" y="740" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#3f7a55" text-anchor="start" font-weight="normal">吃者：2003 每人 1,000 元 → 2020 按货值 2—10 倍</text>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="64" font-family="Songti SC, STSong, Georgia, serif" font-size="27.0" fill="#24303a" text-anchor="start" font-weight="bold">七天改十五天，是二月二十三号上午十点宣布的</text>
+<text x="56" y="90" font-family="Songti SC, STSong, Georgia, serif" font-size="12.0" fill="#716b5f" text-anchor="start" font-weight="normal">2025-02-23 发布会 → 3 月各区落地 → 2026 第二季</text>
+<text x="1144" y="90" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-25</text>
+<line x1="56" y1="104" x2="1144" y2="104" stroke="#24303a" stroke-width="1.0"/>
+<rect x="984" y="74" width="64" height="12" rx="2" fill="#fbf8ee" stroke="#24303a" stroke-width="1.3"/>
+<rect x="992" y="86" width="48" height="16" rx="2" fill="#fbf8ee" stroke="#24303a" stroke-width="1.3"/>
+<line x1="996" y1="102" x2="996" y2="104" stroke="#24303a" stroke-width="1.2"/>
+<line x1="1036" y1="102" x2="1036" y2="104" stroke="#24303a" stroke-width="1.2"/>
+<line x1="1016" y1="74" x2="1016" y2="52" stroke="#24303a" stroke-width="1.3"/>
+<ellipse cx="1016" cy="46" rx="5.5" ry="7.5" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<circle cx="1096" cy="64" r="18" fill="#fbf8ee" stroke="#24303a" stroke-width="1.3"/>
+<circle cx="1096" cy="64" r="1.8" fill="#24303a" stroke="#24303a" stroke-width="1.0"/>
+<line x1="1096" y1="64" x2="1096" y2="51" stroke="#24303a" stroke-width="1.6"/>
+<line x1="1096" y1="64" x2="1085" y2="58" stroke="#24303a" stroke-width="1.8"/>
+<rect x="56" y="120" width="640" height="340" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#24303a" text-anchor="start" font-weight="bold">二月二十三号，上午十点</text>
+<text x="680" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#716b5f" text-anchor="end" font-weight="normal">2025-02-23 10:00</text>
+<line x1="120" y1="166" x2="120" y2="392" stroke="#716b5f" stroke-width="1.0"/>
+<text x="108" y="177" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="end" font-weight="bold">2025-02-10</text>
+<circle cx="120" cy="174" r="3.8" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.5"/>
+<text x="138" y="177" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#24303a" text-anchor="start" font-weight="normal">报名 1,119 · 入住 253 · 稿子还写 7 天</text>
+<text x="108" y="207" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="end" font-weight="bold">2025-02-14</text>
+<circle cx="120" cy="204" r="3.8" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.5"/>
+<text x="138" y="207" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#24303a" text-anchor="start" font-weight="normal">14 家 · 436 床 · 552 所院校 · 还写 7 天</text>
+<text x="108" y="237" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="end" font-weight="bold">2025-02-17</text>
+<circle cx="120" cy="234" r="3.8" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.5"/>
+<text x="138" y="237" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#24303a" text-anchor="start" font-weight="normal">「深梦」累计超 11 万人次 · 还写 7 天</text>
+<text x="108" y="267" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="end" font-weight="bold">2025-02-23</text>
+<circle cx="120" cy="264" r="3.8" fill="#fbf8ee" stroke="#a5453a" stroke-width="1.5"/>
+<text x="138" y="267" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#a5453a" text-anchor="start" font-weight="bold">发布会张林：「将」从 7 天延长到 15 天</text>
+<text x="108" y="297" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="end" font-weight="bold">2025-03-01</text>
+<circle cx="120" cy="294" r="3.8" fill="#fbf8ee" stroke="#3f7a55" stroke-width="1.5"/>
+<text x="138" y="297" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#24303a" text-anchor="start" font-weight="normal">罗湖国际人才驿站升级启用 · 15 天</text>
+<text x="108" y="327" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="end" font-weight="bold">2025-03-05</text>
+<circle cx="120" cy="324" r="3.8" fill="#fbf8ee" stroke="#3f7a55" stroke-width="1.5"/>
+<text x="138" y="327" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#24303a" text-anchor="start" font-weight="normal">深安居：「日前」7→15（没写日期）</text>
+<text x="108" y="357" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="end" font-weight="bold">2025-03-26</text>
+<circle cx="120" cy="354" r="3.8" fill="#fbf8ee" stroke="#3f7a55" stroke-width="1.5"/>
+<text x="138" y="357" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#24303a" text-anchor="start" font-weight="normal">深圳特区报：青年驿站延长至 15 天</text>
+<text x="108" y="387" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="end" font-weight="bold">2025-08-07</text>
+<circle cx="120" cy="384" r="3.8" fill="#fbf8ee" stroke="#3f7a55" stroke-width="1.5"/>
+<text x="138" y="387" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#24303a" text-anchor="start" font-weight="normal">深圳特区报：「今年 2 月」延至 15 天</text>
+<text x="72" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#716b5f" text-anchor="start" font-weight="normal">能说死的最早一句：2025-02-23 上午 10 点；写明生效日的文件，本鱼没找到。</text>
+<rect x="720" y="120" width="424" height="140" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="736" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#24303a" text-anchor="start" font-weight="bold">免费住几天</text>
+<rect x="744" y="158" width="92" height="74" rx="6" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="1.3"/>
+<text x="790" y="206" font-family="Songti SC, STSong, Georgia, serif" font-size="38" fill="#2f5d7a" text-anchor="middle" font-weight="bold">7</text>
+<text x="790" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#716b5f" text-anchor="middle" font-weight="normal">天 · 2013 起</text>
+<line x1="858" y1="196" x2="906" y2="196" stroke="#a5453a" stroke-width="2.0"/>
+<polyline points="898,190 906,196 898,202" fill="none" stroke="#a5453a" stroke-width="2.0"/>
+<rect x="920" y="158" width="92" height="74" rx="6" fill="#f6f2e6" stroke="#a5453a" stroke-width="1.4"/>
+<text x="966" y="206" font-family="Songti SC, STSong, Georgia, serif" font-size="38" fill="#a5453a" text-anchor="middle" font-weight="bold">15</text>
+<text x="966" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#716b5f" text-anchor="middle" font-weight="normal">天 · 2025-02</text>
+<text x="1076" y="188" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#a5453a" text-anchor="middle" font-weight="bold">+8 天</text>
+<text x="1076" y="210" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#716b5f" text-anchor="middle" font-weight="normal">2.14 倍</text>
+<text x="1076" y="228" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#716b5f" text-anchor="middle" font-weight="normal">+114.3%</text>
+<rect x="720" y="274" width="424" height="186" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="736" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="13.2" fill="#24303a" text-anchor="start" font-weight="bold">算术（本鱼算的）</text>
+<text x="1128" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#716b5f" text-anchor="end" font-weight="normal">2025-02 → 2025-08</text>
+<text x="736" y="326" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#24303a" text-anchor="start" font-weight="normal">2-14 → 2-23：9 天；2-17 → 2-23：6 天</text>
+<text x="736" y="348" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#24303a" text-anchor="start" font-weight="normal">2-23 → 3-01：6 天；→ 3-05：10 天</text>
+<text x="736" y="370" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#24303a" text-anchor="start" font-weight="normal">253 ÷ 1,119 = 22.6%（2 月 10 日已入住）</text>
+<text x="736" y="392" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#24303a" text-anchor="start" font-weight="normal">253 → 1.88 万：隔 178 天，约 104.2 人/天</text>
+<text x="736" y="414" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#24303a" text-anchor="start" font-weight="normal">4,829 ÷ 1.9 万人次 = 25.4%（龙岗）</text>
+<text x="736" y="436" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#24303a" text-anchor="start" font-weight="normal">623 床 × 151 天 = 94,073 床晚；满住 15 天占 77.0%</text>
+<rect x="56" y="474" width="640" height="244" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#24303a" text-anchor="start" font-weight="bold">三月，各区各写各的</text>
+<text x="680" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#716b5f" text-anchor="end" font-weight="normal">2025-03</text>
+<rect x="72" y="510" width="304" height="74" rx="6" fill="#f6f2e6" stroke="#3f7a55" stroke-width="1.2"/>
+<text x="84" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#3f7a55" text-anchor="start" font-weight="bold">罗湖 · 3 月 1 日</text>
+<text x="84" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#24303a" text-anchor="start" font-weight="normal">45 岁及以下 / 15 天 / 入住率 100%</text>
+<rect x="388" y="510" width="292" height="74" rx="6" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="1.2"/>
+<text x="400" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#2f5d7a" text-anchor="start" font-weight="bold">福田 · 石厦站</text>
+<text x="400" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#24303a" text-anchor="start" font-weight="normal">108 张床（最早设立之一）</text>
+<rect x="72" y="594" width="304" height="74" rx="6" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="1.2"/>
+<text x="84" y="618" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#2f5d7a" text-anchor="start" font-weight="bold">南山 · 3 月 13 日</text>
+<text x="84" y="642" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#24303a" text-anchor="start" font-weight="normal">2 站 / 106 床 / 一周 150+ 人 / 1—15 天</text>
+<rect x="388" y="594" width="292" height="74" rx="6" fill="#f6f2e6" stroke="#3f7a55" stroke-width="1.2"/>
+<text x="400" y="618" font-family="Songti SC, STSong, Georgia, serif" font-size="10.8" fill="#3f7a55" text-anchor="start" font-weight="bold">龙岗 · 3-09 → 8-07</text>
+<text x="400" y="642" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#24303a" text-anchor="start" font-weight="normal">13→17 站 / 419→623 床（+204，+48.7%）</text>
+<text x="72" y="694" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#716b5f" text-anchor="start" font-weight="normal">龙岗：4,829 人 ÷ 1.9 万人次 ≈ 25.4%；151 天里平均约 32.0 人/天。</text>
+<text x="72" y="710" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#716b5f" text-anchor="start" font-weight="normal">床位从 419 张慢慢加到 623 张，不是人人都住满 15 天。</text>
+<rect x="720" y="474" width="424" height="244" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="736" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#24303a" text-anchor="start" font-weight="bold">第二季，和南山「一间房」</text>
+<text x="1128" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#716b5f" text-anchor="end" font-weight="normal">2025-11 → 2026-12</text>
+<text x="736" y="526" font-family="Songti SC, STSong, Georgia, serif" font-size="9.7" fill="#24303a" text-anchor="start" font-weight="normal">深梦扬帆第二季：2025-11-14 起，15 天</text>
+<text x="736" y="550" font-family="Songti SC, STSong, Georgia, serif" font-size="9.7" fill="#24303a" text-anchor="start" font-weight="normal">提前 5 天报名 · 最长申请 30 天内房源</text>
+<text x="736" y="574" font-family="Songti SC, STSong, Georgia, serif" font-size="9.7" fill="#24303a" text-anchor="start" font-weight="normal">500 元押金（退租时退还）· 签免费住协议</text>
+<text x="736" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="9.7" fill="#24303a" text-anchor="start" font-weight="normal">原周期 2026-11-13（365 天）→ 12-31（413 天，+48 天）</text>
+<text x="736" y="622" font-family="Songti SC, STSong, Georgia, serif" font-size="9.7" fill="#24303a" text-anchor="start" font-weight="normal">新增 2027 届 · 英文名 SZ Dream Grow</text>
+<text x="736" y="646" font-family="Songti SC, STSong, Georgia, serif" font-size="9.7" fill="#24303a" text-anchor="start" font-weight="normal">南山「一间房」累计约 1.6 万人（5,000＋1.1 万）</text>
+<text x="736" y="670" font-family="Songti SC, STSong, Georgia, serif" font-size="9.7" fill="#24303a" text-anchor="start" font-weight="normal">周边单间月租近 2,000 元，15 天约省 1,000 元</text>
+<rect x="56" y="728" width="1088" height="44" rx="6" fill="#f6f2e6" stroke="#a5453a" stroke-width="1.2"/>
+<text x="70" y="754" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#a5453a" text-anchor="start" font-weight="normal">存疑：没有写明生效日的正式文件；发布会说「将为」不是「已将」；罗湖 3-1 是否同一次调整未见说明；「人均省超 2,000 元」与南山 15 天省千元口径不同。</text>
+</svg>

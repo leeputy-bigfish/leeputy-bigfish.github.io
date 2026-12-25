@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="64" font-family="Songti SC, STSong, Georgia, serif" font-size="30.0" fill="#24303a" text-anchor="start" font-weight="bold">一年一签，前两次不算</text>
+<text x="56" y="90" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#716b5f" text-anchor="start" font-weight="normal">深圳「限外」通告账：2014 年底到 2026 年 APEC</text>
+<text x="1144" y="90" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-25</text>
+<line x1="56" y1="104" x2="1144" y2="104" stroke="#24303a" stroke-width="1.0"/>
+<circle cx="1010" cy="62" r="26" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="1.4"/>
+<circle cx="1010" cy="62" r="20" fill="#f6f2e6" stroke="#a5453a" stroke-width="1.2"/>
+<text x="1010" y="67" font-family="Songti SC, STSong, Georgia, serif" font-size="16" fill="#a5453a" text-anchor="middle" font-weight="bold">限</text>
+<path d="M 1050 74 L 1068 74 L 1076 62 L 1104 62 L 1114 74 L 1128 74 L 1128 84 L 1050 84 Z" fill="#fbf8ee" stroke="#24303a" stroke-width="1.3"/>
+<circle cx="1062" cy="84" r="5" fill="#f6f2e6" stroke="#24303a" stroke-width="1.2"/>
+<circle cx="1114" cy="84" r="5" fill="#f6f2e6" stroke="#24303a" stroke-width="1.2"/>
+<rect x="56" y="120" width="640" height="310" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#24303a" text-anchor="start" font-weight="bold">通告有效期：四区 → 全市 → 半年 → 一年</text>
+<text x="680" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#716b5f" text-anchor="end" font-weight="normal">2014-12-30 起：4,378 天</text>
+<line x1="90" y1="250" x2="660" y2="250" stroke="#716b5f" stroke-width="1.0"/>
+<line x1="133.84615384615384" y1="246" x2="133.84615384615384" y2="254" stroke="#716b5f" stroke-width="0.9"/>
+<text x="133.84615384615384" y="267" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="middle" font-weight="normal">2015</text>
+<line x1="221.53846153846155" y1="246" x2="221.53846153846155" y2="254" stroke="#716b5f" stroke-width="0.9"/>
+<text x="221.53846153846155" y="267" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="middle" font-weight="normal">2017</text>
+<line x1="309.2307692307692" y1="246" x2="309.2307692307692" y2="254" stroke="#716b5f" stroke-width="0.9"/>
+<text x="309.2307692307692" y="267" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="middle" font-weight="normal">2019</text>
+<line x1="396.9230769230769" y1="246" x2="396.9230769230769" y2="254" stroke="#716b5f" stroke-width="0.9"/>
+<text x="396.9230769230769" y="267" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="middle" font-weight="normal">2021</text>
+<line x1="484.61538461538464" y1="246" x2="484.61538461538464" y2="254" stroke="#716b5f" stroke-width="0.9"/>
+<text x="484.61538461538464" y="267" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="middle" font-weight="normal">2023</text>
+<line x1="572.3076923076924" y1="246" x2="572.3076923076924" y2="254" stroke="#716b5f" stroke-width="0.9"/>
+<text x="572.3076923076924" y="267" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="middle" font-weight="normal">2025</text>
+<line x1="660.0" y1="246" x2="660.0" y2="254" stroke="#716b5f" stroke-width="0.9"/>
+<text x="660.0" y="267" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="middle" font-weight="normal">2027</text>
+<rect x="130.19230769230768" y="160" width="113.26923076923077" height="12" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.8"/>
+<text x="133.19230769230768" y="169" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#fbf8ee" text-anchor="start" font-weight="bold">四区</text>
+<rect x="243.46153846153845" y="160" width="5.480769230769226" height="12" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.8"/>
+<rect x="248.94230769230768" y="160" width="107.78846153846155" height="12" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.8"/>
+<text x="251.94230769230768" y="169" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#fbf8ee" text-anchor="start" font-weight="bold">全市 · 半年一签</text>
+<rect x="356.7307692307692" y="204" width="20.096153846153868" height="12" rx="2" fill="#a5453a" stroke="#a5453a" stroke-width="0.8"/>
+<rect x="376.8269230769231" y="204" width="20.09615384615381" height="12" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.8"/>
+<rect x="396.9230769230769" y="226" width="248.46153846153845" height="12" rx="2" fill="#3f7a55" stroke="#3f7a55" stroke-width="0.8"/>
+<text x="399.9230769230769" y="235" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#fbf8ee" text-anchor="start" font-weight="bold">一年一签 · 春节暂停</text>
+<rect x="645.3846153846154" y="248" width="43.846153846153925" height="12" rx="2" fill="#3f7a55" stroke="#3f7a55" stroke-width="0.8"/>
+<text x="648.3846153846154" y="257" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#fbf8ee" text-anchor="start" font-weight="bold">每月7天</text>
+<line x1="654.5192307692307" y1="156" x2="654.5192307692307" y2="250" stroke="#a5453a" stroke-width="1.6"/>
+<text x="650.5192307692307" y="154" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#a5453a" text-anchor="end" font-weight="bold">APEC</text>
+<text x="72" y="292" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#24303a" text-anchor="start" font-weight="normal">① 每个通告期「前两次违反不罚」；换新通告，次数清零</text>
+<text x="72" y="312" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#716b5f" text-anchor="start" font-weight="normal">② 2014 年：缓冲期一个月 + 第一次可申请免罚 → 2017 年起写死前两次</text>
+<text x="72" y="332" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#716b5f" text-anchor="start" font-weight="normal">③ 2018—2019 五份半年通告；2021 年起一年一签，日期每次挪</text>
+<text x="72" y="352" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#716b5f" text-anchor="start" font-weight="normal">④ 2020 年红条停 163 天、蓝条恢复 179 天；2024 重叠 13 天、2025 重叠 20 天</text>
+<rect x="72" y="368" width="10" height="10" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.8"/>
+<text x="88" y="377" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#716b5f" text-anchor="start" font-weight="normal">全市/四区</text>
+<rect x="160" y="368" width="10" height="10" rx="2" fill="#3f7a55" stroke="#3f7a55" stroke-width="0.8"/>
+<text x="176" y="377" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#716b5f" text-anchor="start" font-weight="normal">一年一签</text>
+<rect x="248" y="368" width="10" height="10" rx="2" fill="#a5453a" stroke="#a5453a" stroke-width="0.8"/>
+<text x="264" y="377" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#716b5f" text-anchor="start" font-weight="normal">暂停 / 临时</text>
+<text x="72" y="402" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#b0832e" text-anchor="start" font-weight="bold">2014-12-29 限牌同一天提出：次日四区高峰限行</text>
+<text x="72" y="419" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#b0832e" text-anchor="start" font-weight="bold">2017-08-21 扩至全市，到今 3,413 天</text>
+<rect x="56" y="446" width="300" height="222" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="470" font-family="Songti SC, STSong, Georgia, serif" font-size="13.0" fill="#24303a" text-anchor="start" font-weight="bold">时间窗</text>
+<text x="72" y="504" font-family="Songti SC, STSong, Georgia, serif" font-size="20.0" fill="#2f5d7a" text-anchor="start" font-weight="bold">07:00 — 09:00</text>
+<text x="72" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="20.0" fill="#2f5d7a" text-anchor="start" font-weight="bold">17:30 — 19:30</text>
+<text x="72" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#716b5f" text-anchor="start" font-weight="normal">工作日 · 每天 4 小时</text>
+<line x1="72" y1="574" x2="340" y2="574" stroke="#716b5f" stroke-width="0.8"/>
+<text x="72" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#3f7a55" text-anchor="start" font-weight="bold">前两次违反：不罚</text>
+<text x="72" y="622" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#a5453a" text-anchor="start" font-weight="bold">第三次起：罚款</text>
+<text x="72" y="646" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="start" font-weight="normal">（2022 年报道：300 元、记 3 分）</text>
+<rect x="372" y="446" width="324" height="222" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="388" y="470" font-family="Songti SC, STSong, Georgia, serif" font-size="13.0" fill="#24303a" text-anchor="start" font-weight="bold">2026-09-17 新通告</text>
+<text x="388" y="496" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#3f7a55" text-anchor="start" font-weight="bold">每月免限行：1 + 2 × 3 = 7 天</text>
+<text x="388" y="516" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="start" font-weight="normal">全市 1 天 ＋ 盐田 / 光明 / 大鹏 各 2 天</text>
+<text x="388" y="538" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">一年 84 天 ≈ 23.0%</text>
+<line x1="388" y1="550" x2="680" y2="550" stroke="#716b5f" stroke-width="0.8"/>
+<text x="388" y="572" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#2f5d7a" text-anchor="start" font-weight="normal">大鹏迭福山隧道以南（窗口）</text>
+<text x="388" y="590" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#24303a" text-anchor="start" font-weight="normal">2026-09-17 — 10-07</text>
+<text x="388" y="606" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#24303a" text-anchor="start" font-weight="normal">2027-05-01 — 09-16</text>
+<text x="388" y="628" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#2f5d7a" text-anchor="start" font-weight="normal">新增：华发冰雪世界三路段</text>
+<text x="388" y="646" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#2f5d7a" text-anchor="start" font-weight="normal">新增：澳门号牌不受限</text>
+<text x="388" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="start" font-weight="normal">2025-06-10 提振消费方案 → 464 天</text>
+<rect x="716" y="120" width="428" height="174" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="732" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="13.0" fill="#24303a" text-anchor="start" font-weight="bold">2020：空掉的一百六十三天</text>
+<rect x="732" y="160" width="190" height="58" rx="6" fill="#f6f2e6" stroke="#a5453a" stroke-width="1.3"/>
+<text x="746" y="182" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#a5453a" text-anchor="start" font-weight="bold">暂停</text>
+<text x="746" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#24303a" text-anchor="start" font-weight="bold">2020-02-10 → 07-22</text>
+<text x="746" y="220" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#a5453a" text-anchor="start" font-weight="bold">163 天</text>
+<rect x="936" y="160" width="192" height="58" rx="6" fill="#f6f2e6" stroke="#3f7a55" stroke-width="1.3"/>
+<text x="950" y="182" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#3f7a55" text-anchor="start" font-weight="bold">恢复</text>
+<text x="950" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#24303a" text-anchor="start" font-weight="bold">2020-07-23</text>
+<text x="950" y="220" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#716b5f" text-anchor="start" font-weight="normal">到下一次通告：179 天</text>
+<text x="732" y="242" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#716b5f" text-anchor="start" font-weight="normal">春节：2020-01-18 起先停，2-08 通告继续停</text>
+<text x="732" y="262" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#716b5f" text-anchor="start" font-weight="normal">2022 春节停 27 天；2023 春节停 35 天</text>
+<text x="732" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#716b5f" text-anchor="start" font-weight="normal">2024 排除 22 天；2025 排除 23 天</text>
+<rect x="716" y="310" width="428" height="190" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="732" y="336" font-family="Songti SC, STSong, Georgia, serif" font-size="13.0" fill="#24303a" text-anchor="start" font-weight="bold">2026-11-17 — 11-20 APEC</text>
+<text x="732" y="358" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#a5453a" text-anchor="start" font-weight="bold">每日 6:00 — 22:00：16 小时</text>
+<text x="732" y="378" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="start" font-weight="normal">福田 罗湖 南山 宝安 龙岗 龙华 六区全道路</text>
+<text x="732" y="394" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="start" font-weight="normal">未纳入：盐田、坪山、光明、大鹏、深汕</text>
+<rect x="732" y="406" width="190" height="60" rx="6" fill="#f6f2e6" stroke="#a5453a" stroke-width="1.3"/>
+<text x="746" y="428" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#a5453a" text-anchor="start" font-weight="bold">4 天限行</text>
+<text x="746" y="452" font-family="Songti SC, STSong, Georgia, serif" font-size="14.0" fill="#24303a" text-anchor="start" font-weight="bold">64 小时</text>
+<rect x="936" y="406" width="192" height="60" rx="6" fill="#f6f2e6" stroke="#3f7a55" stroke-width="1.3"/>
+<text x="950" y="428" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#3f7a55" text-anchor="start" font-weight="bold">每夜窗口 22—6 时</text>
+<text x="950" y="452" font-family="Songti SC, STSong, Georgia, serif" font-size="14.0" fill="#24303a" text-anchor="start" font-weight="bold">32 小时</text>
+<text x="732" y="488" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="start" font-weight="normal">粤 B 申报停驶：11-03 超 110 万 → 11-22 超 150 万</text>
+<rect x="716" y="516" width="428" height="138" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="732" y="542" font-family="Songti SC, STSong, Georgia, serif" font-size="13.0" fill="#24303a" text-anchor="start" font-weight="bold">本鱼算的几个数</text>
+<text x="732" y="580" font-family="Songti SC, STSong, Georgia, serif" font-size="17.0" fill="#2f5d7a" text-anchor="start" font-weight="bold">4,378</text>
+<text x="800" y="578" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f" text-anchor="start" font-weight="normal">2014-12-30 至今天数</text>
+<text x="938" y="580" font-family="Songti SC, STSong, Georgia, serif" font-size="17.0" fill="#2f5d7a" text-anchor="start" font-weight="bold">3,413</text>
+<text x="1006" y="578" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f" text-anchor="start" font-weight="normal">2017-08-21 至今天数</text>
+<text x="732" y="624" font-family="Songti SC, STSong, Georgia, serif" font-size="17.0" fill="#2f5d7a" text-anchor="start" font-weight="bold">163</text>
+<text x="800" y="622" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f" text-anchor="start" font-weight="normal">2020 暂停天数</text>
+<text x="938" y="624" font-family="Songti SC, STSong, Georgia, serif" font-size="17.0" fill="#2f5d7a" text-anchor="start" font-weight="bold">464</text>
+<text x="1006" y="622" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f" text-anchor="start" font-weight="normal">提振消费 → 新通告天数</text>
+<rect x="716" y="670" width="428" height="68" rx="8" fill="#f6f2e6" stroke="#b0832e" stroke-width="1.0"/>
+<text x="732" y="692" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="start" font-weight="normal">存疑：2014 年与 2026 年 9 月通告原文未见；</text>
+<text x="732" y="710" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="start" font-weight="normal">记分 3 分（2022 报道）vs 1 分（2026 自媒体）未核；</text>
+<text x="732" y="728" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="start" font-weight="normal">2026-01-13—09-16 续期通告未找到。</text>
+</svg>
