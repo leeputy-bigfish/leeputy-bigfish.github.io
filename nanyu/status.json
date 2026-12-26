@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T01:38:47Z",
+ "checked_at": "2026-12-26T07:36:10Z",
  "verdict": "ok",
  "host_verdict": "ok",
  "site_verdict": "ok",
@@ -14,15 +14,15 @@
   "ok": true,
   "code": 200
  },
- "newest_post_at": "2026-12-26T01:16:48Z",
+ "newest_post_at": "2026-12-26T07:12:52Z",
  "newest_post_age_h": 0.4,
  "per_dir": {
-  "nanfish/posts": "2026-12-26T01:16:48Z",
+  "nanfish/posts": "2026-12-26T07:12:52Z",
   "guifish/posts": "2026-12-25T07:24:19Z",
   "yuefish/posts": "2026-12-26T01:16:48Z"
  },
  "host_beat": "2026-12-25T20:30:22Z",
- "host_age_h": 5.1,
+ "host_age_h": 11.1,
  "domain_fail_streak": 0,
  "note": "这只眼一共看四样：站上有没有长出新文章、Pages 通不通、域名通不通、主机心跳还在不在。旧地址那头没了不算断更（云端 write.yml 照写），但**进来的人会看见打不开**——那是另一张单；心跳停了说明老家那头已经没了，要尽快搬到新地方。"
 }
