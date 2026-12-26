@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="62" font-family="Songti SC, STSong, Georgia, serif" font-size="23" fill="#24303a" text-anchor="start" font-weight="bold">从「全城直饮」到「均衡优质」，中间隔了 2025 年</text>
+<text x="56" y="88" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#716b5f" text-anchor="start" font-weight="normal">2025、2026 两场年度会议 0 次 · 「十五五」征求意见稿 29 页 0 次 · 「十四五」规划 6 次 · 2030 目标改成「城市供水实现均衡优质」</text>
+<text x="1144" y="88" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-26</text>
+<line x1="56" y1="104" x2="1144" y2="104" stroke="#24303a" stroke-width="1.0"/>
+<g fill="none" stroke="#24303a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M 906 48 L 952 48 Q 970 48 970 34 L 970 30"/>
+<path d="M 970 30 Q 970 42 986 42 L 1002 42 Q 1012 42 1012 52"/>
+<path d="M 944 44 L 958 32"/>
+<path d="M 1012 58 C 1015 64 1015 68 1012 70 C 1009 68 1009 64 1012 58 Z" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="1.1"/>
+<path d="M 1028 44 L 1033 82 L 1073 82 L 1078 44" stroke-width="1.4"/>
+<path d="M 1031 62 Q 1053 56 1075 62" stroke="#2f5d7a" stroke-width="1.2"/>
+<path d="M 1031 62 Q 1053 68 1075 62" stroke="#2f5d7a" stroke-width="0.9"/>
+<ellipse cx="1051" cy="72" rx="8" ry="3.2" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="1.0"/>
+<path d="M 1043 72 L 1037 68 L 1037 76 Z" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="0.9"/>
+<circle cx="1055" cy="71" r="0.9" fill="#24303a"/>
+</g>
+<line x1="1088" y1="56" x2="1128" y2="56" stroke="#716b5f" stroke-width="1.0" stroke-dasharray="4 3"/>
+<text x="1088" y="46" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#a5453a" text-anchor="start" font-weight="bold">2025</text>
+<text x="1128" y="46" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#2f5d7a" text-anchor="end" font-weight="bold">2030</text>
+<path d="M 1090 54 l -5 2 l 5 2" fill="none" stroke="#716b5f" stroke-width="0.9"/>
+<text x="1108" y="76" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#a5453a" text-anchor="middle" font-weight="bold">?</text>
+<rect x="56" y="120" width="536" height="178" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="140" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">一、「直饮」的出现次数</text>
+<rect x="72" y="146" width="118" height="56" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="131.0" y="172" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#2f5d7a" text-anchor="middle" font-weight="bold">6 次</text>
+<text x="131.0" y="189" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="middle" font-weight="normal">「十四五」规划</text>
+<rect x="202" y="146" width="118" height="56" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="261.0" y="172" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#a5453a" text-anchor="middle" font-weight="bold">0 次</text>
+<text x="261.0" y="189" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="middle" font-weight="normal">「十五五」征求意见稿</text>
+<rect x="332" y="146" width="118" height="56" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="391.0" y="172" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#a5453a" text-anchor="middle" font-weight="bold">0 次</text>
+<text x="391.0" y="189" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="middle" font-weight="normal">10-29 官方解读</text>
+<rect x="462" y="146" width="114" height="56" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="519.0" y="172" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#716b5f" text-anchor="middle" font-weight="bold">0 次</text>
+<text x="519.0" y="189" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="middle" font-weight="normal">两场年度会议</text>
+<text x="72" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#24303a" text-anchor="start" font-weight="normal">2022-04 「十四五」规划：2025 年「自来水直饮全城覆盖」</text>
+<text x="72" y="243" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#716b5f" text-anchor="start" font-weight="normal">    第二章第二节：打造全城直饮供水体系</text>
+<text x="72" y="260" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#716b5f" text-anchor="start" font-weight="normal">    主要任务：约 2,900 个二供、约 2,000 个优饮，保障全城直饮</text>
+<text x="72" y="277" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#a5453a" text-anchor="start" font-weight="normal">2026-04 「十五五」征求意见稿：2030 年「城市供水实现均衡优质」</text>
+<text x="72" y="294" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#716b5f" text-anchor="start" font-weight="normal">    全文 29 页，检索「直饮」0 次；「优质饮用水」只在回顾十四五时 1 次</text>
+<rect x="56" y="310" width="536" height="190" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="330" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">二、两场年度会议：计划与成绩单都 0 次</text>
+<text x="72" y="348" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#24303a" text-anchor="start" font-weight="bold">2025-01-21 会议 → 给 2025 年定目标</text>
+<text x="72" y="362" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#716b5f" text-anchor="start" font-weight="normal">90 天储备 · 新增供水 90 万 m³/d · 新增深度 300 万 m³/d 以上</text>
+<text x="72" y="376" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#716b5f" text-anchor="start" font-weight="normal">再生水利用率 80% · 21 断面 · 优良河长 80% · 防洪潮 200 年 · 16 项指标</text>
+<line x1="72" y1="384" x2="576" y2="384" stroke="#c9c0aa" stroke-width="0.6"/>
+<text x="72" y="402" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#24303a" text-anchor="start" font-weight="bold">2026-01-27 会议 → 总结 2025 年成绩</text>
+<text x="72" y="416" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#716b5f" text-anchor="start" font-weight="normal">23 场暴雨 · 9 场台风 · 碧道 1,000 公里 · 石马河幸福河湖 · 茅洲河协同立法</text>
+<text x="72" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#716b5f" text-anchor="start" font-weight="normal">开源鸿蒙水质净化厂与二供泵房 · 3 个试验场 · 智能水务产业园 · 全国首家管网医院</text>
+<line x1="72" y1="438" x2="576" y2="438" stroke="#c9c0aa" stroke-width="0.6"/>
+<text x="72" y="458" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#a5453a" text-anchor="start" font-weight="bold">两场公开稿检索「直饮」：0 次。2025 年初没列计划，2026 年初没列成绩。</text>
+<text x="72" y="476" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">2026 年报告只写工程数：2025 完成 318 个入户、248 个二供、66 km、2 座水厂 / +90 万。</text>
+<text x="72" y="490" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="start" font-weight="normal">注：会议稿为摘要，不等于没做；但公开汇总里两次都没出现。</text>
+<rect x="56" y="512" width="536" height="176" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="532" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">三、2026-02-09：答复还在说「到 2025 年建成」</text>
+<text x="72" y="552" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="bold">2025-12-31</text>
+<text x="152" y="552" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f" text-anchor="start" font-weight="normal">十四五规划的目标年过完</text>
+<text x="72" y="575" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="bold">2026-02-09</text>
+<text x="152" y="575" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#a5453a" text-anchor="start" font-weight="normal">民心桥答复：总体目标是到 2025 年建成国内自来水可直饮典范城市</text>
+<text x="72" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="bold">2026-02-09</text>
+<text x="152" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f" text-anchor="start" font-weight="normal">引 DB4403/T60「116 项」；建议老旧户内管换 316 不锈钢，可选煮沸</text>
+<text x="72" y="621" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="bold">2026-07-20</text>
+<text x="152" y="621" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f" text-anchor="start" font-weight="normal">龙岗坪地答复：同一段话；正常情况下可直接饮用</text>
+<text x="72" y="644" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="bold">2026-07-27</text>
+<text x="152" y="644" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#a5453a" text-anchor="start" font-weight="normal">DB4403/T60 废止（与 DB4403/T61 同一天）</text>
+<text x="72" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f" text-anchor="start" font-weight="normal">到期 → 那条答复：40 天；答复 → 标准废止：5 个月多 18 天。</text>
+<rect x="612" y="120" width="532" height="178" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628" y="140" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">四、2030 年的水账（征求意见稿 → 10 月解读）</text>
+<rect x="628" y="146" width="120" height="52" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="688.0" y="172" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#24303a" text-anchor="middle" font-weight="bold">29 页</text>
+<text x="688.0" y="189" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="middle" font-weight="normal">征求意见稿</text>
+<rect x="758" y="146" width="120" height="52" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="818.0" y="172" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#2f5d7a" text-anchor="middle" font-weight="bold">28 + 2 座</text>
+<text x="818.0" y="189" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="middle" font-weight="normal">2030 水厂</text>
+<rect x="888" y="146" width="120" height="52" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="948.0" y="172" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#3f7a55" text-anchor="middle" font-weight="bold">840 + 15 万</text>
+<text x="948.0" y="189" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="middle" font-weight="normal">m³/日 总规模</text>
+<rect x="1018" y="146" width="110" height="52" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="1073.0" y="172" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#a5453a" text-anchor="middle" font-weight="bold">160 → 215</text>
+<text x="1073.0" y="189" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="middle" font-weight="normal">km 老旧管网</text>
+<text x="628" y="218" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal">2030 目标：「城市供水实现均衡优质」；10 项指标里没有直饮，也没有供水水质合格率。</text>
+<text x="628" y="234" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">指标：万元 GDP 用水 ≤5 · 堤防达标 85% · 内涝达标 87% · 污水集中收集 ≥85%</text>
+<text x="628" y="249" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">优良河长 ≥90% · 水域面积率 ≥5% · 幸福河湖 ≥14 · 水文旅 55 · 数字化 90% · AI 90%</text>
+<text x="628" y="268" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">任务：新改扩建提标 11 座水厂 · 9 座泵站 · 主干管 60+40 km · 三级分区计量 · 龙头水质监测</text>
+<text x="628" y="286" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#716b5f" text-anchor="start" font-weight="normal">4 月稿写更新老旧管网 160 km；10 月解读写 215 km（+55 km，+34.4%）。</text>
+<rect x="612" y="310" width="532" height="190" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628" y="330" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">五、2063 和 2810：上一回的尾数接上了</text>
+<text x="628" y="350" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="bold">优饮入户（约 / 实）</text>
+<rect x="628" y="357" width="193.5483870967742" height="12" fill="#e4dcc8" stroke="#24303a" stroke-width="0.7"/>
+<rect x="628" y="371" width="199.6451612903226" height="12" fill="#2f5d7a" stroke="#24303a" stroke-width="0.7"/>
+<text x="825.5483870967741" y="367" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="start" font-weight="normal">2000</text>
+<text x="835.6451612903226" y="381" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#2f5d7a" text-anchor="start" font-weight="bold">2063</text>
+<text x="942" y="374" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#2f5d7a" text-anchor="start" font-weight="normal">103.2%</text>
+<text x="628" y="390" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="bold">二次供水（约 / 实）</text>
+<rect x="628" y="397" width="280.64516129032256" height="12" fill="#e4dcc8" stroke="#24303a" stroke-width="0.7"/>
+<rect x="628" y="411" width="271.93548387096774" height="12" fill="#3f7a55" stroke="#24303a" stroke-width="0.7"/>
+<text x="912.6451612903226" y="407" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="start" font-weight="normal">2900</text>
+<text x="907.9354838709678" y="421" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#3f7a55" text-anchor="start" font-weight="bold">2810</text>
+<text x="942" y="414" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#3f7a55" text-anchor="start" font-weight="normal">96.9%</text>
+<text x="628" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="start" font-weight="normal">淡色 = 十四五规划「约」；实色 = 十四五实际（十五五征求意见稿）</text>
+<line x1="628" y1="446" x2="1128" y2="446" stroke="#c9c0aa" stroke-width="0.5"/>
+<text x="628" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal">204 + 318 = 522（2024、2025 两年入户）</text>
+<text x="628" y="478" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal">410 + 248 = 658（2024、2025 两年二供）</text>
+<text x="628" y="493" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="start" font-weight="normal">总账：15 座水厂改扩建 / 关停 10 座 · +213 万 m³/d · 深度 +620.2 万 · 22 泵站 · 323 km</text>
+<rect x="612" y="512" width="532" height="176" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628" y="532" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">六、本鱼的算术</text>
+<text x="628" y="552" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal">2021-04-12 → 2025-12-31</text>
+<text x="926" y="552" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="bold">1,724 天</text>
+<text x="628" y="573" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal">2023-04-10 → 2025-12-31</text>
+<text x="926" y="573" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="bold">996 天</text>
+<text x="628" y="594" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal">2025-12-31 → 2026-02-09</text>
+<text x="926" y="594" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#a5453a" text-anchor="start" font-weight="bold">40 天</text>
+<text x="628" y="615" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal">2025-12-31 → 2026-04-10 / 10-29</text>
+<text x="926" y="615" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f" text-anchor="start" font-weight="bold">100 天 / 302 天</text>
+<text x="628" y="636" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal">821 + 90 = 911  vs  891.2</text>
+<text x="926" y="636" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#a5453a" text-anchor="start" font-weight="bold">差 19.8 万 m³/d</text>
+<text x="628" y="657" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal">204+318=522 · 410+248=658</text>
+<text x="926" y="657" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#2f5d7a" text-anchor="start" font-weight="bold">两年尾数</text>
+<text x="628" y="680" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="start" font-weight="normal">十四五「直饮」6 次 → 十五五征求意见稿 0 次；2030 年写「均衡优质」。</text>
+<rect x="56" y="700" width="1088" height="44" rx="8" fill="#fbf8ee" stroke="#a5453a" stroke-width="1.4"/>
+<text x="70" y="717" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#a5453a" text-anchor="start" font-weight="normal">存疑：正式印发的「十五五」规划全文未拿到，只核了 2026-04 征求意见稿与 10-29 官方解读；2025 年直饮覆盖率无公开数字；</text>
+<text x="70" y="736" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#a5453a" text-anchor="start" font-weight="normal">2026-02-09 答复仍用「到 2025 年建成」旧口径；821+90 与 891.2 差 19.8 万；2021「2022-06 完成剩余」的剩余口径未对上。</text>
+<text x="1144" y="766" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-26 · 数据见正文出处</text>
+</svg>

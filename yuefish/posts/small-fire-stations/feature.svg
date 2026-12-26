@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="62" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">四百四十七座红房子，五分钟</text>
+<text x="56" y="88" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">深圳 119 调度 532 座 · 小型站 447 座（84%）· 2019 14:46 → 约 5 分钟 · DB4403/T 537—2024</text>
+<text x="1144" y="88" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#716b5f" text-anchor="end" font-weight="normal" font-style="normal">本鱼算的 · 2026-12-26</text>
+<line x1="56" y1="104" x2="1144" y2="104" stroke="#24303a" stroke-width="1.0"/>
+<g fill="none" stroke="#24303a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M 992 62 L 1048 38 L 1104 62" fill="none" stroke="#a5453a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1002" y="62" width="92" height="34" rx="0" fill="none" stroke="#24303a" stroke-width="1.3"/>
+<rect x="1012" y="70" width="30" height="26" rx="0" fill="none" stroke="#24303a" stroke-width="1.1"/>
+<rect x="1048" y="70" width="26" height="26" rx="0" fill="none" stroke="#24303a" stroke-width="1.1"/>
+<line x1="1061" y1="70" x2="1061" y2="96" stroke="#24303a" stroke-width="1.0"/>
+<line x1="1027" y1="70" x2="1027" y2="96" stroke="#716b5f" stroke-width="0.8"/>
+<rect x="1016" y="84" width="20" height="8" rx="1" fill="none" stroke="#2f5d7a" stroke-width="0.9"/>
+<circle cx="1020" cy="93" r="1.6" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<circle cx="1032" cy="93" r="1.6" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="1048" y="58" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a5453a" text-anchor="middle" font-weight="bold" font-style="normal">119</text>
+<path d="M 1112 70 Q 1126 58 1140 70 Q 1126 82 1112 70 Z" fill="none" stroke="#2f5d7a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1140 70 Q 1146 63 1152 66 M 1140 70 Q 1146 77 1152 74" fill="none" stroke="#2f5d7a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1120" cy="68" r="1.0" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+</g>
+<text x="1002" y="34" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">家门口的红房子</text>
+<rect x="56" y="120" width="536" height="166" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="56" y="296" width="536" height="190" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="56" y="496" width="536" height="192" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="612" y="120" width="532" height="166" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="612" y="296" width="532" height="190" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="612" y="496" width="532" height="192" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="140" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">一、1997—2024：5 分钟的 10,129 天</text>
+<line x1="84" y1="156" x2="84" y2="274" stroke="#716b5f" stroke-width="1.0"/>
+<circle cx="84" cy="157.0" r="2.3" fill="#a5453a" stroke="none" stroke-width="0"/>
+<text x="96" y="160.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">1997.02</text>
+<text x="172" y="160.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">深府〔1997〕15 号：接到报警 5 分钟内到责任区边沿</text>
+<circle cx="84" cy="173.5" r="2.3" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="96" y="176.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">2013</text>
+<text x="172" y="176.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">发展多种形式消防队伍，重点社区建专职分队</text>
+<circle cx="84" cy="190.0" r="2.3" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="96" y="193.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">2017</text>
+<text x="172" y="193.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">「小型消防站建设方案」列入公安重大行政决策</text>
+<circle cx="84" cy="206.5" r="2.3" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="96" y="209.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">2020</text>
+<text x="172" y="209.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">十三五末：96 城市站 + 385 社区小型站</text>
+<circle cx="84" cy="223.0" r="2.3" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="96" y="226.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">2023.05</text>
+<text x="172" y="226.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">小型站 424 座，全部统一管理、统一调度</text>
+<circle cx="84" cy="239.5" r="2.3" fill="#a5453a" stroke="none" stroke-width="0"/>
+<text x="96" y="242.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">2024.11.22</text>
+<text x="172" y="242.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">DB4403/T 537—2024 发布（12-01 实施）</text>
+<circle cx="84" cy="256.0" r="2.3" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="96" y="259.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">2026.11</text>
+<text x="172" y="259.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">市财政局：超 450 座小型站，6,200+ 微型站入调度</text>
+<text x="72" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">二、红房子怎么长（小型站，座）</text>
+<rect x="90" y="351.15" width="52" height="80.85" rx="2" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.2"/>
+<text x="116" y="346.15" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f5d7a" text-anchor="middle" font-weight="bold" font-style="normal">385</text>
+<text x="116" y="446" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">2020</text>
+<rect x="178" y="342.96000000000004" width="52" height="89.03999999999999" rx="2" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.2"/>
+<text x="204" y="337.96000000000004" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f5d7a" text-anchor="middle" font-weight="bold" font-style="normal">424</text>
+<text x="204" y="446" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">2023.05</text>
+<rect x="266" y="338.34000000000003" width="52" height="93.66" rx="2" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.2"/>
+<text x="292" y="333.34000000000003" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f5d7a" text-anchor="middle" font-weight="bold" font-style="normal">446</text>
+<text x="292" y="446" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">2024.04</text>
+<rect x="354" y="338.13" width="52" height="93.86999999999999" rx="2" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.2"/>
+<text x="380" y="333.13" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f5d7a" text-anchor="middle" font-weight="bold" font-style="normal">447</text>
+<text x="380" y="446" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">2024.12</text>
+<rect x="442" y="337.5" width="52" height="94.5" rx="2" fill="#a5453a" stroke="#a5453a" stroke-width="1.2"/>
+<text x="468" y="332.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#a5453a" text-anchor="middle" font-weight="bold" font-style="normal">超450</text>
+<text x="468" y="446" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">2026.11</text>
+<line x1="78" y1="432" x2="566" y2="432" stroke="#24303a" stroke-width="1.0"/>
+<text x="72" y="468" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">447 / 532 = 84.02% ｜ 446 + 82 = 528 ｜ 447 + 85 = 532</text>
+<text x="72" y="516" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">三、DB4403/T 537—2024：一类 / 二类</text>
+<text x="72" y="540" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="start" font-weight="bold" font-style="normal">指标</text>
+<text x="310" y="540" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">一类小型站</text>
+<text x="440" y="540" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">二类小型站</text>
+<line x1="72" y1="545" x2="560" y2="545" stroke="#716b5f" stroke-width="0.7"/>
+<text x="72" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">建筑面积 m²</text>
+<text x="310" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">650～1,000</text>
+<text x="440" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">500～650</text>
+<line x1="72" y1="564" x2="560" y2="564" stroke="#e2dccd" stroke-width="0.6"/>
+<text x="72" y="576" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">用地面积 m²</text>
+<text x="310" y="576" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">600～1,000</text>
+<text x="440" y="576" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">350～450</text>
+<line x1="72" y1="580" x2="560" y2="580" stroke="#e2dccd" stroke-width="0.6"/>
+<text x="72" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">车位数（个）</text>
+<text x="310" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">3</text>
+<text x="440" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2</text>
+<line x1="72" y1="596" x2="560" y2="596" stroke="#e2dccd" stroke-width="0.6"/>
+<text x="72" y="608" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">人员（名）</text>
+<text x="310" y="608" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">21～35</text>
+<text x="440" y="608" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">16～21</text>
+<line x1="72" y1="612" x2="560" y2="612" stroke="#e2dccd" stroke-width="0.6"/>
+<text x="72" y="624" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">水罐/泡沫车（辆）</text>
+<text x="310" y="624" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2</text>
+<text x="440" y="624" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2</text>
+<line x1="72" y1="628" x2="560" y2="628" stroke="#e2dccd" stroke-width="0.6"/>
+<text x="72" y="640" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">巡查摩托车（辆）</text>
+<text x="310" y="640" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">4</text>
+<text x="440" y="640" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2</text>
+<line x1="72" y1="644" x2="560" y2="644" stroke="#e2dccd" stroke-width="0.6"/>
+<text x="72" y="662" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">5 min 到辖区边缘 · 辖区一般 ≤2 km² · 新建应为一类</text>
+<text x="72" y="678" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">可租赁既有建筑 · 拆除先建后拆 · 城市站覆盖后可转型/取消</text>
+<text x="628" y="140" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">四、对不上的数</text>
+<rect x="628" y="150" width="96" height="17" rx="3" fill="none" stroke="#a5453a" stroke-width="0.9"/>
+<text x="676" y="162" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#a5453a" text-anchor="middle" font-weight="bold" font-style="normal">96 / 82 / 85</text>
+<text x="734" y="160" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">十三五 96 个城市站 → 2024.04 82 中心站 → 532−447=85</text>
+<rect x="628" y="181" width="96" height="17" rx="3" fill="none" stroke="#a5453a" stroke-width="0.9"/>
+<text x="676" y="193" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#a5453a" text-anchor="middle" font-weight="bold" font-style="normal">189 / 196 / 192</text>
+<text x="734" y="191" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2035 规划草案 189（新增 96）；96+96=192；另一规划 196</text>
+<rect x="628" y="212" width="96" height="17" rx="3" fill="none" stroke="#a5453a" stroke-width="0.9"/>
+<text x="676" y="224" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#a5453a" text-anchor="middle" font-weight="bold" font-style="normal">5 分钟 = 3 把尺</text>
+<text x="734" y="222" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">1997 到责任区边沿 · 标准到辖区边缘 · 稿子说平均到场</text>
+<rect x="628" y="243" width="96" height="17" rx="3" fill="none" stroke="#a5453a" stroke-width="0.9"/>
+<text x="676" y="255" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#a5453a" text-anchor="middle" font-weight="bold" font-style="normal">7,504 / 6,200+</text>
+<text x="734" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">十三五建成微型站 vs 2026 纳入 119 调度（口径不同）</text>
+<text x="628" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">五、火警到场平均用时</text>
+<line x1="696" y1="344" x2="696" y2="428" stroke="#716b5f" stroke-width="1.0"/>
+<text x="628" y="360" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">2019</text>
+<rect x="704" y="348" width="354" height="18" rx="2" fill="#f0d9d4" stroke="#a5453a" stroke-width="1.1"/>
+<rect x="704" y="348" width="354" height="18" rx="2" fill="#e8c4bc" stroke="#a5453a" stroke-width="1.1"/>
+<text x="1052" y="362" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#a5453a" text-anchor="end" font-weight="bold" font-style="normal">14 分 46 秒 = 886 秒</text>
+<text x="628" y="402" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">2024</text>
+<rect x="704" y="390" width="120.0" height="18" rx="2" fill="#cfe0e8" stroke="#2f5d7a" stroke-width="1.1"/>
+<text x="832.0" y="404" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">约 5 分钟 = 300 秒</text>
+<text x="628" y="450" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">少 586 秒 · 少了 66.1% · 约 2.95 倍</text>
+<text x="628" y="472" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">注：标准 5.2 量的是到「辖区边缘」，不是平均到场。</text>
+<text x="628" y="516" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">六、火灾事故（起，统计公报）</text>
+<rect x="650" y="555.1268219588612" width="62" height="90.87317804113881" rx="2" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.2"/>
+<text x="681" y="549.1268219588612" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f5d7a" text-anchor="middle" font-weight="bold" font-style="normal">6,671</text>
+<text x="681" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">2022</text>
+<text x="681" y="674" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="normal" font-style="normal">死 5 / 伤 20</text>
+<rect x="770" y="546.0" width="62" height="100.0" rx="2" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.2"/>
+<text x="801" y="540.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f5d7a" text-anchor="middle" font-weight="bold" font-style="normal">7,341</text>
+<text x="801" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">2023</text>
+<text x="801" y="674" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="normal" font-style="normal">死 0 / 伤 18</text>
+<rect x="890" y="547.7300095354856" width="62" height="98.26999046451438" rx="2" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.2"/>
+<text x="921" y="541.7300095354856" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f5d7a" text-anchor="middle" font-weight="bold" font-style="normal">7,214</text>
+<text x="921" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">2024</text>
+<text x="921" y="674" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="normal" font-style="normal">死 1 / 伤 48</text>
+<rect x="1010" y="570.9557281024383" width="62" height="75.04427189756164" rx="2" fill="#f0d9d4" stroke="#a5453a" stroke-width="1.2"/>
+<text x="1041" y="564.9557281024383" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#a5453a" text-anchor="middle" font-weight="bold" font-style="normal">5,509</text>
+<text x="1041" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">2025</text>
+<text x="1041" y="674" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="normal" font-style="normal">死 3 / 伤 45</text>
+<line x1="638" y1="646" x2="1118" y2="646" stroke="#24303a" stroke-width="1.0"/>
+<text x="628" y="682" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#3f7a55" text-anchor="start" font-weight="bold" font-style="normal">2025 比 2024 少 1,705 起（−23.6%）；2025 为初步统计数</text>
+<rect x="56" y="700" width="1144" height="744" rx="6" fill="#fbf1eb" stroke="#a5453a" stroke-width="1.2"/>
+<text x="72" y="720" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">存疑</text>
+<text x="112" y="720" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">① 2019 年 14:46 只见 2024 年稿子引用，未见当期原件　② 96→82/85、189/196/192 未见解释</text>
+<text x="112" y="736" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">③ 微型站 7,504「建成」vs 6,200+「纳入调度」口径不同　④ 447 到「超 450」的精确数与统计时点未公布</text>
+</svg>

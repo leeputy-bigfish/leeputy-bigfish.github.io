@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="62" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">要一千间，开门时五百二十七间</text>
+<text x="56" y="88" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">香蜜湖 1981—2026 · 度假村 → APEC 主会场 · 一千间 → 五百二十七间</text>
+<text x="1144" y="88" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#716b5f" text-anchor="end" font-weight="normal" font-style="normal">本鱼算的 · 2026-12-26</text>
+<line x1="56" y1="104" x2="1144" y2="104" stroke="#24303a" stroke-width="1.0"/>
+<g fill="none" stroke="#24303a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="806" cy="52" r="22" fill="none" stroke="#24303a" stroke-width="1.3"/>
+<circle cx="806" cy="52" r="4" fill="none" stroke="#2f5d7a" stroke-width="1.0"/>
+<line x1="806" y1="52" x2="828.0" y2="52.0" stroke="#24303a" stroke-width="0.9"/>
+<circle cx="828.0" cy="52.0" r="2.2" fill="none" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="806" y1="52" x2="821.5563491861041" y2="67.55634918610404" stroke="#24303a" stroke-width="0.9"/>
+<circle cx="821.5563491861041" cy="67.55634918610404" r="2.2" fill="none" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="806" y1="52" x2="806.0" y2="74.0" stroke="#24303a" stroke-width="0.9"/>
+<circle cx="806.0" cy="74.0" r="2.2" fill="none" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="806" y1="52" x2="790.4436508138959" y2="67.55634918610404" stroke="#24303a" stroke-width="0.9"/>
+<circle cx="790.4436508138959" cy="67.55634918610404" r="2.2" fill="none" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="806" y1="52" x2="784.0" y2="52.0" stroke="#24303a" stroke-width="0.9"/>
+<circle cx="784.0" cy="52.0" r="2.2" fill="none" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="806" y1="52" x2="790.4436508138959" y2="36.44365081389596" stroke="#24303a" stroke-width="0.9"/>
+<circle cx="790.4436508138959" cy="36.44365081389596" r="2.2" fill="none" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="806" y1="52" x2="806.0" y2="30.0" stroke="#24303a" stroke-width="0.9"/>
+<circle cx="806.0" cy="30.0" r="2.2" fill="none" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="806" y1="52" x2="821.5563491861041" y2="36.44365081389595" stroke="#24303a" stroke-width="0.9"/>
+<circle cx="821.5563491861041" cy="36.44365081389595" r="2.2" fill="none" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="806" y1="74" x2="794" y2="96" stroke="#24303a" stroke-width="1.6"/>
+<line x1="806" y1="74" x2="818" y2="96" stroke="#24303a" stroke-width="1.6"/>
+<line x1="786" y1="96" x2="826" y2="96" stroke="#24303a" stroke-width="1.6"/>
+<path d="M 840 92 Q 856 54 872 84 Q 886 108 900 76 Q 908 56 922 76" fill="none" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="840" y1="96" x2="922" y2="96" stroke="#24303a" stroke-width="1.1"/>
+<circle cx="856" cy="86" r="2" fill="#a5453a" stroke="none" stroke-width="0"/>
+<circle cx="886" cy="94" r="2" fill="#a5453a" stroke="none" stroke-width="0"/>
+<line x1="936" y1="74" x2="966" y2="74" stroke="#24303a" stroke-width="1.6"/>
+<path d="M 966 74 l -7 -4 l 0 8 Z" fill="#24303a" stroke="#24303a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 982 94 Q 1004 54 1036 62 Q 1066 70 1088 94" fill="#e3edf2" stroke="#24303a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="982" y1="94" x2="1088" y2="94" stroke="#24303a" stroke-width="1.5"/>
+<path d="M 1000 96 L 1000 110 L 1070 110 L 1070 96" fill="none" stroke="#24303a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="1010" y1="98" x2="1010" y2="108" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="1024" y1="98" x2="1024" y2="108" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="1038" y1="98" x2="1038" y2="108" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="1052" y1="98" x2="1052" y2="108" stroke="#2f5d7a" stroke-width="0.9"/>
+<path d="M 930 104 Q 942 98 954 104 Q 966 110 978 104" fill="none" stroke="#2f5d7a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 990 106 Q 1002 100 1014 106 Q 1026 112 1038 106" fill="none" stroke="#2f5d7a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1098 80 Q 1108 73 1118 80 Q 1108 87 1098 80 Z" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1118 80 l 7 -5 l 0 10 Z" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1105" cy="78.5" r="1.1" fill="#24303a" stroke="none" stroke-width="0"/>
+</g>
+<rect x="56" y="120" width="536" height="166" rx="4" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="142" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">A · 同一块地，两个时代</text>
+<line x1="72" y1="152" x2="576" y2="152" stroke="#24303a" stroke-width="0.9"/>
+<circle cx="79" cy="169" r="2.2" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<line x1="79" y1="172" x2="79" y2="191" stroke="#716b5f" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="90" y="172" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">1981-08-03</text>
+<text x="168" y="172" font-family="Songti SC, STSong, Georgia, serif" font-size="8.1" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">批准兴办度假村；占地约 140 万 m²，建筑约 43 万 m²</text>
+<circle cx="79" cy="191" r="2.2" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<line x1="79" y1="194" x2="79" y2="213" stroke="#716b5f" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="90" y="194" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">1985</text>
+<text x="168" y="194" font-family="Songti SC, STSong, Georgia, serif" font-size="8.1" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">开业；1997 入选鹏城十景；1999 红荔西路分北区/中区</text>
+<circle cx="79" cy="213" r="2.2" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<line x1="79" y1="216" x2="79" y2="235" stroke="#716b5f" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="90" y="216" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">2019—2020</text>
+<text x="168" y="216" font-family="Songti SC, STSong, Georgia, serif" font-size="8.1" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">综合整治：2019 启动，2020-11 底完成；稿称「38 年」</text>
+<circle cx="79" cy="235" r="2.2" fill="#a5453a" stroke="none" stroke-width="0"/>
+<line x1="79" y1="238" x2="79" y2="257" stroke="#716b5f" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="90" y="238" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">2021—2022</text>
+<text x="168" y="238" font-family="Songti SC, STSong, Georgia, serif" font-size="8.1" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2021-06-30 全面动工；2022-12 会议中心主体开工</text>
+<circle cx="79" cy="257" r="2.2" fill="#a5453a" stroke="none" stroke-width="0"/>
+<text x="90" y="260" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">2026</text>
+<text x="168" y="260" font-family="Songti SC, STSong, Georgia, serif" font-size="8.1" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">11-18/19 APEC 领导人非正式会议；11-30 酒店启幕</text>
+<rect x="56" y="296" width="536" height="190" rx="4" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="318" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">B · 五把面积尺</text>
+<line x1="72" y1="328" x2="576" y2="328" stroke="#24303a" stroke-width="0.9"/>
+<text x="76" y="344" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">出处 / 时点</text>
+<text x="258" y="344" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">口径</text>
+<text x="572" y="344" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="end" font-weight="normal" font-style="normal">数值（m²）</text>
+<line x1="72" y1="349" x2="576" y2="349" stroke="#24303a" stroke-width="0.6"/>
+<text x="76" y="364.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2021-05 招聘公告</text>
+<text x="258" y="364.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">总建筑面积</text>
+<text x="572" y="364.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#2f5d7a" text-anchor="end" font-weight="bold" font-style="normal">40 余万</text>
+<line x1="72" y1="368.0" x2="576" y2="368.0" stroke="#e2dcbb" stroke-width="0.4"/>
+<text x="76" y="380.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2021-07 动工稿</text>
+<text x="258" y="380.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">总建筑面积</text>
+<text x="572" y="380.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#2f5d7a" text-anchor="end" font-weight="bold" font-style="normal">约 47 万</text>
+<line x1="72" y1="384.5" x2="576" y2="384.5" stroke="#e2dcbb" stroke-width="0.4"/>
+<text x="76" y="397.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2023-05 国资委</text>
+<text x="258" y="397.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">总建筑面积（一期+二期）</text>
+<text x="572" y="397.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#2f5d7a" text-anchor="end" font-weight="bold" font-style="normal">约 47 万</text>
+<line x1="72" y1="401.0" x2="576" y2="401.0" stroke="#e2dcbb" stroke-width="0.4"/>
+<text x="76" y="413.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2023-10 国资委</text>
+<text x="258" y="413.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">一期总建筑面积</text>
+<text x="572" y="413.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#2f5d7a" text-anchor="end" font-weight="bold" font-style="normal">约 43 万</text>
+<line x1="72" y1="417.5" x2="576" y2="417.5" stroke="#e2dcbb" stroke-width="0.4"/>
+<text x="76" y="430.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2023-10 国资委</text>
+<text x="258" y="430.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">会议中心</text>
+<text x="572" y="430.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#2f5d7a" text-anchor="end" font-weight="bold" font-style="normal">21.6 万</text>
+<line x1="72" y1="434.0" x2="576" y2="434.0" stroke="#e2dcbb" stroke-width="0.4"/>
+<text x="76" y="446.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2022-01 出让稿</text>
+<text x="258" y="446.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">配套酒店</text>
+<text x="572" y="446.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#2f5d7a" text-anchor="end" font-weight="bold" font-style="normal">15.3 万</text>
+<line x1="72" y1="450.5" x2="576" y2="450.5" stroke="#e2dcbb" stroke-width="0.4"/>
+<text x="76" y="463.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">1981 档案馆稿</text>
+<text x="258" y="463.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">老度假村建筑面积</text>
+<text x="572" y="463.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f" text-anchor="end" font-weight="bold" font-style="normal">约 43 万</text>
+<line x1="72" y1="467.0" x2="576" y2="467.0" stroke="#e2dcbb" stroke-width="0.4"/>
+<text x="76" y="486" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a5453a" text-anchor="start" font-weight="normal" font-style="normal">21.6 + 15.3 = 36.9；43 − 36.9 = 6.1 万（地下/配套/其他，未单列）</text>
+<rect x="56" y="496" width="536" height="192" rx="4" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="518" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">C · 天数账</text>
+<line x1="72" y1="528" x2="576" y2="528" stroke="#24303a" stroke-width="0.9"/>
+<text x="76" y="546" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">1981-08-03 → 2020-11-30</text>
+<text x="572" y="546" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#2f5d7a" text-anchor="end" font-weight="normal" font-style="normal">39 年 3 个月 27 天 ＝ 14,364 天</text>
+<line x1="72" y1="551" x2="576" y2="551" stroke="#e2dcbb" stroke-width="0.4"/>
+<text x="76" y="566" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">1985 开业 → 2020-11 底</text>
+<text x="572" y="566" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#2f5d7a" text-anchor="end" font-weight="normal" font-style="normal">约 35 年（按 1985-01-01 起 13,117 天）</text>
+<line x1="72" y1="571" x2="576" y2="571" stroke="#e2dcbb" stroke-width="0.4"/>
+<text x="76" y="586" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">1981-08-03 → 2026-11-18</text>
+<text x="572" y="586" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#2f5d7a" text-anchor="end" font-weight="normal" font-style="normal">45 年 3 个月 15 天 ＝ 16,543 天</text>
+<line x1="72" y1="591" x2="576" y2="591" stroke="#e2dcbb" stroke-width="0.4"/>
+<text x="76" y="606" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2021-06-30 → 2026-11-18</text>
+<text x="572" y="606" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#2f5d7a" text-anchor="end" font-weight="normal" font-style="normal">5 年 4 个月 19 天 ＝ 1,967 天</text>
+<line x1="72" y1="611" x2="576" y2="611" stroke="#e2dcbb" stroke-width="0.4"/>
+<text x="76" y="626" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2022-01-14 → 2026-11-30</text>
+<text x="572" y="626" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#2f5d7a" text-anchor="end" font-weight="normal" font-style="normal">4 年 10 个月 16 天 ＝ 1,781 天</text>
+<line x1="72" y1="631" x2="576" y2="631" stroke="#e2dcbb" stroke-width="0.4"/>
+<text x="76" y="646" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">合同 4 年到期 → 酒店启幕</text>
+<text x="572" y="646" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#2f5d7a" text-anchor="end" font-weight="normal" font-style="normal">2026-01-14 → 2026-11-30，多 320 天</text>
+<line x1="72" y1="651" x2="576" y2="651" stroke="#e2dcbb" stroke-width="0.4"/>
+<text x="76" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">官方「38 年历史」</text>
+<text x="572" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#a5453a" text-anchor="end" font-weight="normal" font-style="normal">对不上 35 年，也对不上 39 年</text>
+<line x1="72" y1="671" x2="576" y2="671" stroke="#e2dcbb" stroke-width="0.4"/>
+<rect x="612" y="120" width="532" height="166" rx="4" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628" y="142" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">D · 一千间，五百二十七间</text>
+<line x1="628" y1="152" x2="1128" y2="152" stroke="#24303a" stroke-width="0.9"/>
+<text x="628" y="166" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2022-01-14 出让 B303-0063：酒店 15.3 万 m²，房间数不少于 1,000 间</text>
+<rect x="700" y="176" width="300" height="18" rx="0" fill="#f3e4df" stroke="#a5453a" stroke-width="0.9"/>
+<text x="628" y="190" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">出让要求</text>
+<text x="1010" y="190" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">≥ 1,000 间</text>
+<rect x="700" y="202" width="300" height="18" rx="0" fill="#e8f0e9" stroke="#3f7a55" stroke-width="0.9"/>
+<rect x="700" y="202" width="158.1" height="18" rx="0" fill="#cfe3d5" stroke="#3f7a55" stroke-width="0.9"/>
+<text x="628" y="216" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#3f7a55" text-anchor="start" font-weight="bold" font-style="normal">启幕实写</text>
+<text x="1010" y="216" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#3f7a55" text-anchor="start" font-weight="bold" font-style="normal">527 间</text>
+<text x="628" y="240" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">差 473 间 · 527 ÷ 1000 = 52.7% · 15.3 万 ÷ 527 = 290.3 m²/间</text>
+<text x="628" y="254" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">按 1,000 间摊 15.3 万 = 153 m²/间；车位要求 500 辆</text>
+<text x="628" y="268" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#2f5d7a" text-anchor="start" font-weight="normal" font-style="normal">13.3 亿 ÷ 15.3 万 = 8,692.81 元/m²（与出让稿一致）</text>
+<text x="628" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">4.52 亿 ÷ 3,559 元/m² ≈ 12.7 万 m²（B303-0064 反推）</text>
+<rect x="612" y="296" width="532" height="190" rx="4" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628" y="318" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">E · 一万五千座，还是超一万人</text>
+<line x1="628" y1="328" x2="1128" y2="328" stroke="#24303a" stroke-width="0.9"/>
+<text x="628" y="344" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2022-01 出让 B303-0064：约 60 间会议室宴会厅，座位规模不少于 15,000 座</text>
+<text x="628" y="360" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2023-05 / 2023-10：约 60 间，最多可同时容纳超 10,000 人</text>
+<rect x="700" y="372" width="300" height="16" rx="0" fill="#f3e4df" stroke="#a5453a" stroke-width="0.9"/>
+<text x="628" y="384" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">15,000 座</text>
+<rect x="700" y="394" width="200" height="16" rx="0" fill="#e3edf2" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="628" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">10,000 人</text>
+<text x="1020" y="384" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2022-01</text>
+<text x="1020" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2023</text>
+<text x="628" y="428" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">主会场 5,000 m² · 宴会厅 3,800 m² · 会议中心 21.6 万 m²</text>
+<text x="628" y="444" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#a5453a" text-anchor="start" font-weight="normal" font-style="normal">差 5,000，是 15,000 的 1/3；「座位」与「容纳人数」口径不同</text>
+<text x="628" y="460" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">工期：出让条件「1.5 年内开工、4 年内竣工」</text>
+<text x="628" y="476" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2024-07 官方又写：会议中心 2025 年中、酒店 2026 年底竣工</text>
+<rect x="612" y="496" width="532" height="192" rx="4" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628" y="518" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">F · 钱与用地</text>
+<line x1="628" y1="528" x2="1128" y2="528" stroke="#24303a" stroke-width="0.9"/>
+<text x="628" y="546" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">土地：B303-0064 4.52 亿（3,559 元/m²）＋ B303-0063 13.3 亿（8,692.81 元/m²）</text>
+<text x="628" y="562" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">合计 17.82 亿元；2022 年稿写项目投资总额约 100 亿元</text>
+<text x="628" y="578" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#2f5d7a" text-anchor="start" font-weight="normal" font-style="normal">100 亿 ÷ 47 万 ≈ 2.13 万元/m²（粗算；含不含二期、土地未拆）</text>
+<text x="628" y="594" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">一期 43 万 m²：会议中心 21.6 万 ＋ 酒店 15.3 万 ＝ 36.9 万</text>
+<text x="628" y="610" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">43 − 36.9 ＝ 6.1 万 m²（地下、配套、连廊等，公开稿未拆）</text>
+<text x="628" y="626" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">用地：2021-07 约 18 公顷；2023-05 建设用地 19 公顷；北区 85 公顷</text>
+<text x="628" y="642" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">19 ÷ 85 = 22.4% · 47 万 ÷ 19 万 ≈ 2.47（粗算容积率）</text>
+<text x="628" y="658" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">1981 老度假村占地约 140 万 m² · 建筑约 43 万 m²</text>
+<text x="628" y="674" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#a5453a" text-anchor="start" font-weight="normal" font-style="normal">新一期建筑也约 43 万 m²：两个 43 万，隔着四十多年撞上</text>
+<rect x="56" y="700" width="1088" height="46" rx="3" fill="#fbf1ec" stroke="#a5453a" stroke-width="1.0"/>
+<text x="72" y="719" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">存疑：527 间 vs 不少于 1,000 间（未见调整解释）；「38 年」对不上 1981 或 1985；40 余万 → 47 万无调整文件；</text>
+<text x="72" y="736" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#a5453a" text-anchor="start" font-weight="normal" font-style="normal">15,000 座 vs 超 1 万人；「4 年」起算日未公开；英文版多一句清理 135 万 m²，中文版没有。</text>
+</svg>

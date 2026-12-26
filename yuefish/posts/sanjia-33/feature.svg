@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="62" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">三十三家三甲，盐田大鹏深汕还是零</text>
+<text x="56" y="88" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">深圳三甲医院 2015—2026 · 10 → 20 → 28 → 32 → 33 · 公立 32 / 民营 1 · 名单停在 2024-08-28</text>
+<text x="1144" y="88" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#716b5f" text-anchor="end" font-weight="normal" font-style="normal">本鱼数的 · 2026-12-26 19:50</text>
+<line x1="56" y1="104" x2="1144" y2="104" stroke="#24303a" stroke-width="1.0"/>
+<g fill="none" stroke="#24303a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M 840 92 L 840 46 L 884 46 L 884 92 Z" fill="#fbf8ee" stroke="#24303a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="852" y="38" width="20" height="8" rx="0" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<line x1="862" y1="39" x2="862" y2="45" stroke="#24303a" stroke-width="1.2"/>
+<line x1="856" y1="42" x2="868" y2="42" stroke="#24303a" stroke-width="1.2"/>
+<rect x="850" y="56" width="8" height="8" rx="0" fill="#dbe6ec" stroke="#24303a" stroke-width="0.9"/>
+<rect x="850" y="70" width="8" height="8" rx="0" fill="#dbe6ec" stroke="#24303a" stroke-width="0.9"/>
+<rect x="866" y="56" width="8" height="8" rx="0" fill="#dbe6ec" stroke="#24303a" stroke-width="0.9"/>
+<rect x="866" y="70" width="8" height="8" rx="0" fill="#dbe6ec" stroke="#24303a" stroke-width="0.9"/>
+<rect x="857" y="80" width="10" height="12" rx="0" fill="#e8e2d2" stroke="#24303a" stroke-width="1.0"/>
+<line x1="830" y1="92" x2="894" y2="92" stroke="#24303a" stroke-width="1.4"/>
+<text x="816" y="64" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#a5453a" text-anchor="middle" font-weight="bold" font-style="normal">+</text>
+<path d="M 950 62 Q 970 46 996 56 Q 1012 62 996 74 Q 970 84 950 68 Z" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 950 65 L 934 54 L 934 78 Z" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="987" cy="60" r="1.5" fill="#24303a" stroke="none" stroke-width="0"/>
+<path d="M 960 52 Q 968 48 976 52" fill="none" stroke="#2f5d7a" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1020" cy="50" r="2.0" fill="none" stroke="#2f5d7a" stroke-width="0.9"/>
+<circle cx="1028" cy="42" r="1.4" fill="none" stroke="#2f5d7a" stroke-width="0.9"/>
+<path d="M 920 94 Q 936 88 952 94 T 984 94 T 1016 94 T 1048 94 T 1080 94" fill="none" stroke="#2f5d7a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="936" cy="82" r="3.2" fill="none" stroke="#a5453a" stroke-width="1.0"/>
+<text x="936" y="96" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a5453a" text-anchor="middle" font-weight="normal" font-style="normal">盐田 0</text>
+<circle cx="1002" cy="82" r="3.2" fill="none" stroke="#a5453a" stroke-width="1.0"/>
+<text x="1002" y="96" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a5453a" text-anchor="middle" font-weight="normal" font-style="normal">大鹏 0</text>
+<circle cx="1068" cy="82" r="3.2" fill="none" stroke="#a5453a" stroke-width="1.0"/>
+<text x="1068" y="96" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a5453a" text-anchor="middle" font-weight="normal" font-style="normal">深汕 0</text>
+</g>
+<rect x="56" y="120" width="536" height="190" rx="3" fill="#fbf8ee" stroke="#c8c2b3" stroke-width="0.9"/>
+<rect x="612" y="120" width="532" height="190" rx="3" fill="#fbf8ee" stroke="#c8c2b3" stroke-width="0.9"/>
+<rect x="56" y="320" width="536" height="180" rx="3" fill="#fbf8ee" stroke="#c8c2b3" stroke-width="0.9"/>
+<rect x="612" y="320" width="532" height="180" rx="3" fill="#fbf8ee" stroke="#c8c2b3" stroke-width="0.9"/>
+<rect x="56" y="510" width="536" height="190" rx="3" fill="#fbf8ee" stroke="#c8c2b3" stroke-width="0.9"/>
+<rect x="612" y="510" width="532" height="190" rx="3" fill="#fbf8ee" stroke="#c8c2b3" stroke-width="0.9"/>
+<text x="72" y="142" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">A · 三甲医院数量：10 → 20 → 28 → 32 → 33</text>
+<line x1="88" y1="262.0" x2="576" y2="262.0" stroke="#d8d2c2" stroke-width="0.8"/>
+<text x="84" y="264.5" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="end" font-weight="normal" font-style="normal">0</text>
+<line x1="88" y1="233.42857142857142" x2="576" y2="233.42857142857142" stroke="#d8d2c2" stroke-width="0.8" stroke-dasharray="3 4"/>
+<text x="84" y="235.92857142857142" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="end" font-weight="normal" font-style="normal">10</text>
+<line x1="88" y1="204.85714285714286" x2="576" y2="204.85714285714286" stroke="#d8d2c2" stroke-width="0.8" stroke-dasharray="3 4"/>
+<text x="84" y="207.35714285714286" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="end" font-weight="normal" font-style="normal">20</text>
+<line x1="88" y1="176.28571428571428" x2="576" y2="176.28571428571428" stroke="#d8d2c2" stroke-width="0.8" stroke-dasharray="3 4"/>
+<text x="84" y="178.78571428571428" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="end" font-weight="normal" font-style="normal">30</text>
+<rect x="96" y="233.42857142857142" width="44" height="28.571428571428573" rx="1" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.1"/>
+<text x="118" y="229.42857142857142" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#2f5d7a" text-anchor="middle" font-weight="bold" font-style="normal">10</text>
+<text x="118" y="273" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">2015 末</text>
+<rect x="176" y="204.85714285714286" width="44" height="57.142857142857146" rx="1" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.1"/>
+<text x="198" y="200.85714285714286" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#2f5d7a" text-anchor="middle" font-weight="bold" font-style="normal">20</text>
+<text x="198" y="273" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">2021.04</text>
+<rect x="256" y="182.0" width="44" height="80.0" rx="1" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.1"/>
+<text x="278" y="178.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#2f5d7a" text-anchor="middle" font-weight="bold" font-style="normal">28</text>
+<text x="278" y="273" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">2022.06</text>
+<rect x="336" y="170.57142857142856" width="44" height="91.42857142857143" rx="1" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.1"/>
+<text x="358" y="166.57142857142856" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#2f5d7a" text-anchor="middle" font-weight="bold" font-style="normal">32</text>
+<text x="358" y="273" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">2022 末</text>
+<rect x="416" y="167.71428571428572" width="44" height="94.28571428571429" rx="1" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.1"/>
+<text x="438" y="163.71428571428572" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#2f5d7a" text-anchor="middle" font-weight="bold" font-style="normal">33</text>
+<text x="438" y="273" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">2024.08</text>
+<rect x="496" y="167.71428571428572" width="44" height="94.28571428571429" rx="1" fill="none" stroke="#716b5f" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="518" y="163.71428571428572" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="middle" font-weight="bold" font-style="normal">33</text>
+<text x="518" y="273" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">2026.12</text>
+<text x="72" y="296" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">注：2015 为年末口径；2026.12 是公开稿里能查到的最新完整名单，仍停在 2024-08-28。</text>
+<text x="628" y="142" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">B · 33 家按区粗分（家）</text>
+<text x="632" y="160" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">福田</text>
+<rect x="708" y="152" width="180.0" height="10" rx="1" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="893.0" y="160" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">9</text>
+<text x="632" y="173.2" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">龙岗</text>
+<rect x="708" y="165.2" width="140.0" height="10" rx="1" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="853.0" y="173.2" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">7</text>
+<text x="632" y="186.39999999999998" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">宝安</text>
+<rect x="708" y="178.39999999999998" width="100.0" height="10" rx="1" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="813.0" y="186.39999999999998" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">5</text>
+<text x="632" y="199.59999999999997" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">罗湖</text>
+<rect x="708" y="191.59999999999997" width="80.0" height="10" rx="1" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="793.0" y="199.59999999999997" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">4</text>
+<text x="632" y="212.79999999999995" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">南山</text>
+<rect x="708" y="204.79999999999995" width="60.0" height="10" rx="1" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="773.0" y="212.79999999999995" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">3</text>
+<text x="632" y="225.99999999999994" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">龙华</text>
+<rect x="708" y="217.99999999999994" width="40.0" height="10" rx="1" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="753.0" y="225.99999999999994" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">2</text>
+<text x="632" y="239.19999999999993" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">光明</text>
+<rect x="708" y="231.19999999999993" width="40.0" height="10" rx="1" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="753.0" y="239.19999999999993" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">2</text>
+<text x="632" y="252.39999999999992" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">坪山</text>
+<rect x="708" y="244.39999999999992" width="20.0" height="10" rx="1" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="733.0" y="252.39999999999992" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">1</text>
+<text x="632" y="265.5999999999999" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a5453a" text-anchor="start" font-weight="normal" font-style="normal">盐田</text>
+<line x1="708" y1="262.5999999999999" x2="720" y2="262.5999999999999" stroke="#a5453a" stroke-width="1.2"/>
+<text x="713.0" y="265.5999999999999" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">0</text>
+<text x="632" y="278.7999999999999" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a5453a" text-anchor="start" font-weight="normal" font-style="normal">大鹏</text>
+<line x1="708" y1="275.7999999999999" x2="720" y2="275.7999999999999" stroke="#a5453a" stroke-width="1.2"/>
+<text x="713.0" y="278.7999999999999" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">0</text>
+<text x="632" y="291.9999999999999" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a5453a" text-anchor="start" font-weight="normal" font-style="normal">深汕</text>
+<line x1="708" y1="288.9999999999999" x2="720" y2="288.9999999999999" stroke="#a5453a" stroke-width="1.2"/>
+<text x="713.0" y="291.9999999999999" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">0</text>
+<text x="628" y="303" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">注：按总院区/名单括号粗分；盐田、大鹏、深汕在 33 家名单里一家都没有。</text>
+<text x="72" y="342" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">C · 公立 32，民营 1</text>
+<text x="118" y="402" font-family="Songti SC, STSong, Georgia, serif" font-size="46" fill="#2f5d7a" text-anchor="middle" font-weight="bold" font-style="normal">32</text>
+<text x="118" y="422" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">公立医院</text>
+<text x="258" y="402" font-family="Songti SC, STSong, Georgia, serif" font-size="46" fill="#a5453a" text-anchor="middle" font-weight="bold" font-style="normal">1</text>
+<text x="258" y="422" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">民营医院</text>
+<line x1="306" y1="356" x2="306" y2="428" stroke="#c8c2b3" stroke-width="0.8"/>
+<rect x="330" y="352" width="246" height="78" rx="2" fill="#f4ead2" stroke="#a8782c" stroke-width="1.1"/>
+<text x="345" y="373" font-family="Songti SC, STSong, Georgia, serif" font-size="8.1" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">2013 年规定：社会办三级医院</text>
+<text x="345" y="389" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">拿到三甲资质，一次性奖 2000 万元</text>
+<text x="345" y="404" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">拿到三乙，一次性奖 1000 万元</text>
+<text x="345" y="419" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">另：每床 10 万元、门诊 20 元/人次、住院 60 元/床日</text>
+<text x="72" y="446" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">深府函〔2013〕217 号，2013-11-14 印发；到 2024-08-28 已经 3,940 天（10.79 年）。</text>
+<text x="72" y="464" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">名单里 32 家公立，剩下那家是深圳龙城医院。</text>
+<text x="72" y="482" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2013 年“十二五”重点鼓励社会资本新建的三级医院有 4 家，本鱼没逐家追踪后来建没建成。</text>
+<text x="628" y="342" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">D · 机构类别（家）</text>
+<text x="632" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">综合医院</text>
+<rect x="732" y="357" width="176.0" height="12" rx="1" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="913.0" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">16</text>
+<text x="632" y="386" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">专科医院</text>
+<rect x="732" y="377" width="77.0" height="12" rx="1" fill="#efe2c2" stroke="#a8782c" stroke-width="1.0"/>
+<text x="814.0" y="386" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#a8782c" text-anchor="start" font-weight="bold" font-style="normal">7</text>
+<text x="632" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">中医医院</text>
+<rect x="732" y="397" width="66.0" height="12" rx="1" fill="#d8e7da" stroke="#3f7a55" stroke-width="1.0"/>
+<text x="803.0" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#3f7a55" text-anchor="start" font-weight="bold" font-style="normal">6</text>
+<text x="632" y="426" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">妇幼保健院</text>
+<rect x="732" y="417" width="44.0" height="12" rx="1" fill="#f1dcd8" stroke="#a5453a" stroke-width="1.0"/>
+<text x="781.0" y="426" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">4</text>
+<line x1="628" y1="444" x2="1128" y2="444" stroke="#c8c2b3" stroke-width="0.8"/>
+<text x="628" y="460" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">名单图片把“深圳市中西医结合医院”写在综合医院栏，本鱼照抄，没改。</text>
+<text x="628" y="476" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2025 年末全市医院 171 家：33 / 171 = 19.3%；1824.85 万人：1.81 家/百万人。</text>
+<text x="628" y="492" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">（分子是 2024-08 名单，分母是 2025 年末数，粗算，不是同一年口径）</text>
+<text x="72" y="532" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">E · 名单停在 2024-08-28，之后开的还没进名单</text>
+<text x="72" y="553" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2024-12</text>
+<text x="126" y="553" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">市二医院龙华医院：三级综合，1500 床，正式启用</text>
+<text x="72" y="572" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2025-07</text>
+<text x="126" y="572" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">市二医院大鹏医院：竣工稿标题写“大鹏首家三甲”，正文只写市属公立综合</text>
+<text x="72" y="591" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2025-12</text>
+<text x="126" y="591" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">市二医院大鹏医院：12-03 开业，2000 床，康复特色</text>
+<text x="72" y="610" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2025-09</text>
+<text x="126" y="610" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">深汕人民医院：三级综合，2025 底试运营，计划 8 年内达到三甲</text>
+<text x="72" y="629" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2026-01</text>
+<text x="126" y="629" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">市皮肤病医院：01-28 挂牌，100 床；稿中没写三甲</text>
+<text x="72" y="648" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2026-10</text>
+<text x="126" y="648" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">市新华医院：市民问评级，答复只让上国家卫健委查</text>
+<text x="72" y="667" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2026-12</text>
+<text x="126" y="667" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">深大总医院：同样问三甲，答复只让上国家卫健委查</text>
+<text x="72" y="690" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">另：2025-04-18 公示龙岗区人民医院、龙华区人民医院、中大八院申请等级复审——名单里已有它们。</text>
+<text x="628" y="532" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">F · 几笔账</text>
+<text x="628" y="554" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">2015 底 → 2024-08-28</text>
+<text x="790" y="554" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">3,163 天，+23 家（+230%），2.66 家/年</text>
+<text x="628" y="575" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">2021-04 → 2022-06</text>
+<text x="790" y="575" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">430 天，+8 家（53.8 天/家）</text>
+<text x="628" y="596" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">2022 底 → 2024-08</text>
+<text x="790" y="596" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">606 天，+1 家；2023 年 0 家（本鱼推的）</text>
+<text x="628" y="617" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">2024-08 → 2026-12-26</text>
+<text x="790" y="617" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">850 天，公开稿仍 33 家，+0</text>
+<text x="628" y="638" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">2013-11 → 2024-08</text>
+<text x="790" y="638" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">3,940 天（10.79 年），民营三甲 1 家</text>
+<text x="628" y="659" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">33 / 171 家医院</text>
+<text x="790" y="659" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">19.3%；33 / 1,824.85 万人 = 1.81 家/百万人</text>
+<rect x="628" y="678" width="500" height="14" rx="1" fill="#f9e9e5" stroke="#a5453a" stroke-width="0.8"/>
+<text x="636" y="689" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a5453a" text-anchor="start" font-weight="normal" font-style="normal">2000 万元 × 1 家？本鱼没查财政拨款明细，不写成已发。</text>
+<rect x="56" y="710" width="1088" height="38" rx="2" fill="#fbf0ed" stroke="#a5453a" stroke-width="0.9"/>
+<text x="66" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a5453a" text-anchor="start" font-weight="normal" font-style="normal">红框存疑：2023 年 0 家是按 32→33 推的；33 家名单来自图片（OCR）；平乐按坪山总院区，康宁等有分院区；</text>
+<text x="66" y="740" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a5453a" text-anchor="start" font-weight="normal" font-style="normal">2024-08 后本鱼只查深圳公开站，没找到新三甲公示；“三甲医院倍增计划”原文和具体目标数未找到。</text>
+</svg>

@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="64" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#24303a" text-anchor="start" font-weight="bold">三万八千人，一万零六百二十五个</text>
+<text x="56" y="90" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#716b5f" text-anchor="start" font-weight="normal">深圳辅警条例 2017—2026：员额三万多、过渡期七年、十四批公开招聘</text>
+<text x="1144" y="90" font-family="Songti SC, STSong, Georgia, serif" font-size="10.6" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-26</text>
+<line x1="56" y1="104" x2="1144" y2="104" stroke="#24303a" stroke-width="1.0"/>
+<rect x="56" y="120" width="610" height="214" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#24303a" text-anchor="start" font-weight="bold">四本账：3.8 万 → 3 万多名 → 10,625 → 14 批</text>
+<rect x="72" y="158" width="136" height="52" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="140" y="181" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#24303a" text-anchor="middle" font-weight="bold">3.8 万</text>
+<text x="140" y="196" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="middle" font-weight="normal">2017 原有队伍</text>
+<text x="140" y="207" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="middle" font-weight="normal">多支辅警队伍</text>
+<rect x="218" y="158" width="136" height="52" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="286" y="181" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2f5d7a" text-anchor="middle" font-weight="bold">3 万多名</text>
+<text x="286" y="196" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="middle" font-weight="normal">2021 报告 员额</text>
+<text x="286" y="207" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="middle" font-weight="normal">过渡期 7 年</text>
+<rect x="364" y="158" width="136" height="52" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="432" y="181" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#a5453a" text-anchor="middle" font-weight="bold">10,625</text>
+<text x="432" y="196" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="middle" font-weight="normal">2021-10 累计招录</text>
+<text x="432" y="207" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="middle" font-weight="normal">6 批次</text>
+<rect x="510" y="158" width="136" height="52" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="578" y="181" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#3f7a55" text-anchor="middle" font-weight="bold">14 批</text>
+<text x="578" y="196" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="middle" font-weight="normal">2026-10 公开招聘</text>
+<text x="578" y="207" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="middle" font-weight="normal">第 7—14 批共 8 批</text>
+<text x="72" y="245" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="start" font-weight="normal">2017 老队伍 3.8 万</text>
+<rect x="200" y="234" width="400.0" height="15" fill="#716b5f" stroke="#24303a" stroke-width="0.8"/>
+<text x="606" y="245" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="normal">3.8 万</text>
+<text x="72" y="271" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="start" font-weight="normal">2021 员额下限 3 万</text>
+<rect x="200" y="260" width="315.8" height="15" fill="#2f5d7a" stroke="#24303a" stroke-width="0.8"/>
+<text x="521.8" y="271" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="normal">3 万</text>
+<text x="72" y="297" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="start" font-weight="normal">2021 累计招录 10,625</text>
+<rect x="200" y="286" width="111.8" height="15" fill="#a5453a" stroke="#24303a" stroke-width="0.8"/>
+<text x="317.8" y="297" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="normal">10,625</text>
+<line x1="515.8" y1="230" x2="515.8" y2="310" stroke="#a5453a" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="72" y="325" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="start" font-weight="normal">10,625 ÷ 30,000 = 35.4%（按员额下限）；÷ 38,000 = 28.0%（不同队列，只看量级）</text>
+<rect x="56" y="346" width="610" height="178" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="372" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#24303a" text-anchor="start" font-weight="bold">数字怎么长出来的</text>
+<rect x="500" y="354" width="150" height="42" rx="6" fill="#f6f2e6" stroke="#a5453a" stroke-width="1.1"/>
+<text x="575" y="377" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#a5453a" text-anchor="middle" font-weight="bold">35.4%</text>
+<text x="575" y="391" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="middle" font-weight="normal">10,625 ÷ 30,000</text>
+<text x="72" y="412" font-family="Songti SC, STSong, Georgia, serif" font-size="8.7" fill="#24303a" text-anchor="start" font-weight="normal">2019 年底 6,625 → 2021-10 10,625｜+4,000 人 / 665 天 ≈ 6.0 人/天</text>
+<text x="72" y="434" font-family="Songti SC, STSong, Georgia, serif" font-size="8.7" fill="#24303a" text-anchor="start" font-weight="normal">6 批 → 14 批｜5 年 +8 批 ≈ 1.6 批/年</text>
+<text x="72" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="8.7" fill="#24303a" text-anchor="start" font-weight="normal">7 年过渡期：2017-12-01 → 2024-12-01（2,557 天）；至 2026-10 底 699 天</text>
+<text x="72" y="478" font-family="Songti SC, STSong, Georgia, serif" font-size="8.7" fill="#24303a" text-anchor="start" font-weight="normal">一审→通过 113 天｜通过→施行 106 天｜公告→施行 99 天</text>
+<text x="72" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="8.7" fill="#24303a" text-anchor="start" font-weight="normal">2021 累计：行政案件 31 万多宗 / 抓获 11 万多人 / 调解 22 万多起</text>
+<text x="72" y="519" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="start" font-weight="normal">摊到 10,625 人：人均约 29.2 宗 / 10.4 人 / 20.7 起（累计，不是一年）</text>
+<rect x="56" y="536" width="610" height="196" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="562" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#24303a" text-anchor="start" font-weight="bold">时间线 2016—2026</text>
+<text x="650" y="562" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#716b5f" text-anchor="end" font-weight="normal">37 条 → 49 条 → 48 条</text>
+<line x1="84" y1="578" x2="84" y2="722" stroke="#716b5f" stroke-width="1.0"/>
+<circle cx="84" cy="581" r="3" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="1.4"/>
+<text x="100" y="584" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="start" font-weight="normal">2016-09　市委深改组通过辅警管理改革方案</text>
+<circle cx="84" cy="598" r="3" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="1.4"/>
+<text x="100" y="601" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="start" font-weight="normal">2017-02-13　草案征求意见（收到 3000 多条意见）</text>
+<circle cx="84" cy="615" r="3" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="1.4"/>
+<text x="100" y="618" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="start" font-weight="normal">2017-04-26　一审（37 条，辅警＝公安机关工作人员）</text>
+<circle cx="84" cy="632" r="3" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="1.4"/>
+<text x="100" y="635" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="start" font-weight="normal">2017-06-27　二审（加非全日制兼职辅警）</text>
+<circle cx="84" cy="649" r="3" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="1.4"/>
+<text x="100" y="652" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="start" font-weight="normal">2017-08-17　通过（49 条）　08-24 公告　12-01 施行</text>
+<circle cx="84" cy="666" r="3" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="1.4"/>
+<text x="100" y="669" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="start" font-weight="normal">2019-04-24　修改 27 项法规：改部门名、删第 48 条</text>
+<circle cx="84" cy="683" r="3" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="1.4"/>
+<text x="100" y="686" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="start" font-weight="normal">2021-10-26　6 批 10,625 人；员额 3 万多名、7 年过渡</text>
+<circle cx="84" cy="700" r="3" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="1.4"/>
+<text x="100" y="703" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="start" font-weight="normal">2021-11　执法检查（特警支队、光明区）</text>
+<circle cx="84" cy="717" r="3" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="1.4"/>
+<text x="100" y="720" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="start" font-weight="normal">2026-10　14 批次公开招聘</text>
+<rect x="684" y="120" width="460" height="238" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="700" y="146" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#24303a" text-anchor="start" font-weight="bold">从 37 条到 49 条：一警一辅</text>
+<rect x="700" y="158" width="140" height="42" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="770" y="179" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="middle" font-weight="bold">草案 37 条</text>
+<text x="770" y="194" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="middle" font-weight="normal">2017-02 征求意见稿</text>
+<line x1="848" y1="179" x2="870" y2="179" stroke="#24303a" stroke-width="1.4"/>
+<path d="M872,179 l-7,-3.5 l0,7 Z" fill="#24303a"/>
+<rect x="880" y="158" width="140" height="42" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="950" y="179" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="middle" font-weight="bold">施行 49 条</text>
+<text x="950" y="194" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#2f5d7a" text-anchor="middle" font-weight="normal">2017-12-01 施行</text>
+<text x="700" y="222.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="start" font-weight="normal">独立从事　8 项 → 9 项</text>
+<text x="700" y="239.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="start" font-weight="normal">民警带领　8 项 → 12 项</text>
+<text x="700" y="257.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="start" font-weight="normal">身份　公安机关工作人员 → 非人民警察身份</text>
+<text x="700" y="274.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="start" font-weight="normal">证件　执法证件（市政府）→ 工作证件（市公安）</text>
+<text x="700" y="292.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="start" font-weight="normal">禁止项　新增：交通事故责任认定、行政处理决定</text>
+<text x="700" y="309.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="start" font-weight="normal">兼职辅警　无 → 第四十六条（借鉴香港）</text>
+<text x="700" y="327.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="start" font-weight="normal">优先聘用 5 类 → 删；特殊岗位选聘 → 删</text>
+<text x="700" y="344.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="start" font-weight="normal">赔偿后追偿 → 删；社保公积金 / 体检 → 增</text>
+<rect x="684" y="370" width="460" height="210" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="700" y="396" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#24303a" text-anchor="start" font-weight="bold">一警一辅：谁在带头</text>
+<circle cx="735" cy="431" r="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.5"/>
+<path d="M725,426 L745,426 L743,419 L727,419 Z" fill="#fbf8ee" stroke="#24303a" stroke-width="1.3"/>
+<path d="M724,426 L746,426" stroke="#24303a" stroke-width="1.5"/>
+<line x1="735" y1="439" x2="735" y2="462" stroke="#24303a" stroke-width="1.5"/>
+<line x1="725" y1="447" x2="745" y2="447" stroke="#24303a" stroke-width="1.4"/>
+<line x1="735" y1="462" x2="728" y2="477" stroke="#24303a" stroke-width="1.4"/>
+<line x1="735" y1="462" x2="742" y2="477" stroke="#24303a" stroke-width="1.4"/>
+<text x="735" y="492" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="middle" font-weight="normal">民警</text>
+<circle cx="775" cy="431" r="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.5"/>
+<path d="M765,426 L785,426 L783,419 L767,419 Z" fill="#fbf8ee" stroke="#24303a" stroke-width="1.3"/>
+<path d="M764,426 L786,426" stroke="#24303a" stroke-width="1.5"/>
+<line x1="775" y1="439" x2="775" y2="462" stroke="#24303a" stroke-width="1.5"/>
+<line x1="765" y1="447" x2="785" y2="447" stroke="#24303a" stroke-width="1.4"/>
+<line x1="775" y1="462" x2="768" y2="477" stroke="#24303a" stroke-width="1.4"/>
+<line x1="775" y1="462" x2="782" y2="477" stroke="#24303a" stroke-width="1.4"/>
+<text x="775" y="492" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="middle" font-weight="normal">民警</text>
+<text x="755" y="508" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2 名民警</text>
+<line x1="812" y1="446" x2="930" y2="446" stroke="#24303a" stroke-width="1.4"/>
+<path d="M934,446 l-8,-4 l0,8 Z" fill="#24303a"/>
+<text x="872" y="435" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#b0832e" text-anchor="middle" font-weight="normal">10 多项权限变通</text>
+<circle cx="975" cy="431" r="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.5"/>
+<path d="M965,426 L985,426 L983,419 L967,419 Z" fill="#fbf8ee" stroke="#24303a" stroke-width="1.3"/>
+<path d="M964,426 L986,426" stroke="#24303a" stroke-width="1.5"/>
+<line x1="975" y1="439" x2="975" y2="462" stroke="#24303a" stroke-width="1.5"/>
+<line x1="965" y1="447" x2="985" y2="447" stroke="#24303a" stroke-width="1.4"/>
+<line x1="975" y1="462" x2="968" y2="477" stroke="#24303a" stroke-width="1.4"/>
+<line x1="975" y1="462" x2="982" y2="477" stroke="#24303a" stroke-width="1.4"/>
+<text x="975" y="492" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="middle" font-weight="normal">民警</text>
+<circle cx="1035" cy="431" r="8" fill="#fbf8ee" stroke="#a5453a" stroke-width="1.5"/>
+<path d="M1026,425 L1044,425 L1042,419 L1028,419 Z" fill="#fbf8ee" stroke="#a5453a" stroke-width="1.3"/>
+<line x1="1035" y1="439" x2="1035" y2="462" stroke="#a5453a" stroke-width="1.5"/>
+<line x1="1025" y1="447" x2="1045" y2="447" stroke="#a5453a" stroke-width="1.4"/>
+<line x1="1035" y1="462" x2="1028" y2="477" stroke="#a5453a" stroke-width="1.4"/>
+<line x1="1035" y1="462" x2="1042" y2="477" stroke="#a5453a" stroke-width="1.4"/>
+<text x="1035" y="492" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#a5453a" text-anchor="middle" font-weight="normal">辅警</text>
+<text x="1005" y="508" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="middle" font-weight="normal">1 名民警 + 1 名辅警</text>
+<text x="700" y="528" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#24303a" text-anchor="start" font-weight="normal">两名以上辅警：治安巡逻、安全巡查、消防巡查（无民警带领不得少于两人）</text>
+<text x="700" y="545" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#24303a" text-anchor="start" font-weight="normal">一名辅警可独立：调解民事纠纷、疏导交通、劝阻交通违法、采集交通违法信息</text>
+<text x="700" y="562" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#2f5d7a" text-anchor="start" font-weight="normal">民警带领下 12 项：接报警现场处置、当场盘问检查、传唤抓捕押解、行政案件取证…</text>
+<text x="700" y="577" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#a5453a" text-anchor="start" font-weight="normal">禁止：刑案调查取证、刑事强制措施、技术侦察、交通事故责任认定、行政处理决定</text>
+<rect x="684" y="592" width="460" height="140" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="700" y="618" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#24303a" text-anchor="start" font-weight="bold">2021 年 10 月那张表</text>
+<text x="1128" y="618" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="end" font-weight="normal">6 批 / 10,625 人</text>
+<rect x="704" y="630" width="125" height="40" rx="6" fill="#fbf8ee" stroke="#24303a" stroke-width="1.0"/>
+<text x="766.5" y="651" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#24303a" text-anchor="middle" font-weight="bold">29 岁</text>
+<text x="766.5" y="664" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f" text-anchor="middle" font-weight="normal">平均年龄</text>
+<rect x="837" y="630" width="125" height="40" rx="6" fill="#fbf8ee" stroke="#24303a" stroke-width="1.0"/>
+<text x="899.5" y="651" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#24303a" text-anchor="middle" font-weight="bold">95%</text>
+<text x="899.5" y="664" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f" text-anchor="middle" font-weight="normal">大专以上学历</text>
+<rect x="970" y="630" width="125" height="40" rx="6" fill="#fbf8ee" stroke="#24303a" stroke-width="1.0"/>
+<text x="1032.5" y="651" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#2f5d7a" text-anchor="middle" font-weight="bold">35 薪级</text>
+<text x="1032.5" y="664" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f" text-anchor="middle" font-weight="normal">一至六级辅警</text>
+<rect x="704" y="676" width="125" height="40" rx="6" fill="#fbf8ee" stroke="#24303a" stroke-width="1.0"/>
+<text x="766.5" y="697" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#a5453a" text-anchor="middle" font-weight="bold">31 万+</text>
+<text x="766.5" y="710" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f" text-anchor="middle" font-weight="normal">协助行政案件（宗）</text>
+<rect x="837" y="676" width="125" height="40" rx="6" fill="#fbf8ee" stroke="#24303a" stroke-width="1.0"/>
+<text x="899.5" y="697" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#a5453a" text-anchor="middle" font-weight="bold">11 万+</text>
+<text x="899.5" y="710" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f" text-anchor="middle" font-weight="normal">抓获嫌疑人（人）</text>
+<rect x="970" y="676" width="125" height="40" rx="6" fill="#fbf8ee" stroke="#24303a" stroke-width="1.0"/>
+<text x="1032.5" y="697" font-family="Songti SC, STSong, Georgia, serif" font-size="14.5" fill="#a5453a" text-anchor="middle" font-weight="bold">22 万+</text>
+<text x="1032.5" y="710" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f" text-anchor="middle" font-weight="normal">协助调解纠纷（起）</text>
+<text x="700" y="728" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="start" font-weight="normal">「1+10」配套制度；2021-11 检查稿写「超过 1 万名」</text>
+<rect x="56" y="738" width="1088" height="36" rx="6" fill="#f6f2e6" stroke="#a5453a" stroke-width="1.2"/>
+<text x="70" y="753" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#a5453a" text-anchor="start" font-weight="normal">存疑：3.8 万怎么构成、削减到多少未见；7 年过渡期 2024-12-01 满后是否收尾未写；</text>
+<text x="70" y="768" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#a5453a" text-anchor="start" font-weight="normal">2021 执法检查报告未找到；兼职辅警办法未见公开；10,625 是累计招录，在岗多少未写。</text>
+</svg>
