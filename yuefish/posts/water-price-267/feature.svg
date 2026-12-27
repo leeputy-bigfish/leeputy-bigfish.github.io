@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.00" y="62.00" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#24303a" text-anchor="start" font-weight="bold">第一档两块六毛七，九年四个月没动</text>
+<text x="56.00" y="88.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#716b5f" text-anchor="start" font-weight="normal">深圳居民自来水价 2017—2026 · 第一档 2.67 · 二三档 4.01→4.54 / 8.01→9.35 · 综合价 3.67 / 6.04 / 12.35</text>
+<text x="1144.00" y="88.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-27</text>
+<line x1="56.00" y1="104.00" x2="1144.00" y2="104.00" stroke="#24303a" stroke-width="1.0"/>
+<g fill="none" stroke="#24303a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M 900 34 L 900 52" fill="none" stroke="#24303a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 900 52 Q 900 62 912 62 L 950 62" fill="none" stroke="#24303a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 950 62 L 950 72" fill="none" stroke="#24303a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 884 34 L 916 34" fill="none" stroke="#24303a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 900 34 L 900 40" fill="none" stroke="#24303a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 950 76 Q 942 86 950 90 Q 958 86 950 76 Z" fill="none" stroke="#2f5d7a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1000 64 Q 1020 50 1042 64 Q 1020 78 1000 64 Z" fill="none" stroke="#2f5d7a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1042 64 Q 1050 56 1058 58 M 1042 64 Q 1050 72 1058 70" fill="none" stroke="#2f5d7a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1010.00" cy="60.00" r="1.4" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<path d="M 1032 53 Q 1036 47 1042 45" fill="none" stroke="#2f5d7a" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="950.00" y="31.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a63d2f" text-anchor="middle" font-weight="bold">2.67 元 · 3,435 天</text>
+<text x="1058.00" y="47.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#2f5d7a" text-anchor="end" font-weight="bold">本鱼</text>
+<rect x="56.00" y="120.00" width="540.00" height="186.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="56.00" y="318.00" width="540.00" height="196.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="56.00" y="526.00" width="540.00" height="162.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="612.00" y="120.00" width="532.00" height="252.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="612.00" y="382.00" width="532.00" height="172.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="612.00" y="564.00" width="532.00" height="124.00" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.3"/>
+<text x="72.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">一、2025-07-01 价牌：第一档 2.67，特种 20.00</text>
+<text x="72.00" y="159.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#716b5f" text-anchor="start" font-weight="normal">自来水价（元/m³）· 括号内为比 2017-08-01 的变化 · 依据深发改〔2025〕354号</text>
+<text x="72.00" y="178.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#24303a" text-anchor="start" font-weight="bold">一档</text>
+<rect x="150.00" y="168.00" width="44.05" height="13.00" rx="2" fill="#24303a" stroke="#24303a" stroke-width="0.5"/>
+<text x="200.06" y="178.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="bold">2.67（0）</text>
+<text x="72.00" y="198.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#24303a" text-anchor="start" font-weight="bold">二档</text>
+<rect x="150.00" y="188.00" width="74.91" height="13.00" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.5"/>
+<text x="230.91" y="198.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="bold">4.54（+13.2%）</text>
+<text x="72.00" y="218.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#24303a" text-anchor="start" font-weight="bold">三档</text>
+<rect x="150.00" y="208.00" width="154.27" height="13.00" rx="2" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.5"/>
+<text x="310.27" y="218.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="bold">9.35（+16.7%）</text>
+<text x="72.00" y="238.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#24303a" text-anchor="start" font-weight="bold">合表</text>
+<rect x="150.00" y="228.00" width="58.90" height="13.00" rx="2" fill="#a8782c" stroke="#a8782c" stroke-width="0.5"/>
+<text x="214.91" y="238.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="bold">3.57（+13.0%）</text>
+<text x="72.00" y="258.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#24303a" text-anchor="start" font-weight="bold">非居民</text>
+<rect x="150.00" y="248.00" width="78.54" height="13.00" rx="2" fill="#3f7a58" stroke="#3f7a58" stroke-width="0.5"/>
+<text x="234.54" y="258.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="bold">4.76（+26.3%）</text>
+<text x="72.00" y="278.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#24303a" text-anchor="start" font-weight="bold">特种</text>
+<rect x="150.00" y="268.00" width="330.00" height="13.00" rx="2" fill="#24303a" stroke="#24303a" stroke-width="0.5"/>
+<text x="486.00" y="278.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="bold">20.00（+23.7%）</text>
+<text x="72.00" y="298.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="start" font-weight="normal">合表 3.16→3.57；非居民 3.77→4.76；特种 16.17→20.00；三档水量 22 / 30 m³ 未变。</text>
+<text x="72.00" y="342.00" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">二、三档：2011 / 2017 / 2025</text>
+<text x="72.00" y="357.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#716b5f" text-anchor="start" font-weight="normal">家庭户自来水价（元/m³）· 级差 1:1.5:2 → 1:1.5:3 → 1:1.7:3.5</text>
+<rect x="72.00" y="366.00" width="8.00" height="8.00" rx="1" fill="#24303a" stroke="#24303a" stroke-width="0.4"/>
+<text x="84.00" y="373.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="normal">一档</text>
+<rect x="116.00" y="366.00" width="8.00" height="8.00" rx="1" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<text x="128.00" y="373.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="normal">二档</text>
+<rect x="160.00" y="366.00" width="8.00" height="8.00" rx="1" fill="#a8782c" stroke="#a8782c" stroke-width="0.4"/>
+<text x="172.00" y="373.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="normal">三档</text>
+<text x="238.00" y="373.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal">2011-04-01 起 · 2017-08-01 起 · 2025-07-01 起</text>
+<rect x="110.00" y="465.55" width="30.00" height="26.45" rx="1" fill="#24303a" stroke="#24303a" stroke-width="0.4"/>
+<text x="125.00" y="461.55" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="middle" font-weight="bold">2.30</text>
+<rect x="148.00" y="452.32" width="30.00" height="39.68" rx="1" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<text x="163.00" y="448.32" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="middle" font-weight="bold">3.45</text>
+<rect x="186.00" y="439.10" width="30.00" height="52.90" rx="1" fill="#a8782c" stroke="#a8782c" stroke-width="0.4"/>
+<text x="201.00" y="435.10" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="middle" font-weight="bold">4.60</text>
+<text x="163.00" y="508.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="middle" font-weight="bold">2011</text>
+<rect x="250.00" y="461.30" width="30.00" height="30.70" rx="1" fill="#24303a" stroke="#24303a" stroke-width="0.4"/>
+<text x="265.00" y="457.30" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="middle" font-weight="bold">2.67</text>
+<rect x="288.00" y="445.88" width="30.00" height="46.11" rx="1" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<text x="303.00" y="441.88" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="middle" font-weight="bold">4.01</text>
+<rect x="326.00" y="399.88" width="30.00" height="92.11" rx="1" fill="#a8782c" stroke="#a8782c" stroke-width="0.4"/>
+<text x="341.00" y="395.88" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="middle" font-weight="bold">8.01</text>
+<text x="303.00" y="508.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="middle" font-weight="bold">2017</text>
+<rect x="390.00" y="461.30" width="30.00" height="30.70" rx="1" fill="#24303a" stroke="#24303a" stroke-width="0.4"/>
+<text x="405.00" y="457.30" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="middle" font-weight="bold">2.67</text>
+<rect x="428.00" y="439.79" width="30.00" height="52.21" rx="1" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<text x="443.00" y="435.79" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="middle" font-weight="bold">4.54</text>
+<rect x="466.00" y="384.48" width="30.00" height="107.52" rx="1" fill="#a8782c" stroke="#a8782c" stroke-width="0.4"/>
+<text x="481.00" y="380.48" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="middle" font-weight="bold">9.35</text>
+<text x="443.00" y="508.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="middle" font-weight="bold">2025</text>
+<text x="72.00" y="550.00" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">三、加上污水费：三档综合价 3.67 / 6.04 / 12.35</text>
+<text x="72.00" y="565.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="start" font-weight="normal">每立方米 · 深色自来水，浅色污水处理费（2022-08-01 起 1.00 / 1.50 / 3.00）</text>
+<rect x="110.00" y="649.31" width="30.00" height="18.69" rx="1" fill="#24303a" stroke="#24303a" stroke-width="0.4"/>
+<rect x="110.00" y="643.01" width="30.00" height="6.30" rx="1" fill="#d8cbb2" stroke="#716b5f" stroke-width="0.4"/>
+<text x="125.00" y="639.01" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="middle" font-weight="bold">3.57</text>
+<rect x="148.00" y="639.93" width="30.00" height="28.07" rx="1" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<rect x="148.00" y="632.93" width="30.00" height="7.00" rx="1" fill="#d8cbb2" stroke="#716b5f" stroke-width="0.4"/>
+<text x="163.00" y="628.93" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="middle" font-weight="bold">5.01</text>
+<rect x="186.00" y="611.93" width="30.00" height="56.07" rx="1" fill="#a8782c" stroke="#a8782c" stroke-width="0.4"/>
+<rect x="186.00" y="604.23" width="30.00" height="7.70" rx="1" fill="#d8cbb2" stroke="#716b5f" stroke-width="0.4"/>
+<text x="201.00" y="600.23" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="middle" font-weight="bold">9.11</text>
+<text x="163.00" y="684.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="middle" font-weight="bold">2017-08</text>
+<rect x="270.00" y="649.31" width="30.00" height="18.69" rx="1" fill="#24303a" stroke="#24303a" stroke-width="0.4"/>
+<rect x="270.00" y="642.31" width="30.00" height="7.00" rx="1" fill="#d8cbb2" stroke="#716b5f" stroke-width="0.4"/>
+<text x="285.00" y="638.31" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="middle" font-weight="bold">3.67</text>
+<rect x="308.00" y="639.93" width="30.00" height="28.07" rx="1" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<rect x="308.00" y="629.43" width="30.00" height="10.50" rx="1" fill="#d8cbb2" stroke="#716b5f" stroke-width="0.4"/>
+<text x="323.00" y="625.43" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="middle" font-weight="bold">5.51</text>
+<rect x="346.00" y="611.93" width="30.00" height="56.07" rx="1" fill="#a8782c" stroke="#a8782c" stroke-width="0.4"/>
+<rect x="346.00" y="590.93" width="30.00" height="21.00" rx="1" fill="#d8cbb2" stroke="#716b5f" stroke-width="0.4"/>
+<text x="361.00" y="586.93" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="middle" font-weight="bold">11.01</text>
+<text x="323.00" y="684.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="middle" font-weight="bold">2022-08</text>
+<rect x="430.00" y="649.31" width="30.00" height="18.69" rx="1" fill="#24303a" stroke="#24303a" stroke-width="0.4"/>
+<rect x="430.00" y="642.31" width="30.00" height="7.00" rx="1" fill="#d8cbb2" stroke="#716b5f" stroke-width="0.4"/>
+<text x="445.00" y="638.31" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="middle" font-weight="bold">3.67</text>
+<rect x="468.00" y="636.22" width="30.00" height="31.78" rx="1" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<rect x="468.00" y="625.72" width="30.00" height="10.50" rx="1" fill="#d8cbb2" stroke="#716b5f" stroke-width="0.4"/>
+<text x="483.00" y="621.72" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="middle" font-weight="bold">6.04</text>
+<rect x="506.00" y="602.55" width="30.00" height="65.45" rx="1" fill="#a8782c" stroke="#a8782c" stroke-width="0.4"/>
+<rect x="506.00" y="581.55" width="30.00" height="21.00" rx="1" fill="#d8cbb2" stroke="#716b5f" stroke-width="0.4"/>
+<text x="521.00" y="577.55" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="middle" font-weight="bold">12.35</text>
+<text x="483.00" y="684.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="middle" font-weight="bold">2025-07</text>
+<text x="632.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">四、三十六年的水价账</text>
+<text x="632.00" y="159.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#716b5f" text-anchor="start" font-weight="normal">居民家庭户 · 2011 与 2017 都是三档，1990 是五档</text>
+<line x1="686.00" y1="180.00" x2="686.00" y2="354.00" stroke="#716b5f" stroke-width="0.9"/>
+<circle cx="686.00" cy="184.00" r="2.4" fill="#24303a" stroke="none" stroke-width="0"/>
+<text x="704.00" y="186.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="bold">1990-05-01</text>
+<text x="774.00" y="186.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#24303a" text-anchor="start" font-weight="normal">五级 0.27/0.35/0.45/0.60/0.70 · 深府办〔1990〕247号</text>
+<circle cx="686.00" cy="213.00" r="2.4" fill="#24303a" stroke="none" stroke-width="0"/>
+<text x="704.00" y="215.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="bold">2011-04-01</text>
+<text x="774.00" y="215.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#24303a" text-anchor="start" font-weight="normal">三级 2.30/3.45/4.60 · 深发改〔2011〕459号</text>
+<circle cx="686.00" cy="242.00" r="2.4" fill="#24303a" stroke="none" stroke-width="0"/>
+<text x="704.00" y="244.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="bold">2012-06-01</text>
+<text x="774.00" y="244.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#24303a" text-anchor="start" font-weight="normal">原特区外同价 2.30/3.45/4.60 · 低保 12 m³ · 579号</text>
+<circle cx="686.00" cy="271.00" r="2.4" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="704.00" y="273.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#2f5d7a" text-anchor="start" font-weight="bold">2017-08-01</text>
+<text x="774.00" y="273.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#24303a" text-anchor="start" font-weight="normal">2.67/4.01/8.01 · 级差 1:1.5:3 · 综合 3.449 · 901号</text>
+<circle cx="686.00" cy="300.00" r="2.4" fill="#3f7a58" stroke="none" stroke-width="0"/>
+<text x="704.00" y="302.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#3f7a58" text-anchor="start" font-weight="bold">2022-08-01</text>
+<text x="774.00" y="302.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#24303a" text-anchor="start" font-weight="normal">污水 1.00/1.50/3.00 · 610号</text>
+<circle cx="686.00" cy="329.00" r="2.4" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="704.00" y="331.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#a63d2f" text-anchor="start" font-weight="bold">2025-07-01</text>
+<text x="774.00" y="331.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#24303a" text-anchor="start" font-weight="normal">2.67/4.54/9.35 · 级差 1:1.7:3.5 · 354号</text>
+<circle cx="686.00" cy="358.00" r="2.4" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="704.00" y="360.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#a63d2f" text-anchor="start" font-weight="bold">2026-12-27</text>
+<text x="774.00" y="360.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#a63d2f" text-anchor="start" font-weight="bold">第一档 2.67 已 3,435 天（9 年 4 个月 26 天）</text>
+<text x="632.00" y="406.00" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">五、听证：拟 4 月中旬，反馈 6 条</text>
+<text x="632.00" y="421.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal">2024-03-22 列入目录（时限 12 月底）→ 2025-03-11 公告 → 05-19 反馈 → 07-01 施行</text>
+<text x="632.00" y="444.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="start" font-weight="normal">参加人 20：消费者 10（低收入 1、居民 7、非居民 2）· 人大 1 · 政协 1 · 消委会 1</text>
+<text x="632.00" y="463.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="start" font-weight="normal">市司法局 / 财政局 / 水务局 / 市场监管局各 1 · 经营者 1 · 专家 2 · 替补 3 · 旁听 3 · 媒体 3</text>
+<text x="632.00" y="482.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="start" font-weight="normal">反馈 6 条：公寓水价 · 一户多人口 +5 m³/人 · 合表互转 · 泵房加压电费 · 西江水垢 · 污水垃圾不涨</text>
+<text x="632.00" y="501.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="start" font-weight="normal">6 口之家 32 m³ 可省 23.70 元/月；低保 12 m³ 自 2012-06-01（5,322 天）值 32.04 元/月</text>
+<text x="632.00" y="520.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="start" font-weight="normal">2025-03-31 的 2025 年度目录已不列水价（在 2024 年度目录里）· 反馈到施行 43 天</text>
+<text x="632.00" y="588.00" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#a63d2f" text-anchor="start" font-weight="bold">六、存疑 · 没找到原文的</text>
+<text x="632.00" y="606.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">354 号原文未见：价格由水务局价格表、龙岗访谈、发改委十件大事三处互证</text>
+<text x="632.00" y="622.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">听证方案、成本监审报告未见；2025 年综合水价未公布</text>
+<text x="632.00" y="638.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">「获国家发改委通报表扬」只见深圳自述，未见通报名单或原文</text>
+<text x="632.00" y="654.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">合表 3.57 公式未见；2017 年盐田优质优价 +20% 未见执行</text>
+<text x="632.00" y="670.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">2014-05-14 / 2015-06-29 页面挂的是 2012 / 2011 年旧文；深汕另表</text>
+</svg>
