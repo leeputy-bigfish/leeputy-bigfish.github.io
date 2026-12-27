@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="62" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">十二种信号，分了五年半才凑齐</text>
+<text x="56" y="88" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">深汕 2018-09-10—2026-12-18 · 1,974 条 · 12 种 · 59 条红 · 77 条跟别的区一起发</text>
+<text x="1144" y="88" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#716b5f" text-anchor="end" font-weight="normal" font-style="normal">本鱼算的 · 2026-12-27</text>
+<line x1="56" y1="104" x2="1144" y2="104" stroke="#24303a" stroke-width="1.0"/>
+<g fill="none" stroke="#24303a" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+<path d="M 980 56 Q 986 40 1002 42 Q 1010 30 1026 36 Q 1038 34 1042 48 Q 1056 48 1054 60 Q 1052 68 1040 68 L 990 68 Q 976 68 980 56 Z" fill="none" stroke="#24303a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="991" y1="72" x2="988" y2="82" stroke="#2f5d7a" stroke-width="1.0"/>
+<line x1="1005" y1="72" x2="1002" y2="82" stroke="#2f5d7a" stroke-width="1.0"/>
+<line x1="1019" y1="72" x2="1016" y2="82" stroke="#2f5d7a" stroke-width="1.0"/>
+<line x1="1033" y1="72" x2="1030" y2="82" stroke="#2f5d7a" stroke-width="1.0"/>
+<path d="M 1058 46 L 1050 60 L 1058 60 L 1050 76" fill="none" stroke="#a8782c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 958 92 Q 966 86 974 92 T 990 92 T 1006 92 T 1022 92 T 1038 92" fill="none" stroke="#2f5d7a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="966" cy="82" r="2.0" fill="#a5453a" stroke="none" stroke-width="0"/>
+<circle cx="980" cy="82" r="2.0" fill="#24303a" stroke="none" stroke-width="0"/>
+<circle cx="994" cy="82" r="2.0" fill="#24303a" stroke="none" stroke-width="0"/>
+<circle cx="1008" cy="82" r="2.0" fill="#24303a" stroke="none" stroke-width="0"/>
+<path d="M 1080 82 Q 1096 70 1112 82 Q 1096 94 1080 82 Z" fill="none" stroke="#2f5d7a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1112 82 Q 1118 75 1124 78 M 1112 82 Q 1118 89 1124 86" fill="none" stroke="#2f5d7a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1088" cy="80" r="1.0" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+</g>
+<text x="958" y="38" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">四个镇 一个海</text>
+<rect x="56" y="120" width="536" height="326" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="56" y="458" width="536" height="230" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="612" y="120" width="532" height="220" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="612" y="352" width="532" height="216" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="612" y="580" width="532" height="108" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="56" y="700" width="1088" height="44" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="140" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">一、十二种信号：深汕首条 vs 深圳首条</text>
+<text x="76" y="161" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="start" font-weight="bold" font-style="normal">信号</text>
+<text x="166" y="161" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">深汕首条</text>
+<text x="322" y="161" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">深圳首条</text>
+<text x="466" y="161" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="start" font-weight="bold" font-style="normal">条数</text>
+<text x="528" y="161" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="start" font-weight="bold" font-style="normal">差(天)</text>
+<line x1="72" y1="166" x2="576" y2="166" stroke="#716b5f" stroke-width="0.7"/>
+<text x="76" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">台风</text>
+<text x="166" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2018-09-10 17:10</text>
+<text x="322" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2017-06-11 15:00</text>
+<text x="466" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">135</text>
+<text x="528" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">+456</text>
+<text x="76" y="205" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">高温</text>
+<text x="166" y="205" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2018-09-15 12:44</text>
+<text x="322" y="205" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2017-06-07 07:00</text>
+<text x="466" y="205" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">197</text>
+<text x="528" y="205" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">+465</text>
+<text x="76" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">暴雨</text>
+<text x="166" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2018-09-16 06:23</text>
+<text x="322" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2017-04-21 13:45</text>
+<text x="466" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">579</text>
+<text x="528" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">+512</text>
+<text x="76" y="247" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">森林火险</text>
+<text x="166" y="247" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#a5453a" text-anchor="start" font-weight="normal" font-style="normal">2018-09-29 08:31</text>
+<text x="322" y="247" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2019-09-19 08:00</text>
+<text x="466" y="247" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">129</text>
+<text x="528" y="247" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">−355</text>
+<text x="76" y="268" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">寒冷</text>
+<text x="166" y="268" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2018-12-10 09:57</text>
+<text x="322" y="268" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2017-01-21 17:00</text>
+<text x="466" y="268" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">51</text>
+<text x="528" y="268" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">+687</text>
+<text x="76" y="289" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">雷雨大风</text>
+<text x="166" y="289" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#a5453a" text-anchor="start" font-weight="normal" font-style="normal">2019-04-11 17:40</text>
+<text x="322" y="289" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2021-05-04 17:25</text>
+<text x="466" y="289" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">211</text>
+<text x="528" y="289" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">−754</text>
+<text x="76" y="310" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">地质灾害</text>
+<text x="166" y="310" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2019-08-03 09:30</text>
+<text x="322" y="310" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2017-06-13 03:50</text>
+<text x="466" y="310" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">103</text>
+<text x="528" y="310" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">+781</text>
+<text x="76" y="331" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">大雾</text>
+<text x="166" y="331" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2019-12-23 02:00</text>
+<text x="322" y="331" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2017-01-06 02:45</text>
+<text x="466" y="331" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">41</text>
+<text x="528" y="331" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">+1080</text>
+<text x="76" y="352" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">强季风</text>
+<text x="166" y="352" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2021-03-21 14:45</text>
+<text x="322" y="352" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2021-03-02 08:25</text>
+<text x="466" y="352" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">43</text>
+<text x="528" y="352" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">+19</text>
+<text x="76" y="373" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">雷电</text>
+<text x="166" y="373" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2021-03-23 22:50</text>
+<text x="322" y="373" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2017-02-22 02:05</text>
+<text x="466" y="373" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">481</text>
+<text x="528" y="373" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">+1490</text>
+<text x="76" y="394" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">干旱</text>
+<text x="166" y="394" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#a5453a" text-anchor="start" font-weight="normal" font-style="normal">2021-04-21 14:00</text>
+<text x="322" y="394" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2021-11-18 10:50</text>
+<text x="466" y="394" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">1</text>
+<text x="528" y="394" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">−211</text>
+<text x="76" y="415" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">冰雹</text>
+<text x="166" y="415" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2024-04-25 06:20</text>
+<text x="322" y="415" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2017-08-26 15:55</text>
+<text x="466" y="415" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">3</text>
+<text x="528" y="415" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">+2433</text>
+<text x="72" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">负号＝深汕反而早 ｜ 深圳取同名信号 ｜ 条数含 2024 年后的更新拆条</text>
+<text x="72" y="478" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">二、2024 年：508 条 ≠ 508 次</text>
+<text x="72" y="496" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">同种信号、时间重叠并成一次过程</text>
+<text x="72" y="518" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">2023</text>
+<rect x="150" y="508" width="166.14173228346456" height="10" rx="0" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="321.14173228346453" y="517" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#2f5d7a" text-anchor="start" font-weight="normal" font-style="normal">211 条</text>
+<rect x="150" y="524" width="118.89763779527559" height="10" rx="0" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="273.8976377952756" y="533" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#2f5d7a" text-anchor="start" font-weight="normal" font-style="normal">151 次</text>
+<text x="72" y="552" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">2024</text>
+<rect x="150" y="542" width="400" height="10" rx="0" fill="#f1d5cf" stroke="#a5453a" stroke-width="1.0"/>
+<text x="555" y="551" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a5453a" text-anchor="start" font-weight="normal" font-style="normal">508 条</text>
+<rect x="150" y="558" width="156.69291338582678" height="10" rx="0" fill="#a5453a" stroke="#a5453a" stroke-width="1.0"/>
+<text x="311.6929133858268" y="567" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a5453a" text-anchor="start" font-weight="normal" font-style="normal">199 次</text>
+<text x="72" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="bold" font-style="normal">信号</text>
+<text x="180" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="bold" font-style="normal">23条</text>
+<text x="230" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="bold" font-style="normal">23次</text>
+<text x="286" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="bold" font-style="normal">24条</text>
+<text x="336" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="bold" font-style="normal">24次</text>
+<line x1="72" y1="597" x2="380" y2="597" stroke="#716b5f" stroke-width="0.7"/>
+<text x="72" y="612" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">雷电</text>
+<text x="180" y="612" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">64</text>
+<text x="230" y="612" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">64</text>
+<text x="286" y="612" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">169</text>
+<text x="336" y="612" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">69</text>
+<text x="72" y="627" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">高温</text>
+<text x="180" y="627" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">13</text>
+<text x="230" y="627" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">8</text>
+<text x="286" y="627" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">74</text>
+<text x="336" y="627" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">10</text>
+<text x="72" y="642" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">暴雨</text>
+<text x="180" y="642" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">61</text>
+<text x="230" y="642" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">37</text>
+<text x="286" y="642" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">114</text>
+<text x="336" y="642" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">46</text>
+<text x="72" y="657" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">雷雨大风</text>
+<text x="180" y="657" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">14</text>
+<text x="230" y="657" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">12</text>
+<text x="286" y="657" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">78</text>
+<text x="336" y="657" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">39</text>
+<text x="72" y="672" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">合计</text>
+<text x="180" y="672" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">211</text>
+<text x="230" y="672" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">151</text>
+<text x="286" y="672" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">508</text>
+<text x="336" y="672" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">199</text>
+<rect x="404" y="504" width="172" height="166" rx="5" fill="#f6f2e6" stroke="#716b5f" stroke-width="0.8"/>
+<text x="416" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">条数 +141%</text>
+<text x="416" y="544" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">次数  +32%</text>
+<text x="416" y="566" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">508 条里多算 309 笔</text>
+<text x="416" y="584" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">雷电：64→64 次</text>
+<text x="416" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">     但 169 条→69 次</text>
+<text x="416" y="616" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">高温：74 条→10 次</text>
+<text x="416" y="638" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">深圳 2024：572 条 / 298 次</text>
+<text x="416" y="654" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">深汕按次仍少于深圳</text>
+<text x="72" y="682" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">条数不是次数；2024 年的“高”有一大半是更新记成了新条</text>
+<text x="628" y="140" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">三、2024-05-24：一本账正好翻到一半</text>
+<text x="628" y="158" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">这条线之前都是整块“深汕特别合作区”；之后拆到四个镇＋一个海</text>
+<rect x="640" y="172" width="234.86524822695037" height="24" rx="0" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.1"/>
+<rect x="874.8652482269504" y="172" width="241.13475177304963" height="24" rx="0" fill="#f1d5cf" stroke="#a5453a" stroke-width="1.1"/>
+<text x="662" y="188" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">974 条</text>
+<text x="1090" y="188" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#a5453a" text-anchor="end" font-weight="bold" font-style="normal">1,000 条</text>
+<text x="640" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#2f5d7a" text-anchor="start" font-weight="normal" font-style="normal">2018-09-10 → 2024-05-24</text>
+<text x="644" y="228" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2,083 天 · 0.47 条/天</text>
+<text x="1096" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a5453a" text-anchor="end" font-weight="normal" font-style="normal">2024-05-24 → 2026-12-18</text>
+<text x="1096" y="228" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="end" font-weight="normal" font-style="normal">938 天 · 1.07 条/天</text>
+<line x1="640" y1="272" x2="1116" y2="272" stroke="#716b5f" stroke-width="1.0"/>
+<circle cx="640.0" cy="272" r="2.6" fill="#a5453a" stroke="none" stroke-width="0"/>
+<text x="640.0" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="bold" font-style="normal">2018-09-10</text>
+<text x="640.0" y="263" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">第一条</text>
+<circle cx="801.84" cy="272" r="2.6" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="801.84" y="285" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="bold" font-style="normal">2021-03-01</text>
+<text x="801.84" y="295" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">令334</text>
+<circle cx="958.9200000000001" cy="272" r="2.6" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="958.9200000000001" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="bold" font-style="normal">2023-12-21</text>
+<text x="958.9200000000001" y="263" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">深汕海域</text>
+<circle cx="1042.22" cy="272" r="2.6" fill="#a5453a" stroke="none" stroke-width="0"/>
+<text x="1042.22" y="285" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="bold" font-style="normal">2024-05-24</text>
+<text x="1042.22" y="295" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">第一笔镇名</text>
+<circle cx="1104.1" cy="272" r="2.6" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="1104.1" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="bold" font-style="normal">2025-06-27</text>
+<text x="1104.1" y="263" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">办事处</text>
+<text x="628" y="328" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#a5453a" text-anchor="start" font-weight="normal" font-style="normal">令334（2021-03-01）要求细化到街道 → 第一笔镇名（2024-05-24）：1,180 天</text>
+<text x="628" y="372" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">四、333 天的干旱黄</text>
+<text x="628" y="389" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">全账最长的一条；深圳同一天结束，早了 211 天挂</text>
+<text x="628" y="414" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">深汕</text>
+<rect x="660" y="404" width="450" height="18" rx="2" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.1"/>
+<text x="885.0" y="417" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#2f5d7a" text-anchor="middle" font-weight="bold" font-style="normal">2021-04-21 → 2022-03-20 · 333 天</text>
+<text x="628" y="454" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">深圳</text>
+<rect x="945.1351351351351" y="444" width="164.8648648648649" height="18" rx="2" fill="#f1d5cf" stroke="#a5453a" stroke-width="1.1"/>
+<text x="1027.5675675675675" y="457" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a5453a" text-anchor="middle" font-weight="bold" font-style="normal">2021-11-18 → 2022-03-20 · 122 天</text>
+<line x1="660" y1="482" x2="945.1351351351351" y2="482" stroke="#a8782c" stroke-width="1.2"/>
+<line x1="660" y1="477" x2="660" y2="487" stroke="#a8782c" stroke-width="1.2"/>
+<line x1="945.1351351351351" y1="477" x2="945.1351351351351" y2="487" stroke="#a8782c" stroke-width="1.2"/>
+<text x="802.5675675675675" y="497" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#a8782c" text-anchor="middle" font-weight="bold" font-style="normal">早挂 211 天</text>
+<text x="628" y="522" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">333 − 122 = 211，正好是起点差 ｜ 深汕只有这一条干旱记录，中途没升没降</text>
+<text x="628" y="548" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">第二长的一条是 2020-12-30 森林火险红，约 41 天</text>
+<text x="628" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">五、59 条红，77 条不是只给深汕</text>
+<text x="628" y="622" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="start" font-weight="bold" font-style="normal">区域</text>
+<rect x="720" y="612" width="374.7872340425531" height="14" rx="0" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.0"/>
+<rect x="1094.787234042553" y="612" width="15.21276595744689" height="14" rx="0" fill="#f1d5cf" stroke="#a5453a" stroke-width="1.0"/>
+<text x="724" y="623" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#2f5d7a" text-anchor="start" font-weight="normal" font-style="normal">只写深汕 1,897</text>
+<text x="1106" y="623" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a5453a" text-anchor="end" font-weight="bold" font-style="normal">77</text>
+<text x="1110" y="638" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="end" font-weight="normal" font-style="normal">77 条全是地质灾害（和别人一起列）</text>
+<text x="628" y="654" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="start" font-weight="bold" font-style="normal">红色</text>
+<rect x="720" y="644" width="231.35593220338984" height="14" rx="0" fill="#a5453a" stroke="#f6f2e6" stroke-width="0.8"/>
+<text x="835.6779661016949" y="655" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#f6f2e6" text-anchor="middle" font-weight="bold" font-style="normal">暴雨35</text>
+<rect x="951.3559322033898" y="644" width="125.59322033898304" height="14" rx="0" fill="#a8782c" stroke="#f6f2e6" stroke-width="0.8"/>
+<text x="1014.1525423728813" y="655" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#f6f2e6" text-anchor="middle" font-weight="bold" font-style="normal">火险19</text>
+<rect x="1076.9491525423728" y="644" width="26.440677966101696" height="14" rx="0" fill="#2f5d7a" stroke="#f6f2e6" stroke-width="0.8"/>
+<text x="1090.1694915254236" y="655" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#f6f2e6" text-anchor="middle" font-weight="bold" font-style="normal">台风4</text>
+<rect x="1103.3898305084745" y="644" width="6.610169491525424" height="14" rx="0" fill="#3f7a55" stroke="#f6f2e6" stroke-width="0.8"/>
+<text x="720" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">暴雨 35 · 森林火险 19 · 台风 4 · 大雾 1（共 59 条）</text>
+<rect x="56" y="700" width="1088" height="44" rx="6" fill="#fbf2ee" stroke="#a5453a" stroke-width="1.2"/>
+<text x="70" y="717" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#a5453a" text-anchor="start" font-weight="normal" font-style="normal">存疑：2019 年就有雷雨大风，深圳本地令275 的 12 类里没有；灰霾 0 条是没发还是区域没写；</text>
+<text x="70" y="734" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#a5453a" text-anchor="start" font-weight="normal" font-style="normal">2024-05-24 为何开始写到镇；508 条里更新与重复没逐条核；第一条台风白对应哪个台风，账上没写名字。</text>
+</svg>

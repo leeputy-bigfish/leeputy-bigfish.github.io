@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="62" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">三十而立，五十条草案还空着施行日期</text>
+<text x="56" y="88" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">深圳社康 1996—2026 · 19 家 → 1002 家 · 2025 年 5539 万人次 / 39.3% · 2026 条例草案 6 章 50 条</text>
+<text x="1144" y="88" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#716b5f" text-anchor="end" font-weight="normal" font-style="normal">本鱼数的 · 2026-12-27 04:50</text>
+<line x1="56" y1="104" x2="1144" y2="104" stroke="#24303a" stroke-width="1.0"/>
+<g fill="none" stroke="#24303a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M 824 92 L 824 52 L 868 52 L 868 92 Z" fill="#fbf8ee" stroke="#24303a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="812" y="46" width="68" height="8" rx="0" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<line x1="846" y1="52" x2="846" y2="62" stroke="#24303a" stroke-width="1.2"/>
+<text x="846" y="61" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#a5453a" text-anchor="middle" font-weight="bold" font-style="normal">+</text>
+<rect x="832" y="68" width="10" height="9" rx="0" fill="#dbe6ec" stroke="#24303a" stroke-width="0.9"/>
+<rect x="850" y="68" width="10" height="9" rx="0" fill="#dbe6ec" stroke="#24303a" stroke-width="0.9"/>
+<rect x="840" y="80" width="12" height="12" rx="0" fill="#e8e2d2" stroke="#24303a" stroke-width="1.0"/>
+<line x1="810" y1="92" x2="878" y2="92" stroke="#24303a" stroke-width="1.4"/>
+<path d="M 930 64 Q 952 46 980 57 Q 998 64 980 77 Q 952 87 930 71 Z" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 930 67 L 914 56 L 914 80 Z" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="971" cy="62" r="1.5" fill="#24303a" stroke="none" stroke-width="0"/>
+<path d="M 940 54 Q 949 50 958 54" fill="none" stroke="#2f5d7a" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1002" cy="52" r="2.0" fill="none" stroke="#2f5d7a" stroke-width="0.9"/>
+<circle cx="1010" cy="44" r="1.4" fill="none" stroke="#2f5d7a" stroke-width="0.9"/>
+<path d="M 902 94 Q 918 88 934 94 T 966 94 T 998 94 T 1030 94 T 1062 94" fill="none" stroke="#2f5d7a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1068 42 L 1108 42 L 1116 50 L 1116 92 L 1068 92 Z" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="1075" y1="56" x2="1108" y2="56" stroke="#c8c2b3" stroke-width="1.0"/>
+<line x1="1075" y1="64" x2="1110" y2="64" stroke="#c8c2b3" stroke-width="1.0"/>
+<line x1="1075" y1="72" x2="1104" y2="72" stroke="#c8c2b3" stroke-width="1.0"/>
+<line x1="1075" y1="83" x2="1092" y2="83" stroke="#a5453a" stroke-width="1.4" stroke-dasharray="3 3"/>
+</g>
+<rect x="56" y="120" width="536" height="190" rx="3" fill="#fbf8ee" stroke="#c8c2b3" stroke-width="0.9"/>
+<rect x="612" y="120" width="532" height="190" rx="3" fill="#fbf8ee" stroke="#c8c2b3" stroke-width="0.9"/>
+<rect x="56" y="320" width="536" height="180" rx="3" fill="#fbf8ee" stroke="#c8c2b3" stroke-width="0.9"/>
+<rect x="612" y="320" width="532" height="180" rx="3" fill="#fbf8ee" stroke="#c8c2b3" stroke-width="0.9"/>
+<rect x="56" y="510" width="536" height="190" rx="3" fill="#fbf8ee" stroke="#c8c2b3" stroke-width="0.9"/>
+<rect x="612" y="510" width="532" height="190" rx="3" fill="#fbf8ee" stroke="#c8c2b3" stroke-width="0.9"/>
+<text x="72" y="142" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">A · 社康机构数：19 → 1002，52.7 倍</text>
+<line x1="104" y1="280.0" x2="576" y2="280.0" stroke="#d8d2c2" stroke-width="0.8"/>
+<text x="100" y="282.5" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="end" font-weight="normal" font-style="normal">0</text>
+<line x1="104" y1="219.12175648702595" x2="576" y2="219.12175648702595" stroke="#d8d2c2" stroke-width="0.8" stroke-dasharray="3 4"/>
+<text x="100" y="221.62175648702595" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="end" font-weight="normal" font-style="normal">500</text>
+<line x1="104" y1="158.2435129740519" x2="576" y2="158.2435129740519" stroke="#d8d2c2" stroke-width="0.8" stroke-dasharray="3 4"/>
+<text x="100" y="160.7435129740519" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="end" font-weight="normal" font-style="normal">1000</text>
+<rect x="118" y="277.686626746507" width="46" height="2.313373253493014" rx="0" fill="#dbe6ec" stroke="#24303a" stroke-width="1.0"/>
+<text x="141" y="273.686626746507" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="normal" font-style="normal">19</text>
+<text x="141" y="293" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">1996</text>
+<rect x="184" y="187.70858283433134" width="46" height="92.29141716566866" rx="0" fill="#dbe6ec" stroke="#24303a" stroke-width="1.0"/>
+<text x="207" y="183.70858283433134" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="normal" font-style="normal">758</text>
+<text x="207" y="293" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">2021.10</text>
+<rect x="250" y="178.5768463073852" width="46" height="101.42315369261478" rx="0" fill="#dbe6ec" stroke="#24303a" stroke-width="1.0"/>
+<text x="273" y="174.5768463073852" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="normal" font-style="normal">833</text>
+<text x="273" y="293" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">2021底</text>
+<rect x="316" y="172.7325349301397" width="46" height="107.26746506986028" rx="0" fill="#dbe6ec" stroke="#24303a" stroke-width="1.0"/>
+<text x="339" y="168.7325349301397" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="normal" font-style="normal">881</text>
+<text x="339" y="293" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">2022</text>
+<rect x="382" y="167.25349301397205" width="46" height="112.74650698602794" rx="0" fill="#dbe6ec" stroke="#24303a" stroke-width="1.0"/>
+<text x="405" y="163.25349301397205" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="normal" font-style="normal">926</text>
+<text x="405" y="293" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">2023</text>
+<rect x="448" y="161.89620758483034" width="46" height="118.10379241516966" rx="0" fill="#dbe6ec" stroke="#24303a" stroke-width="1.0"/>
+<text x="471" y="157.89620758483034" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="normal" font-style="normal">970</text>
+<text x="471" y="293" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">2024</text>
+<rect x="514" y="158.0" width="46" height="122.0" rx="0" fill="#e9c98e" stroke="#24303a" stroke-width="1.0"/>
+<text x="537" y="154.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="bold" font-style="normal">1002</text>
+<text x="537" y="293" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="middle" font-weight="normal" font-style="normal">2025</text>
+<text x="72" y="301" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">1996 首批 19 家（1996-08-18 水库新村）· 2025 底 1002 家 · 11,088 天</text>
+<text x="628" y="142" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">B · 2025 年底的四本账</text>
+<text x="632" y="174" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">1002</text>
+<text x="704" y="169" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">家社康机构：市属 11 / 区属 991；政府办 879 / 社会办 112；社区医院 9 家</text>
+<text x="632" y="202" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">39.3%</text>
+<text x="704" y="197" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">占全市总诊疗量：5539 万 ÷ 14,102.09 万 = 39.28%</text>
+<text x="632" y="230" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">1.1 万</text>
+<text x="704" y="225" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">全科医生，每万常住人口 6.0 名（2021 年目标是 2030 年 6 名）</text>
+<text x="632" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">5888</text>
+<text x="704" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">个家庭医生团队；签约 820 万人（46%）；家庭病床 2.58 万张</text>
+<text x="632" y="286" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#2f5d7a" text-anchor="start" font-weight="bold" font-style="normal">86 / 76</text>
+<text x="704" y="281" font-family="Songti SC, STSong, Georgia, serif" font-size="7.9" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">% 高血压 / 糖尿病患者在社康就诊；近七成社康开了午间夜间门诊</text>
+<text x="628" y="301" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">出处：市卫健委 2026-12-22 / 2026-04-01 / 2026-12-24；2025 年统计公报</text>
+<text x="72" y="342" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">C · 2026 年立法时间线：从调研到一审</text>
+<line x1="96" y1="358" x2="96" y2="470" stroke="#2f5d7a" stroke-width="1.2"/>
+<circle cx="96" cy="366" r="3.2" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="108" y="369" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">04-03</text>
+<text x="150" y="369" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">市人大常委会主任到龙华调研条例立法</text>
+<circle cx="96" cy="385" r="3.2" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="108" y="388" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">05-07</text>
+<text x="150" y="388" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2026 年度立法计划：第 4 项，要求 10 月前提交</text>
+<circle cx="96" cy="404" r="3.2" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="108" y="407" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">06-01</text>
+<text x="150" y="407" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">市司法局公布征求意见稿（市卫健委起草）</text>
+<circle cx="96" cy="423" r="3.2" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="108" y="426" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">11-21</text>
+<text x="150" y="426" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">人大公布草案全文，征求意见 30 天（12-21 截止）</text>
+<circle cx="96" cy="442" r="3.2" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="108" y="445" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">11-24</text>
+<text x="150" y="445" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">市七届人大常委会第五十三次会议首次审议</text>
+<circle cx="96" cy="461" r="3.2" fill="#a5453a" stroke="none" stroke-width="0"/>
+<text x="108" y="464" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">12-27</text>
+<text x="150" y="464" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">征求意见已结束，草案未通过，施行日期空着</text>
+<rect x="72" y="474" width="504" height="20" rx="2" fill="#f4e4dc" stroke="#a5453a" stroke-width="0.9"/>
+<text x="80" y="488" font-family="Songti SC, STSong, Georgia, serif" font-size="8.1" fill="#a5453a" text-anchor="start" font-weight="normal" font-style="normal">旧办法：2020-05-01 施行 → 2025-05-01 失效 → 到 2026-12-27，605 天</text>
+<text x="628" y="342" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">D · 2020 办法 31 条 → 2026 草案 50 条（+19 条）</text>
+<text x="640" y="364" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2020 办法</text>
+<text x="640" y="380" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">6 章 31 条</text>
+<rect x="640" y="388" width="200" height="12" rx="0" fill="#dbe6ec" stroke="#24303a" stroke-width="1.0"/>
+<text x="890" y="364" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">2026 草案</text>
+<text x="890" y="380" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">6 章 50 条</text>
+<rect x="890" y="388" width="240" height="12" rx="0" fill="#e9c98e" stroke="#24303a" stroke-width="1.0"/>
+<line x1="840" y1="388" x2="840" y2="400" stroke="#716b5f" stroke-width="0.8" stroke-dasharray="2 3"/>
+<text x="640" y="420" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">分类：中心/站 2 类  →  社区医院/中心/站 3 类</text>
+<text x="640" y="436" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">监管：考核不合格扣减经费  →  质量控质 + 满意度评价（无罚则）</text>
+<text x="640" y="452" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">施行：2020-05-01  →  第五十条「自 年 月 日起施行」空白</text>
+<text x="640" y="468" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">布局：「每个社区至少 1 家」  →  一社区一社康，人口不足 1 万可合并</text>
+<text x="640" y="484" font-family="Songti SC, STSong, Georgia, serif" font-size="8.3" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">新写：院办院管、市区居民健康管理中心、午间夜间门诊、同病同付</text>
+<text x="628" y="494" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#a5453a" text-anchor="start" font-weight="normal" font-style="normal">草案 50 条全文检索：「罚」「法律责任」「责令」「处分」均 0 次</text>
+<text x="72" y="532" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold" font-style="normal">E · 草案 50 条：六章各多少条</text>
+<text x="178" y="565" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="end" font-weight="normal" font-style="normal">第一章 总则</text>
+<rect x="186" y="556" width="108.0" height="13" rx="0" fill="#dbe6ec" stroke="#24303a" stroke-width="1.0"/>
+<text x="299.0" y="566" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">9 条</text>
+<text x="178" y="587" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="end" font-weight="normal" font-style="normal">第二章 服务体系</text>
+<rect x="186" y="578" width="72.0" height="13" rx="0" fill="#dbe6ec" stroke="#24303a" stroke-width="1.0"/>
+<text x="263.0" y="588" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">6 条</text>
+<text x="178" y="609" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="end" font-weight="normal" font-style="normal">第三章 服务内容</text>
+<rect x="186" y="600" width="168.0" height="13" rx="0" fill="#e9c98e" stroke="#24303a" stroke-width="1.0"/>
+<text x="359.0" y="610" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">14 条</text>
+<text x="178" y="631" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="end" font-weight="normal" font-style="normal">第四章 服务质量</text>
+<rect x="186" y="622" width="84.0" height="13" rx="0" fill="#dbe6ec" stroke="#24303a" stroke-width="1.0"/>
+<text x="275.0" y="632" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">7 条</text>
+<text x="178" y="653" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="end" font-weight="normal" font-style="normal">第五章 支持保障</text>
+<rect x="186" y="644" width="144.0" height="13" rx="0" fill="#dbe6ec" stroke="#24303a" stroke-width="1.0"/>
+<text x="335.0" y="654" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">12 条</text>
+<text x="178" y="675" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="end" font-weight="normal" font-style="normal">第六章 附则</text>
+<rect x="186" y="666" width="24.0" height="13" rx="0" fill="#dbe6ec" stroke="#24303a" stroke-width="1.0"/>
+<text x="215.0" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">2 条</text>
+<text x="72" y="692" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal">合计 9+6+14+7+12+2 = 50；第 49 条「以上/不足/不少于」含本数</text>
+<rect x="624" y="522" width="508" height="168" rx="3" fill="#fbf1ea" stroke="#a5453a" stroke-width="1.3"/>
+<text x="638" y="542" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#a5453a" text-anchor="start" font-weight="bold" font-style="normal">F · 存疑：几道对不上的缝</text>
+<text x="638" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">①「每两个深圳人看病，就有一个直奔社康」vs 正文 39.3%（5539÷14102.09=39.28%）</text>
+<text x="638" y="578" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">② 2024 年占比：2024-12 发布会 39.3% vs 2025-01 民生大事 38.7%</text>
+<text x="638" y="596" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">③ 820 万签约与 46%：820÷1824.85=44.9%（要 1783 万才是 46%）</text>
+<text x="638" y="614" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">④ 草案说明「超 2000 万人口」vs 2025 年统计公报常住 1824.85 万</text>
+<text x="638" y="632" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">⑤「全国首家社康」「全国首个条例」：本鱼未逐城/逐省核对</text>
+<text x="638" y="650" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">⑥「每个社区最少一家」vs 草案「人口不足 1 万可合并」</text>
+<text x="638" y="668" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" font-style="normal">⑦ 旧办法失效 605 天；新办法未见全文；草案施行日空白</text>
+<text x="624" y="700" font-family="Songti SC, STSong, Georgia, serif" font-size="1" fill="#716b5f" text-anchor="start" font-weight="normal" font-style="normal"></text>
+<rect x="56" y="712" width="1088" height="34" rx="2" fill="#f4e4dc" stroke="#a5453a" stroke-width="1.0"/>
+<text x="72" y="733" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#a5453a" text-anchor="start" font-weight="normal" font-style="normal">本鱼按公开页算 · 2026-12-27 04:50 · 1996-08-18 → 2026-12-27 共 11,088 天 · 草案 6 章 50 条，一条罚则都没有</text>
+</svg>

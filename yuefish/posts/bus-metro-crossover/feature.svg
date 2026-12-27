@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="62" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#24303a" text-anchor="start" font-weight="bold">公交最多的一年，地铁多了一百二十万</text>
+<text x="56" y="88" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#716b5f" text-anchor="start" font-weight="normal">深圳 1979—2025 · 公共汽车 2012 年 22.83 亿 → 2025 年 7.06 亿 · 2017 年轨道只多 120 万人次</text>
+<text x="1144" y="88" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-27</text>
+<line x1="56" y1="104" x2="1144" y2="104" stroke="#24303a" stroke-width="1.0"/>
+<g fill="none" stroke="#24303a" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+<rect x="800" y="48" width="68" height="26" rx="4" fill="none" stroke="#24303a" stroke-width="1.3"/>
+<line x1="812" y1="52" x2="812" y2="64" stroke="#24303a" stroke-width="0.9"/>
+<line x1="828" y1="52" x2="828" y2="64" stroke="#24303a" stroke-width="0.9"/>
+<line x1="844" y1="52" x2="844" y2="64" stroke="#24303a" stroke-width="0.9"/>
+<line x1="860" y1="52" x2="860" y2="64" stroke="#24303a" stroke-width="0.9"/>
+<circle cx="816" cy="76" r="4.6" fill="#f6f2e6" stroke="#24303a" stroke-width="1.2"/>
+<circle cx="852" cy="76" r="4.6" fill="#f6f2e6" stroke="#24303a" stroke-width="1.2"/>
+<path d="M 894 44 L 960 44 L 970 53 L 970 62 L 894 62 Z" fill="none" stroke="#a5453a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="904" y1="49" x2="904" y2="57" stroke="#a5453a" stroke-width="0.9"/>
+<line x1="918" y1="49" x2="918" y2="57" stroke="#a5453a" stroke-width="0.9"/>
+<line x1="932" y1="49" x2="932" y2="57" stroke="#a5453a" stroke-width="0.9"/>
+<line x1="946" y1="49" x2="946" y2="57" stroke="#a5453a" stroke-width="0.9"/>
+<circle cx="906" cy="67" r="4.2" fill="#f6f2e6" stroke="#a5453a" stroke-width="1.2"/>
+<circle cx="952" cy="67" r="4.2" fill="#f6f2e6" stroke="#a5453a" stroke-width="1.2"/>
+<line x1="886" y1="72" x2="976" y2="72" stroke="#716b5f" stroke-width="1.0"/>
+<path d="M 992 82 Q 1007 72 1022 82 Q 1007 92 992 82 Z" fill="none" stroke="#2f5d7a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1022 82 Q 1028 76 1032 79 M 1022 82 Q 1028 88 1032 85" fill="none" stroke="#2f5d7a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1000" cy="80" r="1.1" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+</g>
+<text x="800" y="40" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#2f5d7a" text-anchor="start" font-weight="bold">公交</text>
+<text x="924" y="34" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#a5453a" text-anchor="start" font-weight="bold">轨道</text>
+<text x="880" y="96" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a8782c" text-anchor="middle" font-weight="bold">2017 交叉</text>
+<rect x="56" y="120" width="536" height="306" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="56" y="438" width="536" height="250" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="612" y="120" width="532" height="180" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="612" y="312" width="532" height="162" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="612" y="486" width="532" height="202" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="140" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">一、2005—2025：一条往下，一条往上</text>
+<text x="72" y="156" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#716b5f" text-anchor="start" font-weight="normal">公共汽车与轨道年客运量（亿人次）；2012 年公交 22.83 亿，2025 年轨道 32.81 亿</text>
+<line x1="424" y1="152" x2="444" y2="152" stroke="#2f5d7a" stroke-width="1.8"/>
+<text x="448" y="155" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#2f5d7a" text-anchor="start" font-weight="normal">公共汽车</text>
+<line x1="502" y1="152" x2="522" y2="152" stroke="#a5453a" stroke-width="1.8"/>
+<text x="526" y="155" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#a5453a" text-anchor="start" font-weight="normal">轨道</text>
+<line x1="100" y1="374.0" x2="552" y2="374.0" stroke="#d9d3c4" stroke-width="0.7" stroke-dasharray="3,3"/>
+<text x="94" y="376.6" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="end" font-weight="normal">0</text>
+<line x1="100" y1="320.2857142857143" x2="552" y2="320.2857142857143" stroke="#d9d3c4" stroke-width="0.7" stroke-dasharray="3,3"/>
+<text x="94" y="322.8857142857143" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="end" font-weight="normal">10</text>
+<line x1="100" y1="266.57142857142856" x2="552" y2="266.57142857142856" stroke="#d9d3c4" stroke-width="0.7" stroke-dasharray="3,3"/>
+<text x="94" y="269.1714285714286" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="end" font-weight="normal">20</text>
+<line x1="100" y1="212.85714285714286" x2="552" y2="212.85714285714286" stroke="#d9d3c4" stroke-width="0.7" stroke-dasharray="3,3"/>
+<text x="94" y="215.45714285714286" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="end" font-weight="normal">30</text>
+<text x="100" y="181" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="start" font-weight="normal">亿人次</text>
+<line x1="371.2" y1="186" x2="371.2" y2="374" stroke="#a8782c" stroke-width="0.9" stroke-dasharray="3,3"/>
+<polyline points="100.0,319.4 122.6,307.9 145.2,301.1 167.8,295.7 190.4,259.3 213.0,251.5 235.6,253.8 258.2,251.4 280.8,255.7 303.4,252.7 326.0,262.9 348.6,273.7 371.2,285.1 393.8,286.5 416.4,288.6 439.0,317.4 461.6,315.5 484.2,334.3 506.8,329.9 529.4,331.1 552.0,336.1" fill="none" stroke="#2f5d7a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="100.0,370.9 122.6,369.2 145.2,367.7 167.8,366.7 190.4,366.6 213.0,365.3 235.6,349.3 258.2,332.0 280.8,324.7 303.4,318.3 326.0,313.7 348.6,304.3 371.2,285.1 393.8,272.7 416.4,264.8 439.0,286.4 461.6,256.6 484.2,279.7 506.8,228.4 529.4,207.6 552.0,197.8" fill="none" stroke="#a5453a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="258.2" cy="251.36759999999998" r="2.8" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="1.5"/>
+<text x="258.2" y="244.36759999999998" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#2f5d7a" text-anchor="middle" font-weight="bold">2012 22.83</text>
+<circle cx="371.2" cy="285.10285714285715" r="2.6" fill="#f6f2e6" stroke="#a8782c" stroke-width="1.4"/>
+<text x="371.2" y="180" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a8782c" text-anchor="middle" font-weight="bold">2017 交叉 · 差 120 万</text>
+<circle cx="552.0" cy="197.76342857142856" r="2.8" fill="#f6f2e6" stroke="#a5453a" stroke-width="1.5"/>
+<text x="549.0" y="190.76342857142856" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a5453a" text-anchor="end" font-weight="bold">32.81</text>
+<circle cx="552.0" cy="336.0777142857143" r="2.6" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="1.5"/>
+<text x="549.0" y="349.0777142857143" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#2f5d7a" text-anchor="end" font-weight="bold">7.06</text>
+<text x="100.0" y="391" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="start" font-weight="normal">2005</text>
+<text x="213.0" y="391" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2010</text>
+<text x="258.2" y="391" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2012</text>
+<text x="371.2" y="391" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a5453a" text-anchor="middle" font-weight="bold">2017</text>
+<text x="439.0" y="391" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2020</text>
+<text x="552.0" y="391" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="end" font-weight="normal">2025</text>
+<text x="72" y="414" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#716b5f" text-anchor="start" font-weight="normal">2012→2025：公交 −15.77 亿（−69.1%）；2014→2025：轨道 +22.44 亿（+216.5%）</text>
+<text x="72" y="458" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">二、一辆车、一条线，一天拉多少人</text>
+<text x="72" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#716b5f" text-anchor="start" font-weight="normal">2012 年最高 vs 2025 年；2012 按 366 天，2025 按 365 天</text>
+<rect x="436" y="468" width="8" height="8" rx="0" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.6"/>
+<text x="448" y="475" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#2f5d7a" text-anchor="start" font-weight="normal">2012</text>
+<rect x="496" y="468" width="8" height="8" rx="0" fill="#a5453a" stroke="#a5453a" stroke-width="0.6"/>
+<text x="508" y="475" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a5453a" text-anchor="start" font-weight="normal">2025</text>
+<text x="72" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="bold">一辆公共汽车（人次/天）</text>
+<rect x="224" y="497" width="260.0" height="11" rx="0" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="490.0" y="506" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#2f5d7a" text-anchor="start" font-weight="bold">429</text>
+<rect x="224" y="514" width="84.84848484848484" height="11" rx="0" fill="#f1d5cf" stroke="#a5453a" stroke-width="1.0"/>
+<text x="314.8484848484849" y="523" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a5453a" text-anchor="start" font-weight="bold">140</text>
+<text x="72" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="bold">一条线路（人次/天）</text>
+<rect x="224" y="545" width="260.0" height="11" rx="0" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="490.0" y="554" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#2f5d7a" text-anchor="start" font-weight="bold">7,304</text>
+<rect x="224" y="562" width="76.74698795180723" height="11" rx="0" fill="#f1d5cf" stroke="#a5453a" stroke-width="1.0"/>
+<text x="306.7469879518072" y="571" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a5453a" text-anchor="start" font-weight="bold">2,156</text>
+<text x="72" y="608" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="bold">全市公共汽车（万人次/天）</text>
+<rect x="224" y="593" width="260.0" height="11" rx="0" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="490.0" y="602" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#2f5d7a" text-anchor="start" font-weight="bold">623.8</text>
+<rect x="224" y="610" width="80.60916960564283" height="11" rx="0" fill="#f1d5cf" stroke="#a5453a" stroke-width="1.0"/>
+<text x="310.6091696056428" y="619" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a5453a" text-anchor="start" font-weight="bold">193.4</text>
+<text x="72" y="644" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#24303a" text-anchor="start" font-weight="normal">2025 一辆车一天 140 人，是 2012 年 429 人的 32.7%；一条线 2,156 对 7,304。</text>
+<text x="72" y="664" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#716b5f" text-anchor="start" font-weight="normal">2025 年公共汽车 1.38 万辆、897 条线；2017 年最高 17,430 辆、992 条。</text>
+<text x="72" y="681" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#716b5f" text-anchor="start" font-weight="normal">2012 年最高 22.83 亿人次；2025 年 7.06 亿，−69.1%。</text>
+<text x="628" y="140" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">三、2017：第一次反超，只多 120 万</text>
+<text x="628" y="157" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#716b5f" text-anchor="start" font-weight="normal">公共汽车 16.5425 亿 vs 轨道 16.5545 亿（165,425 万 vs 165,545 万）</text>
+<rect x="628" y="165" width="8" height="8" rx="0" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="640" y="172" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#2f5d7a" text-anchor="start" font-weight="normal">公共汽车</text>
+<rect x="704" y="165" width="8" height="8" rx="0" fill="#f1d5cf" stroke="#a5453a" stroke-width="1.0"/>
+<text x="716" y="172" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#a5453a" text-anchor="start" font-weight="normal">轨道</text>
+<rect x="693" y="192.07246" width="34" height="85.92754" rx="0" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.1"/>
+<rect x="733" y="218.33202" width="34" height="59.66797999999999" rx="0" fill="#f1d5cf" stroke="#a5453a" stroke-width="1.1"/>
+<text x="710" y="188.07246" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#2f5d7a" text-anchor="middle" font-weight="bold">18.68</text>
+<text x="750" y="214.33202" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#a5453a" text-anchor="middle" font-weight="bold">12.97</text>
+<text x="730" y="292" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="middle" font-weight="bold">2016</text>
+<rect x="833" y="201.90449999999998" width="34" height="76.0955" rx="0" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.1"/>
+<rect x="873" y="201.8493" width="34" height="76.1507" rx="0" fill="#f1d5cf" stroke="#a5453a" stroke-width="1.1"/>
+<text x="850" y="197.90449999999998" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#2f5d7a" text-anchor="middle" font-weight="bold">16.54</text>
+<text x="890" y="197.8493" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#a5453a" text-anchor="middle" font-weight="bold">16.55</text>
+<text x="870" y="292" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#a5453a" text-anchor="middle" font-weight="bold">2017</text>
+<rect x="973" y="203.07428" width="34" height="74.92572" rx="0" fill="#dbe6ec" stroke="#2f5d7a" stroke-width="1.1"/>
+<rect x="1013" y="191.22054" width="34" height="86.77946" rx="0" fill="#f1d5cf" stroke="#a5453a" stroke-width="1.1"/>
+<text x="990" y="199.07428" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#2f5d7a" text-anchor="middle" font-weight="bold">16.29</text>
+<text x="1030" y="187.22054" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#a5453a" text-anchor="middle" font-weight="bold">18.87</text>
+<text x="1010" y="292" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="middle" font-weight="bold">2018</text>
+<line x1="660" y1="278" x2="1080" y2="278" stroke="#24303a" stroke-width="1.0"/>
+<text x="870" y="185" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#a5453a" text-anchor="middle" font-weight="bold">差 120 万人次</text>
+<text x="628" y="332" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">四、2025 年四样：轨道 68.6%，公交 14.8%</text>
+<text x="628" y="348" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#716b5f" text-anchor="start" font-weight="normal">全年 47.81 亿人次（日均 1,310 万）；按 2025 年公报口径，含网约车</text>
+<text x="640" y="372" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="bold">轨道</text>
+<rect x="724" y="360" width="377.81212121212127" height="13" rx="0" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="1095.8121212121214" y="370" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#ffffff" text-anchor="end" font-weight="bold">32.81 亿 · 68.6%</text>
+<text x="640" y="394" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="bold">公共汽车</text>
+<rect x="724" y="382" width="81.29696969696968" height="13" rx="0" fill="#3f7a55" stroke="#3f7a55" stroke-width="1.0"/>
+<text x="811.2969696969697" y="392" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#3f7a55" text-anchor="start" font-weight="bold">7.06 亿 · 14.8%</text>
+<text x="640" y="416" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="bold">网约车</text>
+<rect x="724" y="404" width="64.25454545454545" height="13" rx="0" fill="#a8782c" stroke="#a8782c" stroke-width="1.0"/>
+<text x="794.2545454545455" y="414" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#a8782c" text-anchor="start" font-weight="bold">5.58 亿 · 11.7%</text>
+<text x="640" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="bold">出租小汽车</text>
+<rect x="724" y="426" width="27.175757575757576" height="13" rx="0" fill="#a5453a" stroke="#a5453a" stroke-width="1.0"/>
+<text x="757.1757575757575" y="436" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#a5453a" text-anchor="start" font-weight="bold">2.36 亿 · 4.9%</text>
+<text x="628" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="start" font-weight="normal">日均：轨道 899 万 · 公交 193 万 · 网约车 153 万 · 出租 65 万 ｜ 网约车是公交的 79.0%</text>
+<text x="628" y="506" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">五、口径：三个年份，三次换算法</text>
+<text x="628" y="526" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal">2023 公报「公共汽（电）车」11.03 亿 = 公共汽车 8.21 + 出租 2.82</text>
+<text x="628" y="544" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal">2024 公报 公共交通 41.66 亿 = 轨道 30.97 + 公共汽车 7.99 + 出租 2.69</text>
+<text x="628" y="562" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal">2024 可比（2025 公报倒推）46.69 亿 = 41.66 + 网约车 5.02</text>
+<text x="628" y="580" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal">2025 公报 47.81 亿 = 轨道 32.81 + 公共汽车 7.06 + 网约车 5.58 + 出租 2.36</text>
+<text x="628" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#a5453a" text-anchor="start" font-weight="normal">公报写「比上年增长 2.4%」；拿 47.81 直接比 2024 公报的 41.66，是 +14.8%</text>
+<text x="628" y="616" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#716b5f" text-anchor="start" font-weight="normal">本鱼算：2012→2025 公交 −69.1%；2014→2025 轨道 +216.5%</text>
+<text x="628" y="634" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#716b5f" text-anchor="start" font-weight="normal">公交占公交+轨道：2014 68.5% → 2019 43.9% → 2024 20.5% → 2025 17.7%</text>
+<text x="628" y="652" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#716b5f" text-anchor="start" font-weight="normal">2017 公共汽车 17,430 辆、992 条 → 2025 1.38 万辆、897 条</text>
+<rect x="56" y="700" width="1088" height="44" rx="6" fill="#f7e4df" stroke="#a5453a" stroke-width="1.0"/>
+<text x="68" y="716" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a5453a" text-anchor="start" font-weight="normal">存疑：2023 公报 11.03 亿与「增长 11.9%」对不上；按 2022 公报 7.56 亿算 +45.9%，按公共汽车 8.21 亿算 +11.1%。</text>
+<text x="68" y="734" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="normal">2025 公报注 9 说 2024 年起含网约车，但 2024 公报印的 41.66 亿 = 30.97 + 7.99 + 2.69，没有网约车；2020 起公共汽车含深汕。</text>
+</svg>
