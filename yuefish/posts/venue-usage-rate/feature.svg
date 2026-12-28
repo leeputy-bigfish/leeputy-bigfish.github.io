@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.00" y="62.00" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#24303a" text-anchor="start" font-weight="bold">七百片场地，测了五年，提高多少没写</text>
+<text x="56.00" y="88.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="start" font-weight="normal">深圳体育场地 · 2023 年 39,256 个 / 人均 2.23 ㎡ · 2026 年 4.6 万个 / 2.62 ㎡ · 2030 年目标 3 ㎡</text>
+<text x="1144.00" y="100.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-28</text>
+<line x1="56.00" y1="104.00" x2="1144.00" y2="104.00" stroke="#24303a" stroke-width="1.0"/>
+<rect x="930" y="44" width="130" height="50" rx="25" fill="none" stroke="#2f5d7a" stroke-width="1.2"/>
+<rect x="946" y="53" width="98" height="32" rx="16" fill="none" stroke="#2f5d7a" stroke-width="0.8" stroke-dasharray="4 3"/>
+<path d="M 1000 69 Q 1014 57 1028 69 Q 1014 81 1000 69 Z" fill="none" stroke="#2f5d7a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1028 69 Q 1035 62 1042 64 M 1028 69 Q 1035 76 1042 74" fill="none" stroke="#2f5d7a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1009.00" cy="66.00" r="1.3" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="995.00" y="91.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#a63d2f" text-anchor="middle" font-weight="bold">跑到 3 ㎡ 还差 0.38</text>
+<rect x="56.00" y="120.00" width="536.00" height="195.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="56.00" y="325.00" width="536.00" height="205.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="56.00" y="540.00" width="536.00" height="170.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="612.00" y="120.00" width="532.00" height="200.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="612.00" y="330.00" width="532.00" height="210.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="612.00" y="550.00" width="532.00" height="160.00" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.3"/>
+<text x="72.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">一、家底：2023 年 39,256 个，人均 2.23 ㎡</text>
+<text x="72.00" y="158.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">人均体育场地面积（㎡）；括号内为体育场地/设施数与场地面积</text>
+<text x="72.00" y="181.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold">2022 年底</text>
+<rect x="156.00" y="172.00" width="186.56" height="12.00" rx="3" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<text x="346.56" y="181.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="bold">1.99</text>
+<text x="156.00" y="195.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">3.4 万个 · 3,498.33 万㎡</text>
+<text x="72.00" y="204.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold">2023 年底</text>
+<rect x="156.00" y="195.00" width="209.06" height="12.00" rx="3" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<text x="369.06" y="204.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="bold">2.23</text>
+<text x="156.00" y="218.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">39,256 个 · 3,966.40 万㎡</text>
+<text x="72.00" y="227.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold">2025 年 8 月</text>
+<rect x="156.00" y="218.00" width="236.25" height="12.00" rx="3" fill="#3f7a58" stroke="#3f7a58" stroke-width="0.3"/>
+<text x="396.25" y="227.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="bold">2.52</text>
+<text x="156.00" y="241.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">4.6 万个（设施）</text>
+<text x="72.00" y="250.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold">2026 年 7 月</text>
+<rect x="156.00" y="241.00" width="245.62" height="12.00" rx="3" fill="#3f7a58" stroke="#3f7a58" stroke-width="0.3"/>
+<text x="405.62" y="250.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="bold">2.62</text>
+<text x="156.00" y="264.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">4.6 万个（设施）</text>
+<line x1="437.25" y1="166.00" x2="437.25" y2="262.00" stroke="#a63d2f" stroke-width="1.0" stroke-dasharray="4 3"/>
+<text x="435.25" y="170.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#a63d2f" text-anchor="end" font-weight="bold">2030 ≥3</text>
+<text x="72.00" y="276.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">2020 年面积 2,431 万㎡ → 2023 年 3,966.40 万㎡：三年 +1,535.40 万㎡（+63.2%）。</text>
+<text x="72.00" y="290.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">2.52 → 2.62：+0.10 ㎡（+4.0%）；按 2025 年末 1,824.85 万人算，离 3 还差 693.44 万㎡。</text>
+<text x="72.00" y="303.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="normal">2024、2025 年的正式统计调查报告没检到；4.6 万是「体育设施」，39,256 是「体育场地」。</text>
+<text x="72.00" y="349.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">二、分类相加 34,552，差 4,704 个没写</text>
+<text x="72.00" y="362.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">2023 年报告：总数 39,256 个；分类明细合计 34,552 个</text>
+<rect x="72.00" y="370.00" width="429.52" height="26.00" rx="3" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<rect x="501.52" y="370.00" width="58.48" height="26.00" rx="3" fill="#fffdf6" stroke="#a63d2f" stroke-width="1.1" stroke-dasharray="3 2"/>
+<text x="76.00" y="387.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#fffdf6" text-anchor="start" font-weight="bold">分类合计 34,552（88.0%）</text>
+<text x="530.76" y="387.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a63d2f" text-anchor="middle" font-weight="bold">4,704</text>
+<text x="530.76" y="401.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#a63d2f" text-anchor="middle" font-weight="bold">12.0%</text>
+<text x="72.00" y="414.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">球类</text>
+<rect x="150.00" y="406.00" width="260.00" height="9.00" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.2"/>
+<text x="414.00" y="414.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="bold">21,940</text>
+<text x="72.00" y="429.50" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">健身路径</text>
+<rect x="150.00" y="421.50" width="64.89" height="9.00" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.2"/>
+<text x="218.89" y="429.50" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="bold">5,476</text>
+<text x="72.00" y="445.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">健身房</text>
+<rect x="150.00" y="437.00" width="30.30" height="9.00" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.2"/>
+<text x="184.30" y="445.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="bold">2,557</text>
+<text x="72.00" y="460.50" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">水上</text>
+<rect x="150.00" y="452.50" width="20.47" height="9.00" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.2"/>
+<text x="174.47" y="460.50" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="bold">1,727</text>
+<text x="72.00" y="476.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">田径</text>
+<rect x="150.00" y="468.00" width="16.89" height="9.00" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.2"/>
+<text x="170.89" y="476.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="bold">1,425</text>
+<text x="72.00" y="491.50" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">健身步道</text>
+<rect x="150.00" y="483.50" width="16.66" height="9.00" rx="2" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.2"/>
+<text x="170.66" y="491.50" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="bold">1,406</text>
+<text x="72.00" y="507.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">冰雪</text>
+<rect x="150.00" y="499.00" width="0.25" height="9.00" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.2"/>
+<text x="156.00" y="507.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="bold">21</text>
+<text x="450.00" y="420.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="bold">球类：三大球 8,783</text>
+<text x="450.00" y="434.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">足球 1,488 / 篮球 6,892</text>
+<text x="450.00" y="448.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">排球 403</text>
+<text x="450.00" y="462.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="bold">三小球 11,427：</text>
+<text x="450.00" y="476.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">乒 6,297 / 羽 3,996 / 网 1,134</text>
+<text x="72.00" y="522.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="normal">田径只有 127 个 400 米跑道（8.9%）；步道 1,406 个、2,971.449 公里，平均一条 2.11 公里。</text>
+<text x="72.00" y="564.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">三、足球 1,488 块，十一人制只占两成</text>
+<text x="72.00" y="577.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">2022 年底 1,308 块 → 2023 年底 1,488 块（+180，+13.8%）</text>
+<rect x="84.00" y="642.52" width="30.00" height="25.48" rx="2" fill="#d8cbb2" stroke="#d8cbb2" stroke-width="0.3"/>
+<rect x="118.00" y="639.85" width="30.00" height="28.15" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<text x="116.00" y="679.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">十一人制</text>
+<text x="99.00" y="639.52" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="normal">276</text>
+<text x="133.00" y="636.85" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="middle" font-weight="bold">305</text>
+<text x="116.00" y="690.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="middle" font-weight="bold">+29</text>
+<rect x="204.00" y="623.88" width="30.00" height="44.12" rx="2" fill="#d8cbb2" stroke="#d8cbb2" stroke-width="0.3"/>
+<rect x="238.00" y="615.48" width="30.00" height="52.52" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<text x="236.00" y="679.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">七人制</text>
+<text x="219.00" y="620.88" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="normal">478</text>
+<text x="253.00" y="612.48" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="middle" font-weight="bold">569</text>
+<text x="236.00" y="690.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="middle" font-weight="bold">+91</text>
+<rect x="324.00" y="616.86" width="30.00" height="51.14" rx="2" fill="#d8cbb2" stroke="#d8cbb2" stroke-width="0.3"/>
+<rect x="358.00" y="611.32" width="30.00" height="56.68" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<text x="356.00" y="679.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">五人制</text>
+<text x="339.00" y="613.86" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="normal">554</text>
+<text x="373.00" y="608.32" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="middle" font-weight="bold">614</text>
+<text x="356.00" y="690.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="middle" font-weight="bold">+60</text>
+<rect x="470.00" y="590.00" width="14.00" height="9.00" rx="2" fill="#d8cbb2" stroke="#d8cbb2" stroke-width="0.2"/>
+<text x="488.00" y="598.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="normal">2022</text>
+<rect x="530.00" y="590.00" width="14.00" height="9.00" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.2"/>
+<text x="548.00" y="598.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">2023</text>
+<text x="470.00" y="616.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="bold">每万人 0.741 → 0.836 块</text>
+<text x="470.00" y="630.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">2017 规划 2020 目标：</text>
+<text x="470.00" y="644.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">&gt;900 块、每万人 0.6 块</text>
+<text x="470.00" y="658.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#3f7a58" text-anchor="start" font-weight="bold">2023 总量是目标的 165%</text>
+<text x="72.00" y="695.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">增量最多的是七人制（+91 块）；十一人制 +29 块，占比 21.1% → 20.5%。</text>
+<text x="628.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">四、使用率：每年近 20 万，测 110 家、700 片</text>
+<text x="628.00" y="158.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">2022—2026 年中标金额（万元）· 同一家公司 / 每年 1 家应标</text>
+<rect x="636.00" y="197.95" width="52.00" height="70.05" rx="3" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<text x="662.00" y="193.95" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">23.35</text>
+<text x="662.00" y="279.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="normal">2022</text>
+<text x="662.00" y="290.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">100家/600片</text>
+<rect x="730.00" y="223.60" width="52.00" height="44.40" rx="3" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<text x="756.00" y="219.60" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">14.8</text>
+<text x="756.00" y="279.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="normal">2023</text>
+<text x="756.00" y="290.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">100家/600片</text>
+<rect x="824.00" y="208.30" width="52.00" height="59.70" rx="3" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<text x="850.00" y="204.30" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">19.9</text>
+<text x="850.00" y="279.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="normal">2024</text>
+<text x="850.00" y="290.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">110家/700片</text>
+<rect x="918.00" y="208.36" width="52.00" height="59.64" rx="3" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<text x="944.00" y="204.36" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">19.88</text>
+<text x="944.00" y="279.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="normal">2025</text>
+<text x="944.00" y="290.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">110家/700片</text>
+<rect x="1012.00" y="208.60" width="52.00" height="59.40" rx="3" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<text x="1038.00" y="204.60" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">19.8</text>
+<text x="1038.00" y="279.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="normal">2026</text>
+<text x="1038.00" y="290.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">未检到正文</text>
+<line x1="628.00" y1="268.00" x2="1124.00" y2="268.00" stroke="#d8cbb2" stroke-width="0.8"/>
+<text x="628.00" y="302.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">2022—2026 合计 97.73 万元；2022—2025 四年 77.93 万元，年均 19.48 万元。</text>
+<text x="628.00" y="315.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="normal">2022 含调查系统国产化升级；2026 只检到中标结果（19.8 万，2026-06-23）。</text>
+<text x="628.00" y="354.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">五、参与率停在 44.8%，平台 1,975 所</text>
+<text x="628.00" y="368.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">经常参加体育锻炼人口比例（%）· 目标 48%（红虚线）· 下方为对应人数（万人）</text>
+<text x="628.00" y="402.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">2023 年</text>
+<rect x="700.00" y="392.00" width="244.36" height="14.00" rx="3" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<text x="948.36" y="402.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">44.8%</text>
+<text x="628.00" y="432.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">2024 年</text>
+<rect x="700.00" y="422.00" width="244.36" height="14.00" rx="3" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<text x="948.36" y="432.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">44.8%</text>
+<line x1="961.82" y1="384.00" x2="961.82" y2="470.00" stroke="#a63d2f" stroke-width="1.0" stroke-dasharray="4 3"/>
+<text x="959.82" y="382.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="end" font-weight="bold">48%</text>
+<text x="628.00" y="446.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="bold">2025/2026 稿只写「超 800 万」：</text>
+<text x="628.00" y="478.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="normal">44.8%×2023 人口 = 797.0 万</text>
+<text x="628.00" y="492.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="normal">44.8%×2024 人口 = 805.9 万</text>
+<text x="628.00" y="506.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#a63d2f" text-anchor="start" font-weight="normal">44.8%×2025 人口 = 817.5 万；48% 要 875.9 万</text>
+<text x="628.00" y="524.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">2024 年 8/11 月稿仍写 44.8%；2025 年完成值没检到。</text>
+<text x="628.00" y="536.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">平台：1,975 所（学校 659）· 8,326 片（学校 2,759）· 90%+ 场馆 · 2,932.6 万人次</text>
+<text x="628.00" y="574.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#a63d2f" text-anchor="start" font-weight="bold">存疑 / 本鱼算的</text>
+<text x="628.00" y="592.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">· 2024、2025 年正式统计调查报告没检到；4.6 万、2.52/2.62 来自新闻与人大询问。</text>
+<text x="628.00" y="606.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">· 分类合计 34,552 vs 总数 39,256，差 4,704（12.0%），报告没写是什么。</text>
+<text x="628.00" y="620.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">· 2022 年 1.99 ㎡：3,498.33 万 ÷ 1,766.18 万 = 1.981，人口分母未写。</text>
+<text x="628.00" y="634.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">· 2022 采购写 12,861 块（含教育系统）；2023 报告六类球类 20,210 个，差 7,349。</text>
+<text x="628.00" y="648.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">· 「提高 10%」是相对还是百分点没写；基线、各年结果、2025 完成值都没检到。</text>
+<text x="628.00" y="662.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">· 平台「90% 以上」是场馆（所），不是 4.6 万个设施/39,256 个场地。</text>
+<text x="628.00" y="676.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal">· 惠民券 3,000/4,000/4,000 万 vs「每年 6,000 万」，口径差未见说明。</text>
+<text x="628.00" y="690.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal">· 10 分钟健身圈「全覆盖」未见 2025 达标公告；2025/2026 仍写逐步实现/持续完善。</text>
+</svg>
