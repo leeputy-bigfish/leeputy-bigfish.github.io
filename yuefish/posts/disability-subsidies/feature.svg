@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0"/>
+<rect x="24.00" y="24.00" width="1152.00" height="752.00" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.00" y="62.00" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#24303a" text-anchor="start" font-weight="bold">五万三千份护理补贴，一千三百份生活补贴</text>
+<text x="56.00" y="88.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#716b5f" text-anchor="start" font-weight="normal">深圳残疾人两项补贴 · 2022Q4—2026Q3 · 重度护理 34,484→53,318（+54.6%）；困难生活 755→1,333（+76.6%）· 标准 452／400／300 元每月</text>
+<text x="1144.00" y="100.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-28</text>
+<line x1="56.00" y1="104.00" x2="1144.00" y2="104.00" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 928 74 C 948 55, 994 51, 1024 68 C 1037 75, 1042 85, 1038 92 C 1010 94, 966 94, 938 86 C 930 84, 925 80, 928 74 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1038 90 C 1050 84, 1060 76, 1071 68 C 1064 80, 1066 88, 1073 96 C 1060 93, 1048 92, 1038 90 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="956.00" cy="74.00" r="1.50" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<path d="M 970 62 C 968 54, 964 50, 960 47 M 974 62 C 974 52, 976 46, 980 42 M 978 62 C 984 54, 990 50, 996 48" fill="none" stroke="#2f5d7a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 934 82 C 952 88, 980 89, 1002 88" fill="none" stroke="#2f5d7a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1088.00" cy="68.00" r="10.00" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.1"/>
+<text x="1088.00" y="72.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#2f5d7a" text-anchor="middle" font-weight="normal">护</text>
+<circle cx="1088.00" cy="88.00" r="10.00" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="1088.00" y="92.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#a63d2f" text-anchor="middle" font-weight="normal">困</text>
+<rect x="56.00" y="120.00" width="536.00" height="195.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">一、两张名单，差四十倍</text>
+<text x="72.00" y="158.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">2026 年三季度末 · 在册领取人数</text>
+<text x="72.00" y="190.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="bold">重度护理</text>
+<rect x="160.00" y="176.00" width="310.00" height="20.00" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<text x="476.00" y="190.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="bold">53,318</text>
+<text x="544.00" y="190.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="end" font-weight="normal">452 元/月</text>
+<text x="72.00" y="232.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="bold">困难生活</text>
+<rect x="160.00" y="218.00" width="7.75" height="20.00" rx="1" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.3"/>
+<text x="176.00" y="232.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a63d2f" text-anchor="start" font-weight="bold">1,333</text>
+<text x="544.00" y="232.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="end" font-weight="normal">400／300 元/月</text>
+<text x="544.00" y="162.00" font-family="Songti SC, STSong, Georgia, serif" font-size="30" fill="#a63d2f" text-anchor="end" font-weight="bold">40×</text>
+<text x="72.00" y="262.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">53,318 ÷ 1,333 = 39.998；同一条「五、残疾人福利」下面的两行。</text>
+<text x="72.00" y="278.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">重度护理：一、二级；三、四级智力精神；一至四级残疾军人／伤残民警；</text>
+<text x="72.00" y="291.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">60 周岁以上老年残疾人；同一户口簿内 2 名以上残疾人。</text>
+<text x="72.00" y="304.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">困难生活：低保、低保边缘、支出型困难家庭中的残疾人。</text>
+<rect x="56.00" y="325.00" width="536.00" height="205.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="349.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">二、十五个季度，两条线都在涨</text>
+<text x="72.00" y="363.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">重度护理（蓝，左轴）与困难生活（红，右轴）· 缺 2024Q1、2025Q3 两点未插值</text>
+<line x1="96.00" y1="494.00" x2="558.00" y2="494.00" stroke="#716b5f" stroke-width="0.6"/>
+<line x1="96.00" y1="388.00" x2="96.00" y2="494.00" stroke="#716b5f" stroke-width="0.6"/>
+<line x1="96.00" y1="494.00" x2="558.00" y2="494.00" stroke="#d9d2c0" stroke-width="0.5" stroke-dasharray="2,3"/>
+<text x="92.00" y="496.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">3万</text>
+<line x1="96.00" y1="453.23" x2="558.00" y2="453.23" stroke="#d9d2c0" stroke-width="0.5" stroke-dasharray="2,3"/>
+<text x="92.00" y="455.23" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">4万</text>
+<line x1="96.00" y1="412.46" x2="558.00" y2="412.46" stroke="#d9d2c0" stroke-width="0.5" stroke-dasharray="2,3"/>
+<text x="92.00" y="414.46" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">5万</text>
+<text x="562.00" y="496.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#a63d2f" text-anchor="start" font-weight="normal">0</text>
+<line x1="96.00" y1="458.67" x2="558.00" y2="458.67" stroke="#eadfce" stroke-width="0.4" stroke-dasharray="1,4"/>
+<text x="562.00" y="460.67" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#a63d2f" text-anchor="start" font-weight="normal">500</text>
+<line x1="96.00" y1="423.33" x2="558.00" y2="423.33" stroke="#eadfce" stroke-width="0.4" stroke-dasharray="1,4"/>
+<text x="562.00" y="425.33" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#a63d2f" text-anchor="start" font-weight="normal">1000</text>
+<line x1="96.00" y1="388.00" x2="558.00" y2="388.00" stroke="#eadfce" stroke-width="0.4" stroke-dasharray="1,4"/>
+<text x="562.00" y="390.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#a63d2f" text-anchor="start" font-weight="normal">1500</text>
+<text x="100.00" y="506.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">22Q4</text>
+<text x="222.13" y="506.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">23Q4</text>
+<text x="344.27" y="506.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">24Q4</text>
+<text x="466.40" y="506.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">25Q4</text>
+<text x="558.00" y="506.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">26Q3</text>
+<path d="M 100.0 475.7 L 130.5 476.1 L 161.1 472.2 L 191.6 467.7 L 222.1 463.0 L 283.2 453.0 L 313.7 447.0 L 344.3 442.4 L 374.8 436.3 L 405.3 430.0 L 466.4 419.1 L 496.9 413.0 L 527.5 406.6 L 558.0 398.9" fill="none" stroke="#2f5d7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 100.0 440.6 L 130.5 438.6 L 161.1 438.2 L 191.6 434.7 L 222.1 431.9 L 283.2 427.4 L 313.7 425.9 L 344.3 423.1 L 374.8 418.5 L 405.3 414.9 L 466.4 408.6 L 496.9 405.5 L 527.5 403.9 L 558.0 399.8" fill="none" stroke="#a63d2f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="100.00" cy="475.72" r="1.80" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="100.00" cy="440.65" r="1.80" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.4"/>
+<circle cx="130.53" cy="476.14" r="1.80" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="130.53" cy="438.60" r="1.80" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.4"/>
+<circle cx="161.07" cy="472.21" r="1.80" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="161.07" cy="438.17" r="1.80" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.4"/>
+<circle cx="191.60" cy="467.67" r="1.80" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="191.60" cy="434.71" r="1.80" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.4"/>
+<circle cx="222.13" cy="463.04" r="1.80" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="222.13" cy="431.88" r="1.80" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.4"/>
+<circle cx="283.20" cy="453.01" r="1.80" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="283.20" cy="427.36" r="1.80" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.4"/>
+<circle cx="313.73" cy="447.02" r="1.80" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="313.73" cy="425.95" r="1.80" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.4"/>
+<circle cx="344.27" cy="442.43" r="1.80" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="344.27" cy="423.12" r="1.80" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.4"/>
+<circle cx="374.80" cy="436.29" r="1.80" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="374.80" cy="418.53" r="1.80" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.4"/>
+<circle cx="405.33" cy="430.05" r="1.80" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="405.33" cy="414.92" r="1.80" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.4"/>
+<circle cx="466.40" cy="419.13" r="1.80" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="466.40" cy="408.56" r="1.80" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.4"/>
+<circle cx="496.93" cy="413.02" r="1.80" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="496.93" cy="405.53" r="1.80" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.4"/>
+<circle cx="527.47" cy="406.59" r="1.80" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="527.47" cy="403.90" r="1.80" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.4"/>
+<circle cx="558.00" cy="398.93" r="1.80" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="558.00" cy="399.80" r="1.80" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.4"/>
+<text x="552.00" y="390.93" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#2f5d7a" text-anchor="end" font-weight="bold">53,318</text>
+<text x="104.00" y="484.72" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#2f5d7a" text-anchor="start" font-weight="normal">34,484</text>
+<text x="552.00" y="412.80" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#a63d2f" text-anchor="end" font-weight="bold">1,333</text>
+<text x="104.00" y="449.65" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#a63d2f" text-anchor="start" font-weight="normal">755</text>
+<text x="72.00" y="522.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">2022-12-31→2026-09-30 共 1,369 天；护理 +18,834，生活 +578。</text>
+<rect x="56.00" y="540.00" width="536.00" height="220.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="564.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">三、钱：九成八在护理</text>
+<text x="72.00" y="578.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">按 2026Q3 季末人数 × 月标准推算 · 不是决算数</text>
+<rect x="72.00" y="592.00" width="504.00" height="26.00" rx="3" fill="#f0e8d8" stroke="#24303a" stroke-width="0.6"/>
+<rect x="72.00" y="592.00" width="494.42" height="26.00" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<rect x="566.42" y="592.00" width="9.58" height="26.00" rx="1" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.3"/>
+<text x="78.00" y="609.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#fffdf6" text-anchor="start" font-weight="bold">重度护理 2,410 万元/月（97.8%—98.4%）</text>
+<text x="574.00" y="628.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#a63d2f" text-anchor="end" font-weight="normal">困难生活 40—53 万元/月</text>
+<line x1="570.00" y1="618.00" x2="570.00" y2="628.00" stroke="#a63d2f" stroke-width="0.6"/>
+<text x="72.00" y="654.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">53,318 × 452 = 24,099,736 元/月（2,409.97 万元）</text>
+<text x="72.00" y="670.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">1,333 × 400 = 533,200 元/月；× 300 = 399,900 元/月</text>
+<text x="72.00" y="688.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">年化：约 2.94 亿—2.96 亿元；2022Q4 同法约 1.91 亿元 → 涨约 54%—55%</text>
+<text x="72.00" y="704.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">2026 前三季度民政事业费 19.26 亿元（192,577.4 万元）</text>
+<rect x="72.00" y="714.00" width="504.00" height="14.00" rx="2" fill="#f0e8d8" stroke="#24303a" stroke-width="0.5"/>
+<rect x="72.00" y="714.00" width="57.86" height="14.00" rx="2" fill="#3f7a58" stroke="#3f7a58" stroke-width="0.3"/>
+<text x="115.86" y="725.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#3f7a58" text-anchor="start" font-weight="bold">11.5%</text>
+<text x="572.00" y="725.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="end" font-weight="normal">两项补贴 9 个月推算 2.20—2.22 亿元</text>
+<text x="72.00" y="742.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#a63d2f" text-anchor="start" font-weight="normal">* 未扣年内增减、停发、补发、重叠领取和集中供养代管；只能当量级看。</text>
+<rect x="612.00" y="120.00" width="532.00" height="195.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">四、标准：四百、三百、四百五十二</text>
+<text x="628.00" y="158.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">2026 年低保标准 1,563 元/月 · 两项补贴标准自 2023-05-01 起</text>
+<text x="628.00" y="183.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">低保标准</text>
+<rect x="738.00" y="174.00" width="310.00" height="11.00" rx="2" fill="#e4ddcb" stroke="#24303a" stroke-width="0.3"/>
+<text x="1052.00" y="183.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="normal">1,563（100%）</text>
+<text x="628.00" y="199.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">低保生活扶助金</text>
+<rect x="738.00" y="190.00" width="93.02" height="11.00" rx="2" fill="#9a7b3c" stroke="#9a7b3c" stroke-width="0.3"/>
+<text x="835.02" y="199.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="bold">469（30.0%）</text>
+<text x="628.00" y="215.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">重度护理补贴</text>
+<rect x="738.00" y="206.00" width="89.65" height="11.00" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<text x="831.65" y="215.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="normal">452（28.9%）</text>
+<text x="628.00" y="231.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">困难生活补贴</text>
+<rect x="738.00" y="222.00" width="79.33" height="11.00" rx="2" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.3"/>
+<text x="821.33" y="231.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="bold">400（25.6%）</text>
+<text x="628.00" y="247.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">支出型生活扶助金</text>
+<rect x="738.00" y="238.00" width="62.08" height="11.00" rx="2" fill="#9a7b3c" stroke="#9a7b3c" stroke-width="0.3"/>
+<text x="804.08" y="247.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="normal">313（20.0%）</text>
+<text x="628.00" y="263.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">支出型困难补贴</text>
+<rect x="738.00" y="254.00" width="59.50" height="11.00" rx="2" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.3"/>
+<text x="801.50" y="263.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="normal">300（19.2%）</text>
+<text x="628.00" y="280.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">400 是 1,563 的 25.6%；469 是 30.0%——同样每月发一份，差 69 元。</text>
+<text x="628.00" y="292.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">支出型那档 300 比 313 少 13 元；护理 452 比生活扶助金 469 少 17 元。</text>
+<text x="628.00" y="304.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">标准写明「动态调整」，但怎么调、多久调一次，没写。</text>
+<rect x="612.00" y="325.00" width="532.00" height="205.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="349.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">五、一条时间线，和一句 100%</text>
+<text x="628.00" y="363.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">办法 2023-04-05 印发、2023-05-01 施行、有效期 5 年</text>
+<text x="1116.00" y="392.00" font-family="Songti SC, STSong, Georgia, serif" font-size="23" fill="#a63d2f" text-anchor="end" font-weight="bold">1,337 天</text>
+<text x="1116.00" y="406.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="end" font-weight="normal">2023-05-01 → 2026-12-28</text>
+<circle cx="632.00" cy="396.00" r="2.20" fill="#24303a" stroke="#24303a" stroke-width="0.4"/>
+<text x="640.00" y="398.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="bold">2022</text>
+<text x="716.00" y="398.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="normal">残疾预防行动方案第 23 条：推动建立残疾人两项补贴动态调整机制</text>
+<circle cx="632.00" cy="421.00" r="2.20" fill="#24303a" stroke="#24303a" stroke-width="0.4"/>
+<text x="640.00" y="423.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="bold">2023-05-01</text>
+<text x="716.00" y="423.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="normal">深民规〔2023〕1号施行：400／300／452 元/月，5 年</text>
+<circle cx="632.00" cy="446.00" r="2.20" fill="#24303a" stroke="#24303a" stroke-width="0.4"/>
+<text x="640.00" y="448.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="bold">2026-05-26</text>
+<text x="716.00" y="448.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="normal">低保标准 1,563 元/月；低保生活扶助金 469 元/月（6 月起）</text>
+<circle cx="632.00" cy="471.00" r="2.20" fill="#24303a" stroke="#24303a" stroke-width="0.4"/>
+<text x="640.00" y="473.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="bold">2026-09-30</text>
+<text x="716.00" y="473.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="normal">3 季度末：护理 53,318 人；困难生活 1,333 人</text>
+<text x="628.00" y="502.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold">2026 年 8 月审计报告：两项补贴「覆盖率达 100%」。</text>
+<text x="628.00" y="515.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="normal">——没写分母。季报里只有分子：1,333 和 53,318。</text>
+<rect x="612.00" y="540.00" width="532.00" height="220.00" rx="8" fill="#fbf3ee" stroke="#a63d2f" stroke-width="1.2"/>
+<text x="628.00" y="564.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#a63d2f" text-anchor="start" font-weight="bold">六、存疑的地方</text>
+<text x="628.00" y="586.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">1. 季报人数是季末在册数，不是全年人数；两项可同时领，重叠人数未公布。</text>
+<text x="628.00" y="603.20" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">2. 金额是「季末人数 × 月标准 × 月数」的估算，没扣增减、停发、补发。</text>
+<text x="628.00" y="620.40" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">3. 2023 年前的旧办法原文没找到；政策解读只说扩大到支出型，没提提标。</text>
+<text x="628.00" y="637.60" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">4. 2026 年只核了公报目录、民政局工作要点和低保标准通知，未见提标件。</text>
+<text x="628.00" y="654.80" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">5. 全市持证残疾人总数没找到官方数，算不出每多少持证者里 1 个领护理。</text>
+<text x="628.00" y="672.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">6. 审计报告「覆盖率 100%」分母未公开，没法和季报人数对账。</text>
+<text x="628.00" y="689.20" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">7. 低保生活扶助金（469）与困难生活补贴（400）文本未禁同领，无明细。</text>
+<text x="628.00" y="706.40" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">8. 季报缺 2024Q1、2025Q3；2022 年前三季电子版没有这两行，未纳入。</text>
+</svg>

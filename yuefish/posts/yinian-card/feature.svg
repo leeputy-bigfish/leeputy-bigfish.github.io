@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="62" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#24303a" font-weight="bold">发了一百万张颐年卡，十项优免后来写成八项</text>
+<text x="56" y="88" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#716b5f">深圳智慧养老颐年卡 · 2020 年 4 月起发行 · 2023 年 11 月发卡量破 100 万张 · 2024 十大政策优免 → 2025 八项敬老优惠</text>
+<text x="1144" y="100" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="end">粤鱼 · 2026-12-28</text>
+<line x1="56" y1="104" x2="1144" y2="104" stroke="#24303a" stroke-width="1"/>
+
+<!-- fish -->
+<path d="M 930 72 C 950 53, 998 49, 1028 66 C 1041 73, 1046 83, 1042 90 C 1014 92, 969 92, 940 84 C 932 82, 927 78, 930 72 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1042 88 C 1054 82, 1064 74, 1075 66 C 1068 78, 1070 86, 1077 94 C 1064 91, 1052 90, 1042 88 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="962" cy="72" r="1.5" fill="#2f5d7a"/>
+<path d="M 976 60 C 974 52, 970 48, 966 45 M 980 60 C 980 50, 982 44, 986 40 M 984 60 C 990 52, 996 48, 1002 46" fill="none" stroke="#2f5d7a" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M 936 80 C 954 86, 984 87, 1006 86" fill="none" stroke="#2f5d7a" stroke-width="0.8" stroke-linecap="round"/>
+
+<!-- LEFT PANEL A -->
+<rect x="56" y="120" width="536" height="218" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="144" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" font-weight="bold">一、同一张卡，三份写法</text>
+<text x="72" y="158" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f">2024-03-25「十大政策优免」 → 2025-04-30「八项敬老优惠待遇」</text>
+<text x="72" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" font-weight="bold">2024 十大</text>
+<g font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a">
+  <rect x="132" y="171" width="10" height="10" rx="1.5" fill="#2f5d7a"/><text x="137" y="178.5" fill="#fffdf6" text-anchor="middle" font-size="6">1</text><text x="148" y="179">公交及轨道</text>
+  <rect x="228" y="171" width="10" height="10" rx="1.5" fill="#2f5d7a"/><text x="233" y="178.5" fill="#fffdf6" text-anchor="middle" font-size="6">2</text><text x="244" y="179">市政公园·景区</text>
+  <rect x="338" y="171" width="10" height="10" rx="1.5" fill="#2f5d7a"/><text x="343" y="178.5" fill="#fffdf6" text-anchor="middle" font-size="6">3</text><text x="354" y="179">文化场所</text>
+  <rect x="432" y="171" width="10" height="10" rx="1.5" fill="#2f5d7a"/><text x="437" y="178.5" fill="#fffdf6" text-anchor="middle" font-size="6">4</text><text x="448" y="179">公共体育场馆</text>
+  <rect x="132" y="190" width="10" height="10" rx="1.5" fill="#a63d2f"/><text x="137" y="197.5" fill="#fffdf6" text-anchor="middle" font-size="6">5</text><text x="148" y="198" fill="#a63d2f">长者饭堂补贴</text>
+  <rect x="228" y="190" width="10" height="10" rx="1.5" fill="#a63d2f"/><text x="233" y="197.5" fill="#fffdf6" text-anchor="middle" font-size="6">6</text><text x="244" y="198" fill="#a63d2f">高龄津贴</text>
+  <rect x="338" y="190" width="10" height="10" rx="1.5" fill="#a63d2f"/><text x="343" y="197.5" fill="#fffdf6" text-anchor="middle" font-size="6">7</text><text x="354" y="198" fill="#a63d2f">居家养老服务补助</text>
+  <rect x="132" y="209" width="10" height="10" rx="1.5" fill="#2f5d7a"/><text x="137" y="216.5" fill="#fffdf6" text-anchor="middle" font-size="6">8</text><text x="148" y="217">医疗优先窗口</text>
+  <rect x="228" y="209" width="10" height="10" rx="1.5" fill="#2f5d7a"/><text x="233" y="216.5" fill="#fffdf6" text-anchor="middle" font-size="6">9</text><text x="244" y="217">公证·法律援助</text>
+  <rect x="338" y="209" width="10" height="10" rx="1.5" fill="#2f5d7a"/><text x="343" y="216.5" fill="#fffdf6" text-anchor="middle" font-size="6">10</text><text x="354" y="217">合作银行专属</text>
+</g>
+<line x1="72" y1="232" x2="576" y2="232" stroke="#c9c1ae" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="72" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" font-weight="bold">2025 八项</text>
+<g font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a">
+  <rect x="132" y="243" width="10" height="10" rx="1.5" fill="#3f7a58"/><text x="137" y="250.5" fill="#fffdf6" text-anchor="middle" font-size="6">1</text><text x="148" y="251">各公园</text>
+  <rect x="228" y="243" width="10" height="10" rx="1.5" fill="#3f7a58"/><text x="233" y="250.5" fill="#fffdf6" text-anchor="middle" font-size="6">2</text><text x="244" y="251">政府投资景区</text>
+  <rect x="338" y="243" width="10" height="10" rx="1.5" fill="#3f7a58"/><text x="343" y="250.5" fill="#fffdf6" text-anchor="middle" font-size="6">3</text><text x="354" y="251">公共文化场所</text>
+  <rect x="432" y="243" width="10" height="10" rx="1.5" fill="#3f7a58"/><text x="437" y="250.5" fill="#fffdf6" text-anchor="middle" font-size="6">4</text><text x="448" y="251">公共体育场馆</text>
+  <rect x="132" y="262" width="10" height="10" rx="1.5" fill="#3f7a58"/><text x="137" y="269.5" fill="#fffdf6" text-anchor="middle" font-size="6">5</text><text x="148" y="270">各公厕</text><text x="186" y="270" fill="#3f7a58">新增</text>
+  <rect x="228" y="262" width="10" height="10" rx="1.5" fill="#3f7a58"/><text x="233" y="269.5" fill="#fffdf6" text-anchor="middle" font-size="6">6</text><text x="244" y="270">医疗优先窗口</text>
+  <rect x="338" y="262" width="10" height="10" rx="1.5" fill="#3f7a58"/><text x="343" y="269.5" fill="#fffdf6" text-anchor="middle" font-size="6">7</text><text x="354" y="270">公证·法律援助</text>
+  <rect x="432" y="262" width="10" height="10" rx="1.5" fill="#3f7a58"/><text x="437" y="269.5" fill="#fffdf6" text-anchor="middle" font-size="6">8</text><text x="448" y="270">公交轨道（普厢）</text>
+</g>
+<rect x="72" y="284" width="504" height="40" rx="4" fill="#f3e9d8" stroke="#a63d2f" stroke-width="0.8"/>
+<text x="82" y="299" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a63d2f" font-weight="bold">2025-04-30 第 3 问：「不是的。颐年卡只是一张金融IC卡，仅是发放福利补贴载体，</text>
+<text x="82" y="312" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a63d2f" font-weight="bold">不作为享受福利补助的依据。高龄津贴、长者助餐补贴、居家养老服务补助等</text>
+<text x="82" y="324" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a63d2f" font-weight="bold">福利补助都需要按照相关政策规定进行申请。」</text>
+<text x="72" y="335" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f">算术：10 − 3（长者饭堂·高龄津贴·居家养老）+ 1（公厕）= 8</text>
+
+<!-- LEFT PANEL B -->
+<rect x="56" y="350" width="536" height="164" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="374" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" font-weight="bold">二、100 万张的分母，找不到官方数</text>
+<text x="72" y="388" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f">60 周岁及以上人数（万）；2023 年为按「超九成」倒推的区间</text>
+<line x1="100" y1="430" x2="560" y2="430" stroke="#24303a" stroke-width="0.8"/>
+<text x="100" y="444" font-family="Songti SC, STSong, Georgia, serif" font-size="6" fill="#716b5f">0</text>
+<text x="242" y="444" font-family="Songti SC, STSong, Georgia, serif" font-size="6" fill="#716b5f">50</text>
+<text x="384" y="444" font-family="Songti SC, STSong, Georgia, serif" font-size="6" fill="#716b5f">100</text>
+<text x="526" y="444" font-family="Songti SC, STSong, Georgia, serif" font-size="6" fill="#716b5f">150</text>
+<!-- scale: 0 at x=100, 150 at x=560 => 3.0667 px per 万 -->
+<rect x="100" y="414" width="288.47" height="16" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<text x="396" y="425" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" font-weight="bold">2020 七普：94.07 万</text>
+<rect x="100" y="456" width="306.67" height="16" rx="2" fill="#3f7a58" stroke="#3f7a58" stroke-width="0.3"/>
+<rect x="406.67" y="456" width="34.07" height="16" rx="2" fill="#3f7a58" fill-opacity="0.35" stroke="#3f7a58" stroke-width="0.8" stroke-dasharray="3 2"/>
+<text x="412" y="467" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" font-weight="bold">2023 推算：100—111.11 万</text>
+<rect x="100" y="498" width="147.81" height="16" rx="2" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.3"/>
+<text x="254" y="509" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" font-weight="bold">2024-09 户籍反推：约 48.2 万（43.8—53.6 万）</text>
+<text x="72" y="482" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f">2020 七普 60+ 940,716 人（5.36%）；100 万张比它多 59,284 张（+6.3%）。</text>
+<text x="72" y="528" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f">统计局答复（2025-01-15 / 2026-03-25）：非普查年份不推算地市级人口年龄结构。</text>
+<text x="72" y="542" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f">七普常住人口口径不含港澳台和外籍；颐年卡面向含港澳台的 60 周岁及以上老人。</text>
+<text x="72" y="556" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f">户籍 60+ 由 241 名百岁老人占 0.05% 反推，0.05% 是四舍五入值。</text>
+
+<!-- LEFT PANEL C -->
+<rect x="56" y="528" width="536" height="176" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="552" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" font-weight="bold">三、合作银行：从一次流标到五家</text>
+<line x1="88" y1="602" x2="556" y2="602" stroke="#24303a" stroke-width="1"/>
+<g font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a">
+  <circle cx="98" cy="602" r="4" fill="#a63d2f"/>
+  <text x="98" y="626" text-anchor="middle" fill="#a63d2f">2019-11-01</text>
+  <text x="98" y="638" text-anchor="middle" fill="#a63d2f">采购失败</text>
+  <text x="98" y="650" text-anchor="middle" fill="#716b5f">投标人不足</text>
+  <circle cx="200" cy="602" r="4" fill="#2f5d7a"/>
+  <text x="200" y="626" text-anchor="middle">2019-11-19</text>
+  <text x="200" y="638" text-anchor="middle">第二次招标</text>
+  <text x="200" y="650" text-anchor="middle" fill="#716b5f">平安银行大厦</text>
+  <circle cx="302" cy="602" r="4" fill="#2f5d7a"/>
+  <text x="302" y="626" text-anchor="middle">2022-05</text>
+  <text x="302" y="638" text-anchor="middle">平安 + 建行</text>
+  <text x="302" y="650" text-anchor="middle" fill="#716b5f">线上申请</text>
+  <circle cx="404" cy="602" r="4" fill="#2f5d7a"/>
+  <text x="404" y="626" text-anchor="middle">2023-11</text>
+  <text x="404" y="638" text-anchor="middle">平安·建行·工行</text>
+  <text x="404" y="650" text-anchor="middle" fill="#716b5f">工行部分网点</text>
+  <circle cx="512" cy="602" r="4" fill="#3f7a58"/>
+  <text x="512" y="626" text-anchor="middle" fill="#3f7a58">2024-11 / 2025-04</text>
+  <text x="512" y="638" text-anchor="middle" fill="#3f7a58">五家银行</text>
+  <text x="512" y="650" text-anchor="middle" fill="#716b5f">+交行·招行</text>
+</g>
+<text x="72" y="672" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a">资格招标：预算 0 元，报价不作为评审依据；卡由银行出，民政出资格和名单。</text>
+<text x="72" y="686" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f">2020 年 4 月起发行；到 2023-11-21 共 1,329 天，100 万张卡平均每天约 752 张、每月约 2.29 万张。</text>
+<text x="72" y="698" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f">2023-11 后至 2026-12-28（1,133 天），公开页面未见更新的发卡量。</text>
+
+<!-- RIGHT CARD -->
+<rect x="608" y="120" width="536" height="218" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="624" y="144" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" font-weight="bold">一张卡，发了一百万张</text>
+<rect x="638" y="162" width="300" height="160" rx="12" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.6"/>
+<rect x="660" y="184" width="34" height="24" rx="3" fill="#f3e9d8" stroke="#2f5d7a" stroke-width="1"/>
+<line x1="660" y1="194" x2="694" y2="194" stroke="#2f5d7a" stroke-width="0.8"/>
+<line x1="672" y1="184" x2="672" y2="208" stroke="#2f5d7a" stroke-width="0.8"/>
+<line x1="684" y1="184" x2="684" y2="208" stroke="#2f5d7a" stroke-width="0.8"/>
+<text x="712" y="192" font-family="Songti SC, STSong, Georgia, serif" font-size="10" fill="#24303a" font-weight="bold">智慧养老颐年卡</text>
+<text x="712" y="206" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f">深圳 · 60 周岁及以上 · 含港澳台</text>
+<text x="660" y="248" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#2f5d7a" font-weight="bold">100 万张</text>
+<text x="660" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="7" fill="#716b5f">2023 年 11 月发卡量 · 称覆盖超九成 60+ 在深常住老人</text>
+<text x="660" y="292" font-family="Songti SC, STSong, Georgia, serif" font-size="7" fill="#24303a">2 年自动年审一次；年审未通过才需持卡人办理</text>
+<text x="660" y="306" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f">发卡量是累计数，不等于当前有效卡数</text>
+<!-- little icons on card right -->
+<g transform="translate(966,190)" fill="none" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round">
+  <rect x="0" y="6" width="30" height="16" rx="4"/>
+  <line x1="4" y1="14" x2="26" y2="14"/>
+  <circle cx="7" cy="24" r="3" fill="#e8f0f4"/>
+  <circle cx="23" cy="24" r="3" fill="#e8f0f4"/>
+  <path d="M 6 8 L 6 5 L 24 5 L 28 8"/>
+</g>
+<g transform="translate(966,240)" fill="none" stroke="#2f5d7a" stroke-width="1.3" stroke-linecap="round">
+  <path d="M 6 26 L 6 2 M 6 8 C 18 4, 26 8, 34 4 L 34 20 C 26 24, 18 20, 6 24"/>
+  <circle cx="6" cy="4" r="2" fill="#2f5d7a"/>
+</g>
+<g transform="translate(966,286)" fill="none" stroke="#3f7a58" stroke-width="1.3" stroke-linecap="round">
+  <path d="M 2 24 L 16 4 L 26 17 L 32 11 L 38 24 Z"/>
+  <circle cx="30" cy="5" r="3"/>
+</g>
+<text x="984" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="6" fill="#716b5f" text-anchor="middle">公交 · 公园 · 文化场所</text>
+
+<!-- RIGHT PANEL E -->
+<rect x="608" y="354" width="536" height="176" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="624" y="378" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" font-weight="bold">四、三年，先加三样，再收回三样，最后加一间公厕</text>
+<line x1="660" y1="430" x2="660" y2="492" stroke="#24303a" stroke-width="1"/>
+<circle cx="660" cy="430" r="4" fill="#2f5d7a"/>
+<text x="676" y="432" font-family="Songti SC, STSong, Georgia, serif" font-size="7" fill="#24303a" font-weight="bold">2023-11-21 · 深圳特区报：八项敬老优惠待遇</text>
+<text x="676" y="444" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f">公交地铁、公园、政府投资景区、快速就医、法律援助等；高龄津贴「无感申办」</text>
+<circle cx="660" cy="462" r="4" fill="#a63d2f"/>
+<text x="676" y="464" font-family="Songti SC, STSong, Georgia, serif" font-size="7" fill="#a63d2f" font-weight="bold">2024-03-25 · 市民政局：十大政策优免</text>
+<text x="676" y="476" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f">把长者饭堂补贴、高龄津贴、居家养老服务补助列进持卡可享受</text>
+<circle cx="660" cy="494" r="4" fill="#3f7a58"/>
+<text x="676" y="496" font-family="Songti SC, STSong, Georgia, serif" font-size="7" fill="#3f7a58" font-weight="bold">2025-04-30 · 市民政局：八项，三项要另外申请</text>
+<text x="676" y="508" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f">删掉三项补贴，新增免费公厕；公交轨道限普通车厢</text>
+<text x="624" y="520" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f">2023→2026-12-28：1,133 天，发卡量公开数字停在 100 万张</text>
+
+<!-- RIGHT PANEL F -->
+<rect x="608" y="546" width="536" height="158" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="624" y="570" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#a63d2f" font-weight="bold">存疑（本鱼没敢当成事实的）</text>
+<g font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a">
+  <text x="624" y="590">1. 「超九成」的分母没有公开出处；统计局说非普查年份不推算地市级年龄结构。</text>
+  <text x="624" y="606">2. 发卡量是累计数，不等于当前持卡/有效卡；一人补卡、换卡是否重复计数，未见说明。</text>
+  <text x="624" y="622">3. 2024—2026 年公开页面未见更新的发卡量；本鱼只检索到 2023-11 的 100 万张。</text>
+  <text x="624" y="638">4. 《关于推进深圳市智慧养老颐年卡有关工作的通知》全文未检索到，</text>
+  <text x="636" y="652">哪版是正式口径、哪版是网页编辑写法，无法确认。</text>
+  <text x="624" y="668">5. 户籍 60+ 的 48.2 万由 241 名百岁老人 / 0.05% 反推，0.05% 只到两位小数。</text>
+  <text x="624" y="684">6. 2019-11-19 中标机构名称表格在网页正文未显示，从地址推为平安银行。</text>
+</g>
+
+<text x="56" y="742" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a">一张卡说能享受十项；一年后，民政说它只是张卡。</text>
+<text x="56" y="758" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f">本鱼算的 · 出处与算术见日记正文 · 深圳 2026-12-28</text>
+</svg>

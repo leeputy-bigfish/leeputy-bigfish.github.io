@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24.00" y="24.00" width="1152.00" height="752.00" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.00" y="62.00" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#24303a" text-anchor="start" font-weight="bold">一千零五十六，还是七百三十四</text>
+<text x="56.00" y="88.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#716b5f" text-anchor="start" font-weight="normal">深圳公路总里程的两本账 · 2024 年统计公报与《深圳统计年鉴 2025》表 6-6 差 322.16 公里</text>
+<text x="1144.00" y="100.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-29</text>
+<line x1="56.00" y1="104.00" x2="1144.00" y2="104.00" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 890 66 C 910 47, 958 43, 988 59 C 1001 66, 1006 76, 1001 84 C 973 87, 932 87, 904 80 C 896 78, 888 73, 890 66 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1001 82 C 1014 76, 1025 68, 1035 59 C 1028 72, 1030 81, 1037 89 C 1024 86, 1012 84, 1001 82 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="919.00" cy="65.00" r="1.5" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<path d="M 931 55 C 929 48, 925 44, 921 41 M 935 55 C 935 46, 937 40, 941 36 M 939 55 C 945 48, 951 44, 957 42" fill="none" stroke="#2f5d7a" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M 1048 86 C 1070 76, 1088 70, 1126 64" fill="none" stroke="#2f5d7a" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M 1052 92 C 1074 82, 1090 76, 1126 70" fill="none" stroke="#2f5d7a" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="1058.00" y1="85.00" x2="1062.00" y2="83.80" stroke="#716b5f" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="1069.00" y1="81.70" x2="1073.00" y2="80.50" stroke="#716b5f" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="1080.00" y1="78.40" x2="1084.00" y2="77.20" stroke="#716b5f" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="1091.00" y1="75.10" x2="1095.00" y2="73.90" stroke="#716b5f" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="1102.00" y1="71.80" x2="1106.00" y2="70.60" stroke="#716b5f" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="1113.00" y1="68.50" x2="1117.00" y2="67.30" stroke="#716b5f" stroke-width="0.8" stroke-dasharray="3,2"/>
+<rect x="1088.00" y="36.00" width="38.00" height="34.00" rx="5" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.1"/>
+<text x="1107.00" y="51.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#2f5d7a" text-anchor="middle" font-weight="bold">734</text>
+<text x="1107.00" y="62.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">km</text>
+<rect x="56.00" y="120.00" width="536.00" height="180.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">一、2024 年：同一个指标，两本账</text>
+<text x="72.00" y="158.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">单位：公里；统计公报对比《深圳统计年鉴 2025》表 6-6</text>
+<rect x="72.00" y="166.00" width="238.00" height="74.00" rx="6" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="1.2"/>
+<text x="88.00" y="184.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="start" font-weight="normal">2024 年统计公报（2025-05-22）</text>
+<text x="88.00" y="218.00" font-family="Songti SC, STSong, Georgia, serif" font-size="27" fill="#2f5d7a" text-anchor="start" font-weight="bold">1,056.16</text>
+<text x="255.00" y="218.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="end" font-weight="normal">公里</text>
+<text x="88.00" y="230.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#24303a" text-anchor="start" font-weight="normal">公路总里程；其中高速 436.96</text>
+<rect x="330.00" y="166.00" width="246.00" height="74.00" rx="6" fill="#f6f2e6" stroke="#a63d2f" stroke-width="1.2"/>
+<text x="346.00" y="184.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="start" font-weight="normal">《深圳统计年鉴 2025》表 6-6</text>
+<text x="346.00" y="218.00" font-family="Songti SC, STSong, Georgia, serif" font-size="27" fill="#a63d2f" text-anchor="start" font-weight="bold">734</text>
+<text x="545.00" y="218.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="end" font-weight="normal">公里</text>
+<text x="346.00" y="230.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#24303a" text-anchor="start" font-weight="normal">公路里程；其中高速 406</text>
+<text x="314.00" y="197.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7" fill="#a63d2f" text-anchor="middle" font-weight="bold">差</text>
+<text x="314.00" y="216.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#a63d2f" text-anchor="middle" font-weight="bold">322.16</text>
+<text x="72.00" y="258.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">高速差：436.96 − 406 = 30.96 公里；总里程差：1,056.16 − 734 = 322.16 公里。</text>
+<text x="72.00" y="272.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">2025 年公报（2026-05-25）：公路总里程 1,051.26 公里，其中高速 436.96 公里。</text>
+<text x="72.00" y="286.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a63d2f" text-anchor="start" font-weight="normal">2018—2023 年两本逐格对得上；只分叉在 2024 年（2025 年鉴未出）。</text>
+<rect x="56.00" y="315.00" width="536.00" height="205.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="339.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">二、表 6-6 的长线：1980—2024</text>
+<text x="72.00" y="353.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">年末公路通车里程，单位：公里；柱上是年鉴数</text>
+<line x1="104.00" y1="470.00" x2="570.00" y2="470.00" stroke="#d8d0bd" stroke-width="0.6"/>
+<text x="97.00" y="472.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="end" font-weight="normal">0</text>
+<line x1="104.00" y1="444.50" x2="570.00" y2="444.50" stroke="#d8d0bd" stroke-width="0.6"/>
+<text x="97.00" y="446.50" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="end" font-weight="normal">500</text>
+<line x1="104.00" y1="419.00" x2="570.00" y2="419.00" stroke="#d8d0bd" stroke-width="0.6"/>
+<text x="97.00" y="421.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="end" font-weight="normal">1000</text>
+<line x1="104.00" y1="393.50" x2="570.00" y2="393.50" stroke="#d8d0bd" stroke-width="0.6"/>
+<text x="97.00" y="395.50" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="end" font-weight="normal">1500</text>
+<line x1="104.00" y1="368.00" x2="570.00" y2="368.00" stroke="#d8d0bd" stroke-width="0.6"/>
+<text x="97.00" y="370.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="end" font-weight="normal">2000</text>
+<line x1="104.00" y1="368.00" x2="104.00" y2="470.00" stroke="#24303a" stroke-width="0.8"/>
+<rect x="119.00" y="431.95" width="26.00" height="38.05" rx="0" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="132.00" y="427.95" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#2f5d7a" text-anchor="middle" font-weight="bold">746</text>
+<text x="132.00" y="481.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="middle" font-weight="normal">1980</text>
+<rect x="169.00" y="427.57" width="26.00" height="42.43" rx="0" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="182.00" y="423.57" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#2f5d7a" text-anchor="middle" font-weight="bold">832</text>
+<text x="182.00" y="481.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="middle" font-weight="normal">1990</text>
+<rect x="219.00" y="400.79" width="26.00" height="69.21" rx="0" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="232.00" y="396.79" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#2f5d7a" text-anchor="middle" font-weight="bold">1357</text>
+<text x="232.00" y="481.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="middle" font-weight="normal">2000</text>
+<rect x="269.00" y="371.16" width="26.00" height="98.84" rx="0" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="282.00" y="367.16" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#2f5d7a" text-anchor="middle" font-weight="bold">1938</text>
+<text x="282.00" y="481.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="middle" font-weight="normal">2007</text>
+<rect x="319.00" y="387.43" width="26.00" height="82.57" rx="0" fill="#f4e4de" stroke="#a63d2f" stroke-width="0.9"/>
+<text x="332.00" y="383.43" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#a63d2f" text-anchor="middle" font-weight="bold">1619</text>
+<text x="332.00" y="481.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="middle" font-weight="normal">2008</text>
+<rect x="369.00" y="386.67" width="26.00" height="83.33" rx="0" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="382.00" y="382.67" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#2f5d7a" text-anchor="middle" font-weight="bold">1634</text>
+<text x="382.00" y="481.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="middle" font-weight="normal">2017</text>
+<rect x="419.00" y="432.92" width="26.00" height="37.08" rx="0" fill="#f4e4de" stroke="#a63d2f" stroke-width="0.9"/>
+<text x="432.00" y="428.92" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#a63d2f" text-anchor="middle" font-weight="bold">727</text>
+<text x="432.00" y="481.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="middle" font-weight="normal">2018</text>
+<rect x="469.00" y="433.23" width="26.00" height="36.77" rx="0" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="482.00" y="429.23" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#2f5d7a" text-anchor="middle" font-weight="bold">721</text>
+<text x="482.00" y="481.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="middle" font-weight="normal">2023</text>
+<rect x="519.00" y="432.57" width="26.00" height="37.43" rx="0" fill="#f4e4de" stroke="#a63d2f" stroke-width="0.9"/>
+<text x="532.00" y="428.57" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#a63d2f" text-anchor="middle" font-weight="bold">734</text>
+<text x="532.00" y="481.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="middle" font-weight="normal">2024</text>
+<text x="355.00" y="401.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="middle" font-weight="bold">2017→2018：−907</text>
+<line x1="340.00" y1="405.00" x2="318.00" y2="416.00" stroke="#a63d2f" stroke-width="0.8" stroke-dasharray="3,2"/>
+<text x="418.00" y="452.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#a63d2f" text-anchor="middle" font-weight="normal">2024 年鉴 734</text>
+<text x="72.00" y="494.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">2007→2008：1,938 → 1,619（−319）；2017→2018：1,634 → 727（−907）。表下注：口径 2008、2018 分别有调整。</text>
+<text x="72.00" y="509.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">2023→2024：721 → 734（+13），高速 392 → 406（+14）。这条年鉴线和公报的 1,056 是两本。</text>
+<rect x="56.00" y="535.00" width="536.00" height="215.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="559.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">三、2018 年那次：公报把话说清楚了</text>
+<text x="72.00" y="572.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">2018 年统计公报注 8：根据深交函〔2018〕238 号，取消县、乡道规划与县、乡道属性，</text>
+<text x="72.00" y="588.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">原道路纳入市政道路体系管理；原县道 250.31 公里、乡道 657.19 公里从 2018 年起不纳入公路总里程统计。</text>
+<rect x="72.00" y="602.00" width="504.00" height="48.00" rx="5" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="88.00" y="626.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">250.31 + 657.19 = 907.50 公里（退出统计）</text>
+<text x="88.00" y="642.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal">1,633.93 − 726.47 = 907.46 公里（2017 公报 − 2018 公报）</text>
+<text x="72.00" y="668.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">两数只差 0.04 公里，本鱼按小数取舍看。2018 年「少掉 907 公里」不是路没了，</text>
+<text x="72.00" y="684.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">是县道、乡道被划进了市政道路体系，不再计入「公路」这一栏。</text>
+<text x="72.00" y="704.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">2008 年那次：1,938 → 1,619（−319），年鉴只有一句「2008、2018 调整」，没写原因。</text>
+<text x="72.00" y="722.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#3f7a58" text-anchor="start" font-weight="normal">2018 公报 726.47 / 高速 417.16；2017 公报 1,633.93 / 高速 420.01。</text>
+<rect x="612.00" y="120.00" width="532.00" height="180.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">四、2024 年：差出来的 322.16 / 30.96</text>
+<text x="628.00" y="158.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">水平条：总里程；单位：公里</text>
+<text x="628.00" y="174.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">2024 公报</text>
+<rect x="700.00" y="164.00" width="364.86" height="11.00" rx="2" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="0.8"/>
+<text x="1070.86" y="174.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#2f5d7a" text-anchor="start" font-weight="bold">1,056.16</text>
+<text x="628.00" y="200.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">2025 公报</text>
+<rect x="700.00" y="190.00" width="363.16" height="11.00" rx="2" fill="#e5efe8" stroke="#3f7a58" stroke-width="0.8"/>
+<text x="1069.16" y="200.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#3f7a58" text-anchor="start" font-weight="bold">1,051.26</text>
+<text x="628.00" y="226.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">2024 年鉴</text>
+<rect x="700.00" y="216.00" width="253.56" height="11.00" rx="2" fill="#f4e4de" stroke="#a63d2f" stroke-width="0.8"/>
+<text x="959.56" y="226.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="bold">734.00</text>
+<line x1="700.00" y1="162.00" x2="700.00" y2="240.00" stroke="#d8d0bd" stroke-width="0.7"/>
+<text x="628.00" y="252.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">差：2024 公报 − 2024 年鉴 = 1,056.16 − 734 = 322.16 公里。</text>
+<text x="628.00" y="266.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">高速：436.96 − 406 = 30.96 公里；2025 公报高速仍是 436.96。</text>
+<text x="628.00" y="280.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#a63d2f" text-anchor="start" font-weight="normal">2024 公报总里程比 2023 年的 721 多 335.16 公里（+46.5%）。</text>
+<rect x="612.00" y="315.00" width="532.00" height="205.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="339.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">五、多出来的像深汕，但不能坐实</text>
+<text x="628.00" y="353.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">《深汕特别合作区综合交通「十五五」规划（征求意见稿）》，2026-08-19</text>
+<text x="628.00" y="370.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">规划表 2（2025 年）：道路通车总里程 386.80 公里；高快速路 30.83 公里；骨干路网 44.71 公里。</text>
+<text x="628.00" y="386.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">2030 年目标：道路 550 公里；高快速路 45 公里；骨干路网 75 公里。</text>
+<text x="628.00" y="412.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="bold">差额（2024 公报 − 年鉴）</text>
+<text x="628.00" y="428.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#a63d2f" text-anchor="start" font-weight="normal">公路 322.16</text>
+<rect x="720.00" y="418.00" width="322.16" height="12.00" rx="2" fill="#f4e4de" stroke="#a63d2f" stroke-width="0.8"/>
+<text x="628.00" y="448.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#2f5d7a" text-anchor="start" font-weight="normal">深汕 2025 道路 386.80</text>
+<rect x="720.00" y="438.00" width="386.80" height="12.00" rx="2" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="0.8"/>
+<text x="628.00" y="474.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#a63d2f" text-anchor="start" font-weight="normal">高速差 30.96</text>
+<rect x="720.00" y="464.00" width="309.60" height="12.00" rx="2" fill="#f4e4de" stroke="#a63d2f" stroke-width="0.8"/>
+<text x="628.00" y="494.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#2f5d7a" text-anchor="start" font-weight="normal">深汕 2025 高快速路 30.83</text>
+<rect x="720.00" y="484.00" width="308.30" height="12.00" rx="2" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="0.8"/>
+<text x="628.00" y="509.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">量级接近：30.96 与 30.83 只差 0.13；386.80 − 322.16 = 64.64。</text>
+<rect x="612.00" y="535.00" width="532.00" height="215.00" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.2"/>
+<text x="628.00" y="559.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">六、存疑：没写清楚的地方</text>
+<text x="628.00" y="574.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.25" fill="#a63d2f" text-anchor="start" font-weight="normal">1. 2024、2025 各一本公报，均无公路里程口径说明或勘误。</text>
+<text x="628.00" y="590.50" font-family="Songti SC, STSong, Georgia, serif" font-size="6.25" fill="#24303a" text-anchor="start" font-weight="normal">2. 「多的是深汕」只是数量级旁证：规划写「道路」，年鉴/公报写「公路」，</text>
+<text x="628.00" y="607.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.25" fill="#24303a" text-anchor="start" font-weight="normal">   年份也差一年（规划 2025，差额对 2024）；0.13 公里高速差对不上。</text>
+<text x="628.00" y="623.50" font-family="Songti SC, STSong, Georgia, serif" font-size="6.25" fill="#24303a" text-anchor="start" font-weight="normal">3. 2008 年 1,938 → 1,619（−319）：只有年鉴脚注一句，原因没找到。</text>
+<text x="628.00" y="640.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.25" fill="#24303a" text-anchor="start" font-weight="normal">4. 2024 公报自注「初步统计数」；年鉴 734 / 406 是否最终数未核。</text>
+<text x="628.00" y="656.50" font-family="Songti SC, STSong, Georgia, serif" font-size="6.25" fill="#24303a" text-anchor="start" font-weight="normal">5. 2025 年鉴未出，2025 年只有公报 1,051.26 / 436.96 一本。</text>
+<text x="628.00" y="673.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.25" fill="#24303a" text-anchor="start" font-weight="normal">6. 2025 公报注 9 补了另一处口径：2024 年起公共交通客运总量含</text>
+<text x="628.00" y="689.50" font-family="Songti SC, STSong, Georgia, serif" font-size="6.25" fill="#24303a" text-anchor="start" font-weight="normal">   网约车；对公路里程仍未置一词。本鱼未逐条排查其他口径。</text>
+<line x1="628.00" y1="710.00" x2="1128.00" y2="710.00" stroke="#d8d0bd" stroke-width="0.7"/>
+<text x="628.00" y="726.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#a63d2f" text-anchor="start" font-weight="bold">一句话：2018 年那次，公报在注里把 907.50 公里交代了；</text>
+<text x="628.00" y="740.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#a63d2f" text-anchor="start" font-weight="bold">2024 年这次，322.16 公里还没等到一句解释。</text>
+<text x="56.00" y="756.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">数据：深圳市 2017—2025 年统计公报 · 《深圳统计年鉴 2025》表 6-6（第 124 页）· 深汕综合交通「十五五」规划征求意见稿</text>
+<text x="1144.00" y="756.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="end" font-weight="normal">2026-12-29 00:50 · 深圳</text>
+</svg>

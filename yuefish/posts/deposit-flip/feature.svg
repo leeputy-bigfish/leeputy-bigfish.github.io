@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0"/>
+<rect x="24.00" y="24.00" width="1152.00" height="752.00" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.00" y="62.00" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#24303a" text-anchor="start" font-weight="bold">存进去三万四千亿，比借出来的多了一千五百亿</text>
+<text x="56.00" y="88.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#716b5f" text-anchor="start" font-weight="normal">深圳住户存款与住户贷款 · 2020 年 1.90 万亿 → 2024 年 3.11 万亿 · 2025 年存款反超约 1,521 亿 · 2026 年 11 月贷款转负</text>
+<text x="1144.00" y="100.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-28</text>
+<line x1="56.00" y1="104.00" x2="1144.00" y2="104.00" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 936 72 C 956 53, 1004 49, 1034 66 C 1047 73, 1052 83, 1048 90 C 1020 92, 975 92, 946 84 C 938 82, 933 78, 936 72 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1048 88 C 1060 82, 1070 74, 1081 66 C 1074 78, 1076 86, 1083 94 C 1070 91, 1058 90, 1048 88 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="968.00" cy="72.00" r="1.50" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<path d="M 982 60 C 980 52, 976 48, 972 45 M 986 60 C 986 50, 988 44, 992 40 M 990 60 C 996 52, 1002 48, 1008 46" fill="none" stroke="#2f5d7a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 942 80 C 960 86, 990 87, 1012 86" fill="none" stroke="#2f5d7a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1078.00" cy="70.00" r="10.00" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.2"/>
+<text x="1078.00" y="73.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#2f5d7a" text-anchor="middle" font-weight="normal">¥</text>
+<circle cx="1094.00" cy="66.00" r="10.00" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.2"/>
+<text x="1094.00" y="69.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#2f5d7a" text-anchor="middle" font-weight="normal">¥</text>
+<circle cx="1086.00" cy="54.00" r="10.00" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.2"/>
+<text x="1086.00" y="57.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#2f5d7a" text-anchor="middle" font-weight="normal">¥</text>
+<rect x="56.00" y="120.00" width="536.00" height="195.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">一、四年，多存了一万二千亿</text>
+<text x="72.00" y="158.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">住户存款与住户贷款年末余额（本外币，亿元）</text>
+<rect x="468.00" y="136.00" width="10.00" height="7.00" rx="0" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="482.00" y="143.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">存款</text>
+<rect x="520.00" y="136.00" width="10.00" height="7.00" rx="0" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="534.00" y="143.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">贷款</text>
+<text x="72.00" y="182.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="bold">2020</text>
+<rect x="140.00" y="172.00" width="163.13" height="13.00" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<rect x="140.00" y="189.00" width="218.63" height="13.00" rx="2" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.3"/>
+<text x="307.13" y="182.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="bold">19,032</text>
+<text x="362.63" y="199.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="bold">25,507</text>
+<text x="474.00" y="182.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#a63d2f" text-anchor="start" font-weight="bold">贷款多 6,475</text>
+<text x="474.00" y="199.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="normal"></text>
+<text x="72.00" y="226.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="bold">2022</text>
+<rect x="140.00" y="216.00" width="213.67" height="13.00" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<rect x="140.00" y="233.00" width="248.88" height="13.00" rx="2" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.3"/>
+<text x="357.67" y="226.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="bold">24,929</text>
+<text x="392.88" y="243.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="bold">29,036</text>
+<text x="474.00" y="226.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#a63d2f" text-anchor="start" font-weight="bold">贷款多 4,107</text>
+<text x="474.00" y="243.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="normal"></text>
+<text x="72.00" y="270.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="bold">2024</text>
+<rect x="140.00" y="260.00" width="266.87" height="13.00" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<rect x="140.00" y="277.00" width="276.55" height="13.00" rx="2" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.3"/>
+<text x="410.87" y="270.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="bold">31,134</text>
+<text x="420.55" y="287.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="bold">32,264</text>
+<text x="474.00" y="270.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#a63d2f" text-anchor="start" font-weight="bold">贷款多 1,129</text>
+<text x="474.00" y="287.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="normal"></text>
+<text x="72.00" y="290.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">存款 +12,102.54 亿（+63.6%） vs 贷款 +6,756.79 亿（+26.5%）；增量是贷款的 1.79 倍。</text>
+<text x="72.00" y="303.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">人均：10.79 万（2020）→ 17.31 万（2024）→ 18.87 万（2025）；2025 年按 1,824.85 万人算。</text>
+<rect x="56.00" y="325.00" width="536.00" height="205.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="349.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">二、定期及其他，四年翻了一倍</text>
+<text x="72.00" y="363.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">人民币住户存款结构（亿元）：活期＋定期及其他</text>
+<text x="72.00" y="390.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="bold">2020</text>
+<rect x="140.00" y="378.00" width="118.44" height="22.00" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<rect x="258.44" y="378.00" width="74.14" height="22.00" rx="2" fill="#3f7a58" stroke="#3f7a58" stroke-width="0.3"/>
+<text x="199.22" y="392.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#fffdf6" text-anchor="middle" font-weight="bold">11,485</text>
+<text x="295.51" y="392.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#fffdf6" text-anchor="middle" font-weight="bold">7,189</text>
+<text x="337.58" y="392.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="bold">定期 38.5%</text>
+<text x="72.00" y="430.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="bold">2024</text>
+<rect x="140.00" y="418.00" width="168.44" height="22.00" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<rect x="308.44" y="418.00" width="147.56" height="22.00" rx="2" fill="#3f7a58" stroke="#3f7a58" stroke-width="0.3"/>
+<text x="224.22" y="432.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#fffdf6" text-anchor="middle" font-weight="bold">16,334</text>
+<text x="382.22" y="432.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#fffdf6" text-anchor="middle" font-weight="bold">14,309</text>
+<text x="461.00" y="432.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="bold">定期 46.7%</text>
+<rect x="462.00" y="340.00" width="10.00" height="7.00" rx="0" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="476.00" y="347.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">活期</text>
+<rect x="514.00" y="340.00" width="10.00" height="7.00" rx="0" fill="#3f7a58" stroke="none" stroke-width="0"/>
+<text x="528.00" y="347.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">定期及其他</text>
+<text x="72.00" y="460.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">定期及其他 +7,120 亿（+99.0%），活期 +4,848 亿（+42.2%）；定期占比 +8.20 个百分点。</text>
+<text x="72.00" y="474.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">2022、2023 两年定期增量 5,046 亿，占四年定期增量的 70.9%。</text>
+<text x="72.00" y="488.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">非金融企业：活期 9,691→8,202（−15.4%）；定期及其他 39,138→54,264（+38.6%）。</text>
+<text x="72.00" y="502.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">境内存款里，住户从 19.88% 升到 23.92%，企业从 50.99% 降到 47.99%。</text>
+<text x="72.00" y="516.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">四块相加：31,134.42 + 62,465.67 + 15,728.41 + 20,823.10 = 130,151.60（2024）。</text>
+<rect x="56.00" y="540.00" width="536.00" height="170.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="564.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">三、2025 年，存款比贷款多了约 1,521 亿</text>
+<text x="72.00" y="578.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">人民币口径，锁存差（存款 − 贷款，亿元）；2025/2026 为本鱼推算</text>
+<line x1="90.00" y1="635.00" x2="550.00" y2="635.00" stroke="#24303a" stroke-width="1.0"/>
+<line x1="211.43" y1="627.00" x2="211.43" y2="643.00" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="211.43" y="653.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="normal">0</text>
+<circle cx="119.77" cy="635.00" r="3.50" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<line x1="119.77" y1="629.00" x2="119.77" y2="635.00" stroke="#a63d2f" stroke-width="0.8"/>
+<text x="119.77" y="610.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">2024 年末</text>
+<text x="119.77" y="621.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">贷款多 1,395 亿</text>
+<circle cx="311.35" cy="635.00" r="3.50" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<line x1="311.35" y1="629.00" x2="311.35" y2="635.00" stroke="#2f5d7a" stroke-width="0.8"/>
+<text x="311.35" y="592.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">2025 年末</text>
+<text x="311.35" y="603.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#2f5d7a" text-anchor="middle" font-weight="bold">存款多 1,521 亿</text>
+<circle cx="530.80" cy="635.00" r="3.50" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<line x1="530.80" y1="629.00" x2="530.80" y2="635.00" stroke="#2f5d7a" stroke-width="0.8"/>
+<text x="530.80" y="574.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">2026 年 11 月</text>
+<text x="530.80" y="585.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#2f5d7a" text-anchor="middle" font-weight="bold">存款多 4,860 亿</text>
+<line x1="120.00" y1="660.00" x2="530.00" y2="660.00" stroke="#716b5f" stroke-width="0.8" stroke-dasharray="3 3"/>
+<path d="M 124 657 L 120 660 L 124 663" fill="none" stroke="#716b5f" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 526 657 L 530 660 L 526 663" fill="none" stroke="#716b5f" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="325.00" y="676.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">从 −1,395 到 +4,860：不到两年，摆了 6,254.80 亿</text>
+<text x="72.00" y="696.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">2025 年 12 月末人民币住户存款 34,042.4 亿 / 住户贷款约 32,521.8 亿（本鱼推算）</text>
+<rect x="612.00" y="120.00" width="532.00" height="200.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">四、一年存 3,284 亿，借 484 亿</text>
+<text x="628.00" y="158.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">人民币住户存款／住户贷款年度增量（亿元）</text>
+<line x1="820.00" y1="166.00" x2="820.00" y2="300.00" stroke="#24303a" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="628.00" y="179.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="bold">2024</text>
+<rect x="820.00" y="168.00" width="273.33" height="12.00" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<rect x="820.00" y="184.00" width="57.17" height="12.00" rx="2" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.3"/>
+<text x="881.17" y="195.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#a63d2f" text-anchor="start" font-weight="bold">714.62</text>
+<text x="1097.33" y="178.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="bold">3,416.66</text>
+<text x="628.00" y="219.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="bold">2025</text>
+<rect x="820.00" y="208.00" width="262.70" height="12.00" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<rect x="820.00" y="224.00" width="38.72" height="12.00" rx="2" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.3"/>
+<text x="862.72" y="235.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#a63d2f" text-anchor="start" font-weight="bold">484.05</text>
+<text x="1086.70" y="218.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="bold">3,283.73</text>
+<text x="628.00" y="259.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="bold">2026 1–11</text>
+<rect x="820.00" y="248.00" width="205.74" height="12.00" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<rect x="758.60" y="264.00" width="61.40" height="12.00" rx="2" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.3"/>
+<text x="754.60" y="275.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#a63d2f" text-anchor="end" font-weight="bold">−767.54</text>
+<text x="1029.74" y="258.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="bold">2,571.81</text>
+<text x="628.00" y="293.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">2025 年存款增量是贷款的 6.78 倍（2024 年 4.78 倍）。</text>
+<text x="628.00" y="306.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">2025 年个人消费贷款 20,496.7→20,591.7 亿，只多 95.0 亿（+0.46%）。</text>
+<rect x="612.00" y="330.00" width="532.00" height="210.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="354.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">五、2025 年的十二个月：七增五减</text>
+<text x="628.00" y="368.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">人民币住户存款月度增减（亿元）；全年合计 +3,283.73</text>
+<line x1="640.00" y1="452.00" x2="1118.00" y2="452.00" stroke="#24303a" stroke-width="0.9"/>
+<rect x="650.00" y="393.30" width="24.00" height="58.70" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<text x="662.00" y="518.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="middle" font-weight="normal">1</text>
+<rect x="688.00" y="452.00" width="24.00" height="32.86" rx="2" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.3"/>
+<text x="700.00" y="518.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="middle" font-weight="normal">2</text>
+<rect x="726.00" y="425.24" width="24.00" height="26.76" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<text x="738.00" y="518.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="middle" font-weight="normal">3</text>
+<rect x="764.00" y="452.00" width="24.00" height="7.75" rx="2" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.3"/>
+<text x="776.00" y="518.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="middle" font-weight="normal">4</text>
+<rect x="802.00" y="448.71" width="24.00" height="3.29" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<text x="814.00" y="518.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="middle" font-weight="normal">5</text>
+<rect x="840.00" y="427.37" width="24.00" height="24.63" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<text x="852.00" y="518.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="middle" font-weight="normal">6</text>
+<rect x="878.00" y="452.00" width="24.00" height="13.07" rx="2" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.3"/>
+<text x="890.00" y="518.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="middle" font-weight="normal">7</text>
+<rect x="916.00" y="452.00" width="24.00" height="3.38" rx="2" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.3"/>
+<text x="928.00" y="518.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="middle" font-weight="normal">8</text>
+<rect x="954.00" y="422.70" width="24.00" height="29.30" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<text x="966.00" y="518.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="middle" font-weight="normal">9</text>
+<rect x="992.00" y="452.00" width="24.00" height="13.61" rx="2" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.3"/>
+<text x="1004.00" y="518.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="middle" font-weight="normal">10</text>
+<rect x="1030.00" y="447.43" width="24.00" height="4.57" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<text x="1042.00" y="518.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="middle" font-weight="normal">11</text>
+<rect x="1068.00" y="430.06" width="24.00" height="21.94" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.3"/>
+<text x="1080.00" y="518.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="middle" font-weight="normal">12</text>
+<text x="662.00" y="391.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#2f5d7a" text-anchor="middle" font-weight="bold">+1,957</text>
+<text x="700.00" y="495.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#a63d2f" text-anchor="middle" font-weight="bold">−1,095</text>
+<text x="1080.00" y="427.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#2f5d7a" text-anchor="middle" font-weight="bold">+731</text>
+<text x="628.00" y="532.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">1 月最多 +1,956.7；2 月最少 −1,095.4；5 个负月是 2、4、7、8、10 月。</text>
+<rect x="612.00" y="550.00" width="532.00" height="160.00" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.3"/>
+<text x="628.00" y="574.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">六、四个分项加起来，对不上总额</text>
+<text x="628.00" y="588.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">人民币存款增加：总额 vs 报告列出的四类相加（亿元）</text>
+<text x="628.00" y="604.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="bold">时段</text>
+<text x="848.00" y="604.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="end" font-weight="bold">总额</text>
+<text x="948.00" y="604.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="end" font-weight="bold">四类相加</text>
+<text x="1068.00" y="604.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="end" font-weight="bold">差</text>
+<text x="628.00" y="620.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">2024 年</text>
+<text x="848.00" y="620.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="end" font-weight="normal">2,570.26</text>
+<text x="948.00" y="620.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="end" font-weight="normal">1,481.67</text>
+<text x="1068.00" y="620.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#a63d2f" text-anchor="end" font-weight="bold">1,088.59</text>
+<text x="628.00" y="636.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">2025 年</text>
+<text x="848.00" y="636.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="end" font-weight="normal">9,514.05</text>
+<text x="948.00" y="636.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="end" font-weight="normal">8,692.88</text>
+<text x="1068.00" y="636.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#a63d2f" text-anchor="end" font-weight="bold">821.17</text>
+<text x="628.00" y="652.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">2026 年 1–11 月</text>
+<text x="848.00" y="652.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="end" font-weight="normal">9,802.91</text>
+<text x="948.00" y="652.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="end" font-weight="normal">8,460.38</text>
+<text x="1068.00" y="652.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#a63d2f" text-anchor="end" font-weight="bold">1,342.53</text>
+<text x="628.00" y="672.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">差额没列科目，报告没写是什么。</text>
+<text x="628.00" y="686.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">口径差：2024 年人民币存款，年鉴 12-1 为 129,596.73，人民银行 131,451.75，差 1,855.02 亿。</text>
+<text x="628.00" y="700.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">住户存款 2024 年基数也差 115.77 亿（年鉴 30,642.90 vs 反推 30,758.67）。</text>
+</svg>

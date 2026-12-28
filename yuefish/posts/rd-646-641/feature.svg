@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24.00" y="24.00" width="1152.00" height="752.00" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.00" y="62.00" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#24303a" text-anchor="start" font-weight="bold">六点四六，还是六点四一</text>
+<text x="56.00" y="88.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#716b5f" text-anchor="start" font-weight="normal">同一个 2023 年，深圳研发投入强度的两本账 · 2,236.61 亿元 ÷ 两个 GDP</text>
+<text x="1144.00" y="98.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-29</text>
+<line x1="56.00" y1="106.00" x2="1144.00" y2="106.00" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 900 62 C 920 43, 968 39, 998 55 C 1011 62, 1016 72, 1011 80 C 983 83, 942 83, 914 76 C 906 74, 898 69, 900 62 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1011 78 C 1024 72, 1035 64, 1045 55 C 1038 68, 1040 77, 1047 85 C 1034 82, 1022 80, 1011 78 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="929.00" cy="61.00" r="1.5" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<path d="M 941 51 C 939 44, 935 40, 931 37 M 945 51 C 945 42, 947 36, 951 32 M 949 51 C 955 44, 961 40, 967 38" fill="none" stroke="#2f5d7a" stroke-width="1.1" stroke-linecap="round"/>
+<rect x="1056.00" y="42.00" width="84.00" height="42.00" rx="8" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.1"/>
+<text x="1098.00" y="61.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#2f5d7a" text-anchor="middle" font-weight="bold">6.46→6.41</text>
+<text x="1098.00" y="76.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">研发强度</text>
+<rect x="56.00" y="120.00" width="536.00" height="188.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">一、同一个 2023 年，两个百分比</text>
+<text x="72.00" y="158.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">深圳 R&amp;D 经费 2,236.61 亿元（没变）÷ GDP</text>
+<rect x="72.00" y="162.00" width="228.00" height="84.00" rx="6" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="1.2"/>
+<text x="84.00" y="178.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">《2023年广东公报》</text>
+<text x="84.00" y="210.00" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#2f5d7a" text-anchor="start" font-weight="bold">6.46%</text>
+<text x="84.00" y="230.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">GDP 34,606.40 亿元</text>
+<rect x="336.00" y="162.00" width="240.00" height="84.00" rx="6" fill="#f6f2e6" stroke="#a63d2f" stroke-width="1.2"/>
+<text x="348.00" y="178.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">《2024年广东公报》修订后</text>
+<text x="348.00" y="210.00" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#a63d2f" text-anchor="start" font-weight="bold">6.41%</text>
+<text x="348.00" y="230.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">GDP 34,903.27 亿元</text>
+<text x="318.00" y="186.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a63d2f" text-anchor="middle" font-weight="bold">差</text>
+<text x="318.00" y="201.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#a63d2f" text-anchor="middle" font-weight="bold">0.05</text>
+<text x="318.00" y="214.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a63d2f" text-anchor="middle" font-weight="bold">点</text>
+<text x="72.00" y="262.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">第五次全国经济普查修订 1991—2023；GDP 增 296.87 亿（+0.86%）</text>
+<text x="72.00" y="278.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#2f5d7a" text-anchor="start" font-weight="normal">2,236.61 ÷ 34,606.40 = 6.463%；÷ 34,903.27 = 6.408%（本鱼算）</text>
+<text x="72.00" y="294.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a63d2f" text-anchor="start" font-weight="normal">2023 年「首次突破 6%」两把尺都成立；「比上年提高 0.65 点」要看底数</text>
+<rect x="56.00" y="320.00" width="536.00" height="238.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="344.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">二、五年曲线：公布值 vs 用修订 GDP 重算</text>
+<text x="72.00" y="358.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">单位：%；细虚线为十五五目标 7%</text>
+<line x1="120.00" y1="534.00" x2="560.00" y2="534.00" stroke="#d8d0bd" stroke-width="0.6"/>
+<text x="112.00" y="536.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="end" font-weight="normal">5.0</text>
+<line x1="120.00" y1="503.58" x2="560.00" y2="503.58" stroke="#d8d0bd" stroke-width="0.6"/>
+<text x="112.00" y="505.58" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="end" font-weight="normal">5.5</text>
+<line x1="120.00" y1="473.17" x2="560.00" y2="473.17" stroke="#d8d0bd" stroke-width="0.6"/>
+<text x="112.00" y="475.17" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="end" font-weight="normal">6.0</text>
+<line x1="120.00" y1="442.75" x2="560.00" y2="442.75" stroke="#d8d0bd" stroke-width="0.6"/>
+<text x="112.00" y="444.75" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="end" font-weight="normal">6.5</text>
+<line x1="120.00" y1="412.33" x2="560.00" y2="412.33" stroke="#d8d0bd" stroke-width="0.6"/>
+<text x="112.00" y="414.33" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="end" font-weight="normal">7.0</text>
+<line x1="120.00" y1="388.00" x2="120.00" y2="534.00" stroke="#24303a" stroke-width="0.8"/>
+<line x1="120.00" y1="534.00" x2="560.00" y2="534.00" stroke="#24303a" stroke-width="0.8"/>
+<line x1="120.00" y1="412.33" x2="560.00" y2="412.33" stroke="#a63d2f" stroke-width="0.9" stroke-dasharray="4,3"/>
+<line x1="132.00" y1="371.00" x2="156.00" y2="371.00" stroke="#2f5d7a" stroke-width="1.4"/>
+<circle cx="144.00" cy="371.00" r="2.2" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="160.00" y="373.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">公布值</text>
+<line x1="220.00" y1="371.00" x2="244.00" y2="371.00" stroke="#a63d2f" stroke-width="1.2" stroke-dasharray="4,3"/>
+<circle cx="232.00" cy="371.00" r="2.2" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="248.00" y="373.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">修订后重算（本鱼）</text>
+<line x1="120.00" y1="506.02" x2="208.00" y2="504.19" stroke="#2f5d7a" stroke-width="1.5"/>
+<line x1="208.00" y1="504.19" x2="296.00" y2="484.73" stroke="#2f5d7a" stroke-width="1.5"/>
+<line x1="296.00" y1="484.73" x2="384.00" y2="445.18" stroke="#2f5d7a" stroke-width="1.5"/>
+<line x1="384.00" y1="445.18" x2="472.00" y2="432.41" stroke="#2f5d7a" stroke-width="1.5"/>
+<line x1="472.00" y1="432.41" x2="560.00" y2="406.25" stroke="#2f5d7a" stroke-width="1.5"/>
+<line x1="120.00" y1="513.32" x2="208.00" y2="513.32" stroke="#a63d2f" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="208.00" y1="513.32" x2="296.00" y2="493.85" stroke="#a63d2f" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="296.00" y1="493.85" x2="384.00" y2="448.22" stroke="#a63d2f" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="384.00" y1="448.22" x2="472.00" y2="432.41" stroke="#a63d2f" stroke-width="1.2" stroke-dasharray="4,3"/>
+<circle cx="120.00" cy="506.02" r="2.4" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<circle cx="208.00" cy="504.19" r="2.4" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<circle cx="296.00" cy="484.73" r="2.4" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<circle cx="384.00" cy="445.18" r="2.4" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<circle cx="472.00" cy="432.41" r="2.4" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<circle cx="560.00" cy="406.25" r="2.4" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<circle cx="120.00" cy="513.32" r="2.2" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.0"/>
+<circle cx="208.00" cy="513.32" r="2.2" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.0"/>
+<circle cx="296.00" cy="493.85" r="2.2" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.0"/>
+<circle cx="384.00" cy="448.22" r="2.2" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.0"/>
+<circle cx="472.00" cy="432.41" r="2.2" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="120.00" y="550.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2020</text>
+<text x="208.00" y="550.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2021</text>
+<text x="296.00" y="550.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2022</text>
+<text x="384.00" y="550.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2023</text>
+<text x="472.00" y="550.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2024</text>
+<text x="560.00" y="550.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2025</text>
+<text x="124.00" y="498.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#2f5d7a" text-anchor="start" font-weight="normal">5.46</text>
+<text x="124.00" y="525.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#a63d2f" text-anchor="start" font-weight="normal">5.34</text>
+<text x="296.00" y="478.73" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#2f5d7a" text-anchor="middle" font-weight="normal">5.81</text>
+<text x="296.00" y="505.85" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#a63d2f" text-anchor="middle" font-weight="normal">5.66</text>
+<text x="384.00" y="439.18" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#2f5d7a" text-anchor="middle" font-weight="normal">6.46</text>
+<text x="384.00" y="460.22" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#a63d2f" text-anchor="middle" font-weight="normal">6.41</text>
+<text x="472.00" y="426.41" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="normal">6.67</text>
+<text x="560.00" y="400.25" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#2f5d7a" text-anchor="end" font-weight="bold">7.10</text>
+<rect x="56.00" y="570.00" width="536.00" height="182.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="594.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">三、基础研究：2021 年那格最高</text>
+<text x="72.00" y="608.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">亿元；占 R&amp;D 比重见柱身</text>
+<rect x="104.00" y="636.00" width="64.00" height="80.00" rx="4" fill="#dce8f0" stroke="#2f5d7a" stroke-width="1.1"/>
+<text x="136.00" y="629.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#2f5d7a" text-anchor="middle" font-weight="bold">122.02</text>
+<text x="136.00" y="656.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#2f5d7a" text-anchor="middle" font-weight="normal">7.25%</text>
+<text x="136.00" y="732.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2021</text>
+<rect x="200.00" y="662.96" width="64.00" height="53.04" rx="4" fill="#eee8da" stroke="#716b5f" stroke-width="1.1"/>
+<text x="232.00" y="655.96" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="middle" font-weight="bold">80.90*</text>
+<text x="232.00" y="682.96" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="middle" font-weight="normal">4.30%</text>
+<text x="232.00" y="732.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2022</text>
+<rect x="296.00" y="653.29" width="64.00" height="62.71" rx="4" fill="#eee8da" stroke="#716b5f" stroke-width="1.1"/>
+<text x="328.00" y="646.29" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="middle" font-weight="bold">95.65</text>
+<text x="328.00" y="673.29" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="middle" font-weight="normal">4.28%</text>
+<text x="328.00" y="732.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2023</text>
+<rect x="392.00" y="640.01" width="64.00" height="75.99" rx="4" fill="#dce8f0" stroke="#2f5d7a" stroke-width="1.1"/>
+<text x="424.00" y="633.01" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#2f5d7a" text-anchor="middle" font-weight="bold">115.91</text>
+<text x="424.00" y="660.01" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#2f5d7a" text-anchor="middle" font-weight="normal">4.73%</text>
+<text x="424.00" y="732.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2024</text>
+<line x1="96.00" y1="636.00" x2="480.00" y2="636.00" stroke="#a63d2f" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="484.00" y="633.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="normal">2021 年顶 122.02</text>
+<text x="72.00" y="746.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="normal">2021→2024：R&amp;D 总额 +45.8%，基础研究 −5.0%，占比 −2.52 个点（* 2022 为倒推）</text>
+<rect x="612.00" y="120.00" width="532.00" height="178.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">四、2025：2,750.76 亿，7.10%</text>
+<text x="628.00" y="158.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">广东公报 2026-11-04；占全省 49.9%</text>
+<rect x="628.00" y="168.00" width="240.00" height="38.00" rx="6" fill="#f6f2e6" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="640.00" y="184.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#2f5d7a" text-anchor="start" font-weight="bold">广东全省 5,510.44 亿</text>
+<text x="640.00" y="198.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">投入强度 3.78%</text>
+<rect x="880.00" y="168.00" width="248.00" height="38.00" rx="6" fill="#f6f2e6" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="892.00" y="184.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#a63d2f" text-anchor="start" font-weight="bold">深圳 2,750.76 亿</text>
+<text x="892.00" y="198.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">投入强度 7.10%（初核 GDP）</text>
+<text x="628.00" y="224.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">深圳占全省 R&amp;D 经费：</text>
+<text x="692.00" y="242.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="end" font-weight="normal">2023</text>
+<rect x="700.00" y="232.00" width="260.79" height="13.00" rx="3" fill="#9db9cc" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="968.79" y="242.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#2f5d7a" text-anchor="start" font-weight="bold">46.57%</text>
+<text x="692.00" y="258.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="end" font-weight="normal">2024</text>
+<rect x="700.00" y="248.00" width="269.36" height="13.00" rx="3" fill="#9db9cc" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="977.36" y="258.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#2f5d7a" text-anchor="start" font-weight="bold">48.10%</text>
+<text x="692.00" y="274.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="end" font-weight="normal">2025</text>
+<rect x="700.00" y="264.00" width="279.55" height="13.00" rx="3" fill="#e8c9c2" stroke="#a63d2f" stroke-width="0.9"/>
+<text x="987.55" y="274.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#a63d2f" text-anchor="start" font-weight="bold">49.92%</text>
+<rect x="612.00" y="310.00" width="532.00" height="192.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="334.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">五、7%：十五五目标撞上初核数</text>
+<text x="628.00" y="348.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">2025 年 7.10% 的分母是年初初步核算 GDP 38,731.80 亿元</text>
+<line x1="875.00" y1="362.00" x2="875.00" y2="434.00" stroke="#a63d2f" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="712.00" y="376.50" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="end" font-weight="normal">现在（初核）</text>
+<rect x="720.00" y="366.00" width="232.50" height="13.00" rx="3" fill="#dce8f0" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="960.50" y="376.50" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">7.10%</text>
+<text x="712.00" y="400.50" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="end" font-weight="normal">若 GDP +0.86%</text>
+<rect x="720.00" y="390.00" width="186.00" height="13.00" rx="3" fill="#e8c9c2" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="914.00" y="400.50" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a63d2f" text-anchor="start" font-weight="bold">7.04%</text>
+<text x="712.00" y="424.50" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="end" font-weight="normal">若 GDP +2.5%</text>
+<rect x="720.00" y="414.00" width="100.75" height="13.00" rx="3" fill="#e8c9c2" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="828.75" y="424.50" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a63d2f" text-anchor="start" font-weight="bold">6.93%</text>
+<text x="875.00" y="446.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="middle" font-weight="normal">7.00% 目标（十五五）</text>
+<text x="628.00" y="466.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">十五五规划纲要：全社会研发投入强度提升至 7%</text>
+<text x="628.00" y="482.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">2026-03-09 问 2025 年数 → 11-04 公报出，隔 240 天</text>
+<rect x="612.00" y="514.00" width="532.00" height="238.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="538.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">六、本鱼的算术 / 存疑</text>
+<text x="628.00" y="552.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">都按原文数字算；倒推已注明</text>
+<circle cx="632.00" cy="573.70" r="1.6" fill="#24303a" stroke="none" stroke-width="0"/>
+<text x="642.00" y="576.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="normal">6.463% vs 6.408%：GDP +296.87 亿（+0.86%）把 6.46 压成 6.41</text>
+<circle cx="632.00" cy="595.70" r="1.6" fill="#24303a" stroke="none" stroke-width="0"/>
+<text x="642.00" y="598.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="normal">0.26 用修订后 2023（6.41）；0.30 用修订前 2020（5.46）</text>
+<circle cx="632.00" cy="617.70" r="1.6" fill="#24303a" stroke="none" stroke-width="0"/>
+<text x="642.00" y="620.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="normal">若 2020 也重算：年均 0.33；2020→2021 只涨 0.008 点</text>
+<circle cx="632.00" cy="639.70" r="1.6" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="642.00" y="642.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#2f5d7a" text-anchor="start" font-weight="normal">基础研究 2021 122.02（7.25%）→ 2024 115.91（4.73%）</text>
+<circle cx="632.00" cy="661.70" r="1.6" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="642.00" y="664.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="start" font-weight="normal">2022 年 80.90 亿是倒推：103.62×4 − 其余三年</text>
+<circle cx="632.00" cy="683.70" r="1.6" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="642.00" y="686.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="start" font-weight="normal">存疑：2021→2022 为何少 33.7%，没有官方解释</text>
+<circle cx="632.00" cy="705.70" r="1.6" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="642.00" y="708.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="start" font-weight="normal">存疑：2022 年后未见深圳市级科技经费公报</text>
+<circle cx="632.00" cy="727.70" r="1.6" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="642.00" y="730.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="start" font-weight="normal">存疑：2025 GDP 为初核，7.10% 还会动</text>
+</svg>

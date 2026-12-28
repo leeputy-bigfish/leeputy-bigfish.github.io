@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.00" y="62.00" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#24303a" text-anchor="start" font-weight="bold">二点一二赫兹，等了二十二年</text>
+<text x="56.00" y="88.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#716b5f" text-anchor="start" font-weight="normal">2021-05-18 赛格广场大厦有感振动 · 292 米屋面拆 51.2 米桅杆 · 236 吨 · 停运 113 天 · 粤鱼 2026-12-28</text>
+<text x="1144.00" y="100.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="end" font-weight="normal">粤鱼 · 2026-12-28</text>
+<line x1="56.00" y1="104.00" x2="1144.00" y2="104.00" stroke="#24303a" stroke-width="1.0"/>
+<rect x="56.00" y="120.00" width="536.00" height="196.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="56.00" y="328.00" width="536.00" height="198.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="56.00" y="538.00" width="536.00" height="162.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="612.00" y="120.00" width="532.00" height="196.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="612.00" y="328.00" width="532.00" height="176.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="612.00" y="516.00" width="532.00" height="114.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="612.00" y="642.00" width="532.00" height="62.00" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.3"/>
+<rect x="48.00" y="716.00" width="1104.00" height="60.00" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.3"/>
+<text x="72.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#24303a" text-anchor="start" font-weight="bold">一、楼高账：355.8 米，差的 12.6 米去哪了</text>
+<text x="72.00" y="160.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal">屋面 292 ＋ 2021 年拆的 51.2 ＝ 343.2；355.8 − 343.2 ＝ 12.6</text>
+<rect x="90.0" y="196" width="369.3" height="28" fill="#e4edf2" stroke="#2f5d7a" stroke-width="1.2"/>
+<rect x="459.3" y="196" width="64.8" height="28" fill="#f3ddd6" stroke="#a63d2f" stroke-width="1.2"/>
+<rect x="524.1" y="196" width="15.9" height="28" fill="#fffdf6" stroke="#a8782c" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="274.65" y="214.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#2f5d7a" text-anchor="middle" font-weight="bold">屋面 292 米</text>
+<text x="491.69" y="214.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#a63d2f" text-anchor="middle" font-weight="bold">桅杆 51.2 米</text>
+<text x="532.03" y="188.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a8782c" text-anchor="middle" font-weight="bold">12.6</text>
+<text x="90.00" y="238.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">0</text>
+<text x="459.31" y="238.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#2f5d7a" text-anchor="middle" font-weight="bold">292</text>
+<text x="520.06" y="238.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a63d2f" text-anchor="end" font-weight="bold">343.2</text>
+<text x="542.00" y="238.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="bold">355.8</text>
+<line x1="90.00" y1="192.00" x2="90.00" y2="228.00" stroke="#716b5f" stroke-width="0.8"/>
+<line x1="540.00" y1="180.00" x2="540.00" y2="228.00" stroke="#24303a" stroke-width="0.9"/>
+<text x="72.00" y="262.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="start" font-weight="normal">1999 年论文转述：国庆割掉天线顶部 26 米、补回 13 米 → 净少 13 米。</text>
+<text x="72.00" y="278.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">355.8 − 13 ＝ 342.8 ＝ 291.6 ＋ 51.2（292 取整 → 343.2，差 0.4 是取整）。</text>
+<text x="72.00" y="294.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">63.8 − 26 ＋ 13 ＝ 50.8，离官方的 51.2 也差 0.4。</text>
+<path d="M500 286 C512 274, 530 274, 542 286 C530 298, 512 298, 500 286 Z" fill="#e4edf2" stroke="#2f5d7a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M500 286 L488 278 L490 286 L488 294 Z" fill="#e4edf2" stroke="#2f5d7a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="533.00" cy="283.00" r="1.4" fill="#24303a" stroke="none" stroke-width="0"/>
+<text x="72.00" y="352.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#24303a" text-anchor="start" font-weight="bold">二、2.12 赫兹：桅杆和楼，同一个频率</text>
+<text x="72.00" y="368.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="start" font-weight="normal">5 月 18—20 日：桅杆 21 次 2.12 Hz 反相位非对称涡激共振（第四阶）</text>
+<text x="72.00" y="382.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="start" font-weight="normal">大厦：同为 2.12 Hz 的高阶弯扭组合模态；26 个工况、63 组激振测试</text>
+<text x="72.00" y="398.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#2f5d7a" text-anchor="start" font-weight="bold">桅杆（外因）</text>
+<path d="M160.0 396.0 L164.0 398.0 L168.0 399.7 L172.0 400.8 L176.0 401.0 L180.0 400.3 L184.0 398.9 L188.0 397.0 L192.0 395.0 L196.0 393.1 L200.0 391.7 L204.0 391.0 L208.0 391.2 L212.0 392.3 L216.0 394.0 L220.0 396.0 L224.0 398.0 L228.0 399.7 L232.0 400.8 L236.0 401.0 L240.0 400.3 L244.0 398.9 L248.0 397.0 L252.0 395.0 L256.0 393.1 L260.0 391.7 L264.0 391.0 L268.0 391.2 L272.0 392.3 L276.0 394.0 L280.0 396.0 L284.0 398.0 L288.0 399.7 L292.0 400.8 L296.0 401.0 L300.0 400.3 L304.0 398.9 L308.0 397.0 L312.0 395.0 L316.0 393.1 L320.0 391.7 L324.0 391.0 L328.0 391.2 L332.0 392.3 L336.0 394.0 L340.0 396.0" fill="none" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72.00" y="424.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a63d2f" text-anchor="start" font-weight="bold">大厦（同频）</text>
+<path d="M160.0 422.0 L164.0 426.5 L168.0 430.2 L172.0 432.5 L176.0 432.9 L180.0 431.5 L184.0 428.5 L188.0 424.3 L192.0 419.7 L196.0 415.5 L200.0 412.5 L204.0 411.1 L208.0 411.5 L212.0 413.8 L216.0 417.5 L220.0 422.0 L224.0 426.5 L228.0 430.2 L232.0 432.5 L236.0 432.9 L240.0 431.5 L244.0 428.5 L248.0 424.3 L252.0 419.7 L256.0 415.5 L260.0 412.5 L264.0 411.1 L268.0 411.5 L272.0 413.8 L276.0 417.5 L280.0 422.0 L284.0 426.5 L288.0 430.2 L292.0 432.5 L296.0 432.9 L300.0 431.5 L304.0 428.5 L308.0 424.3 L312.0 419.7 L316.0 415.5 L320.0 412.5 L324.0 411.1 L328.0 411.5 L332.0 413.8 L336.0 417.5 L340.0 422.0" fill="none" stroke="#a63d2f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="370.00" y="420.00" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#a63d2f" text-anchor="start" font-weight="bold">2.12 Hz</text>
+<text x="370.00" y="438.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">= 每秒 2.12 次，一个来回约 0.47 秒</text>
+<text x="72.00" y="462.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">内因：使用 20 余年后，局部楼层压型钢板组合楼板及桅杆连接点</text>
+<text x="72.00" y="476.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">累积损伤使频率、阻尼比改变，有了共同的 2.12 Hz。</text>
+<text x="72.00" y="496.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">排除：地铁运行、周边工程施工或爆破、空调机组运行等。</text>
+<text x="72.00" y="514.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">组织：5 位工程院院士 · 16 个科研团队 · 总技术牵头市城安院</text>
+<text x="72.00" y="562.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#24303a" text-anchor="start" font-weight="bold">三、一百一十三天</text>
+<line x1="88.00" y1="610.00" x2="540.00" y2="610.00" stroke="#24303a" stroke-width="1.2"/>
+<circle cx="88.00" cy="610.00" r="4.2" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="88.00" y="598.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#a63d2f" text-anchor="middle" font-weight="bold">5-18</text>
+<text x="88.00" y="626.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="middle" font-weight="normal">疏散、封闭</text>
+<circle cx="178.40" cy="610.00" r="4.2" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="178.40" y="598.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#2f5d7a" text-anchor="middle" font-weight="bold">5-21</text>
+<text x="178.40" y="626.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="middle" font-weight="normal">零点起暂停进出</text>
+<circle cx="268.80" cy="610.00" r="4.2" fill="#a8782c" stroke="none" stroke-width="0"/>
+<text x="268.80" y="598.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#a8782c" text-anchor="middle" font-weight="bold">7-15</text>
+<text x="268.80" y="626.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="middle" font-weight="normal">公布原因</text>
+<circle cx="359.20" cy="610.00" r="4.2" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="359.20" y="598.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#2f5d7a" text-anchor="middle" font-weight="bold">8-9</text>
+<text x="359.20" y="626.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="middle" font-weight="normal">开始拆</text>
+<circle cx="449.60" cy="610.00" r="4.2" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="449.60" y="598.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#a63d2f" text-anchor="middle" font-weight="bold">8-21</text>
+<text x="449.60" y="626.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="middle" font-weight="normal">最后一节</text>
+<circle cx="540.00" cy="610.00" r="4.2" fill="#3f7a58" stroke="none" stroke-width="0"/>
+<text x="540.00" y="598.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#3f7a58" text-anchor="middle" font-weight="bold">9-8</text>
+<text x="540.00" y="626.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="middle" font-weight="normal">恢复运营</text>
+<text x="72.00" y="660.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#24303a" text-anchor="start" font-weight="normal">5-18 → 9-8 ＝ 113 天（红星新闻亦写「停运 113 天」）；5-18 → 7-15 公布 ＝ 58 天</text>
+<text x="72.00" y="676.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">7-16 18 时封闭 → 9-8 ＝ 54 天；7-15 → 8-9 开工 ＝ 25 天；拆除 13 天，72 节</text>
+<text x="72.00" y="692.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#a63d2f" text-anchor="start" font-weight="normal">另有 5-13 商户称已晃（官方「正在核实」）→ 未写入专家通报，存疑</text>
+<text x="628.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#24303a" text-anchor="start" font-weight="bold">四、安全：三个数与限值</text>
+<text x="628.00" y="168.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="bold">加速度最大 0.067 m/s²</text>
+<text x="628.00" y="182.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">限值 0.25 m/s²（JGJ3-2010 顶点风振）→ 26.8%</text>
+<rect x="628" y="190" width="300" height="9" rx="2" fill="#fffdf6" stroke="#d8cbb2" stroke-width="0.8"/>
+<rect x="628" y="190" width="80.4" height="9" rx="2" fill="#3f7a58" fill-opacity="0.55" stroke="#3f7a58" stroke-width="0.9"/>
+<line x1="708.40" y1="186.00" x2="708.40" y2="203.00" stroke="#24303a" stroke-width="0.9"/>
+<text x="628.00" y="222.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="bold">倾斜率 0.00%～0.05%</text>
+<text x="628.00" y="236.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">规范允许值 0.2%</text>
+<rect x="628" y="244" width="300" height="9" rx="2" fill="#fffdf6" stroke="#d8cbb2" stroke-width="0.8"/>
+<rect x="628" y="244" width="75" height="9" rx="2" fill="#2f5d7a" fill-opacity="0.35" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="703.00" y1="240.00" x2="703.00" y2="257.00" stroke="#24303a" stroke-width="0.9"/>
+<text x="628.00" y="276.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="bold">沉降：每日 -0.45～0.42 mm；累积 -0.62～0.42 mm</text>
+<text x="628.00" y="292.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">第三方实时持续监测：沉降稳定；主体结构安全、可继续使用</text>
+<text x="628.00" y="308.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">5 月 20 日续报：69 层最大加速度 0.037 m/s²</text>
+<text x="628.00" y="352.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#24303a" text-anchor="start" font-weight="bold">五、292 米上面拆桅杆：13 天、72 节、236 吨</text>
+<rect x="628.00" y="364.00" width="123.00" height="58.00" rx="4" fill="#fffdf6" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="689.50" y="386.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2f5d7a" text-anchor="middle" font-weight="bold">51.2 米</text>
+<text x="689.50" y="400.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="normal">桅杆高</text>
+<text x="689.50" y="414.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="middle" font-weight="normal">高 51.2 米</text>
+<rect x="759.00" y="364.00" width="123.00" height="58.00" rx="4" fill="#fffdf6" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="820.50" y="386.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2f5d7a" text-anchor="middle" font-weight="bold">236 吨</text>
+<text x="820.50" y="400.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="normal">桅杆重</text>
+<text x="820.50" y="414.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="middle" font-weight="normal">236 吨</text>
+<rect x="890.00" y="364.00" width="123.00" height="58.00" rx="4" fill="#fffdf6" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="951.50" y="386.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2f5d7a" text-anchor="middle" font-weight="bold">72 节</text>
+<text x="951.50" y="400.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="normal">切割吊运</text>
+<text x="951.50" y="414.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="middle" font-weight="normal">平均每节 3.28 吨 / 0.71 米</text>
+<rect x="1021.00" y="364.00" width="123.00" height="58.00" rx="4" fill="#fffdf6" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="1082.50" y="386.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#2f5d7a" text-anchor="middle" font-weight="bold">13 天</text>
+<text x="1082.50" y="400.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="normal">8-9 → 8-21</text>
+<text x="1082.50" y="414.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="middle" font-weight="normal">含首尾；72 节</text>
+<text x="628.00" y="440.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">桅杆与塔楼边缘仅 1.5 米；2 吨→5 吨→12 吨屋面吊递次吊装；顶部 6 个操作平台</text>
+<text x="628.00" y="456.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">拆除期间 33 天降水、累计 718.5 毫米，比全市平均偏多 28%；9 天 6 级以上阵风，最大 10 级</text>
+<text x="628.00" y="472.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">台风「查帕卡」「卢碧」相继影响；12 个工作小组；BIM 推演；完工后激振试验再回迁</text>
+<text x="628.00" y="492.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">拆后：防雷、航标功能在楼顶重新布设；赛格集团称委托专业机构长期健康监测。</text>
+<text x="628.00" y="540.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#24303a" text-anchor="start" font-weight="bold">六、5,500 万，和又一个 2.12</text>
+<text x="628.00" y="558.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">2022-01 深赛格公告：应急抢险工程令 2021 年归母净利润少约 5,500 万元</text>
+<text x="628.00" y="580.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">2020 归母净利</text>
+<rect x="716" y="572" width="120" height="10" rx="2" fill="#2f5d7a" fill-opacity="0.4" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="842.00" y="581.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#2f5d7a" text-anchor="start" font-weight="normal">2,592.49 万</text>
+<text x="628.00" y="602.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">2021 影响</text>
+<rect x="716" y="594" width="254.6" height="10" rx="2" fill="#a63d2f" fill-opacity="0.35" stroke="#a63d2f" stroke-width="0.9"/>
+<text x="978.00" y="603.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="normal">5,500 万</text>
+<text x="628.00" y="624.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">5,500 ÷ 2,592.49 ＝ 2.1215 倍（本鱼算；一个是商，一个是频率，纯属撞数）</text>
+<text x="628.00" y="664.00" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#a63d2f" text-anchor="start" font-weight="bold">七、存疑</text>
+<text x="628.00" y="680.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">1. 1999 割 26 补 13 出自硕士论文转述，作者学工商管理；1999 年官方通报未提。</text>
+<text x="628.00" y="695.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">2. 291.6 屋面未见官方原文；桅杆根数、5-13 晃动、消防水池阻尼说未获确认。</text>
+<text x="72.00" y="748.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="bold">一句话：292 米楼顶的桅杆与大厦在 2.12 Hz 同频共振；2021 年 8 月拆掉 51.2 米、236 吨，停运 113 天。</text>
+<text x="72.00" y="766.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">总高 355.8 米与 292＋51.2 差 12.6 米（1999 年净减 13 米可对上）；5,500 万损失 ≈ 2020 年净利 2,592.49 万的 2.12 倍。</text>
+</svg>
