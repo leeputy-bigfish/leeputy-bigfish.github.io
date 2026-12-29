@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24.00" y="24.00" width="1152.00" height="752.00" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.00" y="62.00" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#24303a" text-anchor="start" font-weight="bold">零点五一，还是零点五三</text>
+<text x="56.00" y="88.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f" text-anchor="start" font-weight="normal">深圳电梯困人 2/2 · 2025 年三个率 · 2024-04 的 1.17 → 2026-07 的 0.46 · 96333 的绝对数停在 2019 年</text>
+<text x="1144.00" y="98.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-29</text>
+<line x1="56.00" y1="106.00" x2="1144.00" y2="106.00" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 884 62 C 904 43, 952 39, 982 55 C 995 62, 1000 72, 995 80 C 967 83, 926 83, 898 76 C 890 74, 882 69, 884 62 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 995 78 C 1008 72, 1019 64, 1029 55 C 1022 68, 1024 77, 1031 85 C 1018 82, 1006 80, 995 78 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="913.00" cy="61.00" r="1.5" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<path d="M 925 51 C 923 44, 919 40, 915 37 M 929 51 C 929 42, 931 36, 935 32 M 933 51 C 939 44, 945 40, 951 38" fill="none" stroke="#2f5d7a" stroke-width="1.1" stroke-linecap="round"/>
+<rect x="1036.00" y="40.00" width="108.00" height="46.00" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="1090.00" y="59.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#a63d2f" text-anchor="middle" font-weight="bold">0.51 / 0.53</text>
+<text x="1090.00" y="74.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="middle" font-weight="normal">宗／万台·日（2025）</text>
+<rect x="56.00" y="120.00" width="536.00" height="180.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#24303a" text-anchor="start" font-weight="bold">一、2025 年，市监局自己给了三个率</text>
+<text x="72.00" y="158.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">每万台电梯日均困梯数（宗）· 0.56 未写区间；0.51 / 0.53 都写 2025 全年</text>
+<text x="72.00" y="189.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="bold">2025-09-03 稿</text>
+<rect x="208.00" y="178.00" width="240.00" height="14.00" rx="0" fill="#f3efe2" stroke="#d8d0bd" stroke-width="0.6"/>
+<rect x="208.00" y="178.00" width="224.00" height="14.00" rx="0" fill="#dcebe1" stroke="#3f7a58" stroke-width="0.9"/>
+<text x="437.00" y="189.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#3f7a58" text-anchor="start" font-weight="bold">0.56 宗</text>
+<text x="72.00" y="217.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="bold">2026-04-17 总结</text>
+<rect x="208.00" y="206.00" width="240.00" height="14.00" rx="0" fill="#f3efe2" stroke="#d8d0bd" stroke-width="0.6"/>
+<rect x="208.00" y="206.00" width="212.00" height="14.00" rx="0" fill="#dbe7ee" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="425.00" y="217.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#2f5d7a" text-anchor="start" font-weight="bold">0.53 宗</text>
+<text x="72.00" y="245.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="bold">2026-02-27 法治报告</text>
+<rect x="208.00" y="234.00" width="240.00" height="14.00" rx="0" fill="#f3efe2" stroke="#d8d0bd" stroke-width="0.6"/>
+<rect x="208.00" y="234.00" width="204.00" height="14.00" rx="0" fill="#dbe7ee" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="417.00" y="245.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#2f5d7a" text-anchor="start" font-weight="bold">0.51 宗</text>
+<text x="72.00" y="262.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">两份 2025 报告都反推 2024 ≈ 0.93：0.51÷0.55＝0.9273；0.53÷0.57＝0.9298</text>
+<text x="72.00" y="279.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#a63d2f" text-anchor="start" font-weight="bold">0.51 与 0.53 差 0.02 宗、2 个百分点；两份年度文件都没解释算法或区间</text>
+<rect x="612.00" y="120.00" width="532.00" height="180.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#24303a" text-anchor="start" font-weight="bold">二、电梯数：在用、共有、覆盖，三个词</text>
+<text x="628.00" y="158.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">台 / 部 · 括号里是原文口径，横向条按同一刻度</text>
+<text x="628.00" y="180.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">2007 共有</text>
+<rect x="720.00" y="171.00" width="350.00" height="11.00" rx="0" fill="#f3efe2" stroke="#d8d0bd" stroke-width="0.5"/>
+<rect x="720.00" y="171.00" width="93.02" height="11.00" rx="0" fill="#dbe7ee" stroke="#2f5d7a" stroke-width="0.8"/>
+<text x="817.02" y="180.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">5.98 万</text>
+<text x="628.00" y="199.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">2018 覆盖</text>
+<rect x="720.00" y="190.00" width="350.00" height="11.00" rx="0" fill="#f3efe2" stroke="#d8d0bd" stroke-width="0.5"/>
+<rect x="720.00" y="190.00" width="197.56" height="11.00" rx="0" fill="#dbe7ee" stroke="#2f5d7a" stroke-width="0.8"/>
+<text x="921.56" y="199.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">12.7 万</text>
+<text x="628.00" y="218.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">2022-03 总数</text>
+<rect x="720.00" y="209.00" width="350.00" height="11.00" rx="0" fill="#f3efe2" stroke="#d8d0bd" stroke-width="0.5"/>
+<rect x="720.00" y="209.00" width="280.00" height="11.00" rx="0" fill="#dbe7ee" stroke="#2f5d7a" stroke-width="0.8"/>
+<text x="1004.00" y="218.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">18 万</text>
+<text x="628.00" y="237.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="bold">2025-02 在用</text>
+<rect x="720.00" y="228.00" width="350.00" height="11.00" rx="0" fill="#f3efe2" stroke="#d8d0bd" stroke-width="0.5"/>
+<rect x="720.00" y="228.00" width="303.33" height="11.00" rx="0" fill="#e8dcc0" stroke="#8a6a25" stroke-width="0.8"/>
+<text x="1027.33" y="237.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#8a6a25" text-anchor="start" font-weight="bold">19.5 万</text>
+<text x="628.00" y="256.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="bold">2025-09 共有</text>
+<rect x="720.00" y="247.00" width="350.00" height="11.00" rx="0" fill="#f3efe2" stroke="#d8d0bd" stroke-width="0.5"/>
+<rect x="720.00" y="247.00" width="343.78" height="11.00" rx="0" fill="#dcebe1" stroke="#3f7a58" stroke-width="0.8"/>
+<text x="1067.78" y="256.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#3f7a58" text-anchor="start" font-weight="bold">22.1 万</text>
+<text x="628.00" y="275.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">2026-08 超</text>
+<rect x="720.00" y="266.00" width="350.00" height="11.00" rx="0" fill="#f3efe2" stroke="#d8d0bd" stroke-width="0.5"/>
+<rect x="720.00" y="266.00" width="342.22" height="11.00" rx="0" fill="#dbe7ee" stroke="#2f5d7a" stroke-width="0.8"/>
+<text x="1066.22" y="275.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">&gt; 22 万</text>
+<text x="628.00" y="289.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#a63d2f" text-anchor="start" font-weight="bold">在用 19.5 万 → 共有 22.1 万，7 个月多 2.6 万；口径不同，不能直接当新增</text>
+<rect x="56.00" y="308.00" width="536.00" height="180.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="332.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#24303a" text-anchor="start" font-weight="bold">三、96333 的绝对数，停在 2019 年</text>
+<text x="72.00" y="346.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">有效处置电梯困人（宗）· 2018 → 2019 涨 4.46 倍</text>
+<rect x="108.00" y="449.76" width="64.00" height="14.24" rx="0" fill="#dbe7ee" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="140.00" y="444.76" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#2f5d7a" text-anchor="middle" font-weight="bold">2,303</text>
+<text x="140.00" y="478.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="bold">2018</text>
+<rect x="220.00" y="400.57" width="64.00" height="63.43" rx="0" fill="#e8c9b8" stroke="#a63d2f" stroke-width="0.9"/>
+<text x="252.00" y="395.57" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">10,261</text>
+<text x="252.00" y="478.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="bold">2019</text>
+<text x="350.00" y="378.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">2018：覆盖 12.7 万余台，2,303 宗 → 日均 6.3 宗</text>
+<text x="350.00" y="394.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">2019：10,261 宗 → 日均 28.1 宗（4.46 倍）</text>
+<text x="350.00" y="410.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="normal">按 12.7 万台折：0.50 → 2.21 宗／万台·日</text>
+<text x="350.00" y="426.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#a63d2f" text-anchor="start" font-weight="bold">2020—2025 年度工作总结再没出现绝对数</text>
+<text x="350.00" y="442.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal">2020-12：96333 覆盖扩到深汕所有在用载人厢式电梯</text>
+<text x="350.00" y="458.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal">2018 年「范围扩大到全市」在年中何时完成，没写</text>
+<rect x="612.00" y="308.00" width="532.00" height="180.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="332.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#24303a" text-anchor="start" font-weight="bold">四、1.17 → 0.46，四分二十二秒</text>
+<text x="628.00" y="346.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">万台日均困梯（宗）· 2024-04 单月 → 2026-07 单月</text>
+<text x="628.00" y="378.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="bold">2024-04</text>
+<rect x="710.00" y="368.00" width="300.00" height="15.00" rx="0" fill="#f3efe2" stroke="#d8d0bd" stroke-width="0.6"/>
+<rect x="710.00" y="368.00" width="270.00" height="15.00" rx="0" fill="#e8c9b8" stroke="#a63d2f" stroke-width="0.9"/>
+<text x="985.00" y="379.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="start" font-weight="bold">1.17</text>
+<text x="628.00" y="408.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="bold">2026-07</text>
+<rect x="710.00" y="398.00" width="300.00" height="15.00" rx="0" fill="#f3efe2" stroke="#d8d0bd" stroke-width="0.6"/>
+<rect x="710.00" y="398.00" width="106.15" height="15.00" rx="0" fill="#dcebe1" stroke="#3f7a58" stroke-width="0.9"/>
+<text x="821.15" y="409.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#3f7a58" text-anchor="start" font-weight="bold">0.46</text>
+<rect x="628.00" y="424.00" width="150.00" height="46.00" rx="6" fill="#fbf8ee" stroke="#a63d2f" stroke-width="0.9"/>
+<text x="703.00" y="444.00" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#a63d2f" text-anchor="middle" font-weight="bold">−60.68%</text>
+<text x="703.00" y="460.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="middle" font-weight="normal">0.71 ÷ 1.17</text>
+<rect x="792.00" y="424.00" width="155.00" height="46.00" rx="6" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="869.50" y="444.00" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#2f5d7a" text-anchor="middle" font-weight="bold">4 分 22 秒</text>
+<text x="869.50" y="460.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="middle" font-weight="normal">平均救援用时</text>
+<rect x="960.00" y="424.00" width="160.00" height="46.00" rx="6" fill="#fbf8ee" stroke="#3f7a58" stroke-width="0.9"/>
+<text x="1040.00" y="444.00" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#3f7a58" text-anchor="middle" font-weight="bold">4 分 59 秒</text>
+<text x="1040.00" y="460.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="middle" font-weight="normal">平均被困时长缩短</text>
+<text x="628.00" y="481.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">0.46 是单月，0.51 / 0.53 是全年，不能连成一条线</text>
+<rect x="56.00" y="496.00" width="536.00" height="204.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="520.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#24303a" text-anchor="start" font-weight="bold">五、上一回没找到的 784 台</text>
+<text x="72.00" y="534.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">老旧电梯更新改造 / 大修（台）· 2025 分「覆盖」与「完工」</text>
+<rect x="78.00" y="607.27" width="52.00" height="28.73" rx="0" fill="#dbe7ee" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="104.00" y="602.27" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#2f5d7a" text-anchor="middle" font-weight="bold">1,197</text>
+<text x="104.00" y="650.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">2023</text>
+<rect x="156.00" y="617.18" width="52.00" height="18.82" rx="0" fill="#e8c9b8" stroke="#a63d2f" stroke-width="0.9"/>
+<text x="182.00" y="612.18" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a63d2f" text-anchor="middle" font-weight="bold">784</text>
+<text x="182.00" y="650.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">2024</text>
+<rect x="234.00" y="552.29" width="52.00" height="83.71" rx="0" fill="#f3efe2" stroke="#716b5f" stroke-width="0.9"/>
+<text x="260.00" y="547.29" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="middle" font-weight="bold">3,488</text>
+<text x="260.00" y="650.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">2025 覆盖</text>
+<rect x="312.00" y="589.80" width="52.00" height="46.20" rx="0" fill="#dcebe1" stroke="#3f7a58" stroke-width="0.9"/>
+<text x="338.00" y="584.80" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#3f7a58" text-anchor="middle" font-weight="bold">1,925</text>
+<text x="338.00" y="650.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">2025 完工</text>
+<text x="410.00" y="558.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">2023 1,197 → 2024 784（−34.5%）</text>
+<text x="410.00" y="574.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">2025 覆盖 3,488，完工 1,925（差 1,563）</text>
+<text x="410.00" y="590.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">累计 7,718 台 · 财政补贴超 10 亿元</text>
+<text x="410.00" y="606.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal">10 亿 ÷ 7,718 ≈ 12.96 万元/台（本鱼算）</text>
+<text x="410.00" y="622.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal">国债 3,324 台 · 近 5 亿元 ≈ 15 万元/台</text>
+<text x="410.00" y="638.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal">单台补助最高 20 万元（全国最高）</text>
+<text x="410.00" y="654.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#3f7a58" text-anchor="start" font-weight="bold">2024→2025 完工 +145.5%（本鱼算）</text>
+<text x="72.00" y="678.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">2024 年数补自 2024 年工作总结；2025-09 稿称累计 7,718 台、补贴超 10 亿元、国债指标 3,324 台</text>
+<rect x="612.00" y="496.00" width="532.00" height="204.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="520.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#24303a" text-anchor="start" font-weight="bold">六、十二个节点：热线、法规、名单、压降</text>
+<text x="628.00" y="534.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">2016 计划启用 96333 → 2026-08 超 22 万台</text>
+<circle cx="632.00" cy="550.00" r="2.2" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="640.00" y="552.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold">2016-02</text>
+<text x="678.00" y="552.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">96333 计划当年启用</text>
+<circle cx="632.00" cy="573.00" r="2.2" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="640.00" y="575.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold">2018</text>
+<text x="678.00" y="575.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">覆盖 12.7 万台；2,303 宗</text>
+<circle cx="632.00" cy="596.00" r="2.2" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="640.00" y="598.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold">2019</text>
+<text x="678.00" y="598.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">10,261 宗；定检率 99.3%</text>
+<circle cx="632.00" cy="619.00" r="2.2" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="640.00" y="621.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold">2020-10</text>
+<text x="678.00" y="621.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">《电梯使用安全若干规定》</text>
+<circle cx="632.00" cy="642.00" r="2.2" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="640.00" y="644.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold">2020-12</text>
+<text x="678.00" y="644.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">96333 扩到深汕</text>
+<circle cx="632.00" cy="665.00" r="2.2" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="640.00" y="667.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold">2022-12</text>
+<text x="678.00" y="667.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">第一期点名表挂网</text>
+<circle cx="896.00" cy="550.00" r="2.2" fill="#3f7a58" stroke="none" stroke-width="0"/>
+<text x="904.00" y="552.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold">2023-11</text>
+<text x="942.00" y="552.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">青海大厦多人被困，挂牌督办</text>
+<circle cx="896.00" cy="573.00" r="2.2" fill="#3f7a58" stroke="none" stroke-width="0"/>
+<text x="904.00" y="575.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold">2024-02</text>
+<text x="942.00" y="575.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">最后一期：8 家、48 次</text>
+<circle cx="896.00" cy="596.00" r="2.2" fill="#3f7a58" stroke="none" stroke-width="0"/>
+<text x="904.00" y="598.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold">2024-04</text>
+<text x="942.00" y="598.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">压降专项行动；基线 1.17</text>
+<circle cx="896.00" cy="619.00" r="2.2" fill="#3f7a58" stroke="none" stroke-width="0"/>
+<text x="904.00" y="621.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold">2025-02</text>
+<text x="942.00" y="621.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">在用 19.5 万；宝安救援站</text>
+<circle cx="896.00" cy="642.00" r="2.2" fill="#3f7a58" stroke="none" stroke-width="0"/>
+<text x="904.00" y="644.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold">2025-09</text>
+<text x="942.00" y="644.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">共有 22.1 万；0.56 宗</text>
+<circle cx="896.00" cy="665.00" r="2.2" fill="#3f7a58" stroke="none" stroke-width="0"/>
+<text x="904.00" y="667.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold">2026-07</text>
+<text x="942.00" y="667.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">0.46 宗；救援 4 分 22 秒</text>
+<text x="628.00" y="692.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">注：2024-04 的 1.17、2026-07 的 0.46 都是单月值；2022-12-02 落款、12-09 挂网</text>
+<rect x="56.00" y="710.00" width="1088.00" height="56.00" rx="8" fill="#fbf4ec" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="72.00" y="726.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#a63d2f" text-anchor="start" font-weight="bold">存疑 / 没找到（本鱼没核到的，不写成事实）</text>
+<text x="72.00" y="741.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">0.51 与 0.53 同为 2025 全年、未解释；0.56 区间未写；0.46 / 1.17 是单月   |   在用 19.5 万 vs 共有 22.1 万，口径差未解释</text>
+<text x="72.00" y="755.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">2018 2,303 → 2019 10,261 涨 4.46 倍无解释；2020 后无绝对数   |   青海大厦督办报告未见；95009 仅一处；年鉴 0 次</text>
+</svg>

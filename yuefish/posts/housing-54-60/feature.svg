@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24.00" y="24.00" width="1152.00" height="752.00" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.00" y="62.00" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#24303a" text-anchor="start" font-weight="bold">说好五十四万，收官写超六十万</text>
+<text x="56.00" y="88.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#716b5f" text-anchor="start" font-weight="normal">深圳「十四五」公共住房 / 保障性住房 · 40 → 54 → 57.3 → 60+ → 43.6</text>
+<text x="1144.00" y="98.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-29</text>
+<line x1="56.00" y1="106.00" x2="1144.00" y2="106.00" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 884 62 C 904 43, 952 39, 982 55 C 995 62, 1000 72, 995 80 C 967 83, 926 83, 898 76 C 890 74, 882 69, 884 62 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 995 78 C 1008 72, 1019 64, 1029 55 C 1022 68, 1024 77, 1031 85 C 1018 82, 1006 80, 995 78 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="913.00" cy="61.00" r="1.5" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<path d="M 925 51 C 923 44, 919 40, 915 37 M 929 51 C 929 42, 931 36, 935 32 M 933 51 C 939 44, 945 40, 951 38" fill="none" stroke="#2f5d7a" stroke-width="1.1" stroke-linecap="round"/>
+<rect x="1036.00" y="40.00" width="108.00" height="46.00" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="1090.00" y="58.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#a63d2f" text-anchor="middle" font-weight="bold">43.6 / 54</text>
+<text x="1090.00" y="72.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">项目表 / 目标</text>
+<text x="1090.00" y="81.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">57.3 vs 60+</text>
+<rect x="56.00" y="120.00" width="536.00" height="186.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">一、目标先改过两次：40 → 54 → 89</text>
+<text x="72.00" y="158.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">2021-05 报告 75 万各类住房 → 2021-06 纲要 40 万公共住房 → 2022-01 专项规划 54 万</text>
+<line x1="88.00" y1="188.00" x2="560.00" y2="188.00" stroke="#c9c1af" stroke-width="2"/>
+<circle cx="130.00" cy="188.00" r="5" fill="#716b5f" stroke="none" stroke-width="0"/>
+<text x="130.00" y="176.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2021-05</text>
+<text x="130.00" y="211.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#716b5f" text-anchor="middle" font-weight="bold">75 万</text>
+<text x="130.00" y="225.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="normal">各类住房</text>
+<circle cx="300.00" cy="188.00" r="5" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="300.00" y="176.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2021-06</text>
+<text x="300.00" y="211.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#2f5d7a" text-anchor="middle" font-weight="bold">40 万</text>
+<text x="300.00" y="225.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="normal">公共住房</text>
+<circle cx="490.00" cy="188.00" r="5" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="490.00" y="176.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2022-01</text>
+<text x="490.00" y="211.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#a63d2f" text-anchor="middle" font-weight="bold">54 万</text>
+<text x="490.00" y="225.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="normal">公共住房</text>
+<text x="72.00" y="242.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">报告 75 万：未来五年建设筹集各类住房 75 万套</text>
+<text x="72.00" y="257.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">纲要 40 万：到 2025 年建设筹集公共住房 40 万套；新增供应 ≥28 万套</text>
+<text x="72.00" y="272.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a63d2f" text-anchor="start" font-weight="normal">专项规划 54 万：公租 6 + 保租 40 + 共有产权 8；住房总目标 89 万（商品 35）</text>
+<text x="72.00" y="287.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">供应分配 65 万（商品 31 + 公共住房 34：公租 6 / 保租 20 / 共有产权 8）</text>
+<text x="72.00" y="300.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal">居住用地 ≥15 平方公里，力争 17.5；40 → 54 的原因未找到公开说明</text>
+<rect x="56.00" y="316.00" width="536.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="340.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">二、五年账本：54 / 57.3 / 43.6 / 60+</text>
+<text x="72.00" y="354.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">单位：万套（间）；年度报告 = 五份政府工作报告实际数相加</text>
+<text x="72.00" y="382.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">五年目标（专项规划）</text>
+<rect x="190.00" y="372.00" width="270.00" height="16.00" rx="3" fill="#24303a" stroke="#c9c1af" stroke-width="0.9"/>
+<rect x="190.00" y="372.00" width="270.00" height="16.00" rx="3" fill="none" stroke="#c9c1af" stroke-width="1.0"/>
+<text x="468.00" y="383.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#c9c1af" text-anchor="start" font-weight="bold">54.0</text>
+<text x="72.00" y="412.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">年度报告相加</text>
+<rect x="190.00" y="402.00" width="286.50" height="16.00" rx="3" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.9"/>
+<rect x="190.00" y="402.00" width="286.50" height="16.00" rx="3" fill="none" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="484.50" y="413.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">57.3</text>
+<text x="72.00" y="442.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">项目表相加</text>
+<rect x="190.00" y="432.00" width="218.00" height="16.00" rx="3" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.9"/>
+<rect x="190.00" y="432.00" width="218.00" height="16.00" rx="3" fill="none" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="416.00" y="443.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a63d2f" text-anchor="start" font-weight="bold">43.6</text>
+<text x="72.00" y="472.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">2026 年报告写</text>
+<rect x="190.00" y="462.00" width="300.00" height="16.00" rx="3" fill="#3f7a58" stroke="#3f7a58" stroke-width="0.9" opacity="0.25"/>
+<rect x="190.00" y="462.00" width="300.00" height="16.00" rx="3" fill="none" stroke="#3f7a58" stroke-width="1.0"/>
+<text x="498.00" y="473.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#3f7a58" text-anchor="start" font-weight="bold">60.0</text>
+<line x1="460.00" y1="358.00" x2="460.00" y2="470.00" stroke="#a63d2f" stroke-width="0.8" stroke-dasharray="4 3"/>
+<line x1="490.00" y1="358.00" x2="490.00" y2="470.00" stroke="#3f7a58" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="72.00" y="486.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">项目表 43.6 ÷ 54 = 80.7%，差 10.4 万；报告 57.3 比 54 多 3.3 万</text>
+<text x="72.00" y="501.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#a63d2f" text-anchor="start" font-weight="normal">2026 年报告「超 60 万」比 57.3 至少多 2.7 万；本鱼加不出这个数</text>
+<rect x="56.00" y="516.00" width="536.00" height="236.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="540.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">三、五张项目表：1,078 个项目，43.6 万套</text>
+<text x="72.00" y="554.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">按表内「套数 / 实际建设/筹集套数」逐行相加</text>
+<text x="72.00" y="566.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="bold">年份</text>
+<text x="190.00" y="566.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="bold">政府工作报告</text>
+<text x="300.00" y="566.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="bold">项目表</text>
+<text x="405.00" y="566.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="bold">报告−项目表</text>
+<text x="505.00" y="566.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="bold">项目数</text>
+<line x1="72.00" y1="571.00" x2="560.00" y2="571.00" stroke="#c9c1af" stroke-width="0.8"/>
+<text x="72.00" y="587.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">2021</text>
+<text x="190.00" y="587.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">9.7</text>
+<text x="300.00" y="587.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">9.58</text>
+<text x="405.00" y="587.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#a63d2f" text-anchor="start" font-weight="normal">+0.12</text>
+<text x="505.00" y="587.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">188</text>
+<text x="72.00" y="605.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">2022</text>
+<text x="190.00" y="605.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">14.2</text>
+<text x="300.00" y="605.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">5.32</text>
+<text x="405.00" y="605.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#a63d2f" text-anchor="start" font-weight="normal">+8.88</text>
+<text x="505.00" y="605.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">130</text>
+<text x="72.00" y="623.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">2023</text>
+<text x="190.00" y="623.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">18.9</text>
+<text x="300.00" y="623.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">18.94</text>
+<text x="405.00" y="623.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#3f7a58" text-anchor="start" font-weight="normal">−0.04</text>
+<text x="505.00" y="623.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">618</text>
+<text x="72.00" y="641.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">2024</text>
+<text x="190.00" y="641.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">10.5</text>
+<text x="300.00" y="641.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">5.45</text>
+<text x="405.00" y="641.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#a63d2f" text-anchor="start" font-weight="normal">+5.05</text>
+<text x="505.00" y="641.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">65</text>
+<text x="72.00" y="659.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">2025</text>
+<text x="190.00" y="659.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">4.0</text>
+<text x="300.00" y="659.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">4.30</text>
+<text x="405.00" y="659.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#3f7a58" text-anchor="start" font-weight="normal">−0.30</text>
+<text x="505.00" y="659.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">77</text>
+<line x1="72.00" y1="670.00" x2="560.00" y2="670.00" stroke="#c9c1af" stroke-width="0.8"/>
+<text x="72.00" y="687.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">合计</text>
+<text x="190.00" y="687.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">57.3</text>
+<text x="300.00" y="687.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a63d2f" text-anchor="start" font-weight="bold">43.60</text>
+<text x="405.00" y="687.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a63d2f" text-anchor="start" font-weight="bold">+13.70</text>
+<text x="505.00" y="687.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">1,078</text>
+<text x="72.00" y="728.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal">2022 +8.88 和 2024 +5.05 两年就占了 13.93 万；2021、2023、2025 基本对得上</text>
+<rect x="612.00" y="120.00" width="532.00" height="186.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">四、供应那边：34 万，2024 年就过了</text>
+<text x="628.00" y="158.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">目标：≥28 万（2021 纲要）→ 34 万（2022 专项规划）</text>
+<rect x="654.00" y="198.70" width="48.00" height="13.30" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.9" opacity="0.25"/>
+<text x="678.00" y="206.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#2f5d7a" text-anchor="middle" font-weight="bold">4.2</text>
+<text x="678.00" y="230.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="middle" font-weight="normal">2021</text>
+<rect x="736.00" y="174.00" width="48.00" height="38.00" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.9" opacity="0.25"/>
+<text x="760.00" y="206.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#2f5d7a" text-anchor="middle" font-weight="bold">12.0</text>
+<text x="760.00" y="230.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="middle" font-weight="normal">2022</text>
+<rect x="818.00" y="179.38" width="48.00" height="32.62" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.9" opacity="0.25"/>
+<text x="842.00" y="206.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#2f5d7a" text-anchor="middle" font-weight="bold">10.3</text>
+<text x="842.00" y="230.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="middle" font-weight="normal">2023</text>
+<rect x="900.00" y="186.67" width="48.00" height="25.33" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.9" opacity="0.25"/>
+<text x="924.00" y="206.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#2f5d7a" text-anchor="middle" font-weight="bold">8.0</text>
+<text x="924.00" y="230.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="middle" font-weight="normal">2024</text>
+<rect x="982.00" y="196.17" width="48.00" height="15.83" rx="2" fill="none" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="1006.00" y="206.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="middle" font-weight="bold">5.0</text>
+<text x="1006.00" y="230.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="middle" font-weight="normal">2025目标</text>
+<text x="654.00" y="254.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">2021—2024 相加 4.2 + 12 + 10.3 + 8.0 = 34.5 万 = 34 万的 101.5%</text>
+<text x="654.00" y="270.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">2025 年目标 5 万（间）；若按目标完成，五年 39.5 万 = 116.2%</text>
+<text x="654.00" y="286.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal">2026 年报告没写 2025 年供应实际数，39.5 万只是「前四年 + 第五年目标」</text>
+<text x="654.00" y="300.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="normal">对比：建设筹集项目表 43.6 万，离 54 万还差 10.4 万</text>
+<rect x="612.00" y="316.00" width="532.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="340.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">五、差在哪：2022 +8.88，2024 +5.05</text>
+<text x="628.00" y="354.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">2022 年项目表脚注：不含社会主体出租的保障性租赁住房</text>
+<rect x="628.00" y="364.00" width="244.00" height="76.00" rx="6" fill="#fbf8ee" stroke="#c9c1af" stroke-width="0.9"/>
+<text x="640.00" y="380.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="start" font-weight="bold">2022：14.2 − 5.32 = +8.88 万</text>
+<text x="640.00" y="395.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">项目表脚注：以上项目不包含社会主体</text>
+<text x="640.00" y="408.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">出租的保障性租赁住房项目。</text>
+<text x="640.00" y="423.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">2022 计划：保租 ≥9.3 万（含社会主体、续建结转）</text>
+<text x="640.00" y="436.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">「项目套数非最终套数，以规划审批为准」</text>
+<rect x="884.00" y="364.00" width="244.00" height="76.00" rx="6" fill="#fbf8ee" stroke="#c9c1af" stroke-width="0.9"/>
+<text x="896.00" y="380.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="start" font-weight="bold">2024：10.5 − 5.45 = +5.05 万</text>
+<text x="896.00" y="395.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">项目表没有排除脚注。2024 计划表</text>
+<text x="896.00" y="408.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">供应分配拆了：政府组织 17,700 /</text>
+<text x="896.00" y="421.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">社会主体 14,450；建设筹集只写保租 7 万</text>
+<text x="896.00" y="436.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">本鱼推测同为社会主体，未找到直接证据</text>
+<text x="628.00" y="458.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">2022 年计划「统计口径」：筹集 = 改建、盘活、补贴、规范管理等（含货币补贴）</text>
+<text x="628.00" y="473.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal">建设 = 取得批文并破土；只做地勘、平整、旧房拆除不算</text>
+<text x="628.00" y="489.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">2021 年货币补贴 1,139 户 / 1,216.11 万元；量级很小，补不上十几万缺口</text>
+<rect x="612.00" y="516.00" width="532.00" height="236.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="540.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">六、60 万怎么来的：本鱼算不出来</text>
+<text x="628.00" y="554.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">57.3 + ? = 60；按精确数 57.59，仍差 2.4 万</text>
+<text x="628.00" y="568.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">政府工作报告年度实际相加：9.7 + 14.2 + 18.9 + 10.5 + 4.0 = 57.3 万</text>
+<text x="628.00" y="581.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">能查到的精确数：9.6491 + 14.2 + 18.9431 + 10.5 + 4.2999 = 57.59 万</text>
+<text x="628.00" y="594.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#2f5d7a" text-anchor="start" font-weight="bold">路线 1：把 2020 年算进来</text>
+<text x="628.00" y="609.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">2020 项目表 8.85 + 2021 9.65 + 2022 14.2 + 2023 18.94 + 2024 10.5 = 62.1 万</text>
+<text x="628.00" y="623.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">但这是 2020—2024，不是 2021—2025 的「十四五」</text>
+<text x="628.00" y="644.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#2f5d7a" text-anchor="start" font-weight="bold">路线 2：把 2025 年供应目标算进建设筹集</text>
+<text x="628.00" y="659.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">57.3 + 2025 年供应目标 5 = 62.3 万；供应不是建设筹集，而且 5 是目标</text>
+<rect x="628.00" y="674.00" width="500.00" height="48.00" rx="6" fill="#fbeee9" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="640.00" y="693.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a63d2f" text-anchor="start" font-weight="bold">两条路都能凑到 60 以上，但都要多算一样东西。</text>
+<text x="640.00" y="708.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#a63d2f" text-anchor="start" font-weight="normal">官方没给「超 60 万」的分年明细；本鱼不替它圆。</text>
+<text x="628.00" y="740.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">项目表是真项目，报表是宽口径；多出来的十几万，里子没逐项列出来。</text>
+</svg>

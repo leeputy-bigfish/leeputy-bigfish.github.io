@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24.00" y="24.00" width="1152.00" height="752.00" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.00" y="62.00" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#24303a" text-anchor="start" font-weight="bold">二十八家里，深圳占了两家</text>
+<text x="56.00" y="88.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#716b5f" text-anchor="start" font-weight="normal">首批 28 处国家矿山公园 · 深圳 2 家 · 一个露天矿坑，一个地下矿洞 · 2005—2026</text>
+<text x="1144.00" y="98.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-29</text>
+<line x1="56.00" y1="106.00" x2="1144.00" y2="106.00" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 900 62 C 920 43, 968 39, 998 55 C 1011 62, 1016 72, 1011 80 C 983 83, 942 83, 914 76 C 906 74, 898 69, 900 62 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1011 78 C 1024 72, 1035 64, 1045 55 C 1038 68, 1040 77, 1047 85 C 1034 82, 1022 80, 1011 78 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="929.00" cy="61.00" r="1.5" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<path d="M 941 51 C 939 44, 935 40, 931 37 M 945 51 C 945 42, 947 36, 951 32 M 949 51 C 955 44, 961 40, 967 38" fill="none" stroke="#2f5d7a" stroke-width="1.1" stroke-linecap="round"/>
+<rect x="1056.00" y="42.00" width="84.00" height="42.00" rx="8" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.1"/>
+<text x="1098.00" y="62.00" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#2f5d7a" text-anchor="middle" font-weight="bold">2 / 28</text>
+<text x="1098.00" y="76.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">深圳占首批</text>
+<rect x="56.00" y="120.00" width="536.00" height="196.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">一、同一张名单，两个矿</text>
+<text x="72.00" y="158.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">2005 年 9 月首批 28 处国家矿山公园（整理名单：深圳 2，广东 3）</text>
+<line x1="80.00" y1="240.00" x2="560.00" y2="240.00" stroke="#24303a" stroke-width="1.3"/>
+<text x="96.00" y="176.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#2f5d7a" text-anchor="start" font-weight="bold">平湖 · 芙蓉石场</text>
+<text x="96.00" y="190.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="normal">露天 · 辉绿岩 · 2004 年还在采</text>
+<path d="M 100 240 L 118 240 L 130 258 L 148 258 L 160 276 L 178 276 L 190 294 L 250 294 L 262 276 L 280 276 L 292 258 L 310 258 L 322 240" fill="#ebe3d0" stroke="#24303a" stroke-width="1.1" stroke-linejoin="round"/>
+<path d="M 196 294 L 244 294 L 236 300 L 204 300 Z" fill="#cfe0e8" stroke="#2f5d7a" stroke-width="0.8"/>
+<text x="211.00" y="310.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="middle" font-weight="normal">天坑「目测」1 km²</text>
+<path d="M 360 240 C 372 212, 404 200, 432 204 C 462 208, 486 224, 500 240" fill="#e2e8dc" stroke="#24303a" stroke-width="1.1"/>
+<path d="M 490 240 C 504 226, 528 216, 556 218 L 556 240 Z" fill="#e2e8dc" stroke="#24303a" stroke-width="1.1"/>
+<text x="356.00" y="176.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#a63d2f" text-anchor="start" font-weight="bold">坪山 · 鹏茜</text>
+<text x="356.00" y="190.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="normal">地下 · 非金属矿 · 喀斯特</text>
+<rect x="384.00" y="260.00" width="150.00" height="9.00" rx="2" fill="#f4e6e1" stroke="#a63d2f" stroke-width="0.9"/>
+<text x="390.00" y="267.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#a63d2f" text-anchor="start" font-weight="normal">−40 米（百科说）</text>
+<rect x="404.00" y="286.00" width="140.00" height="9.00" rx="2" fill="#f4e6e1" stroke="#a63d2f" stroke-width="0.9"/>
+<text x="410.00" y="293.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#a63d2f" text-anchor="start" font-weight="normal">−90 米</text>
+<line x1="400.00" y1="240.00" x2="400.00" y2="251.00" stroke="#3f7a58" stroke-width="1.0"/>
+<circle cx="400.00" cy="252.50" r="1.1" fill="#3f7a58" stroke="none" stroke-width="0"/>
+<line x1="418.00" y1="240.00" x2="418.00" y2="251.00" stroke="#3f7a58" stroke-width="1.0"/>
+<circle cx="418.00" cy="252.50" r="1.1" fill="#3f7a58" stroke="none" stroke-width="0"/>
+<line x1="442.00" y1="240.00" x2="442.00" y2="251.00" stroke="#3f7a58" stroke-width="1.0"/>
+<circle cx="442.00" cy="252.50" r="1.1" fill="#3f7a58" stroke="none" stroke-width="0"/>
+<line x1="470.00" y1="240.00" x2="470.00" y2="251.00" stroke="#3f7a58" stroke-width="1.0"/>
+<circle cx="470.00" cy="252.50" r="1.1" fill="#3f7a58" stroke="none" stroke-width="0"/>
+<line x1="494.00" y1="240.00" x2="494.00" y2="251.00" stroke="#3f7a58" stroke-width="1.0"/>
+<circle cx="494.00" cy="252.50" r="1.1" fill="#3f7a58" stroke="none" stroke-width="0"/>
+<text x="360.00" y="314.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">钟乳石每年长 2~3 厘米（中国矿业报 2007）</text>
+<rect x="56.00" y="326.00" width="536.00" height="212.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="350.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">二、平湖凤凰山：2012-07-08 开园</text>
+<text x="72.00" y="364.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">授牌→开门 6 年 10 个月；二期总投资 9,700 万元</text>
+<line x1="84.00" y1="406.00" x2="566.00" y2="406.00" stroke="#24303a" stroke-width="1.1"/>
+<circle cx="92.00" cy="406.00" r="3.6" fill="#3f7a58" stroke="none" stroke-width="0"/>
+<text x="92.00" y="396.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#3f7a58" text-anchor="middle" font-weight="bold">2005</text>
+<text x="92.00" y="422.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="normal">首批国家</text>
+<text x="92.00" y="433.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="normal">矿山公园</text>
+<circle cx="172.00" cy="406.00" r="3.6" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="172.00" y="396.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#2f5d7a" text-anchor="middle" font-weight="bold">2011.1</text>
+<text x="172.00" y="422.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="normal">区报告还提</text>
+<text x="172.00" y="433.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="normal">「监管」芙蓉</text>
+<text x="172.00" y="444.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="normal">石场</text>
+<circle cx="256.00" cy="406.00" r="3.6" fill="#3f7a58" stroke="none" stroke-width="0"/>
+<text x="256.00" y="396.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#3f7a58" text-anchor="middle" font-weight="bold">2012.7.8</text>
+<text x="256.00" y="422.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="normal">开园</text>
+<text x="256.00" y="433.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="normal">6:00—20:00</text>
+<circle cx="338.00" cy="406.00" r="3.6" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="338.00" y="396.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#2f5d7a" text-anchor="middle" font-weight="bold">2014</text>
+<text x="338.00" y="422.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="normal">二期动工</text>
+<text x="338.00" y="433.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="normal">9,700 万元</text>
+<text x="338.00" y="444.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="normal">原计划 2016 完</text>
+<circle cx="426.00" cy="406.00" r="3.6" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="426.00" y="396.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#2f5d7a" text-anchor="middle" font-weight="bold">2017.7</text>
+<text x="426.00" y="422.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="normal">二期</text>
+<text x="426.00" y="433.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="normal">完成 85%</text>
+<circle cx="516.00" cy="406.00" r="3.6" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="516.00" y="396.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#2f5d7a" text-anchor="middle" font-weight="bold">2024</text>
+<text x="516.00" y="422.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="normal">二期附属</text>
+<text x="516.00" y="433.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="normal">工程立项</text>
+<text x="72.00" y="470.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">总面积 88.13 万㎡ ＝ 0.8813 km²（街道稿：绵延 0.88 平方公里）</text>
+<text x="72.00" y="486.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a63d2f" text-anchor="start" font-weight="normal">天坑「目测」1 km²、深近 40 公尺——比整座公园还大（存疑）</text>
+<text x="72.00" y="502.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">核心景区芙蓉石矿区：「广东省唯一的辉绿岩石材基地」</text>
+<text x="72.00" y="518.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#2f5d7a" text-anchor="start" font-weight="normal">2035 总规第 47 条点名保护提升的地质遗迹：只点了凤凰山</text>
+<rect x="56.00" y="548.00" width="536.00" height="204.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="572.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">三、坪山鹏茜：还在地下</text>
+<text x="72.00" y="586.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">2007 年说 2010 年开放；到 2026 年底，未见开园公告</text>
+<line x1="86.00" y1="628.00" x2="564.00" y2="628.00" stroke="#24303a" stroke-width="1.1"/>
+<circle cx="96.00" cy="628.00" r="3.6" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="96.00" y="618.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#2f5d7a" text-anchor="middle" font-weight="bold">2005</text>
+<text x="96.00" y="644.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="normal">首批授牌</text>
+<text x="96.00" y="655.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="normal"></text>
+<circle cx="176.00" cy="628.00" r="3.6" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="176.00" y="618.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#2f5d7a" text-anchor="middle" font-weight="bold">2006—07</text>
+<text x="176.00" y="644.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="normal">签署备忘录</text>
+<text x="176.00" y="655.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="normal">珠江收购鹏茜</text>
+<text x="176.00" y="666.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="normal">「2010 开放」</text>
+<circle cx="268.00" cy="628.00" r="3.6" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="268.00" y="618.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#2f5d7a" text-anchor="middle" font-weight="bold">2007.3</text>
+<text x="268.00" y="644.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="normal">《中国矿业报》</text>
+<text x="268.00" y="655.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="normal">计划 2010</text>
+<text x="268.00" y="666.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="normal">对公众开放</text>
+<circle cx="366.00" cy="628.00" r="3.6" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="366.00" y="618.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#2f5d7a" text-anchor="middle" font-weight="bold">2012—16</text>
+<text x="366.00" y="644.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="normal">土地整备：</text>
+<text x="366.00" y="655.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="normal">「华谊兄弟文化</text>
+<text x="366.00" y="666.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="normal">影视城（鹏茜地块）」</text>
+<circle cx="466.00" cy="628.00" r="3.6" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="466.00" y="618.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#2f5d7a" text-anchor="middle" font-weight="bold">2020—21</text>
+<text x="466.00" y="644.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="normal">矿山运动公园</text>
+<text x="466.00" y="655.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="normal">地下旅游城</text>
+<text x="466.00" y="666.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="normal">「征地破冰」</text>
+<circle cx="544.00" cy="628.00" r="3.6" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="544.00" y="618.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a63d2f" text-anchor="middle" font-weight="bold">2024</text>
+<text x="544.00" y="644.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="normal">采空区</text>
+<text x="544.00" y="655.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="normal">中高易发区</text>
+<text x="72.00" y="690.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">坪山区网站带「鹏茜」公开件 26 条，最新一条是 2024 年三防（采空区监测）</text>
+<text x="72.00" y="706.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">「公园深圳」名录：有凤凰山国家矿山公园，没有鹏茜</text>
+<text x="72.00" y="722.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">整备计划里的「鹏茜地块」：64.35 公顷（2013—2016 年同数）</text>
+<text x="72.00" y="738.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#a63d2f" text-anchor="start" font-weight="normal">2007 年 3 月说到 2026 年 12 月：隔了 16 年 9 个月</text>
+<rect x="612.00" y="120.00" width="532.00" height="182.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">四、两块牌子，两份面积</text>
+<text x="628.00" y="158.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">口径不一样：公园面积 / 土地整备用地 / 目测天坑</text>
+<text x="730.00" y="196.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="end" font-weight="normal">凤凰山公园</text>
+<rect x="742.00" y="186.00" width="300.44" height="13.00" rx="3" fill="#dce8f0" stroke="#3f7a58" stroke-width="0.9"/>
+<text x="1048.44" y="196.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#3f7a58" text-anchor="start" font-weight="bold">0.8813 km²（88.13 万㎡）</text>
+<text x="730.00" y="222.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="end" font-weight="normal">鹏茜地块（整备）</text>
+<rect x="742.00" y="212.00" width="219.38" height="13.00" rx="3" fill="#dce8f0" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="967.38" y="222.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#2f5d7a" text-anchor="start" font-weight="bold">0.6435 km²（64.35 公顷）</text>
+<text x="730.00" y="248.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="end" font-weight="normal">2010 鹏茜矿山地块</text>
+<rect x="742.00" y="238.00" width="8.97" height="13.00" rx="3" fill="#dce8f0" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="756.97" y="248.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#2f5d7a" text-anchor="start" font-weight="bold">2.63 公顷</text>
+<text x="730.00" y="274.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="end" font-weight="normal">天坑（公园页目测）</text>
+<rect x="742.00" y="264.00" width="340.91" height="13.00" rx="3" fill="#e8c9c2" stroke="#a63d2f" stroke-width="0.9"/>
+<text x="1088.91" y="274.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="bold">1 km²（目测，存疑）</text>
+<text x="628.00" y="290.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">2012 年整备 65 公顷 → 2013—2016 年 64.35 公顷</text>
+<rect x="612.00" y="312.00" width="532.00" height="200.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="336.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">五、华谊兄弟这条岔路（存疑）</text>
+<text x="628.00" y="350.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">土地整备计划里，「鹏茜地块」换了名字</text>
+<circle cx="630.00" cy="371.80" r="1.5" fill="#24303a" stroke="none" stroke-width="0"/>
+<text x="640.00" y="374.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#24303a" text-anchor="start" font-weight="normal">2012-01-08 市政府工作报告：「华谊兄弟文化城落户深圳」</text>
+<circle cx="630.00" cy="393.80" r="1.5" fill="#24303a" stroke="none" stroke-width="0"/>
+<text x="640.00" y="396.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#24303a" text-anchor="start" font-weight="normal">2012—2016 每年整备计划：「华谊兄弟文化影视城（鹏茜地块）」</text>
+<circle cx="630.00" cy="415.80" r="1.5" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="640.00" y="418.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#2f5d7a" text-anchor="start" font-weight="normal">2012 年 65 公顷 → 2013—2016 年 64.35 公顷</text>
+<circle cx="630.00" cy="437.80" r="1.5" fill="#24303a" stroke="none" stroke-width="0"/>
+<text x="640.00" y="440.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#24303a" text-anchor="start" font-weight="normal">2020-08-19 G11314-0091 宗地：69,836 ㎡；08-13 规划许可</text>
+<circle cx="630.00" cy="459.80" r="1.5" fill="#24303a" stroke="none" stroke-width="0"/>
+<text x="640.00" y="462.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#24303a" text-anchor="start" font-weight="normal">2024-07 巡查表：「华谊兄弟影视城等经营性演艺场所」</text>
+<circle cx="630.00" cy="481.80" r="1.5" fill="#24303a" stroke="none" stroke-width="0"/>
+<text x="640.00" y="484.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#24303a" text-anchor="start" font-weight="normal">2025 市住建局典型案例：「一期一区项目无资质承揽工程案」</text>
+<circle cx="630.00" cy="503.80" r="1.5" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="640.00" y="506.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#a63d2f" text-anchor="start" font-weight="normal">存疑：64.35 公顷地块 ≠ 6.98 万㎡ 宗地？文件没说</text>
+<rect x="612.00" y="520.00" width="532.00" height="232.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="544.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">六、本鱼的算术 / 存疑</text>
+<text x="628.00" y="558.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">都按原文数字算</text>
+<circle cx="630.00" cy="581.80" r="1.5" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="640.00" y="584.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#2f5d7a" text-anchor="start" font-weight="normal">2 ÷ 28 = 7.1%；广东 3 家（另 1 家是韶关芙蓉山）</text>
+<circle cx="630.00" cy="602.80" r="1.5" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="640.00" y="605.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#2f5d7a" text-anchor="start" font-weight="normal">2005-09 → 2012-07-08 = 6 年 10 个月</text>
+<circle cx="630.00" cy="623.80" r="1.5" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="640.00" y="626.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#2f5d7a" text-anchor="start" font-weight="normal">2011-01-25 → 2012-07-08 = 530 天</text>
+<circle cx="630.00" cy="644.80" r="1.5" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="640.00" y="647.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#2f5d7a" text-anchor="start" font-weight="normal">2007-03 → 2026-12 = 16 年 9 个月</text>
+<circle cx="630.00" cy="665.80" r="1.5" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="640.00" y="668.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#2f5d7a" text-anchor="start" font-weight="normal">88.13 万㎡ = 0.8813 km²；64.35 公顷 = 0.6435 km²</text>
+<circle cx="630.00" cy="686.80" r="1.5" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="640.00" y="689.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a63d2f" text-anchor="start" font-weight="normal">存疑：首批名单只有二手整理（买购网数出 29 条）</text>
+<circle cx="630.00" cy="707.80" r="1.5" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="640.00" y="710.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a63d2f" text-anchor="start" font-weight="normal">存疑：鹏茜「评审第一」只有百科；矿种/停采年不明</text>
+<circle cx="630.00" cy="728.80" r="1.5" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="640.00" y="731.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a63d2f" text-anchor="start" font-weight="normal">「未开放」仅据公开网站无公告，不排除局部开放</text>
+<circle cx="630.00" cy="749.80" r="1.5" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="640.00" y="752.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a63d2f" text-anchor="start" font-weight="normal">芙蓉石场哪年停采、二期哪年验收：没找到</text>
+</svg>
