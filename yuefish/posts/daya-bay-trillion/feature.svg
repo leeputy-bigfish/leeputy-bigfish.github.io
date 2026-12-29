@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24.00" y="24.00" width="1152.00" height="752.00" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.00" y="62.00" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#24303a" text-anchor="start" font-weight="bold">一万亿度电，够深圳用七年十个月</text>
+<text x="56.00" y="88.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#716b5f" text-anchor="start" font-weight="normal">大亚湾核电基地 2025-04-29 累计上网破 1 万亿千瓦时 · 2025 年 478.83 亿度 · 深圳全年 1,272.15 亿度 · 旧页「七成」停在 2010 年附近</text>
+<text x="1144.00" y="99.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-29</text>
+<line x1="56.00" y1="106.00" x2="1144.00" y2="106.00" stroke="#24303a" stroke-width="1.0"/>
+<text x="60.00" y="128.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="bold">六台机组 · 620.4 万千瓦（2025 年底）</text>
+<path d="M 64 172 C 64 152, 78 146, 81 146 C 84 146, 98 152, 98 172 Z" fill="#dfeaf1" stroke="#2f5d7a" stroke-width="1.0"/>
+<rect x="62.00" y="172.00" width="38.00" height="9.00" rx="2" fill="#eef3f5" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="68.00" y1="182.00" x2="68.00" y2="188.00" stroke="#2f5d7a" stroke-width="0.5"/>
+<line x1="78.00" y1="182.00" x2="78.00" y2="188.00" stroke="#2f5d7a" stroke-width="0.5"/>
+<line x1="88.00" y1="182.00" x2="88.00" y2="188.00" stroke="#2f5d7a" stroke-width="0.5"/>
+<text x="81.00" y="199.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">大亚湾1</text>
+<text x="81.00" y="209.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#2f5d7a" text-anchor="middle" font-weight="normal">158.51</text>
+<path d="M 110 172 C 110 152, 124 146, 127 146 C 130 146, 144 152, 144 172 Z" fill="#dfeaf1" stroke="#2f5d7a" stroke-width="1.0"/>
+<rect x="108.00" y="172.00" width="38.00" height="9.00" rx="2" fill="#eef3f5" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="114.00" y1="182.00" x2="114.00" y2="188.00" stroke="#2f5d7a" stroke-width="0.5"/>
+<line x1="124.00" y1="182.00" x2="124.00" y2="188.00" stroke="#2f5d7a" stroke-width="0.5"/>
+<line x1="134.00" y1="182.00" x2="134.00" y2="188.00" stroke="#2f5d7a" stroke-width="0.5"/>
+<text x="127.00" y="199.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">大亚湾2</text>
+<text x="127.00" y="209.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#2f5d7a" text-anchor="middle" font-weight="normal">158.51</text>
+<path d="M 156 172 C 156 152, 170 146, 173 146 C 176 146, 190 152, 190 172 Z" fill="#dfeaf1" stroke="#2f5d7a" stroke-width="1.0"/>
+<rect x="154.00" y="172.00" width="38.00" height="9.00" rx="2" fill="#eef3f5" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="160.00" y1="182.00" x2="160.00" y2="188.00" stroke="#2f5d7a" stroke-width="0.5"/>
+<line x1="170.00" y1="182.00" x2="170.00" y2="188.00" stroke="#2f5d7a" stroke-width="0.5"/>
+<line x1="180.00" y1="182.00" x2="180.00" y2="188.00" stroke="#2f5d7a" stroke-width="0.5"/>
+<text x="173.00" y="199.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">岭澳1</text>
+<text x="173.00" y="209.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#2f5d7a" text-anchor="middle" font-weight="normal">158.41</text>
+<path d="M 202 172 C 202 152, 216 146, 219 146 C 222 146, 236 152, 236 172 Z" fill="#dfeaf1" stroke="#2f5d7a" stroke-width="1.0"/>
+<rect x="200.00" y="172.00" width="38.00" height="9.00" rx="2" fill="#eef3f5" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="206.00" y1="182.00" x2="206.00" y2="188.00" stroke="#2f5d7a" stroke-width="0.5"/>
+<line x1="216.00" y1="182.00" x2="216.00" y2="188.00" stroke="#2f5d7a" stroke-width="0.5"/>
+<line x1="226.00" y1="182.00" x2="226.00" y2="188.00" stroke="#2f5d7a" stroke-width="0.5"/>
+<text x="219.00" y="199.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">岭澳2</text>
+<text x="219.00" y="209.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#2f5d7a" text-anchor="middle" font-weight="normal">158.41</text>
+<path d="M 248 172 C 248 152, 262 146, 265 146 C 268 146, 282 152, 282 172 Z" fill="#dfeaf1" stroke="#2f5d7a" stroke-width="1.0"/>
+<rect x="246.00" y="172.00" width="38.00" height="9.00" rx="2" fill="#eef3f5" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="252.00" y1="182.00" x2="252.00" y2="188.00" stroke="#2f5d7a" stroke-width="0.5"/>
+<line x1="262.00" y1="182.00" x2="262.00" y2="188.00" stroke="#2f5d7a" stroke-width="0.5"/>
+<line x1="272.00" y1="182.00" x2="272.00" y2="188.00" stroke="#2f5d7a" stroke-width="0.5"/>
+<text x="265.00" y="199.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">岭东1</text>
+<text x="265.00" y="209.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#2f5d7a" text-anchor="middle" font-weight="normal">161.91</text>
+<path d="M 294 172 C 294 152, 308 146, 311 146 C 314 146, 328 152, 328 172 Z" fill="#dfeaf1" stroke="#2f5d7a" stroke-width="1.0"/>
+<rect x="292.00" y="172.00" width="38.00" height="9.00" rx="2" fill="#eef3f5" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="298.00" y1="182.00" x2="298.00" y2="188.00" stroke="#2f5d7a" stroke-width="0.5"/>
+<line x1="308.00" y1="182.00" x2="308.00" y2="188.00" stroke="#2f5d7a" stroke-width="0.5"/>
+<line x1="318.00" y1="182.00" x2="318.00" y2="188.00" stroke="#2f5d7a" stroke-width="0.5"/>
+<text x="311.00" y="199.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">岭东2</text>
+<text x="311.00" y="209.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#2f5d7a" text-anchor="middle" font-weight="normal">161.91</text>
+<rect x="360.00" y="120.00" width="330.00" height="86.00" rx="8" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.1"/>
+<text x="378.00" y="143.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">2025-04-29 累计上网电量</text>
+<text x="378.00" y="171.00" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#2f5d7a" text-anchor="start" font-weight="bold">10,000</text>
+<text x="478.00" y="171.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#716b5f" text-anchor="start" font-weight="normal">亿千瓦时</text>
+<text x="378.00" y="193.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">31.2 年 · 年均 320.1 亿度 · 日均 0.88 亿度</text>
+<text x="378.00" y="205.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#3f7a58" text-anchor="start" font-weight="bold">我国首个破万亿的核电基地</text>
+<path d="M 780 168 C 796 142, 850 132, 892 148 C 916 157, 928 168, 924 178 L 780 178 Z" fill="#cfe2ec" stroke="#2f5d7a" stroke-width="1.4"/>
+<path d="M 895 162 C 924 150, 950 138, 974 124 C 968 144, 963 158, 968 174 C 946 166, 920 165, 895 168 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.2"/>
+<circle cx="804.00" cy="160.00" r="1.8" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<path d="M 796 148 C 792 134, 795 124, 804 120 M 804 145 C 812 136, 820 132, 830 131" fill="none" stroke="#2f5d7a" stroke-width="1.0" stroke-linecap="round"/>
+<rect x="770.00" y="184.00" width="210.00" height="34.00" rx="8" fill="#fbf8ee" stroke="#3f7a58" stroke-width="1.0"/>
+<text x="875.00" y="198.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#3f7a58" text-anchor="middle" font-weight="bold">够深圳用 7 年 10 个月</text>
+<text x="875.00" y="211.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">2025 基地 478.83 亿度 = 深圳用电 37.6%</text>
+<rect x="56.00" y="222.00" width="536.00" height="208.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="245.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#24303a" text-anchor="start" font-weight="bold">一、六台机组：2025 年 478.83 亿度</text>
+<text x="72.00" y="259.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">大亚湾 2 台（1994）＋ 岭澳 2 台（2003）＋ 岭东 2 台（2010/2011）</text>
+<rect x="72.00" y="262.00" width="10.00" height="7.00" rx="1" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<text x="86.00" y="269.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">大亚湾</text>
+<rect x="132.00" y="262.00" width="10.00" height="7.00" rx="1" fill="#3f7a58" stroke="#3f7a58" stroke-width="0.4"/>
+<text x="146.00" y="269.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">岭澳</text>
+<rect x="186.00" y="262.00" width="10.00" height="7.00" rx="1" fill="#9a7a2f" stroke="#9a7a2f" stroke-width="0.4"/>
+<text x="200.00" y="269.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">岭东</text>
+<text x="548.00" y="269.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="end" font-weight="normal">年度上网电量（亿千瓦时）</text>
+<text x="72.00" y="292.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="bold">2021</text>
+<rect x="116.00" y="284.00" width="94.46" height="11.00" rx="1" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<rect x="210.46" y="284.00" width="93.51" height="11.00" rx="1" fill="#3f7a58" stroke="#3f7a58" stroke-width="0.4"/>
+<rect x="303.97" y="284.00" width="88.10" height="11.00" rx="1" fill="#9a7a2f" stroke="#9a7a2f" stroke-width="0.4"/>
+<text x="424.00" y="292.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="bold">460.11</text>
+<text x="72.00" y="315.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="bold">2022</text>
+<rect x="116.00" y="307.00" width="92.60" height="11.00" rx="1" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<rect x="208.60" y="307.00" width="85.80" height="11.00" rx="1" fill="#3f7a58" stroke="#3f7a58" stroke-width="0.4"/>
+<rect x="294.40" y="307.00" width="98.39" height="11.00" rx="1" fill="#9a7a2f" stroke="#9a7a2f" stroke-width="0.4"/>
+<text x="424.00" y="315.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="bold">461.32</text>
+<text x="72.00" y="338.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="bold">2023</text>
+<rect x="116.00" y="330.00" width="86.93" height="11.00" rx="1" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<rect x="202.93" y="330.00" width="89.20" height="11.00" rx="1" fill="#3f7a58" stroke="#3f7a58" stroke-width="0.4"/>
+<rect x="292.14" y="330.00" width="102.71" height="11.00" rx="1" fill="#9a7a2f" stroke="#9a7a2f" stroke-width="0.4"/>
+<text x="424.00" y="338.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="bold">464.75</text>
+<text x="72.00" y="361.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="bold">2024</text>
+<rect x="116.00" y="353.00" width="85.24" height="11.00" rx="1" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<rect x="201.24" y="353.00" width="92.54" height="11.00" rx="1" fill="#3f7a58" stroke="#3f7a58" stroke-width="0.4"/>
+<rect x="293.78" y="353.00" width="95.49" height="11.00" rx="1" fill="#9a7a2f" stroke="#9a7a2f" stroke-width="0.4"/>
+<text x="424.00" y="361.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="bold">455.45</text>
+<text x="72.00" y="384.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="bold">2025</text>
+<rect x="116.00" y="376.00" width="95.11" height="11.00" rx="1" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<rect x="211.11" y="376.00" width="95.05" height="11.00" rx="1" fill="#3f7a58" stroke="#3f7a58" stroke-width="0.4"/>
+<rect x="306.15" y="376.00" width="97.15" height="11.00" rx="1" fill="#9a7a2f" stroke="#9a7a2f" stroke-width="0.4"/>
+<text x="424.00" y="384.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="bold">478.83</text>
+<line x1="112.00" y1="374.00" x2="472.00" y2="374.00" stroke="#a63d2f" stroke-width="0.8" stroke-dasharray="3,2"/>
+<text x="72.00" y="409.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">5 年均值 464.09 · 2024 最低 455.45（1 号机大修，利用小时 6,309）</text>
+<text x="72.00" y="422.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">2025 年占比：大亚湾 33.1% / 岭澳 33.1% / 岭东 33.8%；大亚湾增 11.58%</text>
+<rect x="612.00" y="222.00" width="532.00" height="208.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="245.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#24303a" text-anchor="start" font-weight="bold">二、输港：三成、七成、八成，各说各的</text>
+<text x="628.00" y="259.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">大亚湾核电站 2 台机组累计 4,334.94 亿度 → 输港 3,145 亿度</text>
+<text x="628.00" y="272.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="bold">基地 6 台（截至 2023 年底）</text>
+<rect x="628.00" y="280.00" width="300.00" height="13.00" rx="2" fill="#dfeaf1" stroke="#2f5d7a" stroke-width="0.8"/>
+<rect x="727.18" y="280.00" width="99.18" height="13.00" rx="2" fill="#f0d9d4" stroke="#a63d2f" stroke-width="0.8"/>
+<text x="677.59" y="290.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#a63d2f" text-anchor="middle" font-weight="bold">3,104.33</text>
+<text x="936.00" y="290.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="bold">33.1% 输港</text>
+<text x="628.00" y="305.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">累计 9,391.21 亿度</text>
+<text x="628.00" y="329.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="bold">大亚湾 2 台（截至 2024-06-30）</text>
+<rect x="628.00" y="337.00" width="300.00" height="13.00" rx="2" fill="#dfeaf1" stroke="#2f5d7a" stroke-width="0.8"/>
+<rect x="845.65" y="337.00" width="217.65" height="13.00" rx="2" fill="#f0d9d4" stroke="#a63d2f" stroke-width="0.8"/>
+<text x="736.83" y="347.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#a63d2f" text-anchor="middle" font-weight="bold">3,145</text>
+<text x="936.00" y="347.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="bold">72.5% 输港</text>
+<text x="628.00" y="362.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">累计 4,334.94 亿度</text>
+<rect x="985.00" y="262.00" width="143.00" height="44.00" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="0.8"/>
+<text x="1056.00" y="276.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="middle" font-weight="bold">官网简介：80%</text>
+<text x="1056.00" y="290.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">30 年累计算出 72.5%</text>
+<text x="1056.00" y="301.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">差 7.5 个百分点</text>
+<text x="628.00" y="383.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">合同原文写 70%（1994 实 66.8%，2000 年 70.0%）；2024 官方稿写 80% —— 见 12-24《第一罐混凝土》。</text>
+<text x="628.00" y="397.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">2025 年卖给港核投 61.95 亿元，占中广核电力营收 8.18%；港核投持核电合营 25%。</text>
+<text x="628.00" y="411.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">2021 年基地 460.11 亿度中输港 125.95 亿度（27.4%）；2025-04 累计输港 &gt;3,200 亿度。</text>
+<rect x="56.00" y="448.00" width="536.00" height="220.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="471.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#24303a" text-anchor="start" font-weight="bold">三、「相当于深圳用电 70%」停在哪一年</text>
+<text x="72.00" y="485.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">450 亿度＝官网旧页写的「年发电能力」，不是某年实际；分母是深圳全社会用电量</text>
+<line x1="72.00" y1="604.00" x2="572.00" y2="604.00" stroke="#24303a" stroke-width="1.0"/>
+<line x1="72.00" y1="506.00" x2="572.00" y2="506.00" stroke="#716b5f" stroke-width="0.5" stroke-dasharray="2,2"/>
+<text x="76.00" y="501.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="start" font-weight="normal">1,300 亿度</text>
+<rect x="84.00" y="559.85" width="27.00" height="44.15" rx="1" fill="#9db7c7" stroke="#2f5d7a" stroke-width="0.7"/>
+<text x="97.50" y="616.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#24303a" text-anchor="middle" font-weight="normal">2009</text>
+<text x="97.50" y="625.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#716b5f" text-anchor="middle" font-weight="normal">586</text>
+<text x="97.50" y="554.85" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="middle" font-weight="normal">76.8%</text>
+<rect x="134.00" y="553.98" width="27.00" height="50.02" rx="1" fill="#9db7c7" stroke="#2f5d7a" stroke-width="0.7"/>
+<text x="147.50" y="616.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#24303a" text-anchor="middle" font-weight="normal">2010</text>
+<text x="147.50" y="625.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#716b5f" text-anchor="middle" font-weight="normal">664</text>
+<text x="147.50" y="548.98" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#a63d2f" text-anchor="middle" font-weight="bold">67.8%</text>
+<rect x="184.00" y="551.53" width="27.00" height="52.47" rx="1" fill="#9db7c7" stroke="#2f5d7a" stroke-width="0.7"/>
+<text x="197.50" y="616.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#24303a" text-anchor="middle" font-weight="normal">2011</text>
+<text x="197.50" y="625.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#716b5f" text-anchor="middle" font-weight="normal">696</text>
+<text x="197.50" y="546.53" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="middle" font-weight="normal">64.7%</text>
+<rect x="234.00" y="549.56" width="27.00" height="54.44" rx="1" fill="#9db7c7" stroke="#2f5d7a" stroke-width="0.7"/>
+<text x="247.50" y="616.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#24303a" text-anchor="middle" font-weight="normal">2012</text>
+<text x="247.50" y="625.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#716b5f" text-anchor="middle" font-weight="normal">722</text>
+<text x="247.50" y="544.56" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="middle" font-weight="normal">62.3%</text>
+<rect x="284.00" y="548.99" width="27.00" height="55.01" rx="1" fill="#9db7c7" stroke="#2f5d7a" stroke-width="0.7"/>
+<text x="297.50" y="616.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#24303a" text-anchor="middle" font-weight="normal">2013</text>
+<text x="297.50" y="625.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#716b5f" text-anchor="middle" font-weight="normal">730</text>
+<text x="297.50" y="543.99" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="middle" font-weight="normal">61.7%</text>
+<rect x="334.00" y="544.55" width="27.00" height="59.45" rx="1" fill="#9db7c7" stroke="#2f5d7a" stroke-width="0.7"/>
+<text x="347.50" y="616.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#24303a" text-anchor="middle" font-weight="normal">2014</text>
+<text x="347.50" y="625.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#716b5f" text-anchor="middle" font-weight="normal">789</text>
+<text x="347.50" y="539.55" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="middle" font-weight="normal">57.1%</text>
+<rect x="384.00" y="518.92" width="27.00" height="85.08" rx="1" fill="#bfd4df" stroke="#2f5d7a" stroke-width="0.7"/>
+<text x="397.50" y="616.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#24303a" text-anchor="middle" font-weight="normal">2023</text>
+<text x="397.50" y="625.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#716b5f" text-anchor="middle" font-weight="normal">1 129</text>
+<text x="397.50" y="513.92" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="middle" font-weight="normal">39.9%</text>
+<rect x="434.00" y="512.42" width="27.00" height="91.58" rx="1" fill="#bfd4df" stroke="#2f5d7a" stroke-width="0.7"/>
+<text x="447.50" y="616.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#24303a" text-anchor="middle" font-weight="normal">2024</text>
+<text x="447.50" y="625.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#716b5f" text-anchor="middle" font-weight="normal">1 215</text>
+<text x="447.50" y="507.42" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="middle" font-weight="normal">37.0%</text>
+<rect x="484.00" y="508.10" width="27.00" height="95.90" rx="1" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.7"/>
+<text x="497.50" y="616.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#24303a" text-anchor="middle" font-weight="normal">2025</text>
+<text x="497.50" y="625.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#716b5f" text-anchor="middle" font-weight="normal">1 272</text>
+<text x="497.50" y="503.10" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#a63d2f" text-anchor="middle" font-weight="bold">35.4%</text>
+<line x1="72.00" y1="570.08" x2="572.00" y2="570.08" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="572.00" y="566.08" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#a63d2f" text-anchor="end" font-weight="bold">450 亿度</text>
+<line x1="72.00" y1="567.90" x2="572.00" y2="567.90" stroke="#3f7a58" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="76.00" y="563.90" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#3f7a58" text-anchor="start" font-weight="normal">2025 实际 478.83</text>
+<rect x="132.00" y="551.98" width="31.00" height="52.02" rx="2" fill="none" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="72.00" y="650.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">2010 年 663.54 亿：450÷663.54＝67.8%，「七成」对得上；2011 年就只剩 64.7%，2014 年 57.1%。</text>
+<text x="72.00" y="663.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#a63d2f" text-anchor="start" font-weight="normal">2025 年 1,272.15 亿：450÷1,272.15＝35.4%；拿 2025 实际 478.83 亿除，是 37.6%。</text>
+<rect x="612.00" y="448.00" width="532.00" height="220.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="471.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#24303a" text-anchor="start" font-weight="bold">四、一万亿度，拆成别的尺子</text>
+<text x="628.00" y="485.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">都是本鱼拿 2025 年公开数除的；分母列在右边</text>
+<text x="628.00" y="500.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#2f5d7a" text-anchor="start" font-weight="bold">7 年 10 个月</text>
+<text x="750.00" y="499.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">够深圳 2025 年全社会用电 1,272.15 亿度用这么久</text>
+<text x="628.00" y="527.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#2f5d7a" text-anchor="start" font-weight="bold">46.5 年</text>
+<text x="750.00" y="526.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">够深圳 2025 年居民生活用电 214.96 亿度用这么久</text>
+<text x="628.00" y="554.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#3f7a58" text-anchor="start" font-weight="bold">2.28 年</text>
+<text x="750.00" y="553.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">等于 2025 年全国核电上网电量 4,389.29 亿度</text>
+<text x="628.00" y="581.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#3f7a58" text-anchor="start" font-weight="bold">10.9%</text>
+<text x="750.00" y="580.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">2025 年基地 478.83 亿度 ÷ 全国核电 4,389.29 亿度</text>
+<text x="628.00" y="608.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#9a7a2f" text-anchor="start" font-weight="bold">20.6%</text>
+<text x="750.00" y="607.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">2025 年基地 478.83 亿度 ÷ 中广核 2,326.48 亿度（中广核占全国 53.0%）</text>
+<text x="628.00" y="635.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.5" fill="#9a7a2f" text-anchor="start" font-weight="bold">197.16 亿元</text>
+<text x="750.00" y="634.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">2025 年 478.83 亿度按三家电厂核准电价粗算；实际市场电价有折让</text>
+<text x="628.00" y="651.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">31.2 年（1994-02-01 至 2025-04-29）· 年均 320.1 亿度 · 2025 年日均 1.31 亿度</text>
+<text x="628.00" y="663.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">2025 年底基地 6 台总装机 620.4 万千瓦（本鱼按 2,052+1,980+2,172 兆瓦相加）</text>
+<rect x="56.00" y="680.00" width="1088.00" height="72.00" rx="8" fill="#fdf6f3" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="72.00" y="698.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#a63d2f" text-anchor="start" font-weight="bold">存疑 · 别当定论</text>
+<text x="72.00" y="713.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">① 1 万亿是「上网电量」，不是「发电量」；厂用电未计入。2025 年公司平均厂用电率 5.77%，基地单列没给。</text>
+<text x="72.00" y="726.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">② 80% 是官网公司简介口径；30 年累计算出来 72.5%。合同 70% 原文见 12-24 那篇，80% 没有逐年输港电量可核。</text>
+<text x="72.00" y="739.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">③ 2024 深圳用电另有 1,218.8 亿的官方说法；香港总用电量是官方「四分之一」倒推的约 504 亿，不是一手。</text>
+<text x="72.00" y="751.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">④ 旧页「约相当于广东全省用电量的 11%」本鱼没核广东的账；「相当于」是规模比较，不等于全部送给深圳。</text>
+</svg>

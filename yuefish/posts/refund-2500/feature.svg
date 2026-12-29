@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="64" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#24303a" text-anchor="start" font-weight="bold">名单停在第十批，店开到了两千五百家</text>
+<text x="56" y="90" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#716b5f" text-anchor="start">深圳离境退税商店 2016—2026 · 十批名单只数到 314 家，后来只剩一句「超 2500 家」</text>
+<text x="1144" y="99" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="end">本鱼算的 · 2026-12-29</text>
+<line x1="56" y1="106" x2="1144" y2="106" stroke="#24303a" stroke-width="1"/>
+
+<!-- whale -->
+<g transform="translate(930,34)">
+  <path d="M 8 30 C 22 12, 56 8, 80 20 C 92 26, 98 36, 96 42 C 78 50, 44 50, 24 44 C 16 41, 10 35, 8 30 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.4"/>
+  <path d="M 96 43 C 108 36, 118 28, 126 20 C 121 32, 123 42, 131 51 C 118 48, 106 46, 96 43 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.4"/>
+  <circle cx="22" cy="27" r="1.8" fill="#2f5d7a"/>
+  <path d="M 12 20 C 8 8, 12 2, 18 -2 M 24 18 C 28 10, 34 6, 40 4" fill="none" stroke="#2f5d7a" stroke-width="1" stroke-linecap="round"/>
+  <path d="M 28 34 Q 58 44 88 36" fill="none" stroke="#2f5d7a" stroke-width="0.8" stroke-dasharray="3,3"/>
+</g>
+
+<!-- Panel A -->
+<rect x="56" y="120" width="540" height="310" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="144" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" font-weight="bold">A　十批名单，能数出来的 314 家</text>
+<text x="576" y="144" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#716b5f" text-anchor="end">行数按公告附件逐行数</text>
+<line x1="72" y1="153" x2="580" y2="153" stroke="#24303a" stroke-width="0.7"/>
+<text x="74" y="171" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#716b5f" font-weight="bold">批次</text>
+<text x="150" y="171" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#716b5f" font-weight="bold">公布 / 通知</text>
+<text x="344" y="171" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#716b5f" font-weight="bold">名单数量</text>
+<text x="466" y="171" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#716b5f" font-weight="bold">备注</text>
+<g font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a">
+  <text x="74" y="190">第一批</text><text x="150" y="190">2016</text><text x="344" y="190">—</text><text x="466" y="190">名单未见</text>
+  <text x="74" y="209">第二批</text><text x="150" y="209">2019-05-20</text><text x="344" y="209" font-weight="bold">31</text><text x="466" y="209">附件逐行</text>
+  <text x="74" y="228">第三批</text><text x="150" y="228">2019-09-10</text><text x="344" y="228">—</text><text x="466" y="228">只有遴选通知</text>
+  <text x="74" y="247">第四批</text><text x="150" y="247">2021-05-14</text><text x="344" y="247" font-weight="bold">12</text><text x="466" y="247">附件逐行</text>
+  <text x="74" y="266">第五批</text><text x="150" y="266">2022-01-21</text><text x="344" y="266">—</text><text x="466" y="266">只有遴选通知</text>
+  <text x="74" y="285">第六批</text><text x="150" y="285">2023-06-27</text><text x="344" y="285" font-weight="bold">15</text><text x="466" y="285">正文附表</text>
+  <text x="74" y="304">第七批</text><text x="150" y="304">2024-02-27</text><text x="344" y="304" font-weight="bold">28</text><text x="466" y="304">附件逐行</text>
+  <text x="74" y="323">第八批</text><text x="150" y="323">2024-08-23</text><text x="344" y="323" font-weight="bold">56</text><text x="466" y="323">累计 267 家</text>
+  <text x="74" y="342">第九批</text><text x="150" y="342">2025-01-03</text><text x="344" y="342" font-weight="bold">72</text><text x="466" y="342">72 户企业门店</text>
+  <text x="74" y="361">第十批</text><text x="150" y="361">2025-06-20</text><text x="344" y="361" font-weight="bold">100</text><text x="466" y="361">末批 · 转常态化</text>
+</g>
+<line x1="72" y1="371" x2="580" y2="371" stroke="#24303a" stroke-width="0.6"/>
+<text x="74" y="389" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#a63d2f" font-weight="bold">可数七批相加：31＋12＋15＋28＋56＋72＋100 ＝ 314 家</text>
+<text x="74" y="407" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f">按 267 家反推：第一、三、五批合计 125 家；若按 131 家反推：只有 45 家。</text>
+
+<!-- Panel B -->
+<rect x="616" y="120" width="528" height="310" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="632" y="144" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" font-weight="bold">B　总数：从 267 到 2500</text>
+<text x="1128" y="144" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#716b5f" text-anchor="end">单位：家</text>
+<line x1="650" y1="366" x2="1126" y2="366" stroke="#24303a" stroke-width="0.8"/>
+<line x1="650" y1="176" x2="650" y2="366" stroke="#24303a" stroke-width="0.8"/>
+<line x1="650" y1="270" x2="1126" y2="270" stroke="#b9b3a6" stroke-width="0.5" stroke-dasharray="3,3"/>
+<line x1="650" y1="210" x2="1126" y2="210" stroke="#b9b3a6" stroke-width="0.5" stroke-dasharray="3,3"/>
+<text x="642" y="369" font-family="Songti SC, STSong, Georgia, serif" font-size="7" fill="#716b5f" text-anchor="end">0</text>
+<text x="642" y="273" font-family="Songti SC, STSong, Georgia, serif" font-size="7" fill="#716b5f" text-anchor="end">1000</text>
+<text x="642" y="213" font-family="Songti SC, STSong, Georgia, serif" font-size="7" fill="#716b5f" text-anchor="end">2000</text>
+<text x="642" y="179" font-family="Songti SC, STSong, Georgia, serif" font-size="7" fill="#716b5f" text-anchor="end">2500</text>
+<polyline points="680,350 742,326 806,270 866,225 946,186 1046,156" fill="none" stroke="#2f5d7a" stroke-width="2"/>
+<g fill="#a63d2f" stroke="#fbf8ee" stroke-width="1">
+  <circle cx="680" cy="350" r="4.5"/><circle cx="742" cy="326" r="4.5"/><circle cx="806" cy="270" r="4.5"/><circle cx="866" cy="225" r="4.5"/><circle cx="946" cy="186" r="4.5"/><circle cx="1046" cy="156" r="4.5"/>
+</g>
+<g font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="middle">
+  <text x="680" y="370">2024-08</text><text x="680" y="339" font-weight="bold">267</text>
+  <text x="742" y="370">2025-05</text><text x="742" y="315" font-weight="bold">409</text>
+  <text x="806" y="370">2025-07</text><text x="806" y="259" font-weight="bold">1000</text>
+  <text x="866" y="370">2025-08</text><text x="866" y="214" font-weight="bold">1500</text>
+  <text x="946" y="370">2025-12</text><text x="946" y="175" font-weight="bold">2000</text>
+  <text x="1046" y="370">2026-06</text><text x="1046" y="145" font-weight="bold">2500</text>
+</g>
+<circle cx="1076" cy="168" r="4" fill="none" stroke="#a63d2f" stroke-width="1.2"/>
+<text x="1084" y="180" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a63d2f" text-anchor="end">2026-08 又写 2400</text>
+<text x="632" y="408" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f">横轴只放有公开数的月份；2026-05 同一页有 2400／2500 两个数。</text>
+
+<!-- Panel C -->
+<rect x="56" y="444" width="540" height="300" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="468" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" font-weight="bold">C　拐点：2025-06-20 起，不再发批次名单</text>
+<text x="72" y="487" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#716b5f">审批由商务部门逐批转税务，改成税务直接接收审核；第十批公告写「常态化遴选」。</text>
+<rect x="92" y="552" width="52" height="56" fill="#cfe2d1" stroke="#3f7a58" stroke-width="1"/>
+<rect x="260" y="502" width="52" height="106" fill="#e7b2a2" stroke="#a63d2f" stroke-width="1"/>
+<text x="118" y="544" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="middle" font-weight="bold">409</text>
+<text x="286" y="494" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="middle" font-weight="bold">1500</text>
+<text x="118" y="627" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#716b5f" text-anchor="middle">2025-05-22</text>
+<text x="286" y="627" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#716b5f" text-anchor="middle">2025-08-17</text>
+<path d="M 164 576 L 244 540" fill="none" stroke="#a63d2f" stroke-width="1.8"/>
+<path d="M 244 540 L 232 538 M 244 540 L 238 550" fill="none" stroke="#a63d2f" stroke-width="1.8"/>
+<rect x="338" y="506" width="232" height="104" rx="6" fill="#f6f2e6" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="454" y="532" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#a63d2f" text-anchor="middle" font-weight="bold">87 天 · 1,091 家</text>
+<text x="454" y="553" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#24303a" text-anchor="middle">12.5 家 / 天 · 3.67 倍</text>
+<text x="454" y="571" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#716b5f" text-anchor="middle">1997.47 km² ÷ 1500 ＝ 1.33 km² / 家</text>
+<text x="454" y="590" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#716b5f" text-anchor="middle">4 月以来新增 1000 余家，遍布 16 个地标</text>
+<line x1="72" y1="642" x2="580" y2="642" stroke="#24303a" stroke-width="0.6"/>
+<text x="74" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#24303a">2025 年底：突破 2000 家　｜　2026-05：2400／2500　｜　2026-06：超 2500 家</text>
+<text x="74" y="680" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#716b5f">即买即退：23 家（2023-12）→ 75 家（2025-05）→ 862 家（2026-05）→ 超 1000 家（2026-06）</text>
+<text x="74" y="701" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#716b5f">集中退付点：12 个（2025-08）→ 14 个（2026-05）→ 16 个（2026-09）</text>
+<text x="74" y="723" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#a63d2f">862 占 2400 的 35.9%；超 1000 占 2500 的 40.0%。</text>
+
+<!-- Panel D -->
+<rect x="616" y="444" width="528" height="300" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="632" y="468" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" font-weight="bold">D　四本对不上的账</text>
+<g font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#24303a">
+  <circle cx="640" cy="489" r="2.5" fill="#a63d2f"/><text x="650" y="492">2024-04-12 写 131 家；同年 3 月、4 月 30 日写超 200 家，8 月写 267 家</text>
+  <circle cx="640" cy="515" r="2.5" fill="#a63d2f"/><text x="650" y="518">2025-05 的 409 家＋「全年新增超 1000 家」＝1409，不是 2000</text>
+  <circle cx="640" cy="541" r="2.5" fill="#a63d2f"/><text x="650" y="544">2026-05-19 同一页：备案超 2400 家／总数突破 2500 家</text>
+  <circle cx="640" cy="567" r="2.5" fill="#a63d2f"/><text x="650" y="570">2026-06 超 2500 家 → 2026-08-14 又写备案超 2400 家</text>
+</g>
+<line x1="632" y1="585" x2="1128" y2="585" stroke="#24303a" stroke-width="0.6"/>
+<text x="632" y="603" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#a63d2f" font-weight="bold">本鱼的算式</text>
+<g font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a">
+  <text x="632" y="621">可数七批：31＋12＋15＋28＋56＋72＋100 ＝ 314 家</text>
+  <text x="632" y="640">409 → 1500：+1091 ÷ 87 天 ＝ 12.54 家 / 天；1500 ÷ 409 ＝ 3.67 倍</text>
+  <text x="632" y="659">2025 年 6.8 万笔 ÷ 365 天 ＝ 186 笔 / 天；13 亿元 ÷ 6.8 万笔 ＝ 1.91 万元 / 笔</text>
+  <text x="632" y="678">前 11 月 5.6 万笔 → 12 月 1.2 万笔，占全年 17.6%，是月均的 2.1 倍</text>
+  <text x="632" y="697">2024 年若按 4 亿 ÷ 约 4533 笔，平均 8.82 万元 / 笔，一年少 78%</text>
+  <text x="632" y="716">2024 Q1：6315 万元 ÷ 898 单 ＝ 7.03 万元 / 单；455 ÷ 6315 ＝ 7.2%</text>
+</g>
+<rect x="632" y="725" width="496" height="1" fill="#24303a"/>
+<text x="632" y="739" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#a63d2f">红框存疑：131／267、409／2000、2400／2500、2500／2400 四组口径未闭合。</text>
+
+<text x="56" y="766" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f">数字均见正文「出处」；「家／户／门店」单位不同，不强行对齐。 · 粤鱼</text>
+</svg>

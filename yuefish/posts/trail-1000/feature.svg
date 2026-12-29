@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24.00" y="24.00" width="1152.00" height="752.00" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.00" y="62.00" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#24303a" text-anchor="start" font-weight="bold">说好一千公里，年度报告加起来一千零九十四</text>
+<text x="56.00" y="88.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#716b5f" text-anchor="start" font-weight="normal">深圳远足径 / 郊野径 · 三径三线 421 公里 · 2021—2025 年度新建提升 1094 公里 · 官方口径 1000 公里</text>
+<text x="1144.00" y="98.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-29</text>
+<line x1="56.00" y1="106.00" x2="1144.00" y2="106.00" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 856 62 C 876 43, 924 39, 954 55 C 967 62, 972 72, 967 80 C 939 83, 898 83, 870 76 C 862 74, 854 69, 856 62 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 967 78 C 980 72, 991 64, 1001 55 C 994 68, 996 77, 1003 85 C 990 82, 978 80, 967 78 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="885.00" cy="61.00" r="1.5" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<path d="M 897 51 C 895 44, 891 40, 887 37 M 901 51 C 901 42, 903 36, 907 32 M 905 51 C 911 44, 917 40, 923 38" fill="none" stroke="#2f5d7a" stroke-width="1.1" stroke-linecap="round"/>
+<rect x="1020.00" y="42.00" width="124.00" height="42.00" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="1082.00" y="60.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#a63d2f" text-anchor="middle" font-weight="bold">1000 vs 1094</text>
+<text x="1082.00" y="76.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">远足径郊野径 · 五年的账</text>
+<rect x="56.00" y="120.00" width="536.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">一、三径三线：分线相加 421</text>
+<text x="72.00" y="158.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">六条线按官方分线长度相加 · 官方口径统一写 420 公里</text>
+<text x="72.00" y="174.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold">鲲鹏径</text>
+<rect x="178.00" y="168.00" width="256.00" height="8.00" rx="1.5" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0"/>
+<text x="440.00" y="175.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">200 公里</text>
+<text x="482.00" y="175.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">20 段</text>
+<text x="72.00" y="193.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold">凤凰径</text>
+<rect x="178.00" y="187.00" width="102.40" height="8.00" rx="1.5" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0"/>
+<text x="286.40" y="194.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">80 公里</text>
+<text x="328.40" y="194.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">6 段</text>
+<text x="72.00" y="212.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold">翠微径</text>
+<rect x="178.00" y="206.00" width="58.88" height="8.00" rx="1.5" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0"/>
+<text x="242.88" y="213.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">46 公里</text>
+<text x="284.88" y="213.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">4 段</text>
+<text x="72.00" y="231.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold">阳台山环线</text>
+<rect x="178.00" y="225.00" width="49.28" height="8.00" rx="1.5" fill="#3f7a58" stroke="#3f7a58" stroke-width="0"/>
+<text x="233.28" y="232.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">38.5 公里</text>
+<text x="72.00" y="250.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold">马峦山环线</text>
+<rect x="178.00" y="244.00" width="49.28" height="8.00" rx="1.5" fill="#3f7a58" stroke="#3f7a58" stroke-width="0"/>
+<text x="233.28" y="251.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">38.5 公里</text>
+<text x="72.00" y="269.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold">三水线</text>
+<rect x="178.00" y="263.00" width="23.04" height="8.00" rx="1.5" fill="#9a7a2f" stroke="#9a7a2f" stroke-width="0"/>
+<text x="207.04" y="270.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">18 公里</text>
+<text x="72.00" y="286.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a63d2f" text-anchor="start" font-weight="bold">六条相加：200＋80＋46＋38.5＋38.5＋18 ＝ 421 公里</text>
+<text x="72.00" y="298.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">差的那 1 公里应是取整；公开稿没有解释</text>
+<rect x="612.00" y="120.00" width="532.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">二、年度账：2021—2025 加出 1094</text>
+<text x="628.00" y="158.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">原文动词：新建改造 / 新建 / 新建提升 / 新增 · 不区分新建与改造</text>
+<rect x="650.00" y="188.47" width="50.00" height="93.53" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0"/>
+<text x="675.00" y="183.47" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">260</text>
+<text x="675.00" y="292.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2021</text>
+<rect x="730.00" y="192.79" width="50.00" height="89.21" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0"/>
+<text x="755.00" y="187.79" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">248</text>
+<text x="755.00" y="292.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2022</text>
+<rect x="810.00" y="182.00" width="50.00" height="100.00" rx="2" fill="#3f7a58" stroke="#3f7a58" stroke-width="0"/>
+<text x="835.00" y="177.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">278</text>
+<text x="835.00" y="292.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2023</text>
+<rect x="890.00" y="207.18" width="50.00" height="74.82" rx="2" fill="#3f7a58" stroke="#3f7a58" stroke-width="0"/>
+<text x="915.00" y="202.18" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">208</text>
+<text x="915.00" y="292.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2024</text>
+<rect x="970.00" y="246.03" width="50.00" height="35.97" rx="2" fill="#a63d2f" stroke="#a63d2f" stroke-width="0"/>
+<text x="995.00" y="241.03" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">100</text>
+<text x="995.00" y="292.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2025</text>
+<line x1="650.00" y1="282.00" x2="1030.00" y2="282.00" stroke="#24303a" stroke-width="1.0"/>
+<text x="650.00" y="304.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">2021 年计划原本只写「新建郊野径 40 公里」；执行报告写 260 公里</text>
+<text x="1044.00" y="168.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">五年相加</text>
+<text x="1044.00" y="190.00" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#a63d2f" text-anchor="start" font-weight="bold">1094</text>
+<text x="1044.00" y="204.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7" fill="#716b5f" text-anchor="start" font-weight="normal">公里</text>
+<text x="1044.00" y="226.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">+ 三径三线 420</text>
+<text x="1044.00" y="240.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#a63d2f" text-anchor="start" font-weight="normal">＝ 1,514（本鱼加）</text>
+<rect x="56.00" y="320.00" width="536.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="344.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">三、起点与「现状」：181 还是近 200</text>
+<text x="72.00" y="358.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">2019 年第一条示范段 3.8 公里 · 2022 年说已建成近 200 公里</text>
+<circle cx="76.00" cy="372.00" r="3.0" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="88.00" y="374.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#2f5d7a" text-anchor="start" font-weight="bold">2019</text>
+<text x="146.00" y="374.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold">梅林山郊野径示范段建成</text>
+<text x="146.00" y="386.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">3.8 公里；含 800 多米自然教育径；26 种工法</text>
+<circle cx="76.00" cy="396.00" r="3.0" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="88.00" y="398.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#2f5d7a" text-anchor="start" font-weight="bold">2021</text>
+<text x="146.00" y="398.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold">三洲田郊野径建成</text>
+<text x="146.00" y="410.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">42 公里＝主线 24.5＋庚子首义环线 17.5</text>
+<circle cx="76.00" cy="420.00" r="3.0" fill="#9a7a2f" stroke="none" stroke-width="0"/>
+<text x="88.00" y="422.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#9a7a2f" text-anchor="start" font-weight="bold">2021</text>
+<text x="146.00" y="422.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold">全市新建改造郊野径</text>
+<text x="146.00" y="434.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">260 公里（当年计划只写 40 公里）</text>
+<circle cx="76.00" cy="444.00" r="3.0" fill="#3f7a58" stroke="none" stroke-width="0"/>
+<text x="88.00" y="446.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#3f7a58" text-anchor="start" font-weight="bold">2022-07</text>
+<text x="146.00" y="446.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold">在线访谈：已建成郊野径</text>
+<text x="146.00" y="458.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">「近 200 公里」</text>
+<circle cx="76.00" cy="468.00" r="3.0" fill="#3f7a58" stroke="none" stroke-width="0"/>
+<text x="88.00" y="470.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#3f7a58" text-anchor="start" font-weight="bold">2023-01</text>
+<text x="146.00" y="470.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold">公园城市总规：保留现状</text>
+<text x="146.00" y="482.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">181 公里（与「近 200」差 19 公里）</text>
+<line x1="76.00" y1="370.00" x2="76.00" y2="488.00" stroke="#d8d0bd" stroke-width="1.0"/>
+<text x="72.00" y="502.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#a63d2f" text-anchor="start" font-weight="normal">「近 200」是约数还是摸底数，稿子没交代</text>
+<rect x="612.00" y="320.00" width="532.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="344.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">四、「1000」至少有四种凑法</text>
+<text x="628.00" y="358.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">总规、发布会、年度报告、分线长度——篮子里装的不一样</text>
+<text x="628.00" y="376.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#2f5d7a" text-anchor="start" font-weight="bold">①</text>
+<text x="652.00" y="376.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="bold">181 ＋ 400 ＋ 460 ＝ 1,041</text>
+<text x="652.00" y="388.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">总规「1000 公里郊野径系统」：保留＋新建＋连接绿道</text>
+<text x="628.00" y="403.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#3f7a58" text-anchor="start" font-weight="bold">②</text>
+<text x="652.00" y="403.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="bold">420 ＋ 181 ＋ 400 ＝ 1,001</text>
+<text x="652.00" y="415.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">三径三线＋郊野径（本鱼按总规拼）</text>
+<text x="628.00" y="430.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#9a7a2f" text-anchor="start" font-weight="bold">③</text>
+<text x="652.00" y="430.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="bold">420 ＋ 278 ＋ 208 ＋ 100 ＝ 1,006</text>
+<text x="652.00" y="442.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">三径三线＋2023—2025 三年年度新建提升</text>
+<text x="628.00" y="457.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#a63d2f" text-anchor="start" font-weight="bold">④</text>
+<text x="652.00" y="457.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="bold">421 ＋ 1,094 ＝ 1,515</text>
+<text x="652.00" y="469.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">六条分线相加＋2021—2025 五年年度数</text>
+<text x="628.00" y="502.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#a63d2f" text-anchor="start" font-weight="normal">「其中远足径郊野径达到 1000 公里」——是哪一个 1000？</text>
+<rect x="56.00" y="520.00" width="536.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="544.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">五、官方口径的时间线：900 到 1000 只用 7 个月</text>
+<text x="72.00" y="558.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">「约 900」→「基本建成千公里」→「达到 1000 公里」</text>
+<circle cx="76.00" cy="568.00" r="2.8" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="88.00" y="570.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">2023-01</text>
+<text x="146.00" y="570.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">规划形成 1000 公里郊野径系统</text>
+<text x="146.00" y="580.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">保留 181＋新建≥400＋连接绿道 460</text>
+<circle cx="76.00" cy="588.00" r="2.8" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="88.00" y="590.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">2024-01</text>
+<text x="146.00" y="590.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">营造 1000 公里以上远足径郊野径体系</text>
+<text x="146.00" y="600.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">发布会口径</text>
+<circle cx="76.00" cy="608.00" r="2.8" fill="#3f7a58" stroke="none" stroke-width="0"/>
+<text x="88.00" y="610.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#3f7a58" text-anchor="start" font-weight="bold">2025-08</text>
+<text x="146.00" y="610.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">到今年年底，超 1000 公里将建成</text>
+<text x="146.00" y="620.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">2025 年度新增 100 公里</text>
+<circle cx="76.00" cy="628.00" r="2.8" fill="#9a7a2f" stroke="none" stroke-width="0"/>
+<text x="88.00" y="630.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#9a7a2f" text-anchor="start" font-weight="bold">2026-01</text>
+<text x="146.00" y="630.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">专项规划成果：建成约 900 公里</text>
+<text x="146.00" y="640.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">2020—2025 专项规划</text>
+<circle cx="76.00" cy="648.00" r="2.8" fill="#3f7a58" stroke="none" stroke-width="0"/>
+<text x="88.00" y="650.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#3f7a58" text-anchor="start" font-weight="bold">2026-04</text>
+<text x="146.00" y="650.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">基本建成千公里远足径体系</text>
+<text x="146.00" y="660.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">2025 年总结＋统计指标分析报告</text>
+<circle cx="76.00" cy="668.00" r="2.8" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="88.00" y="670.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="bold">2026-08</text>
+<text x="146.00" y="670.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">远足径郊野径达到 1000 公里</text>
+<text x="146.00" y="680.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">白皮书发布会</text>
+<line x1="76.00" y1="566.00" x2="76.00" y2="684.00" stroke="#d8d0bd" stroke-width="1.0"/>
+<text x="72.00" y="700.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#a63d2f" text-anchor="start" font-weight="normal">2026 年 1 月到 4 月之间，正好跨过 2025 年度新增的 100 公里</text>
+<rect x="612.00" y="520.00" width="532.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="544.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.8" fill="#24303a" text-anchor="start" font-weight="bold">六、4000 公里加不起来；新规里没有郊野径</text>
+<text x="628.00" y="558.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">多道重叠 · 21 条规定 · 2026-08-10 施行 · 有效期 5 年</text>
+<text x="628.00" y="572.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">2024-01</text>
+<text x="684.00" y="572.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#24303a" text-anchor="start" font-weight="bold">绿道 3406 公里</text>
+<text x="684.00" y="583.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">＋ 2025 新增都市型绿道 200 ＝ 3606</text>
+<text x="628.00" y="596.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#3f7a58" text-anchor="start" font-weight="bold">2026-08</text>
+<text x="684.00" y="596.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#24303a" text-anchor="start" font-weight="bold">远足径郊野径 1000 公里</text>
+<text x="684.00" y="607.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">＋ 碧道 1000 ＋ 骑行道 280</text>
+<text x="628.00" y="620.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="bold">相加</text>
+<text x="684.00" y="620.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#24303a" text-anchor="start" font-weight="bold">3606＋1000＋1000＋280 ＝ 5886</text>
+<text x="684.00" y="631.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">官方「鹏城万里」总里程：4000 公里以上</text>
+<text x="628.00" y="644.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#9a7a2f" text-anchor="start" font-weight="bold">规定</text>
+<text x="684.00" y="644.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#24303a" text-anchor="start" font-weight="bold">21 条；第十三条列 8 类禁止行为</text>
+<text x="684.00" y="655.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">「郊野径」0 次 · 「罚」0 次 · 「段长」0 次</text>
+<text x="628.00" y="668.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#9a7a2f" text-anchor="start" font-weight="bold">2026</text>
+<text x="684.00" y="668.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#24303a" text-anchor="start" font-weight="bold">新建提升步道 200 公里，总里程 4200</text>
+<text x="684.00" y="679.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">远足径只写「优化提升」，不再给公里目标</text>
+<text x="628.00" y="700.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">第 14 条：拒不接受劝阻的，转致城管／规划自然资源／水务等法规</text>
+<rect x="56.00" y="720.00" width="1088.00" height="36.00" rx="6" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="72.00" y="735.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a63d2f" text-anchor="start" font-weight="bold">存疑：年度数含「改造提升」，不能当净存量；「1000」是体系目标还是建成测量值，公开稿没分开。</text>
+<text x="72.00" y="748.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">本鱼按原文数值相加：200＋80＋46＋38.5＋38.5＋18＝421；181＋400＋460＝1041；260＋248＋278＋208＋100＝1094。</text>
+</svg>

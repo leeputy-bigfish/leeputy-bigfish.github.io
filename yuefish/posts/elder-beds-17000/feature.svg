@@ -1,0 +1,614 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24.00" y="24.00" width="1152.00" height="752.00" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.00" y="62.00" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#24303a" text-anchor="start" font-weight="bold">一万七千张，一万五千零七十三张</text>
+<text x="56.00" y="88.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#716b5f" text-anchor="start" font-weight="normal">深圳养老床位 2024—2026 · 同一批 91 家养老机构 · 两本账差约两千张 · 2025 说好新增 1,000 实际 +688</text>
+<text x="1144.00" y="99.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-29</text>
+<line x1="56.00" y1="106.00" x2="1144.00" y2="106.00" stroke="#24303a" stroke-width="1.0"/>
+<text x="60.00" y="132.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="bold">91 家养老机构（2025）</text>
+<line x1="60.00" y1="148.00" x2="74.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="60.00" y1="143.50" x2="60.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="74.00" y1="145.00" x2="74.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="61.50" y1="146.20" x2="72.50" y2="146.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="63.30" cy="145.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="80.00" y1="148.00" x2="94.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="80.00" y1="143.50" x2="80.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="94.00" y1="145.00" x2="94.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="81.50" y1="146.20" x2="92.50" y2="146.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="83.30" cy="145.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="100.00" y1="148.00" x2="114.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="100.00" y1="143.50" x2="100.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="114.00" y1="145.00" x2="114.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="101.50" y1="146.20" x2="112.50" y2="146.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="103.30" cy="145.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="120.00" y1="148.00" x2="134.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="120.00" y1="143.50" x2="120.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="134.00" y1="145.00" x2="134.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="121.50" y1="146.20" x2="132.50" y2="146.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="123.30" cy="145.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="140.00" y1="148.00" x2="154.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="140.00" y1="143.50" x2="140.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="154.00" y1="145.00" x2="154.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="141.50" y1="146.20" x2="152.50" y2="146.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="143.30" cy="145.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="160.00" y1="148.00" x2="174.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="160.00" y1="143.50" x2="160.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="174.00" y1="145.00" x2="174.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="161.50" y1="146.20" x2="172.50" y2="146.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="163.30" cy="145.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="180.00" y1="148.00" x2="194.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="180.00" y1="143.50" x2="180.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="194.00" y1="145.00" x2="194.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="181.50" y1="146.20" x2="192.50" y2="146.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="183.30" cy="145.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="200.00" y1="148.00" x2="214.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="200.00" y1="143.50" x2="200.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="214.00" y1="145.00" x2="214.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="201.50" y1="146.20" x2="212.50" y2="146.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="203.30" cy="145.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="220.00" y1="148.00" x2="234.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="220.00" y1="143.50" x2="220.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="234.00" y1="145.00" x2="234.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="221.50" y1="146.20" x2="232.50" y2="146.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="223.30" cy="145.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="240.00" y1="148.00" x2="254.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="240.00" y1="143.50" x2="240.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="254.00" y1="145.00" x2="254.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="241.50" y1="146.20" x2="252.50" y2="146.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="243.30" cy="145.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="260.00" y1="148.00" x2="274.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="260.00" y1="143.50" x2="260.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="274.00" y1="145.00" x2="274.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="261.50" y1="146.20" x2="272.50" y2="146.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="263.30" cy="145.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="280.00" y1="148.00" x2="294.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="280.00" y1="143.50" x2="280.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="294.00" y1="145.00" x2="294.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="281.50" y1="146.20" x2="292.50" y2="146.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="283.30" cy="145.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="300.00" y1="148.00" x2="314.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="300.00" y1="143.50" x2="300.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="314.00" y1="145.00" x2="314.00" y2="148.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="301.50" y1="146.20" x2="312.50" y2="146.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="303.30" cy="145.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="60.00" y1="157.20" x2="74.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="60.00" y1="152.70" x2="60.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="74.00" y1="154.20" x2="74.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="61.50" y1="155.40" x2="72.50" y2="155.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="63.30" cy="154.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="80.00" y1="157.20" x2="94.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="80.00" y1="152.70" x2="80.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="94.00" y1="154.20" x2="94.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="81.50" y1="155.40" x2="92.50" y2="155.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="83.30" cy="154.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="100.00" y1="157.20" x2="114.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="100.00" y1="152.70" x2="100.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="114.00" y1="154.20" x2="114.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="101.50" y1="155.40" x2="112.50" y2="155.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="103.30" cy="154.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="120.00" y1="157.20" x2="134.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="120.00" y1="152.70" x2="120.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="134.00" y1="154.20" x2="134.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="121.50" y1="155.40" x2="132.50" y2="155.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="123.30" cy="154.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="140.00" y1="157.20" x2="154.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="140.00" y1="152.70" x2="140.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="154.00" y1="154.20" x2="154.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="141.50" y1="155.40" x2="152.50" y2="155.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="143.30" cy="154.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="160.00" y1="157.20" x2="174.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="160.00" y1="152.70" x2="160.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="174.00" y1="154.20" x2="174.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="161.50" y1="155.40" x2="172.50" y2="155.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="163.30" cy="154.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="180.00" y1="157.20" x2="194.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="180.00" y1="152.70" x2="180.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="194.00" y1="154.20" x2="194.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="181.50" y1="155.40" x2="192.50" y2="155.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="183.30" cy="154.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="200.00" y1="157.20" x2="214.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="200.00" y1="152.70" x2="200.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="214.00" y1="154.20" x2="214.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="201.50" y1="155.40" x2="212.50" y2="155.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="203.30" cy="154.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="220.00" y1="157.20" x2="234.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="220.00" y1="152.70" x2="220.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="234.00" y1="154.20" x2="234.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="221.50" y1="155.40" x2="232.50" y2="155.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="223.30" cy="154.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="240.00" y1="157.20" x2="254.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="240.00" y1="152.70" x2="240.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="254.00" y1="154.20" x2="254.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="241.50" y1="155.40" x2="252.50" y2="155.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="243.30" cy="154.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="260.00" y1="157.20" x2="274.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="260.00" y1="152.70" x2="260.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="274.00" y1="154.20" x2="274.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="261.50" y1="155.40" x2="272.50" y2="155.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="263.30" cy="154.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="280.00" y1="157.20" x2="294.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="280.00" y1="152.70" x2="280.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="294.00" y1="154.20" x2="294.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="281.50" y1="155.40" x2="292.50" y2="155.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="283.30" cy="154.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="300.00" y1="157.20" x2="314.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="300.00" y1="152.70" x2="300.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="314.00" y1="154.20" x2="314.00" y2="157.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="301.50" y1="155.40" x2="312.50" y2="155.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="303.30" cy="154.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="60.00" y1="166.40" x2="74.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="60.00" y1="161.90" x2="60.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="74.00" y1="163.40" x2="74.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="61.50" y1="164.60" x2="72.50" y2="164.60" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="63.30" cy="163.40" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="80.00" y1="166.40" x2="94.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="80.00" y1="161.90" x2="80.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="94.00" y1="163.40" x2="94.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="81.50" y1="164.60" x2="92.50" y2="164.60" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="83.30" cy="163.40" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="100.00" y1="166.40" x2="114.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="100.00" y1="161.90" x2="100.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="114.00" y1="163.40" x2="114.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="101.50" y1="164.60" x2="112.50" y2="164.60" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="103.30" cy="163.40" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="120.00" y1="166.40" x2="134.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="120.00" y1="161.90" x2="120.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="134.00" y1="163.40" x2="134.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="121.50" y1="164.60" x2="132.50" y2="164.60" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="123.30" cy="163.40" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="140.00" y1="166.40" x2="154.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="140.00" y1="161.90" x2="140.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="154.00" y1="163.40" x2="154.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="141.50" y1="164.60" x2="152.50" y2="164.60" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="143.30" cy="163.40" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="160.00" y1="166.40" x2="174.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="160.00" y1="161.90" x2="160.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="174.00" y1="163.40" x2="174.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="161.50" y1="164.60" x2="172.50" y2="164.60" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="163.30" cy="163.40" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="180.00" y1="166.40" x2="194.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="180.00" y1="161.90" x2="180.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="194.00" y1="163.40" x2="194.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="181.50" y1="164.60" x2="192.50" y2="164.60" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="183.30" cy="163.40" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="200.00" y1="166.40" x2="214.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="200.00" y1="161.90" x2="200.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="214.00" y1="163.40" x2="214.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="201.50" y1="164.60" x2="212.50" y2="164.60" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="203.30" cy="163.40" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="220.00" y1="166.40" x2="234.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="220.00" y1="161.90" x2="220.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="234.00" y1="163.40" x2="234.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="221.50" y1="164.60" x2="232.50" y2="164.60" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="223.30" cy="163.40" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="240.00" y1="166.40" x2="254.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="240.00" y1="161.90" x2="240.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="254.00" y1="163.40" x2="254.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="241.50" y1="164.60" x2="252.50" y2="164.60" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="243.30" cy="163.40" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="260.00" y1="166.40" x2="274.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="260.00" y1="161.90" x2="260.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="274.00" y1="163.40" x2="274.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="261.50" y1="164.60" x2="272.50" y2="164.60" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="263.30" cy="163.40" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="280.00" y1="166.40" x2="294.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="280.00" y1="161.90" x2="280.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="294.00" y1="163.40" x2="294.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="281.50" y1="164.60" x2="292.50" y2="164.60" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="283.30" cy="163.40" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="300.00" y1="166.40" x2="314.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="300.00" y1="161.90" x2="300.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="314.00" y1="163.40" x2="314.00" y2="166.40" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="301.50" y1="164.60" x2="312.50" y2="164.60" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="303.30" cy="163.40" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="60.00" y1="175.60" x2="74.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="60.00" y1="171.10" x2="60.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="74.00" y1="172.60" x2="74.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="61.50" y1="173.80" x2="72.50" y2="173.80" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="63.30" cy="172.60" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="80.00" y1="175.60" x2="94.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="80.00" y1="171.10" x2="80.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="94.00" y1="172.60" x2="94.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="81.50" y1="173.80" x2="92.50" y2="173.80" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="83.30" cy="172.60" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="100.00" y1="175.60" x2="114.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="100.00" y1="171.10" x2="100.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="114.00" y1="172.60" x2="114.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="101.50" y1="173.80" x2="112.50" y2="173.80" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="103.30" cy="172.60" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="120.00" y1="175.60" x2="134.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="120.00" y1="171.10" x2="120.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="134.00" y1="172.60" x2="134.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="121.50" y1="173.80" x2="132.50" y2="173.80" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="123.30" cy="172.60" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="140.00" y1="175.60" x2="154.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="140.00" y1="171.10" x2="140.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="154.00" y1="172.60" x2="154.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="141.50" y1="173.80" x2="152.50" y2="173.80" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="143.30" cy="172.60" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="160.00" y1="175.60" x2="174.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="160.00" y1="171.10" x2="160.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="174.00" y1="172.60" x2="174.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="161.50" y1="173.80" x2="172.50" y2="173.80" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="163.30" cy="172.60" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="180.00" y1="175.60" x2="194.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="180.00" y1="171.10" x2="180.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="194.00" y1="172.60" x2="194.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="181.50" y1="173.80" x2="192.50" y2="173.80" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="183.30" cy="172.60" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="200.00" y1="175.60" x2="214.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="200.00" y1="171.10" x2="200.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="214.00" y1="172.60" x2="214.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="201.50" y1="173.80" x2="212.50" y2="173.80" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="203.30" cy="172.60" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="220.00" y1="175.60" x2="234.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="220.00" y1="171.10" x2="220.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="234.00" y1="172.60" x2="234.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="221.50" y1="173.80" x2="232.50" y2="173.80" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="223.30" cy="172.60" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="240.00" y1="175.60" x2="254.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="240.00" y1="171.10" x2="240.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="254.00" y1="172.60" x2="254.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="241.50" y1="173.80" x2="252.50" y2="173.80" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="243.30" cy="172.60" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="260.00" y1="175.60" x2="274.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="260.00" y1="171.10" x2="260.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="274.00" y1="172.60" x2="274.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="261.50" y1="173.80" x2="272.50" y2="173.80" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="263.30" cy="172.60" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="280.00" y1="175.60" x2="294.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="280.00" y1="171.10" x2="280.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="294.00" y1="172.60" x2="294.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="281.50" y1="173.80" x2="292.50" y2="173.80" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="283.30" cy="172.60" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="300.00" y1="175.60" x2="314.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="300.00" y1="171.10" x2="300.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="314.00" y1="172.60" x2="314.00" y2="175.60" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="301.50" y1="173.80" x2="312.50" y2="173.80" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="303.30" cy="172.60" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="60.00" y1="184.80" x2="74.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="60.00" y1="180.30" x2="60.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="74.00" y1="181.80" x2="74.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="61.50" y1="183.00" x2="72.50" y2="183.00" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="63.30" cy="181.80" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="80.00" y1="184.80" x2="94.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="80.00" y1="180.30" x2="80.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="94.00" y1="181.80" x2="94.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="81.50" y1="183.00" x2="92.50" y2="183.00" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="83.30" cy="181.80" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="100.00" y1="184.80" x2="114.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="100.00" y1="180.30" x2="100.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="114.00" y1="181.80" x2="114.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="101.50" y1="183.00" x2="112.50" y2="183.00" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="103.30" cy="181.80" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="120.00" y1="184.80" x2="134.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="120.00" y1="180.30" x2="120.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="134.00" y1="181.80" x2="134.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="121.50" y1="183.00" x2="132.50" y2="183.00" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="123.30" cy="181.80" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="140.00" y1="184.80" x2="154.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="140.00" y1="180.30" x2="140.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="154.00" y1="181.80" x2="154.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="141.50" y1="183.00" x2="152.50" y2="183.00" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="143.30" cy="181.80" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="160.00" y1="184.80" x2="174.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="160.00" y1="180.30" x2="160.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="174.00" y1="181.80" x2="174.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="161.50" y1="183.00" x2="172.50" y2="183.00" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="163.30" cy="181.80" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="180.00" y1="184.80" x2="194.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="180.00" y1="180.30" x2="180.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="194.00" y1="181.80" x2="194.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="181.50" y1="183.00" x2="192.50" y2="183.00" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="183.30" cy="181.80" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="200.00" y1="184.80" x2="214.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="200.00" y1="180.30" x2="200.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="214.00" y1="181.80" x2="214.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="201.50" y1="183.00" x2="212.50" y2="183.00" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="203.30" cy="181.80" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="220.00" y1="184.80" x2="234.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="220.00" y1="180.30" x2="220.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="234.00" y1="181.80" x2="234.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="221.50" y1="183.00" x2="232.50" y2="183.00" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="223.30" cy="181.80" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="240.00" y1="184.80" x2="254.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="240.00" y1="180.30" x2="240.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="254.00" y1="181.80" x2="254.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="241.50" y1="183.00" x2="252.50" y2="183.00" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="243.30" cy="181.80" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="260.00" y1="184.80" x2="274.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="260.00" y1="180.30" x2="260.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="274.00" y1="181.80" x2="274.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="261.50" y1="183.00" x2="272.50" y2="183.00" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="263.30" cy="181.80" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="280.00" y1="184.80" x2="294.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="280.00" y1="180.30" x2="280.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="294.00" y1="181.80" x2="294.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="281.50" y1="183.00" x2="292.50" y2="183.00" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="283.30" cy="181.80" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="300.00" y1="184.80" x2="314.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="300.00" y1="180.30" x2="300.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="314.00" y1="181.80" x2="314.00" y2="184.80" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="301.50" y1="183.00" x2="312.50" y2="183.00" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="303.30" cy="181.80" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="60.00" y1="194.00" x2="74.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="60.00" y1="189.50" x2="60.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="74.00" y1="191.00" x2="74.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="61.50" y1="192.20" x2="72.50" y2="192.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="63.30" cy="191.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="80.00" y1="194.00" x2="94.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="80.00" y1="189.50" x2="80.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="94.00" y1="191.00" x2="94.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="81.50" y1="192.20" x2="92.50" y2="192.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="83.30" cy="191.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="100.00" y1="194.00" x2="114.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="100.00" y1="189.50" x2="100.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="114.00" y1="191.00" x2="114.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="101.50" y1="192.20" x2="112.50" y2="192.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="103.30" cy="191.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="120.00" y1="194.00" x2="134.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="120.00" y1="189.50" x2="120.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="134.00" y1="191.00" x2="134.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="121.50" y1="192.20" x2="132.50" y2="192.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="123.30" cy="191.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="140.00" y1="194.00" x2="154.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="140.00" y1="189.50" x2="140.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="154.00" y1="191.00" x2="154.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="141.50" y1="192.20" x2="152.50" y2="192.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="143.30" cy="191.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="160.00" y1="194.00" x2="174.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="160.00" y1="189.50" x2="160.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="174.00" y1="191.00" x2="174.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="161.50" y1="192.20" x2="172.50" y2="192.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="163.30" cy="191.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="180.00" y1="194.00" x2="194.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="180.00" y1="189.50" x2="180.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="194.00" y1="191.00" x2="194.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="181.50" y1="192.20" x2="192.50" y2="192.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="183.30" cy="191.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="200.00" y1="194.00" x2="214.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="200.00" y1="189.50" x2="200.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="214.00" y1="191.00" x2="214.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="201.50" y1="192.20" x2="212.50" y2="192.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="203.30" cy="191.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="220.00" y1="194.00" x2="234.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="220.00" y1="189.50" x2="220.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="234.00" y1="191.00" x2="234.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="221.50" y1="192.20" x2="232.50" y2="192.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="223.30" cy="191.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="240.00" y1="194.00" x2="254.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="240.00" y1="189.50" x2="240.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="254.00" y1="191.00" x2="254.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="241.50" y1="192.20" x2="252.50" y2="192.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="243.30" cy="191.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="260.00" y1="194.00" x2="274.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="260.00" y1="189.50" x2="260.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="274.00" y1="191.00" x2="274.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="261.50" y1="192.20" x2="272.50" y2="192.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="263.30" cy="191.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="280.00" y1="194.00" x2="294.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="280.00" y1="189.50" x2="280.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="294.00" y1="191.00" x2="294.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="281.50" y1="192.20" x2="292.50" y2="192.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="283.30" cy="191.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="300.00" y1="194.00" x2="314.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="300.00" y1="189.50" x2="300.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="314.00" y1="191.00" x2="314.00" y2="194.00" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="301.50" y1="192.20" x2="312.50" y2="192.20" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="303.30" cy="191.00" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="60.00" y1="203.20" x2="74.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="60.00" y1="198.70" x2="60.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="74.00" y1="200.20" x2="74.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="61.50" y1="201.40" x2="72.50" y2="201.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="63.30" cy="200.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="80.00" y1="203.20" x2="94.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="80.00" y1="198.70" x2="80.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="94.00" y1="200.20" x2="94.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="81.50" y1="201.40" x2="92.50" y2="201.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="83.30" cy="200.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="100.00" y1="203.20" x2="114.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="100.00" y1="198.70" x2="100.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="114.00" y1="200.20" x2="114.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="101.50" y1="201.40" x2="112.50" y2="201.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="103.30" cy="200.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="120.00" y1="203.20" x2="134.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="120.00" y1="198.70" x2="120.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="134.00" y1="200.20" x2="134.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="121.50" y1="201.40" x2="132.50" y2="201.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="123.30" cy="200.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="140.00" y1="203.20" x2="154.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="140.00" y1="198.70" x2="140.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="154.00" y1="200.20" x2="154.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="141.50" y1="201.40" x2="152.50" y2="201.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="143.30" cy="200.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="160.00" y1="203.20" x2="174.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="160.00" y1="198.70" x2="160.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="174.00" y1="200.20" x2="174.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="161.50" y1="201.40" x2="172.50" y2="201.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="163.30" cy="200.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="180.00" y1="203.20" x2="194.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="180.00" y1="198.70" x2="180.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="194.00" y1="200.20" x2="194.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="181.50" y1="201.40" x2="192.50" y2="201.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="183.30" cy="200.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="200.00" y1="203.20" x2="214.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="200.00" y1="198.70" x2="200.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="214.00" y1="200.20" x2="214.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="201.50" y1="201.40" x2="212.50" y2="201.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="203.30" cy="200.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="220.00" y1="203.20" x2="234.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="220.00" y1="198.70" x2="220.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="234.00" y1="200.20" x2="234.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="221.50" y1="201.40" x2="232.50" y2="201.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="223.30" cy="200.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="240.00" y1="203.20" x2="254.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="240.00" y1="198.70" x2="240.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="254.00" y1="200.20" x2="254.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="241.50" y1="201.40" x2="252.50" y2="201.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="243.30" cy="200.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="260.00" y1="203.20" x2="274.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="260.00" y1="198.70" x2="260.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="274.00" y1="200.20" x2="274.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="261.50" y1="201.40" x2="272.50" y2="201.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="263.30" cy="200.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="280.00" y1="203.20" x2="294.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="280.00" y1="198.70" x2="280.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="294.00" y1="200.20" x2="294.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="281.50" y1="201.40" x2="292.50" y2="201.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="283.30" cy="200.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<line x1="300.00" y1="203.20" x2="314.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="300.00" y1="198.70" x2="300.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="314.00" y1="200.20" x2="314.00" y2="203.20" stroke="#2f5d7a" stroke-width="0.9"/>
+<line x1="301.50" y1="201.40" x2="312.50" y2="201.40" stroke="#2f5d7a" stroke-width="0.55"/>
+<circle cx="303.30" cy="200.20" r="1.0" fill="#cfe2d1" stroke="#3f7a58" stroke-width="0.5"/>
+<text x="60.00" y="214.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">平均每家 165.6 张（15,073÷91）· 2024 年 82 家 · 2023 年 79 家</text>
+<rect x="360.00" y="124.00" width="520.00" height="88.00" rx="6" fill="#fbf8ee" stroke="#24303a" stroke-width="1.1"/>
+<text x="380.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">统计公报：养老服务机构床位</text>
+<text x="380.00" y="174.00" font-family="Songti SC, STSong, Georgia, serif" font-size="24" fill="#2f5d7a" text-anchor="start" font-weight="bold">15,073</text>
+<text x="462.00" y="174.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#716b5f" text-anchor="start" font-weight="normal">张</text>
+<text x="380.00" y="198.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">2025-05-25 · 养老机构 91 个 · +4.8%</text>
+<line x1="486.00" y1="153.00" x2="486.00" y2="189.00" stroke="#a63d2f" stroke-width="1.2"/>
+<line x1="480.00" y1="153.00" x2="486.00" y2="153.00" stroke="#a63d2f" stroke-width="1.0"/>
+<line x1="480.00" y1="189.00" x2="486.00" y2="189.00" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="494.00" y="167.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="bold">差</text>
+<text x="494.00" y="182.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="start" font-weight="bold">≥1,927</text>
+<text x="566.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">民政局工作总结：养老床位总数</text>
+<text x="566.00" y="174.00" font-family="Songti SC, STSong, Georgia, serif" font-size="24" fill="#a63d2f" text-anchor="start" font-weight="bold">&gt;17,000</text>
+<text x="668.00" y="174.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#716b5f" text-anchor="start" font-weight="normal">张</text>
+<text x="566.00" y="198.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">2026-03-13 · 含社区托养</text>
+<rect x="900.00" y="166.00" width="210.00" height="12.00" rx="2" fill="#dfe5ea" stroke="#24303a" stroke-width="1.1"/>
+<line x1="896.00" y1="166.00" x2="896.00" y2="196.00" stroke="#24303a" stroke-width="2.0"/>
+<line x1="1114.00" y1="154.00" x2="1114.00" y2="196.00" stroke="#24303a" stroke-width="2.0"/>
+<rect x="900.00" y="152.00" width="214.00" height="14.00" rx="5" fill="#e8f0f4" stroke="#24303a" stroke-width="1.0"/>
+<rect x="902.00" y="150.00" width="34.00" height="10.00" rx="4" fill="#fbf8ee" stroke="#24303a" stroke-width="0.8"/>
+<path d="M 944 160 C 952 142, 990 136, 1016 146 C 1032 152, 1040 160, 1038 166 L 944 166 Z" fill="#cfe2ec" stroke="#2f5d7a" stroke-width="1.3"/>
+<path d="M 992 145 C 1028 148, 1060 157, 1088 163 L 1088 166 L 1000 166 C 994 160, 990 152, 992 145 Z" fill="#d8e4ea" stroke="#2f5d7a" stroke-width="1.0"/>
+<path d="M 1048 160 C 1070 150, 1084 135, 1090 122 C 1096 134, 1102 146, 1112 154 C 1094 155, 1074 158, 1056 164 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.2"/>
+<circle cx="962.00" cy="152.00" r="1.6" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<path d="M 956 144 C 954 134, 956 128, 962 124 M 962 140 C 968 134, 974 132, 980 132" fill="none" stroke="#2f5d7a" stroke-width="1.0" stroke-linecap="round"/>
+<text x="917.00" y="140.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">本鱼躺着数床</text>
+<rect x="1004.00" y="116.00" width="112.00" height="26.00" rx="7" fill="#fbf8ee" stroke="#3f7a58" stroke-width="1.0"/>
+<text x="1060.00" y="126.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#3f7a58" text-anchor="middle" font-weight="bold">护理型床位 90%</text>
+<text x="1060.00" y="138.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">「十四五」目标 ≥65%</text>
+<rect x="56.00" y="222.00" width="536.00" height="214.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="245.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#24303a" text-anchor="start" font-weight="bold">一、两个口径：机构 + 社区托养</text>
+<text x="72.00" y="259.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">规划第 14 条注 1：养老床位包括机构养老床位和社区托养床位</text>
+<text x="72.00" y="284.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">2024 年末</text>
+<text x="72.00" y="300.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#2f5d7a" text-anchor="start" font-weight="normal">统计公报 14,385</text>
+<rect x="190.00" y="292.00" width="210.00" height="11.00" rx="2" fill="#cfe2ec" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="195.00" y="301.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#24303a" text-anchor="start" font-weight="normal">机构 14,385</text>
+<text x="406.00" y="301.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">14,385</text>
+<text x="72.00" y="322.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#9a7a2f" text-anchor="start" font-weight="normal">规划口径 16,424</text>
+<rect x="190.00" y="314.00" width="210.00" height="11.00" rx="2" fill="#f0e3bf" stroke="#9a7a2f" stroke-width="0.9"/>
+<rect x="400.00" y="314.00" width="30.00" height="11.00" rx="2" fill="#cfe2ec" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="195.00" y="323.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#24303a" text-anchor="start" font-weight="normal">机构 14,385</text>
+<text x="410.00" y="323.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#a63d2f" text-anchor="start" font-weight="normal">社区 2,039</text>
+<text x="462.00" y="323.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#9a7a2f" text-anchor="start" font-weight="bold">16,424</text>
+<text x="72.00" y="352.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">2025 年末</text>
+<text x="72.00" y="368.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#2f5d7a" text-anchor="start" font-weight="normal">统计公报 15,073</text>
+<rect x="190.00" y="360.00" width="220.00" height="11.00" rx="2" fill="#cfe2ec" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="195.00" y="369.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#24303a" text-anchor="start" font-weight="normal">机构 15,073</text>
+<text x="418.00" y="369.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">15,073</text>
+<text x="72.00" y="390.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#a63d2f" text-anchor="start" font-weight="normal">规划口径 &gt;17,000</text>
+<rect x="190.00" y="382.00" width="220.00" height="11.00" rx="2" fill="#f0e3bf" stroke="#9a7a2f" stroke-width="0.9"/>
+<rect x="410.00" y="382.00" width="28.00" height="11.00" rx="2" fill="#cfe2ec" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="195.00" y="391.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#24303a" text-anchor="start" font-weight="normal">机构 15,073</text>
+<text x="420.00" y="391.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#a63d2f" text-anchor="start" font-weight="normal">社区约 2,000</text>
+<text x="472.00" y="391.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#a63d2f" text-anchor="start" font-weight="bold">&gt;17,000</text>
+<text x="72.00" y="414.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">2023 年公报还写「养老机构床位 13,240 张」；2024 年起改叫「养老服务机构床位」。</text>
+<text x="72.00" y="428.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#a63d2f" text-anchor="start" font-weight="normal">2024 年差 2,039 张；2025 年差至少 1,927 张。本鱼倒推，原文未单列社区托养。</text>
+<rect x="612.00" y="222.00" width="532.00" height="214.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="245.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#24303a" text-anchor="start" font-weight="bold">二、年度目标：说好一千，多了六百八十八</text>
+<text x="628.00" y="259.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">2024 目标 800 · 2025 目标 1,000 · 2026 目标又写 1,000</text>
+<line x1="650.00" y1="392.00" x2="1110.00" y2="392.00" stroke="#24303a" stroke-width="1.0"/>
+<text x="670.00" y="274.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#24303a" text-anchor="start" font-weight="bold">2024</text>
+<rect x="670.00" y="282.00" width="160.00" height="14.00" rx="0" fill="#cfe2ec" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="675.00" y="292.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">目标 800</text>
+<rect x="670.00" y="302.00" width="160.00" height="14.00" rx="0" fill="#cfe2ec" stroke="#3f7a58" stroke-width="0.9"/>
+<text x="675.00" y="312.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">实际 +1,145</text>
+<text x="840.00" y="296.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#3f7a58" text-anchor="start" font-weight="bold">143.1%</text>
+<text x="840.00" y="312.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#3f7a58" text-anchor="start" font-weight="normal">超 345 张</text>
+<text x="670.00" y="340.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#24303a" text-anchor="start" font-weight="bold">2025</text>
+<rect x="670.00" y="348.00" width="160.00" height="14.00" rx="0" fill="#f0e3bf" stroke="#9a7a2f" stroke-width="0.9"/>
+<text x="675.00" y="358.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">目标 1,000</text>
+<rect x="670.00" y="368.00" width="160.00" height="14.00" rx="0" fill="#f0e3bf" stroke="#9a7a2f" stroke-width="0.9"/>
+<rect x="670.00" y="368.00" width="110.00" height="14.00" rx="0" fill="#f0d3cc" stroke="#a63d2f" stroke-width="0.9"/>
+<text x="675.00" y="378.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">实际 +688</text>
+<text x="840.00" y="362.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#a63d2f" text-anchor="start" font-weight="bold">68.8%</text>
+<text x="840.00" y="378.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="normal">差 312 张</text>
+<text x="670.00" y="406.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8" fill="#24303a" text-anchor="start" font-weight="bold">2026</text>
+<text x="720.00" y="406.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">目标 1,000 张（还没到年末）</text>
+<text x="650.00" y="418.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">按规划口径：16,424 → 超过 17,000，至少 +576，同样不到 1,000。</text>
+<rect x="56.00" y="448.00" width="536.00" height="220.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="471.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#24303a" text-anchor="start" font-weight="bold">三、十三五的 40 张，2035 的 30 张</text>
+<line x1="90.00" y1="500.00" x2="540.00" y2="500.00" stroke="#24303a" stroke-width="1.0"/>
+<circle cx="110.00" cy="500.00" r="4.5" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="110.00" y="488.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#2f5d7a" text-anchor="middle" font-weight="bold">2015</text>
+<text x="110.00" y="516.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="middle" font-weight="bold">8,359 张</text>
+<text x="110.00" y="530.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="middle" font-weight="normal">十三五起点</text>
+<circle cx="220.00" cy="500.00" r="4.5" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="220.00" y="488.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="middle" font-weight="bold">2019</text>
+<text x="220.00" y="516.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="middle" font-weight="bold">38 / 40</text>
+<text x="220.00" y="530.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="middle" font-weight="normal">中期表标「已完成」</text>
+<circle cx="330.00" cy="500.00" r="4.5" fill="#3f7a58" stroke="none" stroke-width="0"/>
+<text x="330.00" y="488.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#3f7a58" text-anchor="middle" font-weight="bold">2020</text>
+<text x="330.00" y="516.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="middle" font-weight="bold">12,147 张</text>
+<text x="330.00" y="530.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="middle" font-weight="normal">五年 +3,788（目标 +3,000）</text>
+<circle cx="450.00" cy="500.00" r="4.5" fill="#9a7a2f" stroke="none" stroke-width="0"/>
+<text x="450.00" y="488.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#9a7a2f" text-anchor="middle" font-weight="bold">2035</text>
+<text x="450.00" y="516.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="middle" font-weight="bold">11.2 万张</text>
+<text x="450.00" y="530.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="middle" font-weight="normal">≥30 床/千常住老人</text>
+<text x="72.00" y="554.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">2035：11.2 万 = 机构 9.5 万 + 社区 1.7 万；用地 ≥190 公顷、人均 ≥0.1 ㎡；</text>
+<text x="72.00" y="568.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">居家社区设施 15 分钟覆盖率 ≥80%。分区：宝安 23,800 / 龙岗 25,000 / 福田 10,795 / 南山 13,090。</text>
+<text x="72.00" y="588.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#2f5d7a" text-anchor="start" font-weight="normal">本鱼算术：11.2 万÷30 床/千＝373.3 万老人（占 1,900 万常住 19.6%）；仅机构 9.5 万÷30＝316.7 万（16.7%）。</text>
+<text x="72.00" y="606.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#a63d2f" text-anchor="start" font-weight="normal">从 1.7 万到 11.2 万，十年要加 9.5 万张，年均 9,500 张；2025 年实际 +688，是这条线的 7.2%。</text>
+<text x="72.00" y="624.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">十三五 2015→2020：8,359→12,147＝+3,788；剔掉救助站 484 张为 +3,304，都过「+3,000」。</text>
+<text x="72.00" y="642.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#a63d2f" text-anchor="start" font-weight="normal">但 2019 年中期表：目标 40 张/千户籍老人，期末 38 张，后面标「已完成」。</text>
+<rect x="612.00" y="448.00" width="532.00" height="220.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="471.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.2" fill="#24303a" text-anchor="start" font-weight="bold">四、每千名老人：分母也有两个</text>
+<text x="632.00" y="486.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#2f5d7a" text-anchor="start" font-weight="bold">常住老人</text>
+<text x="632.00" y="502.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">94.07 万（2020 七普，老龄化率 5.36%）</text>
+<line x1="632.00" y1="516.00" x2="880.00" y2="516.00" stroke="#24303a" stroke-width="1.0"/>
+<line x1="632.00" y1="512.00" x2="632.00" y2="520.00" stroke="#24303a" stroke-width="0.7"/>
+<text x="632.00" y="530.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">0</text>
+<line x1="694.00" y1="512.00" x2="694.00" y2="520.00" stroke="#24303a" stroke-width="0.7"/>
+<text x="694.00" y="530.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">10</text>
+<line x1="756.00" y1="512.00" x2="756.00" y2="520.00" stroke="#24303a" stroke-width="0.7"/>
+<text x="756.00" y="530.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">20</text>
+<line x1="818.00" y1="512.00" x2="818.00" y2="520.00" stroke="#24303a" stroke-width="0.7"/>
+<text x="818.00" y="530.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">30</text>
+<line x1="880.00" y1="512.00" x2="880.00" y2="520.00" stroke="#24303a" stroke-width="0.7"/>
+<text x="880.00" y="530.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">40</text>
+<circle cx="731.20" cy="516.00" r="3.2" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="736.20" y="488.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#2f5d7a" text-anchor="start" font-weight="normal">15,073→16.0</text>
+<circle cx="740.50" cy="516.00" r="3.2" fill="#3f7a58" stroke="none" stroke-width="0"/>
+<text x="745.50" y="502.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#3f7a58" text-anchor="start" font-weight="normal">16,424→17.5</text>
+<circle cx="744.22" cy="516.00" r="3.2" fill="#9a7a2f" stroke="none" stroke-width="0"/>
+<text x="749.22" y="514.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#9a7a2f" text-anchor="start" font-weight="normal">&gt;17,000→18.1</text>
+<rect x="818.00" y="512.00" width="2.00" height="8.00" rx="0" fill="#a63d2f" stroke="1" stroke-width="2"/>
+<text x="818.00" y="506.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">30 目标</text>
+<text x="632.00" y="550.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">2025 年统计公报 15,073 张 ÷ 94.07 万 = 16.0 张/千；规划口径 &gt;17,000 = 18.1。</text>
+<text x="632.00" y="574.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#9a7a2f" text-anchor="start" font-weight="bold">户籍老人</text>
+<text x="632.00" y="590.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">约 48.2 万（241 百岁 ÷ 0.05%，2024-09）</text>
+<text x="632.00" y="605.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#24303a" text-anchor="start" font-weight="normal">2019 中期</text>
+<rect x="686.00" y="599.00" width="161.50" height="7.00" rx="1" fill="#f0e3bf" stroke="#a63d2f" stroke-width="0.7"/>
+<text x="851.50" y="605.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#a63d2f" text-anchor="start" font-weight="bold">38.0</text>
+<text x="632.00" y="618.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#24303a" text-anchor="start" font-weight="normal">2024 规划</text>
+<rect x="686.00" y="612.00" width="144.93" height="7.00" rx="1" fill="#f0e3bf" stroke="#9a7a2f" stroke-width="0.7"/>
+<text x="834.92" y="618.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#9a7a2f" text-anchor="start" font-weight="bold">34.1</text>
+<text x="632.00" y="631.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#24303a" text-anchor="start" font-weight="normal">2024 公报</text>
+<rect x="686.00" y="625.00" width="126.65" height="7.00" rx="1" fill="#cfe2ec" stroke="#2f5d7a" stroke-width="0.7"/>
+<text x="816.65" y="631.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">29.8</text>
+<text x="632.00" y="644.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#24303a" text-anchor="start" font-weight="normal">2025 规划</text>
+<rect x="686.00" y="638.00" width="150.03" height="7.00" rx="1" fill="#f0e3bf" stroke="#9a7a2f" stroke-width="0.7"/>
+<text x="840.02" y="644.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#9a7a2f" text-anchor="start" font-weight="bold">35.3</text>
+<text x="632.00" y="657.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#24303a" text-anchor="start" font-weight="normal">2025 公报</text>
+<rect x="686.00" y="651.00" width="133.03" height="7.00" rx="1" fill="#cfe2ec" stroke="#2f5d7a" stroke-width="0.7"/>
+<text x="823.02" y="657.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">31.3</text>
+<text x="632.00" y="666.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#a63d2f" text-anchor="start" font-weight="normal">目标 40（2019 中期）→ 30（2035，换常住分母）；2019 年 38 张标注「已完成」。</text>
+<rect x="56.00" y="680.00" width="1088.00" height="72.00" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="72.00" y="699.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#a63d2f" text-anchor="start" font-weight="bold">存疑 / 本鱼算的</text>
+<text x="72.00" y="714.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.55" fill="#24303a" text-anchor="start" font-weight="normal">① 社区托养 2,039 和 2025 约 2,000 是两本账相减倒推，原文没单列；「超过 1.7 万」无精确值。② 2015 年 8,359 张，按 2017 年公报「8,247、+15.9%」倒推 2016 年 7,116，一年少 1,243。</text>
+<text x="72.00" y="728.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.55" fill="#24303a" text-anchor="start" font-weight="normal">③ 2019 中期 38/40 标「已完成」是原文；2020 最终值没找到。④ 户籍 48.2 万由 0.05% 反推，区间约 43.9—53.6 万。⑤ 2025 年省级星级机构 37 vs 33，隔 12 天。</text>
+<text x="72.00" y="742.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.55" fill="#24303a" text-anchor="start" font-weight="normal">⑥ 94.07 万是 2020 年普查数，2026 年更多，常住口径的 16—18 张是偏高的上限；深汕未在规划 10 区表内。</text>
+</svg>

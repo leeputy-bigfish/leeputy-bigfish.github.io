@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0"/>
+<rect x="24.00" y="24.00" width="1152.00" height="752.00" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.00" y="62.00" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#24303a" text-anchor="start" font-weight="bold">水往高处流了六十一年</text>
+<text x="56.00" y="88.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="start" font-weight="normal">东深供水工程 · 83 公里 · 抬升 46 米 · 四次改扩建 · 累计对港供水 311 亿立方米（2026-07）</text>
+<text x="1144.00" y="98.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-29</text>
+<line x1="56.00" y1="106.00" x2="1144.00" y2="106.00" stroke="#24303a" stroke-width="1.0"/>
+<g transform="translate(892,60) scale(0.95)">
+<path d="M -18 0 C -18 -10, -8 -14, 2 -13 C 8 -12, 14 -8, 16 -2 C 21 -1, 24 -4, 26 -7 C 26 1, 22 5, 16 5 C 12 11, 2 14, -8 12 C -14 11, -18 7, -18 0 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M -18 0 C -24 -3, -28 -1, -30 3 C -25 5, -21 5, -18 3 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M 2 -13 C 3 -19, 8 -21, 11 -18 C 13 -16, 12 -14, 10 -14" fill="none" stroke="#3f7a58" stroke-width="1.1" stroke-linecap="round"/>
+<circle cx="-2" cy="-4" r="1.2" fill="#24303a"/>
+</g>
+<rect x="1010.00" y="42.00" width="134.00" height="42.00" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="1077.00" y="60.00" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#a63d2f" text-anchor="middle" font-weight="bold">311 亿</text>
+<text x="1077.00" y="76.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="middle" font-weight="normal">对港累计 · 2026-07</text>
+<rect x="56.00" y="120.00" width="536.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#24303a" text-anchor="start" font-weight="bold">一、375 天，83 公里，水往高处走</text>
+<text x="72.00" y="158.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="normal">1964-02-20 开工 → 1965-03-01 通水 · 东江 → 石马河 → 深圳水库 → 香港</text>
+<path d="M 88 258 Q 110 226 132 258 Z" fill="#e9efe9" stroke="#3f7a58" stroke-width="0.9"/>
+<path d="M 148 258 Q 170 218 192 258 Z" fill="#e9efe9" stroke="#3f7a58" stroke-width="0.9"/>
+<path d="M 208 258 Q 230 210 252 258 Z" fill="#e9efe9" stroke="#3f7a58" stroke-width="0.9"/>
+<path d="M 268 258 Q 290 226 312 258 Z" fill="#e9efe9" stroke="#3f7a58" stroke-width="0.9"/>
+<path d="M 328 258 Q 350 218 372 258 Z" fill="#e9efe9" stroke="#3f7a58" stroke-width="0.9"/>
+<path d="M 388 258 Q 410 210 432 258 Z" fill="#e9efe9" stroke="#3f7a58" stroke-width="0.9"/>
+<path d="M 76 250 L 130 248 L 190 240 L 250 234 L 310 228 L 370 222 L 430 216 L 470 216" fill="none" stroke="#2f5d7a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="130" cy="248" r="2.6" fill="#2f5d7a" stroke="#fbf8ee" stroke-width="0.8"/>
+<circle cx="190" cy="240" r="2.6" fill="#2f5d7a" stroke="#fbf8ee" stroke-width="0.8"/>
+<circle cx="250" cy="234" r="2.6" fill="#2f5d7a" stroke="#fbf8ee" stroke-width="0.8"/>
+<circle cx="310" cy="228" r="2.6" fill="#2f5d7a" stroke="#fbf8ee" stroke-width="0.8"/>
+<circle cx="370" cy="222" r="2.6" fill="#2f5d7a" stroke="#fbf8ee" stroke-width="0.8"/>
+<circle cx="430" cy="216" r="2.6" fill="#2f5d7a" stroke="#fbf8ee" stroke-width="0.8"/>
+<rect x="458.00" y="206.00" width="34.00" height="18.00" rx="2" fill="#d9e8ef" stroke="#2f5d7a" stroke-width="1.2"/>
+<text x="475.00" y="218.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#2f5d7a" text-anchor="middle" font-weight="bold">深圳水库</text>
+<line x1="492.00" y1="215.00" x2="550.00" y2="215.00" stroke="#2f5d7a" stroke-width="1.8"/>
+<path d="M 550 215 L 544 211 M 550 215 L 544 219" stroke="#2f5d7a" stroke-width="1.4"/>
+<text x="550.00" y="208.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#2f5d7a" text-anchor="end" font-weight="bold">3.5 km → 香港</text>
+<text x="76.00" y="270.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="bold">东江 / 东莞桥头镇</text>
+<text x="270.00" y="270.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#2f5d7a" text-anchor="middle" font-weight="bold">石马河倒流 83 km（逐级抽上去）</text>
+<text x="76.00" y="290.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">1964 年：一万多名建设者、5 次强台风、稿子写 11 个月／实算 375 天（存疑）</text>
+<text x="76.00" y="300.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">水位逐级提高至 46 米（南都）／“40 多米、翻 6 座山”（南日 2026）</text>
+<rect x="612.00" y="120.00" width="532.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#24303a" text-anchor="start" font-weight="bold">二、0.68 → 24.23 亿 m³/年</text>
+<text x="628.00" y="158.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="normal">1974 · 1981 · 1990 三次扩建 ＋ 2000—2003 一次全面改造</text>
+<text x="1120.00" y="172.00" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#2f5d7a" text-anchor="end" font-weight="bold">35.6×</text>
+<text x="1120.00" y="184.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="end" font-weight="normal">能力／初建（本鱼算）</text>
+<text x="628.00" y="198.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">1965</text>
+<rect x="664.00" y="190.00" width="8.00" height="10.00" rx="1" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0"/>
+<text x="680.00" y="198.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">0.68 亿</text>
+<text x="628.00" y="220.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">2026</text>
+<rect x="664.00" y="212.00" width="270.00" height="10.00" rx="1" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0"/>
+<text x="940.00" y="220.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#2f5d7a" text-anchor="start" font-weight="bold">24.23 亿</text>
+<text x="1030.00" y="220.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="bold">= 35.6 倍</text>
+<line x1="628.00" y1="252.00" x2="1128.00" y2="252.00" stroke="#24303a" stroke-width="1.0"/>
+<line x1="650.00" y1="247.00" x2="650.00" y2="257.00" stroke="#24303a" stroke-width="1.0"/>
+<circle cx="650" cy="252" r="3" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.2"/>
+<text x="650.00" y="270.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold">1965</text>
+<line x1="745.00" y1="247.00" x2="745.00" y2="257.00" stroke="#24303a" stroke-width="1.0"/>
+<circle cx="745" cy="252" r="3" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.2"/>
+<text x="745.00" y="270.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold">1974</text>
+<line x1="840.00" y1="247.00" x2="840.00" y2="257.00" stroke="#24303a" stroke-width="1.0"/>
+<circle cx="840" cy="252" r="3" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.2"/>
+<text x="840.00" y="270.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold">1981</text>
+<line x1="935.00" y1="247.00" x2="935.00" y2="257.00" stroke="#24303a" stroke-width="1.0"/>
+<circle cx="935" cy="252" r="3" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.2"/>
+<text x="935.00" y="270.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold">1990</text>
+<line x1="1040.00" y1="247.00" x2="1040.00" y2="257.00" stroke="#24303a" stroke-width="1.0"/>
+<circle cx="1040" cy="252" r="3" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.2"/>
+<text x="1040.00" y="270.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold">2000-03</text>
+<text x="628.00" y="286.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#a63d2f" text-anchor="start" font-weight="bold">2024 对港实际 8.18 亿 m³ ＝ 能力的 33.8%（本鱼算）</text>
+<text x="628.00" y="298.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">官方口径：“提升三十多倍”／“增长近 35 倍”</text>
+<rect x="56.00" y="320.00" width="536.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="344.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#24303a" text-anchor="start" font-weight="bold">三、对港累计：300 → 311 亿 m³</text>
+<text x="72.00" y="358.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="normal">300（2025-03）→ 311（2026-07）· 16 个月多 11 亿</text>
+<text x="72.00" y="374.00" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#2f5d7a" text-anchor="start" font-weight="bold">311</text>
+<text x="122.00" y="374.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#2f5d7a" text-anchor="start" font-weight="bold">亿 m³</text>
+<text x="72.00" y="388.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">截至 2026-07-03 · 1997—2026 上半年 217 亿（69.8%）</text>
+<rect x="76.00" y="402.00" width="151.13" height="20.00" rx="2" fill="#9a7a2f" stroke="#9a7a2f" stroke-width="0"/>
+<rect x="227.13" y="402.00" width="348.87" height="20.00" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0"/>
+<text x="235.13" y="416.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#fff" text-anchor="start" font-weight="bold">1997—2026 上半年 217 亿 · 69.8%</text>
+<text x="221.13" y="416.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#fff" text-anchor="end" font-weight="bold">1965—1996 ≈94 亿</text>
+<text x="76.00" y="442.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="normal">1965 实际 0.41 亿（4100 万 m³）→ 2024 实际 8.18 亿：约 20 倍（本鱼算）</text>
+<text x="76.00" y="458.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">+11 亿 ÷ 16 个月 ≈ 8.2 亿/年；近 5 年年均超 8 亿（2026 南方日报）</text>
+<text x="76.00" y="474.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">前 32 年 ≈2.9 亿/年，后 29.5 年 ≈7.4 亿/年：2.5 倍（本鱼用 94/217 算）</text>
+<text x="76.00" y="490.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">13 轮供水协议（1964-04 起）· 香港人口 350 多万 → 750 多万</text>
+<rect x="612.00" y="320.00" width="532.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="344.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#24303a" text-anchor="start" font-weight="bold">四、671 亿总供水，三百亿去了香港</text>
+<text x="628.00" y="358.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="normal">截至 2025-03-01 · 累计供水 671 亿 m³（新华社／省水利厅）</text>
+<rect x="628.00" y="374.00" width="223.55" height="22.00" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0"/>
+<rect x="851.55" y="374.00" width="276.45" height="22.00" rx="2" fill="#9a7a2f" stroke="#9a7a2f" stroke-width="0"/>
+<text x="636.00" y="389.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#fff" text-anchor="start" font-weight="bold">对港 300 亿 · 44.7%</text>
+<text x="859.55" y="389.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#fff" text-anchor="start" font-weight="bold">其他 371 亿 · 55.3%</text>
+<text x="628.00" y="418.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="normal">对港 300 亿 ≈ 2.1 个新丰江水库（库容近 140 亿 m³）</text>
+<text x="628.00" y="434.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="normal">总供水 671 亿 ≈ 4.8 个新丰江（本鱼算）</text>
+<text x="628.00" y="450.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">“两个多新丰江水库”是省水利厅对 300 亿的说法</text>
+<text x="628.00" y="468.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="start" font-weight="normal">其余 371 亿：深圳、东莞及沿线 8 个镇</text>
+<text x="628.00" y="486.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#a63d2f" text-anchor="start" font-weight="bold">对港供水约占香港淡水总用量 80%</text>
+<rect x="56.00" y="520.00" width="536.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="544.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#24303a" text-anchor="start" font-weight="bold">五、一条渠的院墙：30 米 / 200 米 / 2 公里</text>
+<text x="72.00" y="558.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="normal">1991 保护规定：集雨面积 2 km、一级防护 200 m、防护带 30 m</text>
+<text x="72.00" y="573.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="normal">1991-08-01 施行 · 罚款 300—3000 / 5000—5 万 / 1 万—10 万</text>
+<text x="72.00" y="589.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">1996 专项经费：省每年 1.5% 供水费利润分成（扣 30% 给罗湖、龙岗）</text>
+<text x="72.00" y="605.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">2000-10-06 禁止在东深流域违章养猪（龙华/观澜/平湖/布吉/横岗/东湖）</text>
+<text x="72.00" y="621.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">2023-01 同意大望及梧桐片区水源保护区优化调整</text>
+<text x="72.00" y="641.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#24303a" text-anchor="start" font-weight="normal">1998 生物硝化站：6 万㎡ · 日处理 400 万吨 · 6 条通道 · 75% 氨氮</text>
+<text x="72.00" y="657.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#2f5d7a" text-anchor="start" font-weight="bold">2000—2003 改造：清污分流 · 全封闭专用管道 · 4 项世界之最</text>
+<text x="72.00" y="675.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">2024 对港 8.18 亿 · 水质 I 类（年鉴）；2026 稿写“达 Ⅱ 类标准”</text>
+<text x="72.00" y="691.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">2025 年 6 月 30 日数字孪生上线；工程 60 年安全运行零事故</text>
+<rect x="612.00" y="520.00" width="532.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="544.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#24303a" text-anchor="start" font-weight="bold">六、现在：8 亿多一年，10 m³/s 备用</text>
+<text x="628.00" y="558.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="normal">2024 对港 8.18 亿 m³ · 近 5 年年均 >8 亿 · 2020—2022 三年均 >8 亿</text>
+<text x="628.00" y="573.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="start" font-weight="normal">2024-01-30 珠三角水资源配置工程通水：西江 → 深圳水库</text>
+<text x="628.00" y="589.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#24303a" text-anchor="start" font-weight="normal">对港应急备用最高 10 m³/s ＝ 86.4 万 m³/日；满负荷一年 3.15 亿</text>
+<text x="628.00" y="605.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#a63d2f" text-anchor="start" font-weight="bold">＝ 2024 对港 8.18 亿的 38.5%（本鱼算）</text>
+<text x="628.00" y="625.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#24303a" text-anchor="start" font-weight="normal">2025-06-30 数字孪生上线：7.8 万采集点 · 一年 91 万组数据</text>
+<text x="628.00" y="641.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="start" font-weight="normal">巡检效率 +60% · 5 台自动巡检装置 / 7 站 / 11 架无人机 / 近 2000 视频点</text>
+<text x="628.00" y="657.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="start" font-weight="normal">2021 时代楷模 · 2023-10 首批水利部标准化调水工程（全国三项）</text>
+<text x="628.00" y="675.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="start" font-weight="normal">2025 参观 >1.5 万人次（香港 >7500）；2026 上半年 8100（港生 54%）</text>
+<text x="628.00" y="691.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="start" font-weight="normal">深圳水库水质监测中心检测能力 >1000 项（2025-03 发布稿）</text>
+<rect x="56.00" y="720.00" width="1088.00" height="36.00" rx="6" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="70.00" y="736.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#a63d2f" text-anchor="start" font-weight="normal">存疑：83 vs 68 公里 · 11 个月 vs 375 天 · Ⅱ 类标准 vs I 类实测 · 三次扩建一次改造 vs 四次改扩建 · 2400 多万人口径 · 2025 对港数未单列</text>
+<text x="70.00" y="750.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="start" font-weight="normal">2024 对港 8.18 亿（广东年鉴 2025，2026-12-02 发布）· 2025-06-30 数字孪生：7.8 万采集点、一年 91 万组、巡检效率 +60%</text>
+</svg>

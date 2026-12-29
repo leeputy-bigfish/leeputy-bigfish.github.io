@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0"/>
+<rect x="24.00" y="24.00" width="1152.00" height="752.00" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.00" y="58.00" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#24303a" text-anchor="start" font-weight="bold">三座炉子烧过一百一，还说垃圾不够烧</text>
+<text x="56.00" y="84.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">深圳五座能源生态园 · 2025 年设计 19,050 吨/日，实际 19,474.7 吨/日 · 负荷 102.2%</text>
+<text x="1144.00" y="98.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-30</text>
+<line x1="56.00" y1="106.00" x2="1144.00" y2="106.00" stroke="#24303a" stroke-width="1.0"/>
+<ellipse cx="905" cy="62" rx="48" ry="25" fill="none" stroke="#d8d0bd" stroke-width="1.1"/>
+<g transform="translate(907,60) scale(0.85)">
+<path d="M -18 0 C -18 -10, -8 -14, 2 -13 C 8 -12, 14 -8, 16 -2 C 21 -2, 24 -5, 26 -8 C 26 0, 22 5, 16 5 C 12 11, 2 14, -8 12 C -14 11, -18 7, -18 0 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M -18 0 C -24 -3, -28 -1, -30 3 C -25 5, -21 5, -18 3 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="-2" cy="-4" r="1.2" fill="#24303a"/>
+</g>
+<rect x="972.00" y="36.00" width="174.00" height="54.00" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="1059.00" y="56.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#a63d2f" text-anchor="middle" font-weight="bold">102.2%</text>
+<text x="1059.00" y="70.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">五座焚烧厂平均负荷</text>
+<text x="1059.00" y="82.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#a63d2f" text-anchor="middle" font-weight="normal">3 座超设计 · 宝安 110.6%</text>
+<rect x="56.00" y="120.00" width="536.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="143.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">一、五座能源生态园，2025 年设计 vs 实际</text>
+<text x="72.00" y="157.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">吨/日；细虚框＝设计能力，实条＝实际处理量</text>
+<text x="72.00" y="182.20" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#24303a" text-anchor="start" font-weight="normal">盐田能源生态园</text>
+<rect x="176.00" y="176.00" width="9.67" height="9.00" rx="0" fill="none" stroke="#716b5f" stroke-width="0.8" stroke-dasharray="2 2"/>
+<rect x="176.00" y="177.00" width="9.40" height="7.0" fill="#3f7a58" stroke="#3f7a58" stroke-width="0.5"/>
+<text x="370.20" y="182.20" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="start" font-weight="normal">450 → 437.2</text>
+<text x="457.20" y="182.20" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#3f7a58" text-anchor="start" font-weight="bold">97.2%</text>
+<text x="72.00" y="203.20" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#24303a" text-anchor="start" font-weight="normal">南山能源生态园</text>
+<rect x="176.00" y="197.00" width="49.45" height="9.00" rx="0" fill="none" stroke="#716b5f" stroke-width="0.8" stroke-dasharray="2 2"/>
+<rect x="176.00" y="198.00" width="52.72" height="7.0" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.5"/>
+<text x="370.20" y="203.20" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="start" font-weight="normal">2,300 → 2,451.9</text>
+<text x="457.20" y="203.20" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#a63d2f" text-anchor="start" font-weight="bold">106.6%</text>
+<text x="72.00" y="224.20" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#24303a" text-anchor="start" font-weight="normal">宝安能源生态园</text>
+<rect x="176.00" y="218.00" width="172.00" height="9.00" rx="0" fill="none" stroke="#716b5f" stroke-width="0.8" stroke-dasharray="2 2"/>
+<rect x="176.00" y="219.00" width="190.20" height="7.0" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.5"/>
+<text x="370.20" y="224.20" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="start" font-weight="normal">8,000 → 8,846.4</text>
+<text x="457.20" y="224.20" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#a63d2f" text-anchor="start" font-weight="bold">110.6%</text>
+<text x="72.00" y="245.20" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#24303a" text-anchor="start" font-weight="normal">龙岗能源生态园</text>
+<rect x="176.00" y="239.00" width="107.50" height="9.00" rx="0" fill="none" stroke="#716b5f" stroke-width="0.8" stroke-dasharray="2 2"/>
+<rect x="176.00" y="240.00" width="110.65" height="7.0" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.5"/>
+<text x="370.20" y="245.20" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="start" font-weight="normal">5,000 → 5,146.6</text>
+<text x="457.20" y="245.20" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#a63d2f" text-anchor="start" font-weight="bold">102.9%</text>
+<text x="72.00" y="266.20" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#24303a" text-anchor="start" font-weight="normal">平湖能源生态园</text>
+<rect x="176.00" y="260.00" width="70.95" height="9.00" rx="0" fill="none" stroke="#716b5f" stroke-width="0.8" stroke-dasharray="2 2"/>
+<rect x="176.00" y="261.00" width="55.74" height="7.0" fill="#3f7a58" stroke="#3f7a58" stroke-width="0.5"/>
+<text x="370.20" y="266.20" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="start" font-weight="normal">3,300 → 2,592.6</text>
+<text x="457.20" y="266.20" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#3f7a58" text-anchor="start" font-weight="bold">78.6%</text>
+<text x="72.00" y="293.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#a63d2f" text-anchor="start" font-weight="bold">合计：19,050 → 19,474.7 吨/日；负荷 102.2%，一天多烧 424.7 吨。</text>
+<rect x="612.00" y="120.00" width="532.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="143.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">二、同一座城，两本设施账</text>
+<text x="628.00" y="157.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">城管统计表 32,740 吨/日，固废公告 22,550 吨/日</text>
+<rect x="628.00" y="170.00" width="279.29" height="22" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.6"/>
+<rect x="907.29" y="170.00" width="51.31" height="22" fill="#9a7a2f" stroke="#9a7a2f" stroke-width="0.6"/>
+<rect x="958.60" y="170.00" width="149.40" height="22" fill="#3f7a58" stroke="#3f7a58" stroke-width="0.6"/>
+<rect x="628.00" y="200.00" width="8" height="8" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<text x="639.00" y="207.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="start" font-weight="normal">焚烧 19,050</text>
+<rect x="695.22" y="200.00" width="8" height="8" fill="#9a7a2f" stroke="#9a7a2f" stroke-width="0.4"/>
+<text x="706.22" y="207.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="start" font-weight="normal">应急填埋 3,500</text>
+<rect x="767.24" y="200.00" width="8" height="8" fill="#3f7a58" stroke="#3f7a58" stroke-width="0.4"/>
+<text x="778.24" y="207.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="start" font-weight="normal">厨余 10,190（减出来）</text>
+<text x="628.00" y="232.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="start" font-weight="normal">9 座焚烧厂 = 5 个园区、9 条线：盐田 1＋南山 2＋宝安 3＋龙岗 1＋平湖 2</text>
+<text x="628.00" y="249.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#716b5f" text-anchor="start" font-weight="normal">（2022 年固废公告逐条列了 9 行；2023 年起并成 5 个园区，城管表仍写 9 座。）</text>
+<text x="628.00" y="267.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#716b5f" text-anchor="start" font-weight="normal">20 座处理厂 = 3 填埋＋9 焚烧＋8 厨余；固废公告只列下坪 1 座填埋，实际「/」。</text>
+<text x="628.00" y="285.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#9a7a2f" text-anchor="start" font-weight="normal">32,740 − 19,050 − 3,500 = 10,190，是 8 座厨余设施的能力（本鱼减的）。</text>
+<text x="628.00" y="301.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#716b5f" text-anchor="start" font-weight="normal">焚烧设计 19,050，约合官方口径「每天约 2 万吨」。</text>
+<rect x="56.00" y="320.00" width="536.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="343.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">三、「垃圾不够烧」？炉子天天开到设计线以上</text>
+<text x="72.00" y="357.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">左：2022—2025 负荷率（%），红虚线＝100%；右：2025 年一天的量（吨/日）</text>
+<rect x="84.00" y="374.62" width="24" height="95.38" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.5"/>
+<text x="96.00" y="484.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="middle" font-weight="normal">2022</text>
+<text x="96.00" y="370.62" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#2f5d7a" text-anchor="middle" font-weight="bold">100.4</text>
+<rect x="132.00" y="371.11" width="24" height="98.89" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.5"/>
+<text x="144.00" y="484.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="middle" font-weight="normal">2023</text>
+<text x="144.00" y="367.11" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#a63d2f" text-anchor="middle" font-weight="bold">104.1</text>
+<rect x="180.00" y="371.30" width="24" height="98.70" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.5"/>
+<text x="192.00" y="484.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="middle" font-weight="normal">2024</text>
+<text x="192.00" y="367.30" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#a63d2f" text-anchor="middle" font-weight="bold">103.9</text>
+<rect x="228.00" y="372.91" width="24" height="97.09" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.5"/>
+<text x="240.00" y="484.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="middle" font-weight="normal">2025</text>
+<text x="240.00" y="368.91" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#a63d2f" text-anchor="middle" font-weight="bold">102.2</text>
+<line x1="86.00" y1="375.00" x2="252.00" y2="375.00" stroke="#a63d2f" stroke-width="0.9" stroke-dasharray="3 2"/>
+<text x="276.00" y="394.20" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="start" font-weight="normal">设计能力</text>
+<rect x="330.00" y="389.00" width="111.12" height="9.5" fill="#716b5f" stroke="#716b5f" stroke-width="0.5"/>
+<text x="444.12" y="394.20" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="bold">19,050</text>
+<text x="276.00" y="417.20" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="start" font-weight="normal">实际处理</text>
+<rect x="330.00" y="412.00" width="113.60" height="9.5" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.5"/>
+<text x="446.60" y="417.20" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#2f5d7a" text-anchor="start" font-weight="bold">19,475</text>
+<text x="276.00" y="440.20" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="start" font-weight="normal">含下坪应急</text>
+<rect x="330.00" y="435.00" width="131.54" height="9.5" fill="#9a7a2f" stroke="#9a7a2f" stroke-width="0.5"/>
+<text x="464.54" y="440.20" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#9a7a2f" text-anchor="start" font-weight="bold">22,550</text>
+<text x="276.00" y="463.20" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="start" font-weight="normal">不分厨余全烧</text>
+<rect x="330.00" y="458.00" width="145.00" height="9.5" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.5"/>
+<text x="478.00" y="463.20" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#a63d2f" text-anchor="start" font-weight="bold">24,858</text>
+<text x="72.00" y="502.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#a63d2f" text-anchor="start" font-weight="normal">光是把厨余 196.47 万吨也塞进炉子，一天就是 24,858 吨，比 19,050 多 5,808 吨。</text>
+<rect x="612.00" y="320.00" width="532.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="343.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">四、50% 的分母，本鱼倒推出来了</text>
+<text x="628.00" y="357.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">2025 年；官方没给公式，下面是公开数直接相除</text>
+<rect x="628.00" y="368.00" width="230.00" height="30.00" rx="8" fill="#eef4f8" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="638.00" y="380.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#24303a" text-anchor="start" font-weight="normal">分子：可回收 520.42 + 厨余 196.47</text>
+<text x="638.00" y="393.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#2f5d7a" text-anchor="start" font-weight="bold">= 716.89 万吨</text>
+<rect x="628.00" y="404.00" width="230.00" height="30.00" rx="8" fill="#f4efe2" stroke="#9a7a2f" stroke-width="0.9"/>
+<text x="638.00" y="416.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#24303a" text-anchor="start" font-weight="normal">分母：清运 907.30 + 可回收 520.42</text>
+<text x="638.00" y="429.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#9a7a2f" text-anchor="start" font-weight="bold">= 1,427.72 万吨</text>
+<text x="872.00" y="407.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="start" font-weight="bold">716.89 ÷ 1,427.72</text>
+<text x="872.00" y="426.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#a63d2f" text-anchor="start" font-weight="bold">= 50.21%</text>
+<text x="872.00" y="442.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="start" font-weight="normal">约等于「50% 以上」</text>
+<text x="628.00" y="458.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#716b5f" text-anchor="start" font-weight="normal">若只用 907.3 当分母：716.89 ÷ 907.3 = 79.0%（不对）</text>
+<text x="628.00" y="476.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#716b5f" text-anchor="start" font-weight="normal">若用 3.8 万吨/日 × 365 = 1,387：716.89 ÷ 1,387 = 51.7%</text>
+<text x="628.00" y="497.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#a63d2f" text-anchor="start" font-weight="normal">资源化利用率 88.7%：公式仍未找到，只能照抄，存疑。</text>
+<rect x="56.00" y="520.00" width="536.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="543.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">五、一天三万九，账上只写两万五</text>
+<text x="72.00" y="557.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">2025 年日均（万吨/日）；907.3 万吨那本账没算可回收物</text>
+<rect x="150.00" y="575" width="131.66" height="24" fill="#3f7a58" stroke="#3f7a58" stroke-width="0.6"/>
+<text x="215.83" y="591.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#fff" text-anchor="middle" font-weight="bold">可回收 1.43</text>
+<rect x="281.66" y="575" width="49.72" height="24" fill="#9a7a2f" stroke="#9a7a2f" stroke-width="0.6"/>
+<text x="306.52" y="591.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#fff" text-anchor="middle" font-weight="bold">厨余 0.54</text>
+<rect x="331.38" y="575" width="179.54" height="24" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.6"/>
+<text x="421.15" y="591.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#fff" text-anchor="middle" font-weight="bold">其他 1.95</text>
+<text x="516.00" y="591.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#a63d2f" text-anchor="start" font-weight="bold">3.91</text>
+<rect x="150.00" y="618" width="49.72" height="24" fill="#9a7a2f" stroke="#9a7a2f" stroke-width="0.6"/>
+<rect x="199.72" y="618" width="179.54" height="24" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.6"/>
+<text x="260.49" y="634.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#fff" text-anchor="middle" font-weight="bold">厨余 0.54 ＋ 其他 1.95</text>
+<text x="385.26" y="634.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="bold">2.49（907.3 万吨）</text>
+<text x="72.00" y="660.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#716b5f" text-anchor="start" font-weight="normal">6 月 18 日稿写「日均约 3.8 万吨」：可回收 1.4＋厨余 0.55＋其他 1.87＝3.82；</text>
+<text x="72.00" y="677.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#716b5f" text-anchor="start" font-weight="normal">和 3.91 差约 0.09，和 2.49 差的是那 1.4 万吨没进清运车。</text>
+<text x="72.00" y="696.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="start" font-weight="normal">人均：782 公斤/年（2.14 公斤/日）＝清运 497 ＋ 可回收 285。</text>
+<rect x="612.00" y="520.00" width="532.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="543.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">存疑与对不上的地方</text>
+<circle cx="632" cy="564.50" r="1.4" fill="#a63d2f"/>
+<text x="640.00" y="566.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.75" fill="#24303a" text-anchor="start" font-weight="normal">907.3 万吨叫「产生量」，但那本账没算可回收物 520.42 万吨。</text>
+<circle cx="632" cy="586.50" r="1.4" fill="#a63d2f"/>
+<text x="640.00" y="588.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.75" fill="#24303a" text-anchor="start" font-weight="normal">3.8 vs 3.91；其他 1.87 vs 1.947；焚烧 710.83 vs 713；厨余 196.47 vs 196/196.5。</text>
+<circle cx="632" cy="608.50" r="1.4" fill="#a63d2f"/>
+<text x="640.00" y="610.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.75" fill="#24303a" text-anchor="start" font-weight="normal">资源化利用率 88.7% 的公式未公布，88.65% 与 88.7% 两个版本并存。</text>
+<circle cx="632" cy="630.50" r="1.4" fill="#a63d2f"/>
+<text x="640.00" y="632.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.75" fill="#24303a" text-anchor="start" font-weight="normal">3 座卫生填埋场，固废公告只列下坪 1 座；另外两座是谁、何时退出，没找到。</text>
+<circle cx="632" cy="652.50" r="1.4" fill="#a63d2f"/>
+<text x="640.00" y="654.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.75" fill="#24303a" text-anchor="start" font-weight="normal">10,190 吨/日厨余能力是用 32,740 减出来的，不是官方分项。</text>
+<circle cx="632" cy="674.50" r="1.4" fill="#a63d2f"/>
+<text x="640.00" y="676.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.75" fill="#24303a" text-anchor="start" font-weight="normal">2025 平湖设计 2,275→3,300（+1,025），实际仍只开到 78.6%。</text>
+<rect x="628.00" y="697.00" width="500.00" height="1.00" rx="8" fill="none" stroke="#a63d2f" stroke-width="0.0"/>
+<line x1="56.00" y1="714.00" x2="1144.00" y2="714.00" stroke="#24303a" stroke-width="0.9"/>
+<text x="56.00" y="732.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#716b5f" text-anchor="start" font-weight="normal">出处：深圳市生态环境局《2025 年固体废物污染环境防治信息公告》(2026-06-01) 表 3-1；</text>
+<text x="56.00" y="746.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#716b5f" text-anchor="start" font-weight="normal">城管局《2025 年城市管理统计数据》《2025 年主要统计指标分析报告》(2026-04-24)；</text>
+<text x="56.00" y="760.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#716b5f" text-anchor="start" font-weight="normal">2026-06-18《深圳市生活垃圾分类管理条例（修正草案征求意见稿）公布》；2026-03-31 回收利用率稿。</text>
+<text x="1144.00" y="760.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 存疑单列</text>
+</svg>

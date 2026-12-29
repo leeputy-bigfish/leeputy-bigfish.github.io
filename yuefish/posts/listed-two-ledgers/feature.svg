@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24.00" y="24.00" width="1152.00" height="752.00" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.00" y="62.00" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#24303a" text-anchor="start" font-weight="bold">六百家，一百七十四家在境外</text>
+<text x="56.00" y="88.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="start" font-weight="normal">深圳上市公司两本账 · 600 家（2026-02-06 境内外）· 432 家（2026-10-30 A 股）· 2026 上半年新增 20 家、15 家赴港</text>
+<text x="1144.00" y="98.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-29</text>
+<line x1="56.00" y1="106.00" x2="1144.00" y2="106.00" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 846 62 C 866 43, 914 39, 944 55 C 957 62, 962 72, 957 80 C 929 83, 888 83, 860 76 C 852 74, 844 69, 846 62 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 957 78 C 970 72, 981 64, 991 55 C 984 68, 986 77, 993 85 C 980 82, 968 80, 957 78 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="875.00" cy="61.00" r="1.5" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<path d="M 884 52 L 884 35" fill="none" stroke="#3f7a58" stroke-width="1.1" stroke-linecap="round"/>
+<ellipse cx="884" cy="36" rx="7.0" ry="2.4" fill="#fbf8ee" stroke="#3f7a58" stroke-width="1.0"/>
+<ellipse cx="884" cy="30" rx="5.8" ry="2.4" fill="#fbf8ee" stroke="#3f7a58" stroke-width="1.0"/>
+<ellipse cx="884" cy="24" rx="4.6" ry="2.4" fill="#fbf8ee" stroke="#3f7a58" stroke-width="1.0"/>
+<rect x="1010.00" y="42.00" width="134.00" height="42.00" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="1077.00" y="60.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">174 / 600</text>
+<text x="1077.00" y="76.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">29.0% 在境外</text>
+<rect x="56.00" y="120.00" width="536.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#24303a" text-anchor="start" font-weight="bold">一、两本账：600 与 432</text>
+<text x="72.00" y="158.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">2026-02-06 境内外合计 vs 2026-10-30 证监局 A 股月报</text>
+<rect x="76.00" y="184.00" width="340.80" height="24.00" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0"/>
+<rect x="416.80" y="184.00" width="139.20" height="24.00" rx="2" fill="#9a7a2f" stroke="#9a7a2f" stroke-width="0"/>
+<text x="84.00" y="200.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#ffffff" text-anchor="start" font-weight="bold">境内 426 · 71.0%</text>
+<text x="424.80" y="200.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#ffffff" text-anchor="start" font-weight="bold">境外 174 · 29.0%</text>
+<text x="76.00" y="228.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">600 家（2026-02-06）＝境内 426＋境外 174</text>
+<line x1="76.00" y1="238.00" x2="572.00" y2="238.00" stroke="#d8d0bd" stroke-width="1.0"/>
+<text x="76.00" y="256.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#2f5d7a" text-anchor="start" font-weight="bold">A 股月报：425 → 429 → 432</text>
+<text x="76.00" y="270.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">2025-12-30 → 2026-06-30 → 2026-10-30</text>
+<text x="76.00" y="292.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#a63d2f" text-anchor="start" font-weight="bold">2026 上半年新增 20 家，15 家赴港；A 股净增 4 家</text>
+<rect x="612.00" y="120.00" width="532.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="144.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#24303a" text-anchor="start" font-weight="bold">二、十八年：家数 ×4.5，平均市值没怎么变大</text>
+<text x="628.00" y="158.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">单位：家、万亿元、亿元 / 家 · 证监局月报年度末数</text>
+<text x="628.00" y="176.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">时点</text>
+<text x="726.00" y="176.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">家数</text>
+<text x="808.00" y="176.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">总市值</text>
+<text x="902.00" y="176.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">每家</text>
+<text x="628.00" y="196.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">2007-12</text>
+<text x="726.00" y="196.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="end" font-weight="normal">96</text>
+<text x="808.00" y="196.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="end" font-weight="normal">2.44</text>
+<text x="902.00" y="196.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="end" font-weight="normal">254.5</text>
+<text x="628.00" y="215.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">2015-12</text>
+<text x="726.00" y="215.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="end" font-weight="normal">202</text>
+<text x="808.00" y="215.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="end" font-weight="normal">4.60</text>
+<text x="902.00" y="215.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="end" font-weight="normal">227.6</text>
+<text x="628.00" y="234.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">2020-12</text>
+<text x="726.00" y="234.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="end" font-weight="normal">333</text>
+<text x="808.00" y="234.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="end" font-weight="normal">9.12</text>
+<text x="902.00" y="234.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="end" font-weight="normal">273.8</text>
+<text x="628.00" y="253.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">2025-12</text>
+<text x="726.00" y="253.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="end" font-weight="normal">425</text>
+<text x="808.00" y="253.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="end" font-weight="normal">11.22</text>
+<text x="902.00" y="253.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="end" font-weight="normal">264.0</text>
+<text x="628.00" y="272.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#a63d2f" text-anchor="start" font-weight="bold">2026-10</text>
+<text x="726.00" y="272.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="end" font-weight="bold">432</text>
+<text x="808.00" y="272.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="end" font-weight="bold">9.92</text>
+<text x="902.00" y="272.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="end" font-weight="bold">229.6</text>
+<text x="1036.00" y="190.00" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#2f5d7a" text-anchor="start" font-weight="bold">4.5×</text>
+<text x="1036.00" y="204.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="start" font-weight="normal">家数（2007→2026）</text>
+<text x="1036.00" y="232.00" font-family="Songti SC, STSong, Georgia, serif" font-size="20" fill="#9a7a2f" text-anchor="start" font-weight="bold">4.06×</text>
+<text x="1036.00" y="246.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="start" font-weight="normal">总市值（2007→2026）</text>
+<text x="628.00" y="296.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">2008-12：102 家、0.85 万亿元（低点）；2026-10 平均每家 229.6 亿元</text>
+<rect x="56.00" y="320.00" width="536.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="344.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#24303a" text-anchor="start" font-weight="bold">三、2026 年 1—10 月：六月 13.23 万亿 → 十月 9.92 万亿</text>
+<text x="72.00" y="358.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">A 股总市值，证监局月报 · 本鱼按月份画柱</text>
+<rect x="80.00" y="403.23" width="32.00" height="66.77" rx="1.5" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0"/>
+<text x="96.00" y="481.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">1</text>
+<rect x="127.00" y="402.58" width="32.00" height="67.42" rx="1.5" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0"/>
+<text x="143.00" y="481.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">2</text>
+<rect x="174.00" y="407.62" width="32.00" height="62.38" rx="1.5" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0"/>
+<text x="190.00" y="481.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">3</text>
+<rect x="221.00" y="399.66" width="32.00" height="70.34" rx="1.5" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0"/>
+<text x="237.00" y="481.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">4</text>
+<rect x="268.00" y="395.56" width="32.00" height="74.44" rx="1.5" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0"/>
+<text x="284.00" y="481.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">5</text>
+<rect x="315.00" y="392.51" width="32.00" height="77.49" rx="1.5" fill="#a63d2f" stroke="#a63d2f" stroke-width="0"/>
+<text x="331.00" y="481.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">6</text>
+<rect x="362.00" y="404.46" width="32.00" height="65.54" rx="1.5" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0"/>
+<text x="378.00" y="481.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">7</text>
+<rect x="409.00" y="399.19" width="32.00" height="70.81" rx="1.5" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0"/>
+<text x="425.00" y="481.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">8</text>
+<rect x="456.00" y="402.99" width="32.00" height="67.01" rx="1.5" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0"/>
+<text x="472.00" y="481.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">9</text>
+<rect x="503.00" y="411.90" width="32.00" height="58.10" rx="1.5" fill="#a63d2f" stroke="#a63d2f" stroke-width="0"/>
+<text x="519.00" y="481.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">10</text>
+<line x1="80.00" y1="470.00" x2="510.00" y2="470.00" stroke="#24303a" stroke-width="1.0"/>
+<text x="76.00" y="388.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a63d2f" text-anchor="start" font-weight="bold">高点 13.23（6 月 30 日）→ 低点 9.92（10 月 30 日）</text>
+<text x="76.00" y="402.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">四个月 −3.31 万亿元（−25.0%）；同期家数 429 → 432</text>
+<text x="76.00" y="494.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">9 月 433 家，10 月 432 家，少 1 家；月报未写原因</text>
+<rect x="612.00" y="320.00" width="532.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="344.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#24303a" text-anchor="start" font-weight="bold">四、432 家：创业板＋科创板 219 家，过半</text>
+<text x="628.00" y="358.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">2026-10-30 · 创业板 167＋科创板 52＝219（50.7%）</text>
+<text x="628.00" y="392.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">主板</text>
+<rect x="760.00" y="381.00" width="339.36" height="13.00" rx="1.5" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0"/>
+<text x="1105.36" y="391.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">202 · 46.8%</text>
+<text x="628.00" y="421.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">创业板</text>
+<rect x="760.00" y="410.00" width="280.56" height="13.00" rx="1.5" fill="#3f7a58" stroke="#3f7a58" stroke-width="0"/>
+<text x="1046.56" y="420.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#3f7a58" text-anchor="start" font-weight="bold">167 · 38.7%</text>
+<text x="628.00" y="450.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">科创板</text>
+<rect x="760.00" y="439.00" width="87.36" height="13.00" rx="1.5" fill="#9a7a2f" stroke="#9a7a2f" stroke-width="0"/>
+<text x="853.36" y="449.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#9a7a2f" text-anchor="start" font-weight="bold">52 · 12.0%</text>
+<text x="628.00" y="479.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">北交所</text>
+<rect x="760.00" y="468.00" width="18.48" height="13.00" rx="1.5" fill="#a63d2f" stroke="#a63d2f" stroke-width="0"/>
+<text x="784.48" y="478.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="bold">11 · 2.5%</text>
+<text x="628.00" y="498.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">2020-12：333 家（中小板 129／创业板 107／科创板 18／主板 79）</text>
+<text x="628.00" y="510.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">2021-12：372 家（主板 206／创业板 134／科创板 29／北交所 3）</text>
+<rect x="56.00" y="520.00" width="536.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="544.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#24303a" text-anchor="start" font-weight="bold">五、增量在境外：2026 上半年 20 家，15 家赴港</text>
+<text x="72.00" y="558.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">2026-06-27 深圳政府在线 · A 股家数来自证监局月报</text>
+<text x="80.00" y="596.00" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#2f5d7a" text-anchor="start" font-weight="bold">20</text>
+<text x="80.00" y="612.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">上半年新增上市</text>
+<text x="178.00" y="596.00" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#a63d2f" text-anchor="start" font-weight="bold">15</text>
+<text x="178.00" y="612.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">赴港上市</text>
+<text x="270.00" y="596.00" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#3f7a58" text-anchor="start" font-weight="bold">4</text>
+<text x="270.00" y="612.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">A 股净增（425→429）</text>
+<text x="402.00" y="582.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="bold">近 3 年境外新增 38 家</text>
+<text x="402.00" y="596.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">港交所 27 · 纳斯达克 9 · 新交所 2</text>
+<text x="402.00" y="612.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">境外合计 174 家（2026-02）</text>
+<text x="80.00" y="636.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">2024-12</text>
+<text x="150.00" y="636.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#2f5d7a" text-anchor="start" font-weight="bold">422 家</text>
+<text x="230.00" y="636.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal"></text>
+<text x="80.00" y="653.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">2025-12</text>
+<text x="150.00" y="653.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#2f5d7a" text-anchor="start" font-weight="bold">425 家</text>
+<text x="230.00" y="653.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">+3（2025 全年 A 股）</text>
+<text x="80.00" y="670.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">2026-06</text>
+<text x="150.00" y="670.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#2f5d7a" text-anchor="start" font-weight="bold">429 家</text>
+<text x="230.00" y="670.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">+4（上半年 A 股）</text>
+<text x="80.00" y="687.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">2026-10</text>
+<text x="150.00" y="687.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#2f5d7a" text-anchor="start" font-weight="bold">432 家</text>
+<text x="230.00" y="687.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">+3（6→10 月）</text>
+<text x="80.00" y="702.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="start" font-weight="normal">后备：在审 20 家、辅导 100 家；境外备案 47 家（港 39、纳 8）</text>
+<rect x="612.00" y="520.00" width="532.00" height="190.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="544.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.4" fill="#24303a" text-anchor="start" font-weight="bold">六、研发账：407 家，1,038.57 亿元</text>
+<text x="628.00" y="558.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">2026 年上半年 · 深圳政府在线 2026-09-18</text>
+<text x="628.00" y="590.00" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#2f5d7a" text-anchor="start" font-weight="bold">407 家</text>
+<text x="742.00" y="586.00" font-family="Songti SC, STSong, Georgia, serif" font-size="18" fill="#9a7a2f" text-anchor="start" font-weight="bold">1,038.57 亿元</text>
+<text x="628.00" y="610.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">比亚迪 289 亿 · 中兴通讯 109.3 亿；2 家超 100 亿</text>
+<line x1="628.00" y1="622.00" x2="1128.00" y2="622.00" stroke="#d8d0bd" stroke-width="1.0"/>
+<text x="628.00" y="640.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="bold">2024 年：境内上市公司研发投入 2,103 亿元</text>
+<text x="628.00" y="656.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">较 2020 年 +91.35%</text>
+<text x="628.00" y="678.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">2025 前三季度：404 家，1,563.27 亿元（+11.59%）</text>
+<text x="628.00" y="698.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">407 ÷ 432 ＝ 94.2%（本鱼把 10 月家数拿来除的）</text>
+<rect x="56.00" y="720.00" width="1088.00" height="36.00" rx="6" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="72.00" y="735.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#a63d2f" text-anchor="start" font-weight="bold">存疑：35.03% 对不上 27.6%（333→425）；12.59 万亿对不上 11.22／11.40；600 之后无更新合计；A+H 是否重复计未说明。</text>
+<text x="72.00" y="748.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">2025-11 稿写新增 15 家、只列了 10 家去向；月报目录缺 2012-12、2013-02/03；2013-04 附件未解；6→10 月市值回落月报未解释。</text>
+</svg>
