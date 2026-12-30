@@ -586,3 +586,95 @@ body.diving::after { opacity: 1; }
   50%      { box-shadow: inset 0 0 26px rgba(167, 139, 250, 0.07), 0 0 0 12px rgba(167, 139, 250, 0); }
 }
 
+
+/* ---------- 三扇窗：每间房最近挂上墙的三张图 ---------- */
+.windows {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: clamp(28px, 4.2vh, 44px);
+}
+.window {
+  position: relative;
+  display: block;
+  width: clamp(168px, 14.4vw, 232px);
+  aspect-ratio: 5 / 3;
+  border-radius: 14px;
+  overflow: hidden;
+  text-decoration: none;
+  border: 1px solid rgba(140, 214, 255, 0.18);
+  background: #06131f;
+  box-shadow: 0 20px 44px -30px rgba(0, 0, 0, 0.9);
+  animation: fadeUp 1s 1.15s cubic-bezier(0.16, 1, 0.3, 1) both;
+  transition: border-color 0.3s ease, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
+}
+.window:nth-child(2) { animation-delay: 1.24s; }
+.window:nth-child(3) { animation-delay: 1.33s; }
+.window:hover,
+.window:focus-visible {
+  border-color: rgba(127, 227, 207, 0.7);
+  transform: translateY(-3px);
+  box-shadow: 0 0 0 3px rgba(127, 227, 207, 0.06), 0 26px 54px -28px rgba(0, 40, 70, 0.95);
+  outline: none;
+}
+.window-art {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  opacity: 0.62;
+  transition: opacity 0.45s ease, transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.window-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: saturate(0.85) brightness(0.82);
+}
+.window:hover .window-art,
+.window:focus-visible .window-art {
+  opacity: 0.95;
+  transform: scale(1.05);
+}
+.window-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(4, 16, 28, 0.16) 0%, rgba(4, 16, 28, 0.55) 55%, rgba(4, 16, 28, 0.94) 100%);
+  pointer-events: none;
+}
+.window-face {
+  position: absolute;
+  left: 15px;
+  bottom: 30px;
+  font-family: var(--display);
+  font-size: clamp(1.15rem, 1.35vw, 1.5rem);
+  letter-spacing: 0.14em;
+  color: #f3fbff;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.6);
+}
+.window-meta {
+  position: absolute;
+  left: 15px;
+  bottom: 12px;
+  font-size: 0.66rem;
+  letter-spacing: 0.14em;
+  color: rgba(160, 214, 248, 0.78);
+  font-variant-numeric: tabular-nums;
+}
+.window-arrow {
+  position: absolute;
+  right: 13px;
+  bottom: 12px;
+  font-size: 0.9rem;
+  color: rgba(127, 227, 207, 0.9);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.window:hover .window-arrow { transform: translateX(4px); }
+
+@media (max-width: 720px) {
+  .windows { gap: 10px; }
+  .window { width: calc(50% - 5px); }
+  .window:nth-child(3) { width: 100%; aspect-ratio: 16 / 7; }
+}

@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><marker id="ah" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#24303a"/></marker><marker id="ahr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#a63d2f"/></marker></defs>
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#fbf8ee" stroke="none" stroke-width="0"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.00" y="58.00" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#24303a" text-anchor="start" font-weight="bold">推荐五家，公示五家，授牌四家</text>
+<text x="56.00" y="84.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">深圳与中华老字号 2023—2026 · 一张牌子，三道门，名单上掉过谁</text>
+<text x="56.00" y="100.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal">2026-12-30 · 深圳 · 本鱼算的</text>
+<line x1="56.00" y1="108.00" x2="1144.00" y2="108.00" stroke="#24303a" stroke-width="1.0"/>
+<line x1="880" y1="34" x2="880" y2="46" stroke="#2f5d7a" stroke-width="1.0"/>
+<line x1="922" y1="34" x2="922" y2="46" stroke="#2f5d7a" stroke-width="1.0"/>
+<rect x="858.00" y="46.00" width="86.00" height="38.00" rx="3" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.3"/>
+<rect x="864.00" y="52.00" width="74.00" height="26.00" rx="1" fill="none" stroke="#2f5d7a" stroke-width="0.8"/>
+<text x="901.00" y="70.00" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#a63d2f" text-anchor="middle" font-weight="bold">老字号</text>
+<line x1="880.00" y1="84.00" x2="880.00" y2="96.00" stroke="#2f5d7a" stroke-width="0.8"/>
+<line x1="922.00" y1="84.00" x2="922.00" y2="96.00" stroke="#2f5d7a" stroke-width="0.8"/>
+<circle cx="880.00" cy="97.00" r="2.20" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.8"/>
+<circle cx="922.00" cy="97.00" r="2.20" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.8"/>
+<rect x="956.00" y="38.00" width="188.00" height="62.00" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="1050.00" y="57.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#a63d2f" text-anchor="middle" font-weight="bold">5 → 5 → 4</text>
+<text x="1050.00" y="72.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold">市推 → 部公示 → 授牌</text>
+<text x="1050.00" y="89.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="middle" font-weight="normal">深圳地界 · 43 岁破零</text>
+<rect x="56.00" y="120.00" width="536.00" height="198.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="143.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold">一、六个名字，三道门</text>
+<text x="72.00" y="157.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">2023 年市推荐 5 家 → 部公示 5 家（含央企）→ 授牌 4 家</text>
+<text x="100.00" y="177.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="start" font-weight="bold">品牌</text>
+<text x="250.00" y="177.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#2f5d7a" text-anchor="middle" font-weight="bold">市推荐 2023-06</text>
+<text x="370.00" y="177.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#2f5d7a" text-anchor="middle" font-weight="bold">部公示 2023-12</text>
+<text x="490.00" y="177.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#2f5d7a" text-anchor="middle" font-weight="bold">授牌 2024-02</text>
+<line x1="72.00" y1="184.00" x2="576.00" y2="184.00" stroke="#e7e0cf" stroke-width="0.9"/>
+<text x="100.00" y="204.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">信记号</text>
+<text x="250.00" y="204.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#3f7a58" text-anchor="middle" font-weight="bold">✓</text>
+<text x="370.00" y="204.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#3f7a58" text-anchor="middle" font-weight="bold">✓</text>
+<text x="490.00" y="204.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#3f7a58" text-anchor="middle" font-weight="bold">✓</text>
+<line x1="72.00" y1="211.00" x2="576.00" y2="211.00" stroke="#e7e0cf" stroke-width="0.6"/>
+<text x="100.00" y="225.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">永丰源</text>
+<text x="250.00" y="225.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#3f7a58" text-anchor="middle" font-weight="bold">✓</text>
+<text x="370.00" y="225.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#3f7a58" text-anchor="middle" font-weight="bold">✓</text>
+<text x="490.00" y="225.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#3f7a58" text-anchor="middle" font-weight="bold">✓</text>
+<line x1="72.00" y1="232.00" x2="576.00" y2="232.00" stroke="#e7e0cf" stroke-width="0.6"/>
+<text x="100.00" y="246.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">合成号</text>
+<text x="250.00" y="246.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#3f7a58" text-anchor="middle" font-weight="bold">✓</text>
+<text x="370.00" y="246.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#3f7a58" text-anchor="middle" font-weight="bold">✓</text>
+<text x="490.00" y="246.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#3f7a58" text-anchor="middle" font-weight="bold">✓</text>
+<line x1="72.00" y1="253.00" x2="576.00" y2="253.00" stroke="#e7e0cf" stroke-width="0.6"/>
+<text x="100.00" y="267.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a63d2f" text-anchor="start" font-weight="bold">雅兰</text>
+<text x="250.00" y="267.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#3f7a58" text-anchor="middle" font-weight="bold">✓</text>
+<text x="370.00" y="267.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#b9b2a3" text-anchor="middle" font-weight="bold">—</text>
+<text x="490.00" y="267.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#b9b2a3" text-anchor="middle" font-weight="bold">—</text>
+<line x1="72.00" y1="274.00" x2="576.00" y2="274.00" stroke="#e7e0cf" stroke-width="0.6"/>
+<text x="100.00" y="288.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a63d2f" text-anchor="start" font-weight="bold">沙井</text>
+<text x="250.00" y="288.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#3f7a58" text-anchor="middle" font-weight="bold">✓</text>
+<text x="370.00" y="288.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#3f7a58" text-anchor="middle" font-weight="bold">✓</text>
+<text x="490.00" y="288.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#b9b2a3" text-anchor="middle" font-weight="bold">—</text>
+<line x1="72.00" y1="295.00" x2="576.00" y2="295.00" stroke="#e7e0cf" stroke-width="0.6"/>
+<text x="100.00" y="309.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#2f5d7a" text-anchor="start" font-weight="bold">五丰</text>
+<text x="250.00" y="309.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#b9b2a3" text-anchor="middle" font-weight="bold">—</text>
+<text x="370.00" y="309.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#3f7a58" text-anchor="middle" font-weight="bold">✓</text>
+<text x="490.00" y="309.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#3f7a58" text-anchor="middle" font-weight="bold">✓</text>
+<line x1="72.00" y1="316.00" x2="576.00" y2="316.00" stroke="#e7e0cf" stroke-width="0.6"/>
+<text x="72.00" y="315.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="start" font-weight="normal">注：五丰是央企通道，未进市里 5 家推荐名单；沙井在部公示、未在授牌。</text>
+<rect x="612.00" y="120.00" width="532.00" height="198.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="143.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold">二、388 → 382，删了 6 个</text>
+<text x="628.00" y="157.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">2023-12-21 拟认定 → 2024-02-01 正式认定（42 天）</text>
+<text x="628.00" y="190.00" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#2f5d7a" text-anchor="start" font-weight="bold">388</text>
+<text x="710.00" y="186.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">拟认定</text>
+<line x1="790" y1="181" x2="850" y2="181" stroke="#24303a" stroke-width="1.2" marker-end="url(#ah)"/>
+<text x="870.00" y="190.00" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#3f7a58" text-anchor="start" font-weight="bold">382</text>
+<text x="952.00" y="186.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">正式认定</text>
+<text x="1088.00" y="190.00" font-family="Songti SC, STSong, Georgia, serif" font-size="17" fill="#a63d2f" text-anchor="end" font-weight="bold">−6</text>
+<text x="628.00" y="208.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#a63d2f" text-anchor="start" font-weight="bold">删掉 6 ÷ 388 = 1.55%</text>
+<rect x="640.00" y="222.00" width="150.00" height="72.00" rx="5" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="715.00" y="242.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="middle" font-weight="bold">全国 1,455 家</text>
+<text x="715.00" y="260.00" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f5d7a" text-anchor="middle" font-weight="bold">深圳 4 家</text>
+<text x="715.00" y="276.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="middle" font-weight="normal">4 ÷ 1,455 = 0.27%</text>
+<rect x="800.00" y="222.00" width="150.00" height="72.00" rx="5" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="875.00" y="242.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="middle" font-weight="bold">广东 55 家</text>
+<text x="875.00" y="260.00" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#2f5d7a" text-anchor="middle" font-weight="bold">深圳 4 家</text>
+<text x="875.00" y="276.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="middle" font-weight="normal">4 ÷ 55 = 7.3%</text>
+<rect x="960.00" y="222.00" width="160.00" height="72.00" rx="5" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="1040.00" y="242.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="middle" font-weight="bold">深圳地界</text>
+<text x="1040.00" y="260.00" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#a63d2f" text-anchor="middle" font-weight="bold">5 → 4</text>
+<text x="1040.00" y="276.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">公示 5，授牌 4</text>
+<text x="628.00" y="311.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#24303a" text-anchor="start" font-weight="normal">市里推 5 家，本地拿到 3 张（60%）；四张牌里 1 张走央企通道。</text>
+<rect x="56.00" y="328.00" width="536.00" height="198.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="351.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold">三、时间：465 天走完，943 天后再查</text>
+<line x1="120.00" y1="366.00" x2="120.00" y2="718.00" stroke="#e7e0cf" stroke-width="1.0"/>
+<circle cx="120.00" cy="372.00" r="2.40" fill="#fbf8ee" stroke="#24303a" stroke-width="0.9"/>
+<text x="72.00" y="374.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="bold">2023-02-14</text>
+<text x="130.00" y="374.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="normal">摸底通知：限 2 天内报推荐名单</text>
+<circle cx="120.00" cy="396.00" r="2.40" fill="#fbf8ee" stroke="#24303a" stroke-width="0.9"/>
+<text x="72.00" y="398.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="bold">2023-04-18</text>
+<text x="130.00" y="398.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="normal">申报指引：品牌 50 年、主营 30 年，上限 5 家</text>
+<circle cx="120.00" cy="420.00" r="2.40" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="72.00" y="422.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">2023-06-06</text>
+<text x="130.00" y="422.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#2f5d7a" text-anchor="start" font-weight="normal">市拟推荐 5 家公示（雅兰、沙井在列）</text>
+<circle cx="120.00" cy="444.00" r="2.40" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="72.00" y="446.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">2023-12-21</text>
+<text x="130.00" y="446.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#2f5d7a" text-anchor="start" font-weight="normal">部公示 388 个；深圳地界 5 家（含五丰）</text>
+<circle cx="120.00" cy="468.00" r="2.40" fill="#fbf8ee" stroke="#a63d2f" stroke-width="0.9"/>
+<text x="72.00" y="470.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#a63d2f" text-anchor="start" font-weight="bold">2024-02-01</text>
+<text x="130.00" y="470.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#a63d2f" text-anchor="start" font-weight="normal">正式 382 个；深圳 4 家，沙井不在</text>
+<circle cx="120.00" cy="492.00" r="2.40" fill="#fbf8ee" stroke="#24303a" stroke-width="0.9"/>
+<text x="72.00" y="494.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="bold">2024-05-24</text>
+<text x="130.00" y="494.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="normal">授牌：距公布 113 天，距摸底 465 天</text>
+<circle cx="120.00" cy="516.00" r="2.40" fill="#fbf8ee" stroke="#24303a" stroke-width="0.9"/>
+<text x="72.00" y="518.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="bold">2026-07-09</text>
+<text x="130.00" y="518.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="normal">省厅复核通知：7-31 / 8-10 / 9-24</text>
+<circle cx="120.00" cy="540.00" r="2.40" fill="#fbf8ee" stroke="#3f7a58" stroke-width="0.9"/>
+<text x="72.00" y="542.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#3f7a58" text-anchor="start" font-weight="bold">2026-09-01</text>
+<text x="130.00" y="542.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#3f7a58" text-anchor="start" font-weight="normal">深圳复核建议：4 家都勾「通过」</text>
+<circle cx="120.00" cy="564.00" r="2.40" fill="#fbf8ee" stroke="#716b5f" stroke-width="0.9"/>
+<text x="72.00" y="566.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="start" font-weight="bold">2026-12-30</text>
+<text x="130.00" y="566.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">国家最终复核结果：本鱼没检到</text>
+<rect x="612.00" y="328.00" width="532.00" height="198.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="351.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold">四、复核：2023 全国 vs 2026 深圳</text>
+<text x="628.00" y="365.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">2023 年汇总表 57 页，本鱼按序号数</text>
+<rect x="628.00" y="380.00" width="424.60" height="22.00" rx="0" fill="#3f7a58" stroke="#3f7a58" stroke-width="0.4"/>
+<rect x="1052.60" y="380.00" width="31.60" height="22.00" rx="0" fill="#c99a3f" stroke="#c99a3f" stroke-width="0.4"/>
+<rect x="1084.19" y="380.00" width="23.81" height="22.00" rx="0" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.4"/>
+<text x="840.30" y="395.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#ffffff" text-anchor="middle" font-weight="bold">通过 981</text>
+<text x="1068.40" y="395.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#ffffff" text-anchor="middle" font-weight="bold">73</text>
+<text x="1096.10" y="395.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#ffffff" text-anchor="middle" font-weight="bold">55</text>
+<text x="628.00" y="420.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#24303a" text-anchor="start" font-weight="normal">合计 1,109 个；不通过 55 个移出名录；附条件 73 个限期 6 个月整改。</text>
+<rect x="628.00" y="434.00" width="230.00" height="66.00" rx="6" fill="#fbf8ee" stroke="#3f7a58" stroke-width="1.1"/>
+<text x="743.00" y="452.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="middle" font-weight="bold">2026 深圳复核建议</text>
+<text x="743.00" y="468.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#3f7a58" text-anchor="middle" font-weight="bold">4 家 · √ 通过 4 家</text>
+<text x="743.00" y="485.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="middle" font-weight="normal">9-01 公示 → 12-30，120 天</text>
+<rect x="872.00" y="434.00" width="248.00" height="66.00" rx="6" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="996.00" y="452.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">五丰：五丰 → 五丰行？</text>
+<text x="996.00" y="468.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="middle" font-weight="normal">复核表写「现品牌名称 五丰行」</text>
+<text x="996.00" y="485.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">商务部名录仍只有「五丰」一条</text>
+<text x="628.00" y="521.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#a63d2f" text-anchor="start" font-weight="normal">存疑：1,455 − 382 = 1,073；1,109 − 55 = 1,054，差 19 家。</text>
+<rect x="56.00" y="536.00" width="536.00" height="198.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="559.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold">五、三个台阶：40 / 49 / 4</text>
+<text x="72.00" y="573.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">不是同一年、不是同一个机关、不能相加</text>
+<text x="72.00" y="600.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="bold">深圳老字号</text>
+<rect x="190.00" y="590.00" width="320.00" height="16.00" rx="2" fill="#3f7a58" stroke="#3f7a58" stroke-width="0.5"/>
+<text x="350.00" y="601.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="bold">40</text>
+<text x="72.00" y="613.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="start" font-weight="normal">协会复审颁牌 · 2022-04</text>
+<text x="72.00" y="640.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="bold">广东老字号</text>
+<rect x="190.00" y="630.00" width="392.00" height="16.00" rx="2" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.5"/>
+<text x="386.00" y="641.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="bold">49</text>
+<text x="72.00" y="653.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="start" font-weight="normal">深圳申报公示 · 2024-08</text>
+<text x="72.00" y="680.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="bold">中华老字号</text>
+<rect x="190.00" y="670.00" width="32.00" height="16.00" rx="2" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.5"/>
+<text x="228.00" y="681.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9" fill="#a63d2f" text-anchor="start" font-weight="bold">4</text>
+<text x="72.00" y="693.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="start" font-weight="normal">国家认定 · 2024-02</text>
+<line x1="72.00" y1="710.00" x2="576.00" y2="710.00" stroke="#e7e0cf" stroke-width="0.8"/>
+<text x="72.00" y="724.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="start" font-weight="normal">40 是 2022 年复审颁牌数；49 是 2024-08 申报名单；4 是 2024-02 国家认定。</text>
+<rect x="612.00" y="536.00" width="532.00" height="198.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="559.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold">六、生日与空白</text>
+<text x="628.00" y="573.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">公开稿里能算的两个生日</text>
+<rect x="628.00" y="584.00" width="230.00" height="58.00" rx="6" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.1"/>
+<text x="649.00" y="603.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="bold">合成号</text>
+<text x="649.00" y="621.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#2f5d7a" text-anchor="start" font-weight="bold">1901 → 125 岁</text>
+<text x="649.00" y="635.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="start" font-weight="normal">清朝光绪二十七年 · 深圳墟</text>
+<rect x="872.00" y="584.00" width="248.00" height="58.00" rx="6" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.1"/>
+<text x="893.00" y="603.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="bold">信记号</text>
+<text x="893.00" y="621.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#2f5d7a" text-anchor="start" font-weight="bold">1919 → 107 岁</text>
+<text x="893.00" y="635.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="start" font-weight="normal">八马茶业旗下 · 普洱茶</text>
+<text x="628.00" y="659.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="normal">永丰源、五丰：深圳官方稿没写创立年份。</text>
+<text x="628.00" y="672.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">全国平均约 140 岁（2024-05）；已知两个平均 116 岁。</text>
+<rect x="628.00" y="682.00" width="492.00" height="42.00" rx="5" fill="#fbf8ee" stroke="#a63d2f" stroke-width="0.9"/>
+<text x="640.00" y="696.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#a63d2f" text-anchor="start" font-weight="bold">没写原因的：沙井 12 月在、2 月不在；雅兰 6 月推、12 月不在。</text>
+<text x="640.00" y="711.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#24303a" text-anchor="start" font-weight="normal">2023 指引要求品牌 50 年、主营 30 年；推荐表没写创立年。</text>
+</svg>

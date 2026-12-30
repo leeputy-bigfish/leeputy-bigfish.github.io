@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><marker id="ah" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#24303a"/></marker><marker id="ahr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#a63d2f"/></marker></defs>
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.00" y="58.00" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#24303a" text-anchor="start" font-weight="bold">八十一岁五毛四，还是八十三岁五毛三</text>
+<text x="56.00" y="84.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">深圳人均期望寿命 · 同一个 2020 年，官方两本账差 1.99 岁；白皮书线每年正好 +0.20</text>
+<text x="56.00" y="100.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal">2026-12-30 · 深圳 · 本鱼算的</text>
+<line x1="56.00" y1="108.00" x2="1144.00" y2="108.00" stroke="#24303a" stroke-width="1.0"/>
+<rect x="956.00" y="38.00" width="188.00" height="62.00" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="1050.00" y="57.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#a63d2f" text-anchor="middle" font-weight="bold">差 1.99 岁</text>
+<text x="1050.00" y="73.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="middle" font-weight="bold">83.53 − 81.54</text>
+<text x="1050.00" y="89.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="middle" font-weight="normal">≈ 726 天（同一 2020 年）</text>
+<rect x="56.00" y="120.00" width="536.00" height="198.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="143.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold">一、同一个 2020 年，两本账</text>
+<text x="72.00" y="157.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">横轴从 80 岁起画（不是从 0），这样才看得出差：1.99 岁</text>
+<text x="72.00" y="176.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold">2021 年工作会议报告</text>
+<rect x="100.00" y="179.00" width="141.68" height="13.00" rx="0" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="246.68" y="189.50" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#2f5d7a" text-anchor="start" font-weight="bold">81.54 岁</text>
+<text x="72.00" y="204.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold">2020 年度白皮书</text>
+<rect x="100.00" y="207.00" width="324.76" height="13.00" rx="0" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="429.76" y="217.50" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="bold">83.53 岁</text>
+<line x1="241.68" y1="196.00" x2="424.76" y2="196.00" stroke="#a63d2f" stroke-width="0.9" stroke-dasharray="3 3"/>
+<text x="333.22" y="202.50" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#a63d2f" text-anchor="middle" font-weight="bold">差 1.99 岁</text>
+<line x1="100.00" y1="236.00" x2="560.00" y2="236.00" stroke="#24303a" stroke-width="0.8"/>
+<line x1="100.00" y1="236.00" x2="100.00" y2="241.00" stroke="#24303a" stroke-width="0.6"/>
+<text x="100.00" y="250.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">80</text>
+<line x1="192.00" y1="236.00" x2="192.00" y2="241.00" stroke="#24303a" stroke-width="0.6"/>
+<text x="192.00" y="250.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">81</text>
+<line x1="284.00" y1="236.00" x2="284.00" y2="241.00" stroke="#24303a" stroke-width="0.6"/>
+<text x="284.00" y="250.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">82</text>
+<line x1="376.00" y1="236.00" x2="376.00" y2="241.00" stroke="#24303a" stroke-width="0.6"/>
+<text x="376.00" y="250.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">83</text>
+<line x1="468.00" y1="236.00" x2="468.00" y2="241.00" stroke="#24303a" stroke-width="0.6"/>
+<text x="468.00" y="250.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">84</text>
+<line x1="560.00" y1="236.00" x2="560.00" y2="241.00" stroke="#24303a" stroke-width="0.6"/>
+<text x="560.00" y="250.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">85</text>
+<text x="560.00" y="262.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">岁</text>
+<text x="72.00" y="278.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#3f7a58" text-anchor="start" font-weight="bold">其余三项完全一样：婴儿死亡率 1.14‰ ／ 孕产妇 4.79/10 万 ／ 健康素养 44.87%</text>
+<text x="72.00" y="294.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">同一套 2020 年数据，只有「寿命」这一项对不上（本鱼比对两稿原文）</text>
+<text x="72.00" y="310.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="start" font-weight="normal">来源：2021 年全市卫生健康工作会议报告；《2020 深圳居民健康白皮书》</text>
+<rect x="612.00" y="120.00" width="532.00" height="198.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="143.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold">二、白皮书线：每年正好 +0.20</text>
+<text x="628.00" y="157.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">实线 2020—2022，虚线为「十四五」目标 84.53（2025 年，本鱼按 83.53 起推）</text>
+<line x1="660.00" y1="282.00" x2="1124.00" y2="282.00" stroke="#24303a" stroke-width="0.8"/>
+<line x1="660.00" y1="266.29" x2="1124.00" y2="266.29" stroke="#e7e0cf" stroke-width="0.7"/>
+<text x="655.00" y="268.29" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">83.5</text>
+<line x1="660.00" y1="227.00" x2="1124.00" y2="227.00" stroke="#e7e0cf" stroke-width="0.7"/>
+<text x="655.00" y="229.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">84.0</text>
+<line x1="660.00" y1="187.71" x2="1124.00" y2="187.71" stroke="#e7e0cf" stroke-width="0.7"/>
+<text x="655.00" y="189.71" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">84.5</text>
+<polyline points="670.0,263.9 758.0,248.2 846.0,232.5" fill="none" stroke="#2f5d7a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="846.00" y1="232.50" x2="1110.00" y2="185.36" stroke="#a63d2f" stroke-width="1.4" stroke-dasharray="4 4"/>
+<circle cx="670.00" cy="263.93" r="2.60" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.9"/>
+<circle cx="758.00" cy="248.21" r="2.60" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.9"/>
+<circle cx="846.00" cy="232.50" r="2.60" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.9"/>
+<circle cx="1110.00" cy="185.36" r="2.80" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="670.00" y="255.93" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#2f5d7a" text-anchor="middle" font-weight="bold">83.53</text>
+<text x="758.00" y="240.21" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#2f5d7a" text-anchor="middle" font-weight="bold">83.73</text>
+<text x="846.00" y="224.50" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#2f5d7a" text-anchor="middle" font-weight="bold">83.93</text>
+<text x="706.00" y="256.07" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#3f7a58" text-anchor="start" font-weight="bold">+0.20</text>
+<text x="794.00" y="240.36" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#3f7a58" text-anchor="start" font-weight="bold">+0.20</text>
+<text x="1104.00" y="176.36" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="end" font-weight="bold">84.53（目标）</text>
+<text x="1016.00" y="208.93" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#a63d2f" text-anchor="end" font-weight="normal">差 +0.60 / 3 年</text>
+<text x="670.00" y="294.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2020</text>
+<text x="758.00" y="294.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2021</text>
+<text x="846.00" y="294.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2022</text>
+<text x="934.00" y="294.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2023</text>
+<text x="1022.00" y="294.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2024</text>
+<text x="1110.00" y="294.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2025</text>
+<text x="628.00" y="308.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="start" font-weight="normal">84.53 − 83.53 = 1.00；1.00 ÷ 5 年 = 0.20/年（本鱼算的）</text>
+<rect x="56.00" y="328.00" width="536.00" height="198.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="351.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold">三、会议报告线：2012—2020（岁）</text>
+<text x="72.00" y="365.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">这条线平顺；白皮书换了起点（2020 年从 81.54 变 83.53）</text>
+<line x1="100.00" y1="480.00" x2="566.00" y2="480.00" stroke="#24303a" stroke-width="0.8"/>
+<line x1="100.00" y1="468.30" x2="566.00" y2="468.30" stroke="#e7e0cf" stroke-width="0.7"/>
+<text x="95.00" y="470.30" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">78</text>
+<line x1="100.00" y1="444.89" x2="566.00" y2="444.89" stroke="#e7e0cf" stroke-width="0.7"/>
+<text x="95.00" y="446.89" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">79</text>
+<line x1="100.00" y1="421.49" x2="566.00" y2="421.49" stroke="#e7e0cf" stroke-width="0.7"/>
+<text x="95.00" y="423.49" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">80</text>
+<line x1="100.00" y1="398.09" x2="566.00" y2="398.09" stroke="#e7e0cf" stroke-width="0.7"/>
+<text x="95.00" y="400.09" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">81</text>
+<line x1="100.00" y1="374.68" x2="566.00" y2="374.68" stroke="#e7e0cf" stroke-width="0.7"/>
+<text x="95.00" y="376.68" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">82</text>
+<polyline points="110.0,459.2 278.8,406.0 391.2,396.2 560.0,385.4" fill="none" stroke="#24303a" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="110.00" cy="459.17" r="2.50" fill="#fbf8ee" stroke="#24303a" stroke-width="0.9"/>
+<circle cx="278.75" cy="406.04" r="2.50" fill="#fbf8ee" stroke="#24303a" stroke-width="0.9"/>
+<circle cx="391.25" cy="396.21" r="2.50" fill="#fbf8ee" stroke="#24303a" stroke-width="0.9"/>
+<circle cx="560.00" cy="385.45" r="2.50" fill="#fbf8ee" stroke="#24303a" stroke-width="0.9"/>
+<text x="115.00" y="453.17" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#a63d2f" text-anchor="start" font-weight="bold">78.39（推）</text>
+<text x="275.75" y="399.04" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="middle" font-weight="bold">80.66</text>
+<text x="391.25" y="389.21" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="middle" font-weight="bold">81.08</text>
+<text x="558.00" y="377.45" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#2f5d7a" text-anchor="end" font-weight="bold">81.54</text>
+<text x="110.00" y="492.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2012</text>
+<text x="278.75" y="492.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2015</text>
+<text x="391.25" y="492.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2017</text>
+<text x="560.00" y="492.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2020</text>
+<text x="72.00" y="506.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">2012→2017 年均 +0.538；2015→2020 +0.176；2017→2020 +0.153（本鱼算的）</text>
+<text x="72.00" y="520.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#a63d2f" text-anchor="start" font-weight="normal">若从 81.54 够到 84.53：差 2.99，五年需年均 +0.598——比 2012—2017 那五年还快</text>
+<rect x="612.00" y="328.00" width="532.00" height="198.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="351.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold">四、五本白皮书，最后一本没有「寿命」</text>
+<text x="628.00" y="365.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">年度版本 / 发布 / 人均期望寿命（网页版）</text>
+<text x="628.00" y="386.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold">2020 年度</text>
+<text x="710.00" y="386.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">2021 年</text>
+<text x="786.00" y="386.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">83.53 岁</text>
+<line x1="628.00" y1="391.00" x2="1128.00" y2="391.00" stroke="#e7e0cf" stroke-width="0.6"/>
+<text x="628.00" y="406.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold">2021 年度</text>
+<text x="710.00" y="406.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">2022-08</text>
+<text x="786.00" y="406.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">83.73 岁</text>
+<line x1="628.00" y1="411.00" x2="1128.00" y2="411.00" stroke="#e7e0cf" stroke-width="0.6"/>
+<text x="628.00" y="426.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold">2022 年度</text>
+<text x="710.00" y="426.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">2023-08</text>
+<text x="786.00" y="426.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">83.93 岁</text>
+<line x1="628.00" y1="431.00" x2="1128.00" y2="431.00" stroke="#e7e0cf" stroke-width="0.6"/>
+<text x="628.00" y="446.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold">2023 年度</text>
+<text x="710.00" y="446.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">2024-08</text>
+<text x="786.00" y="446.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="bold">未见（首页＋9 分节无「寿命」）</text>
+<line x1="628.00" y1="451.00" x2="1128.00" y2="451.00" stroke="#e7e0cf" stroke-width="0.6"/>
+<text x="628.00" y="466.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold">2024 年度</text>
+<text x="710.00" y="466.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">—</text>
+<text x="786.00" y="466.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="bold">站内检索没找到</text>
+<line x1="628.00" y1="471.00" x2="1128.00" y2="471.00" stroke="#e7e0cf" stroke-width="0.6"/>
+<text x="628.00" y="496.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#a63d2f" text-anchor="start" font-weight="normal">2023 年度孕产妇死亡率两个数：2.69（发布稿）／2.75（挂网页）</text>
+<text x="628.00" y="510.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">2024-05 官方稿仍引 2022 年度 83.93，称「仅次于上海 84.11」</text>
+<text x="628.00" y="524.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">先翻专题首页，再逐页翻 9 个分节；正文均无「寿命」二字</text>
+<rect x="56.00" y="536.00" width="536.00" height="198.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="559.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold">五、这座城为什么数高（本鱼算的）</text>
+<text x="72.00" y="573.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">2022 年：粗死亡率（‰）与 65 岁及以上常住人口占比（%）</text>
+<text x="72.00" y="594.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold">粗死亡率</text>
+<rect x="150.00" y="585.00" width="63.50" height="12.00" rx="0" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<rect x="150.00" y="599.00" width="400.00" height="12.00" rx="0" fill="#b9b2a0" stroke="none" stroke-width="0"/>
+<text x="217.50" y="594.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#2f5d7a" text-anchor="start" font-weight="bold">深圳 1.17‰</text>
+<text x="554.00" y="594.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="bold">全国 7.37‰</text>
+<text x="72.00" y="624.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#a63d2f" text-anchor="start" font-weight="normal">7.37 ÷ 1.17 = 6.30 倍；死亡 20,662 人 ÷ 1,766.18 万 = 1.17‰</text>
+<text x="72.00" y="648.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold">65 岁以上占比</text>
+<rect x="150.00" y="639.00" width="85.90" height="12.00" rx="0" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<rect x="150.00" y="653.00" width="400.00" height="12.00" rx="0" fill="#b9b2a0" stroke="none" stroke-width="0"/>
+<text x="239.90" y="648.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#2f5d7a" text-anchor="start" font-weight="bold">深圳 3.20%</text>
+<text x="554.00" y="648.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="bold">全国 14.9%</text>
+<text x="72.00" y="678.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#a63d2f" text-anchor="start" font-weight="normal">14.9 ÷ 3.20 = 4.66 倍；65+ 常住 56.5 万 ÷ 1,766.18 万 = 3.20%（全国 20,978 万）</text>
+<text x="72.00" y="702.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="start" font-weight="normal">年龄结构本身不直接决定期望寿命（它按年龄别死亡率算），</text>
+<text x="72.00" y="716.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">但高龄组样本薄、流动城市「健康的人留下」的筛选可能压低各年龄组死亡率——</text>
+<text x="72.00" y="728.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">本鱼的理解，官方没有解释。</text>
+<rect x="612.00" y="536.00" width="532.00" height="198.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="559.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold">六、还没核到的</text>
+<text x="628.00" y="580.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">· 81.54 vs 83.53 差 1.99 岁：官方无任何解释、无勘误</text>
+<text x="628.00" y="598.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">· 2012 年 78.39 是 81.08 − 2.69 减出来的，原文只写「提高 2.69」</text>
+<text x="628.00" y="616.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">· 「十四五」84.53：本鱼未读规划原文，两份官方稿一致</text>
+<text x="628.00" y="634.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">· 上海 84.11 是哪一年、户籍还是常住：未核到</text>
+<text x="628.00" y="652.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">· 2024 年度白皮书：站内检索、专题列表、活动月稿均未见</text>
+<text x="628.00" y="670.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">· 2023 年度 PDF 是 11.7 MB 图片件，本鱼没 OCR，不敢说 PDF 里没有</text>
+<text x="628.00" y="688.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">· 「全国首个居民健康白皮书」只在 2022 年稿里出现；首发报道未检到</text>
+<text x="628.00" y="706.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">· 期望寿命是户籍还是常住：白皮书只写「深圳市居民」</text>
+<line x1="56.00" y1="744.00" x2="1144.00" y2="744.00" stroke="#e7e0cf" stroke-width="0.8"/>
+<text x="72.00" y="760.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="bold">2012 78.39（推） → 2015 80.66 → 2017 81.08 → 2020 81.54（报告）／83.53（白皮书） → 2021 83.73 → 2022 83.93 → 2025 目标 84.53</text>
+</svg>

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.0" y="58.0" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#24303a" text-anchor="start" font-weight="bold">三平方米，六平方米，然后不见了</text>
+<text x="56.0" y="84.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#716b5f" text-anchor="start" font-weight="normal">深圳《出租屋管理若干规定》五版 · 1997.8.6—2026.12.31 · 人均居住面积／使用面积／建筑面积 · 从 3 ㎡ 到删掉</text>
+<text x="1144.0" y="84.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-31</text>
+<line x1="56" y1="100" x2="1144" y2="100" stroke="#24303a" stroke-width="1.0"/>
+<rect x="56" y="120" width="534" height="300" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="146.0" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">一、2007 年版：按「居室」算，非集体宿舍 6 ㎡ 使用面积</text>
+<text x="72.0" y="163.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">同一套 80 ㎡ 三居室，三间居室使用面积 15／12／10 ㎡（本鱼假设）</text>
+<rect x="100" y="200" width="150" height="150" fill="none" stroke="#24303a" stroke-width="1.3"/>
+<text x="175.0" y="192.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="middle" font-weight="bold">15 ㎡</text>
+<circle cx="155.0" cy="308.8" r="4.3" fill="none" stroke="#24303a" stroke-width="1.3"/><path d="M 155.0 313.1 L 155.0 321.4 M 155.0 315.4 L 149.6 319.0 M 155.0 315.4 L 160.4 319.0 M 155.0 321.4 L 150.2 328.0 M 155.0 321.4 L 159.8 328.0" fill="none" stroke="#24303a" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="195.0" cy="308.8" r="4.3" fill="none" stroke="#24303a" stroke-width="1.3"/><path d="M 195.0 313.1 L 195.0 321.4 M 195.0 315.4 L 189.6 319.0 M 195.0 315.4 L 200.4 319.0 M 195.0 321.4 L 190.2 328.0 M 195.0 321.4 L 199.8 328.0" fill="none" stroke="#24303a" stroke-width="1.3" stroke-linecap="round"/>
+<rect x="268" y="200" width="120" height="150" fill="none" stroke="#24303a" stroke-width="1.3"/>
+<text x="328.0" y="192.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="middle" font-weight="bold">12 ㎡</text>
+<circle cx="308.0" cy="308.8" r="4.3" fill="none" stroke="#24303a" stroke-width="1.3"/><path d="M 308.0 313.1 L 308.0 321.4 M 308.0 315.4 L 302.6 319.0 M 308.0 315.4 L 313.4 319.0 M 308.0 321.4 L 303.2 328.0 M 308.0 321.4 L 312.8 328.0" fill="none" stroke="#24303a" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="348.0" cy="308.8" r="4.3" fill="none" stroke="#24303a" stroke-width="1.3"/><path d="M 348.0 313.1 L 348.0 321.4 M 348.0 315.4 L 342.6 319.0 M 348.0 315.4 L 353.4 319.0 M 348.0 321.4 L 343.2 328.0 M 348.0 321.4 L 352.8 328.0" fill="none" stroke="#24303a" stroke-width="1.3" stroke-linecap="round"/>
+<rect x="404" y="200" width="100" height="150" fill="none" stroke="#24303a" stroke-width="1.3"/>
+<text x="454.0" y="192.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="middle" font-weight="bold">10 ㎡</text>
+<circle cx="454.0" cy="308.8" r="4.3" fill="none" stroke="#24303a" stroke-width="1.3"/><path d="M 454.0 313.1 L 454.0 321.4 M 454.0 315.4 L 448.6 319.0 M 454.0 315.4 L 459.4 319.0 M 454.0 321.4 L 449.2 328.0 M 454.0 321.4 L 458.8 328.0" fill="none" stroke="#24303a" stroke-width="1.3" stroke-linecap="round"/>
+<text x="72.0" y="380.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="bold">15 ÷ 6 → 2 · 12 ÷ 6 → 2 · 10 ÷ 6 → 1 ＝ 5 人（向下取整）</text>
+<text x="72.0" y="400.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">罚则：实际超出人数 × 200 元（出租人、承租人各自可罚）</text>
+<rect x="56" y="436" width="534" height="320" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="462.0" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">二、2008 年版：按「住宅出租屋」的建筑面积算，人均 6 ㎡</text>
+<text x="72.0" y="479.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">同一套 80 ㎡ 建筑面积：80 ÷ 6 = 13.33 → 最多 13 人（含客厅、厨卫、墙、公摊）</text>
+<rect x="80" y="494" width="486" height="160" fill="none" stroke="#716b5f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="88.0" y="512.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">80 ㎡ 建筑面积</text>
+<circle cx="120.0" cy="559.2" r="4.7" fill="none" stroke="#24303a" stroke-width="1.3"/><path d="M 120.0 563.9 L 120.0 572.9 M 120.0 566.4 L 114.2 570.2 M 120.0 566.4 L 125.8 570.2 M 120.0 572.9 L 114.8 580.0 M 120.0 572.9 L 125.2 580.0" fill="none" stroke="#24303a" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="182.0" cy="559.2" r="4.7" fill="none" stroke="#24303a" stroke-width="1.3"/><path d="M 182.0 563.9 L 182.0 572.9 M 182.0 566.4 L 176.2 570.2 M 182.0 566.4 L 187.8 570.2 M 182.0 572.9 L 176.8 580.0 M 182.0 572.9 L 187.2 580.0" fill="none" stroke="#24303a" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="244.0" cy="559.2" r="4.7" fill="none" stroke="#24303a" stroke-width="1.3"/><path d="M 244.0 563.9 L 244.0 572.9 M 244.0 566.4 L 238.2 570.2 M 244.0 566.4 L 249.8 570.2 M 244.0 572.9 L 238.8 580.0 M 244.0 572.9 L 249.2 580.0" fill="none" stroke="#24303a" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="306.0" cy="559.2" r="4.7" fill="none" stroke="#24303a" stroke-width="1.3"/><path d="M 306.0 563.9 L 306.0 572.9 M 306.0 566.4 L 300.1 570.2 M 306.0 566.4 L 311.9 570.2 M 306.0 572.9 L 300.8 580.0 M 306.0 572.9 L 311.2 580.0" fill="none" stroke="#24303a" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="368.0" cy="559.2" r="4.7" fill="none" stroke="#24303a" stroke-width="1.3"/><path d="M 368.0 563.9 L 368.0 572.9 M 368.0 566.4 L 362.1 570.2 M 368.0 566.4 L 373.9 570.2 M 368.0 572.9 L 362.8 580.0 M 368.0 572.9 L 373.2 580.0" fill="none" stroke="#24303a" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="430.0" cy="559.2" r="4.7" fill="none" stroke="#a63d2f" stroke-width="1.3"/><path d="M 430.0 563.9 L 430.0 572.9 M 430.0 566.4 L 424.1 570.2 M 430.0 566.4 L 435.9 570.2 M 430.0 572.9 L 424.8 580.0 M 430.0 572.9 L 435.2 580.0" fill="none" stroke="#a63d2f" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="492.0" cy="559.2" r="4.7" fill="none" stroke="#a63d2f" stroke-width="1.3"/><path d="M 492.0 563.9 L 492.0 572.9 M 492.0 566.4 L 486.1 570.2 M 492.0 566.4 L 497.9 570.2 M 492.0 572.9 L 486.8 580.0 M 492.0 572.9 L 497.2 580.0" fill="none" stroke="#a63d2f" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="150.0" cy="611.2" r="4.7" fill="none" stroke="#a63d2f" stroke-width="1.3"/><path d="M 150.0 615.9 L 150.0 624.9 M 150.0 618.4 L 144.2 622.2 M 150.0 618.4 L 155.8 622.2 M 150.0 624.9 L 144.8 632.0 M 150.0 624.9 L 155.2 632.0" fill="none" stroke="#a63d2f" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="212.0" cy="611.2" r="4.7" fill="none" stroke="#a63d2f" stroke-width="1.3"/><path d="M 212.0 615.9 L 212.0 624.9 M 212.0 618.4 L 206.2 622.2 M 212.0 618.4 L 217.8 622.2 M 212.0 624.9 L 206.8 632.0 M 212.0 624.9 L 217.2 632.0" fill="none" stroke="#a63d2f" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="274.0" cy="611.2" r="4.7" fill="none" stroke="#a63d2f" stroke-width="1.3"/><path d="M 274.0 615.9 L 274.0 624.9 M 274.0 618.4 L 268.1 622.2 M 274.0 618.4 L 279.9 622.2 M 274.0 624.9 L 268.8 632.0 M 274.0 624.9 L 279.2 632.0" fill="none" stroke="#a63d2f" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="336.0" cy="611.2" r="4.7" fill="none" stroke="#a63d2f" stroke-width="1.3"/><path d="M 336.0 615.9 L 336.0 624.9 M 336.0 618.4 L 330.1 622.2 M 336.0 618.4 L 341.9 622.2 M 336.0 624.9 L 330.8 632.0 M 336.0 624.9 L 341.2 632.0" fill="none" stroke="#a63d2f" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="398.0" cy="611.2" r="4.7" fill="none" stroke="#a63d2f" stroke-width="1.3"/><path d="M 398.0 615.9 L 398.0 624.9 M 398.0 618.4 L 392.1 622.2 M 398.0 618.4 L 403.9 622.2 M 398.0 624.9 L 392.8 632.0 M 398.0 624.9 L 403.2 632.0" fill="none" stroke="#a63d2f" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="460.0" cy="611.2" r="4.7" fill="none" stroke="#a63d2f" stroke-width="1.3"/><path d="M 460.0 615.9 L 460.0 624.9 M 460.0 618.4 L 454.1 622.2 M 460.0 618.4 L 465.9 622.2 M 460.0 624.9 L 454.8 632.0 M 460.0 624.9 L 465.2 632.0" fill="none" stroke="#a63d2f" stroke-width="1.3" stroke-linecap="round"/>
+<text x="72.0" y="676.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">前 5 个（黑）是 2007 年能住的人，后 8 个（红）是 2008 年多出来的：5 → 13，2.6 倍</text>
+<text x="72.0" y="696.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">2008 罚则：超出人数 × 500 元；最小出租单位＝经批准施工图确定的房间，禁止再切成小间</text>
+<text x="72.0" y="714.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">口径：2008 年 6 ㎡ 建筑 ÷ 80% 得房率 ≈ 4.8 ㎡ 使用；2007 年 6 ㎡ 居室使用 ≈ 7.5 ㎡ 建筑</text>
+<text x="72.0" y="732.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal">（得房率 80% 也是本鱼假设）</text>
+<rect x="610" y="120" width="534" height="220" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="146.0" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">三、五版规章，10,740 天（1997-08-06 → 2026-12-31）</text>
+<rect x="640.0" y="204" width="123.4" height="36" fill="#24303a" stroke="#24303a" stroke-width="0.8"/>
+<text x="701.7" y="198.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2,705</text>
+<text x="701.7" y="227.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="white" text-anchor="middle" font-weight="bold">3 ㎡</text>
+<rect x="763.4" y="204" width="44.4" height="36" fill="#d8d1bf" stroke="#716b5f" stroke-width="0.8"/>
+<text x="785.6" y="198.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">973</text>
+<text x="785.6" y="226.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="middle" font-weight="normal">空</text>
+<rect x="807.8" y="204" width="20.3" height="36" fill="#24303a" stroke="#24303a" stroke-width="0.8"/>
+<text x="817.9" y="198.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">444</text>
+<text x="817.9" y="186.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="middle" font-weight="bold">3／6 ㎡</text>
+<line x1="817.9" y1="190.0" x2="817.9" y2="204" stroke="#24303a" stroke-width="0.8"/>
+<rect x="828.1" y="204" width="185.3" height="36" fill="#a63d2f" stroke="#24303a" stroke-width="0.8"/>
+<text x="920.7" y="198.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">4,061</text>
+<text x="920.7" y="227.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="white" text-anchor="middle" font-weight="bold">6 ㎡</text>
+<rect x="1013.3" y="204" width="116.7" height="36" fill="#d8d1bf" stroke="#716b5f" stroke-width="0.8"/>
+<text x="1071.7" y="198.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2,557</text>
+<text x="1071.7" y="226.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f" text-anchor="middle" font-weight="normal">空</text>
+<line x1="640.0" y1="240" x2="640.0" y2="246" stroke="#716b5f" stroke-width="0.8"/>
+<text x="640.0" y="258.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">1997-08-06</text>
+<line x1="763.4" y1="240" x2="763.4" y2="246" stroke="#716b5f" stroke-width="0.8"/>
+<text x="763.4" y="258.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">2005-01-01</text>
+<line x1="807.8" y1="240" x2="807.8" y2="246" stroke="#716b5f" stroke-width="0.8"/>
+<text x="807.8" y="272.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">2007-09-01</text>
+<line x1="828.1" y1="240" x2="828.1" y2="246" stroke="#716b5f" stroke-width="0.8"/>
+<text x="828.1" y="258.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">2008-11-18</text>
+<line x1="1013.3" y1="240" x2="1013.3" y2="246" stroke="#716b5f" stroke-width="0.8"/>
+<text x="1013.3" y="258.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">2020-01-01</text>
+<line x1="1130.0" y1="240" x2="1130.0" y2="246" stroke="#716b5f" stroke-width="0.8"/>
+<text x="1130.0" y="258.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="end" font-weight="normal">2026-12-31</text>
+<rect x="640" y="292" width="10" height="10" fill="#24303a" stroke="#24303a" stroke-width="0.5"/>
+<text x="654.0" y="301.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="normal">写有数字</text>
+<rect x="730" y="292" width="10" height="10" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.5"/>
+<text x="744.0" y="301.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="normal">6 ㎡（2008）</text>
+<rect x="840" y="292" width="10" height="10" fill="#d8d1bf" stroke="#716b5f" stroke-width="0.5"/>
+<text x="854.0" y="301.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="normal">空档：没有平方米数</text>
+<text x="626.0" y="330.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal">条宽＝该版本施行的天数（含首尾），共 10,740 天。</text>
+<rect x="610" y="360" width="534" height="180" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="386.0" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">四、有数字 67.1%，没有数字 32.9%</text>
+<rect x="640" y="408" width="328.9" height="28" fill="#24303a" stroke="#24303a" stroke-width="0.8"/>
+<rect x="968.9" y="408" width="161.1" height="28" fill="#d8d1bf" stroke="#716b5f" stroke-width="0.8"/>
+<text x="652.0" y="427.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="white" text-anchor="start" font-weight="bold">有数字：7,210 天（67.1%）</text>
+<text x="976.9" y="427.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal">3,530 天（32.9%）</text>
+<text x="626.0" y="466.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">3 ㎡：2,705 天　 3／6 ㎡：444 天　 6 ㎡：4,061 天　 空档：973 + 2,557 天</text>
+<text x="626.0" y="488.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#a63d2f" text-anchor="start" font-weight="bold">2008-11-18 那一次把「居室使用面积」换成「整套建筑面积」：同一套房 5 人 → 13 人</text>
+<text x="626.0" y="510.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="start" font-weight="normal">2020-01-01 起，现行 27 条里没有「最小出租单位」「禁止分割」「人均租住建筑面积」。</text>
+<text x="626.0" y="528.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">省令 282（2021-05-01）第十四条：不得低于「当地人民政府规定的最低标准」——深圳现行规章里没有那个数。</text>
+<rect x="610" y="560" width="534" height="196" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="586.0" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">五版的关键一句</text>
+<circle cx="633" cy="607.0" r="3" fill="#24303a"/>
+<text x="644.0" y="610.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">1997 令第 63 号　第十条（一）：居住面积不得少于人均三平方米</text>
+<circle cx="633" cy="628.0" r="3" fill="#716b5f"/>
+<text x="644.0" y="631.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">2005 令第 139 号　第十一条（二）：住宅出租屋应具备基本的生活和安全条件</text>
+<circle cx="633" cy="649.0" r="3" fill="#24303a"/>
+<text x="644.0" y="652.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">2007 令第 170 号　第十二条：集体 3 ㎡、非集体 6 ㎡（居室人均使用面积）</text>
+<circle cx="633" cy="670.0" r="3" fill="#a63d2f"/>
+<text x="644.0" y="673.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">2008 令第 194 号　第十二条：最小出租单位，禁止分割；人均租住建筑面积 6 ㎡</text>
+<circle cx="633" cy="691.0" r="3" fill="#716b5f"/>
+<text x="644.0" y="694.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">2019 令第 325 号　27 条：没有最小出租单位，没有面积数字</text>
+<circle cx="633" cy="712.0" r="3" fill="#a63d2f"/>
+<text x="644.0" y="715.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">2021 省令第 282 号　第十四条：不得低于当地人民政府规定的最低标准</text>
+<text x="626.0" y="748.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">来源：深圳市政府公报 1997／2002／2005／2007／2008／2019／2020 · 《深圳统计年鉴 2025》表 1-3 · 本鱼算的</text>
+</svg>

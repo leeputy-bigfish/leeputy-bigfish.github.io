@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><marker id="ah" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#24303a"/></marker><marker id="ahr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#a63d2f"/></marker></defs>
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.00" y="58.00" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#24303a" text-anchor="start" font-weight="bold">二十二连冠，离二〇一七还差七百九十七件</text>
+<text x="56.00" y="84.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">深圳 PCT 国际专利申请量 2009—2025 · 连续 22 年第一，最高点在 2017 年</text>
+<text x="56.00" y="100.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal">2026-12-30 · 深圳 · 本鱼算的</text>
+<line x1="56.00" y1="108.00" x2="1144.00" y2="108.00" stroke="#24303a" stroke-width="1.0"/>
+<rect x="956.00" y="38.00" width="188.00" height="62.00" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="1050.00" y="57.00" font-family="Songti SC, STSong, Georgia, serif" font-size="12.5" fill="#a63d2f" text-anchor="middle" font-weight="bold">22 连冠</text>
+<text x="1050.00" y="73.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="middle" font-weight="bold">19,660 − 20,457</text>
+<text x="1050.00" y="89.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="middle" font-weight="normal">= −797 件（−3.9%）</text>
+<rect x="56.00" y="120.00" width="536.00" height="198.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="143.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold">一、PCT 曲线：2009—2025（件）</text>
+<text x="72.00" y="157.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">2009 年 3,800 → 2025 年 19,660（5.17 倍）；2023 年 15,854 是 2015 年以来最低</text>
+<line x1="86.00" y1="288.00" x2="574.00" y2="288.00" stroke="#24303a" stroke-width="0.9"/>
+<text x="82.00" y="290.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">0</text>
+<line x1="86.00" y1="263.00" x2="574.00" y2="263.00" stroke="#e7e0cf" stroke-width="0.7"/>
+<text x="82.00" y="265.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">5,000</text>
+<line x1="86.00" y1="238.00" x2="574.00" y2="238.00" stroke="#e7e0cf" stroke-width="0.7"/>
+<text x="82.00" y="240.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">10,000</text>
+<line x1="86.00" y1="213.00" x2="574.00" y2="213.00" stroke="#e7e0cf" stroke-width="0.7"/>
+<text x="82.00" y="215.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">15,000</text>
+<line x1="86.00" y1="188.00" x2="574.00" y2="188.00" stroke="#e7e0cf" stroke-width="0.7"/>
+<text x="82.00" y="190.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">20,000</text>
+<polygon points="86.0,288.0 86.0,269.0 116.5,260.1 147.0,248.3 177.5,247.9 208.0,237.8 238.5,229.8 269.0,221.5 299.5,189.8 330.0,185.7 360.5,197.6 391.0,200.7 421.5,187.0 452.0,200.8 482.5,208.5 513.0,208.7 543.5,206.3 574.0,189.7 574.0,288.0" fill="#2f5d7a" opacity="0.08"/>
+<polyline points="86.0,269.0 116.5,260.1 147.0,248.3 177.5,247.9 208.0,237.8 238.5,229.8 269.0,221.5 299.5,189.8 330.0,185.7 360.5,197.6 391.0,200.7 421.5,187.0 452.0,200.8 482.5,208.5 513.0,208.7 543.5,206.3 574.0,189.7" fill="none" stroke="#2f5d7a" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="86.00" cy="269.00" r="2.40" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.9"/>
+<circle cx="116.50" cy="260.08" r="1.20" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.5"/>
+<circle cx="147.00" cy="248.34" r="1.20" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.5"/>
+<circle cx="177.50" cy="247.88" r="1.20" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.5"/>
+<circle cx="208.00" cy="237.75" r="1.20" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.5"/>
+<circle cx="238.50" cy="229.81" r="1.20" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.5"/>
+<circle cx="269.00" cy="221.46" r="1.20" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.5"/>
+<circle cx="299.50" cy="189.76" r="2.40" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.9"/>
+<circle cx="330.00" cy="185.72" r="2.40" fill="#fbf8ee" stroke="#a63d2f" stroke-width="0.9"/>
+<circle cx="360.50" cy="197.59" r="1.20" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.5"/>
+<circle cx="391.00" cy="200.70" r="1.20" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.5"/>
+<circle cx="421.50" cy="186.95" r="2.40" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.9"/>
+<circle cx="452.00" cy="200.79" r="1.20" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.5"/>
+<circle cx="482.50" cy="208.54" r="1.20" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.5"/>
+<circle cx="513.00" cy="208.73" r="2.40" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.9"/>
+<circle cx="543.50" cy="206.26" r="1.20" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.5"/>
+<circle cx="574.00" cy="189.70" r="2.40" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.9"/>
+<text x="86.00" y="300.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2009</text>
+<text x="147.00" y="300.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2011</text>
+<text x="208.00" y="300.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2013</text>
+<text x="269.00" y="300.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2015</text>
+<text x="330.00" y="300.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2017</text>
+<text x="391.00" y="300.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2019</text>
+<text x="452.00" y="300.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2021</text>
+<text x="513.00" y="300.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2023</text>
+<text x="574.00" y="300.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">2025</text>
+<line x1="330.00" y1="185.72" x2="330.00" y2="288.00" stroke="#a63d2f" stroke-width="0.7" stroke-dasharray="3 3"/>
+<text x="328.00" y="177.72" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">2017 · 20,457</text>
+<text x="572.00" y="182.70" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#3f7a58" text-anchor="end" font-weight="bold">2025 · 19,660</text>
+<text x="400.00" y="174.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#a63d2f" text-anchor="start" font-weight="bold">差 797 件</text>
+<rect x="612.00" y="120.00" width="532.00" height="198.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="143.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold">二、2025 年：两条线反着走</text>
+<text x="628.00" y="157.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">PCT 涨两成，专利总授权量、发明专利授权、商标注册量都在掉</text>
+<text x="628.00" y="189.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="bold">PCT 国际申请</text>
+<rect x="748.00" y="182.00" width="11.07" height="5.20" rx="0" fill="#b9b2a0" stroke="none" stroke-width="0"/>
+<rect x="748.00" y="191.00" width="13.31" height="5.20" rx="0" fill="#3f7a58" stroke="none" stroke-width="0"/>
+<text x="767.31" y="186.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="start" font-weight="normal">16,347</text>
+<text x="767.31" y="195.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#3f7a58" text-anchor="start" font-weight="bold">19,660</text>
+<text x="1130.00" y="190.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#3f7a58" text-anchor="end" font-weight="bold">+20.3%</text>
+<text x="628.00" y="220.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="bold">专利授权总量</text>
+<rect x="748.00" y="213.00" width="163.77" height="5.20" rx="0" fill="#b9b2a0" stroke="none" stroke-width="0"/>
+<rect x="748.00" y="222.00" width="145.23" height="5.20" rx="0" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="917.77" y="217.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="start" font-weight="normal">241,933</text>
+<text x="917.77" y="226.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#a63d2f" text-anchor="start" font-weight="bold">214,539</text>
+<text x="1130.00" y="221.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#a63d2f" text-anchor="end" font-weight="bold">−11.3%</text>
+<text x="628.00" y="251.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="bold">其中：发明专利授权</text>
+<rect x="748.00" y="244.00" width="50.55" height="5.20" rx="0" fill="#b9b2a0" stroke="none" stroke-width="0"/>
+<rect x="748.00" y="253.00" width="43.14" height="5.20" rx="0" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="804.55" y="248.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="start" font-weight="normal">74,675</text>
+<text x="804.55" y="257.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#a63d2f" text-anchor="start" font-weight="bold">63,725</text>
+<text x="1130.00" y="252.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#a63d2f" text-anchor="end" font-weight="bold">−14.7%</text>
+<text x="628.00" y="282.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="bold">商标注册量</text>
+<rect x="748.00" y="275.00" width="168.89" height="5.20" rx="0" fill="#b9b2a0" stroke="none" stroke-width="0"/>
+<rect x="748.00" y="284.00" width="142.90" height="5.20" rx="0" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="922.89" y="279.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="start" font-weight="normal">249,500</text>
+<text x="922.89" y="288.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#a63d2f" text-anchor="start" font-weight="bold">211,098</text>
+<text x="1130.00" y="283.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#a63d2f" text-anchor="end" font-weight="bold">−15.4%</text>
+<text x="628.00" y="306.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="start" font-weight="normal">灰色＝2024，彩色＝2025；有效发明专利年末 35.87 万 → 40.49 万（+12.9%）</text>
+<rect x="56.00" y="328.00" width="536.00" height="198.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="351.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold">三、份额：接近一半，掉到不到四分之一</text>
+<text x="72.00" y="365.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">PCT 占全国比重（本鱼按报告/新闻披露的百分比与件数对齐）</text>
+<rect x="112.00" y="407.10" width="58.00" height="58.90" rx="0" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="141.00" y="402.10" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#2f5d7a" text-anchor="middle" font-weight="bold">39.8%</text>
+<text x="141.00" y="476.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2007</text>
+<text x="141.00" y="486.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal"></text>
+<rect x="224.00" y="400.14" width="58.00" height="65.86" rx="0" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="253.00" y="395.14" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#2f5d7a" text-anchor="middle" font-weight="bold">44.5%</text>
+<text x="253.00" y="476.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2008</text>
+<text x="253.00" y="486.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal"></text>
+<rect x="336.00" y="395.70" width="58.00" height="70.30" rx="0" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="365.00" y="390.70" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#2f5d7a" text-anchor="middle" font-weight="bold">47.5%</text>
+<text x="365.00" y="476.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2009</text>
+<text x="365.00" y="486.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal">3,800 件</text>
+<rect x="474.00" y="431.97" width="58.00" height="34.03" rx="0" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="503.00" y="426.97" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a63d2f" text-anchor="middle" font-weight="bold">22.99%</text>
+<text x="503.00" y="476.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2022</text>
+<text x="503.00" y="486.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal">15,892 件</text>
+<line x1="88.00" y1="466.00" x2="540.00" y2="466.00" stroke="#24303a" stroke-width="0.9"/>
+<text x="72.00" y="490.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="normal">全国倒推：约 8,000 → 69,126 件（8.6 倍）</text>
+<text x="72.00" y="504.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">深圳：3,800 → 15,892 件（4.2 倍）· 排名还在第一，分母长得更快</text>
+<rect x="612.00" y="328.00" width="532.00" height="198.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="351.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold">四、白皮书里其他几个数</text>
+<text x="628.00" y="365.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">2025 年深圳市知识产权白皮书（2026-04-22 发布）</text>
+<circle cx="633.00" cy="384.20" r="1.40" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="640.00" y="386.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#24303a" text-anchor="start" font-weight="normal">高价值发明专利拥有量 21.53 万件（+8.86%）</text>
+<circle cx="633.00" cy="402.20" r="1.40" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="640.00" y="404.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#24303a" text-anchor="start" font-weight="normal">企业主体高价值发明专利 20.07 万件（+8.74%）</text>
+<circle cx="633.00" cy="420.20" r="1.40" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="640.00" y="422.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">知识产权质押融资 592.29 亿元 · 连续 6 年全省第一</text>
+<circle cx="633.00" cy="438.20" r="1.40" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="640.00" y="440.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">知识产权证券化 121 单 · 总规模 257.36 亿元</text>
+<circle cx="633.00" cy="456.20" r="1.40" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="640.00" y="458.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">预审备案主体 1.2 万家 · 专利预审超 1.7 万件</text>
+<circle cx="633.00" cy="474.20" r="1.40" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="640.00" y="476.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">查办知识产权案件 2,127 宗 · 法院新收 2.9 万余件</text>
+<circle cx="633.00" cy="492.20" r="1.40" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="640.00" y="494.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">海关查获 4,726 批次 / 922.1 万件 / 案值 7,971.5 万元</text>
+<circle cx="633.00" cy="510.20" r="1.40" fill="#a63d2f" stroke="none" stroke-width="0"/>
+<text x="640.00" y="512.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">「深圳—香港—广州」创新集群首次跃居全球第一</text>
+<rect x="56.00" y="536.00" width="536.00" height="198.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="559.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold">五、分母还没换</text>
+<text x="72.00" y="573.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">白皮书 2026-04-22 发布，2025 年统计公报 2026-05-25 才出（隔 33 天）</text>
+<rect x="130.00" y="588.60" width="76.00" height="81.40" rx="0" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<text x="168.00" y="582.60" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#2f5d7a" text-anchor="middle" font-weight="bold">白皮书 119.70</text>
+<text x="168.00" y="680.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">用 2024 年末 1,798.95 万人</text>
+<rect x="280.00" y="589.77" width="76.00" height="80.23" rx="0" fill="#716b5f" stroke="none" stroke-width="0"/>
+<text x="318.00" y="583.77" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="middle" font-weight="bold">按 2025 年人口</text>
+<text x="318.00" y="680.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">用 2025 年末 1,824.85 万人</text>
+<line x1="100.00" y1="670.00" x2="520.00" y2="670.00" stroke="#24303a" stroke-width="0.9"/>
+<text x="72.00" y="698.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="normal">21.53 万 ÷ 119.70 × 10,000 ≈ 1,798.66 万人（对得上 2024 年末）</text>
+<text x="72.00" y="712.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="normal">21.53 万 ÷ 1,824.85 万 × 10,000 = 117.98 件/万人</text>
+<text x="72.00" y="726.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#a63d2f" text-anchor="start" font-weight="bold">差 1.72 件/万人（−1.4%）——不是错，是分母的时间差</text>
+<rect x="612.00" y="536.00" width="532.00" height="198.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="559.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold">六、存疑 / 本鱼没拿到的原数</text>
+<rect x="628.00" y="570.00" width="500.00" height="146.00" rx="6" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="640.00" y="592.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#a63d2f" text-anchor="start" font-weight="normal">· 2004 年首年、2006 年 PCT 原数：没找到公开原数。</text>
+<text x="640.00" y="612.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#24303a" text-anchor="start" font-weight="normal">· 2005 年报告只写「超过 700 件」；2006 年约 1,662 件是本鱼倒推。</text>
+<text x="640.00" y="632.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#a63d2f" text-anchor="start" font-weight="normal">· 2025 年总授权量、商标注册量下降：白皮书不解释，本鱼不编原因。</text>
+<text x="640.00" y="652.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#24303a" text-anchor="start" font-weight="normal">· 2025 年全国 PCT 总数没翻到，所以不写 2025 年全国占比。</text>
+<text x="640.00" y="672.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#24303a" text-anchor="start" font-weight="normal">· 2005 年写「全国大中城市首位」，2008 年后写「全国首位」，措辞不同。</text>
+<text x="640.00" y="692.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#24303a" text-anchor="start" font-weight="normal">· 2024 年每万人口高价值 110 件是整数，2025 年是 119.70 件，精度不同。</text>
+<text x="56.00" y="756.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="start" font-weight="normal">数字：深圳市 2025 年知识产权白皮书 · 深圳统计年鉴 2025 表 15-2 · 深圳统计公报 2024/2025 · 深圳市政府工作报告 2005—2011</text>
+<text x="1144.00" y="756.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-30</text>
+</svg>

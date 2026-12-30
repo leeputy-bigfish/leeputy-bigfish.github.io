@@ -1,0 +1,264 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><marker id="ah" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#24303a"/></marker><marker id="ahr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#a63d2f"/></marker></defs>
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0"/>
+<rect x="24.00" y="24.00" width="1152.00" height="752.00" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.00" y="56.00" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#24303a" text-anchor="start" font-weight="bold">放号率那一栏，五十六个月写 100%，一个月写 166%</text>
+<text x="56.00" y="82.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">深圳市卫健委《公立医院预约挂号工作简报》2020.11—2026.11 · 73 期 · 57 个月有门诊量</text>
+<text x="56.00" y="98.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal">2026-12-30 · 深圳 · 本鱼算的</text>
+<line x1="56.00" y1="108.00" x2="1144.00" y2="108.00" stroke="#24303a" stroke-width="0.8"/>
+<rect x="944.00" y="38.00" width="200.00" height="62.00" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="1044.00" y="57.00" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#a63d2f" text-anchor="middle" font-weight="bold">5 6 个 100%</text>
+<text x="1044.00" y="74.00" font-family="Songti SC, STSong, Georgia, serif" font-size="10.5" fill="#24303a" text-anchor="middle" font-weight="bold">+  1 个 166%</text>
+<text x="1044.00" y="89.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="middle" font-weight="normal">57 期有门诊量</text>
+<g fill="none" stroke="#2f5d7a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M770,78 C782,58 818,52 846,58 C876,64 888,78 884,88 C878,100 842,102 812,97 C790,93 774,88 770,78 Z"/>
+<path d="M880,82 C895,78 906,68 914,60 C912,72 910,84 902,94 C896,90 889,86 880,84"/>
+<path d="M846,58 C844,48 852,42 862,44"/>
+<path d="M856,40 C854,32 860,28 866,30 M862,44 C868,36 876,34 880,38 M842,44 C838,34 830,32 826,36"/>
+<circle cx="794" cy="74" r="2.2" fill="#2f5d7a"/>
+<path d="M808,88 C820,92 838,93 852,90"/>
+</g>
+<text x="842.00" y="106.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="middle" font-weight="normal">一条鱼在看 73 期月报</text>
+<rect x="56.00" y="120.00" width="536.00" height="198.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="143.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold">一、57 个月里，56 次写 100%</text>
+<text x="72.00" y="157.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">表头公式：放号率＝放号量÷门诊量×100%。实算 160.73%—252.17%，表里却大多写 100%</text>
+<line x1="90.00" y1="272.00" x2="556.00" y2="272.00" stroke="#24303a" stroke-width="0.9"/>
+<line x1="90.00" y1="268.00" x2="90.00" y2="276.00" stroke="#24303a" stroke-width="0.8"/>
+<text x="90.00" y="286.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">100%</text>
+<line x1="235.62" y1="268.00" x2="235.62" y2="276.00" stroke="#24303a" stroke-width="0.8"/>
+<text x="235.62" y="286.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">150%</text>
+<line x1="381.25" y1="268.00" x2="381.25" y2="276.00" stroke="#24303a" stroke-width="0.8"/>
+<text x="381.25" y="286.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">200%</text>
+<line x1="526.88" y1="268.00" x2="526.88" y2="276.00" stroke="#24303a" stroke-width="0.8"/>
+<text x="526.88" y="286.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal">250%</text>
+<line x1="90.00" y1="176.00" x2="90.00" y2="272.00" stroke="#a63d2f" stroke-width="1.0" stroke-dasharray="3 3"/>
+<text x="94.00" y="170.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#a63d2f" text-anchor="start" font-weight="bold">表里写 100%</text>
+<circle cx="273.57" cy="223.77" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="525.54" cy="219.62" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="348.63" cy="231.62" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="292.27" cy="217.74" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="328.94" cy="228.86" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="359.58" cy="224.78" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="415.97" cy="217.39" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="355.42" cy="228.18" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="374.52" cy="216.90" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="382.85" cy="226.41" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="533.20" cy="217.68" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="434.49" cy="218.18" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="399.42" cy="226.19" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="381.28" cy="235.84" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="388.65" cy="218.97" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="378.69" cy="221.36" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="333.11" cy="231.06" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="406.09" cy="238.75" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="411.71" cy="229.85" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="388.94" cy="225.52" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="381.37" cy="239.43" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="343.71" cy="217.12" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="355.50" cy="236.60" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="478.00" cy="222.95" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="370.27" cy="219.46" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="398.38" cy="218.83" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="391.56" cy="223.40" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="365.41" cy="235.59" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="378.98" cy="220.34" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="399.66" cy="229.96" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="444.57" cy="231.33" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="418.88" cy="224.94" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="357.89" cy="229.15" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="367.59" cy="217.51" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="385.09" cy="217.43" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="415.38" cy="220.94" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="370.30" cy="232.33" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="374.46" cy="226.26" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="349.24" cy="223.54" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="366.25" cy="230.05" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="368.70" cy="226.88" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="345.78" cy="223.19" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="357.54" cy="235.07" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="342.63" cy="232.78" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="320.87" cy="221.86" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="311.70" cy="229.79" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="317.61" cy="228.60" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="378.75" cy="237.00" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="312.25" cy="233.51" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="285.63" cy="222.91" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="266.88" cy="239.52" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="273.14" cy="218.83" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="282.92" cy="226.03" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="268.71" cy="234.17" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="286.62" cy="219.65" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<circle cx="268.59" cy="227.74" r="1.60" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.4"/>
+<line x1="281.21" y1="184.00" x2="281.21" y2="272.00" stroke="#a63d2f" stroke-width="0.8" stroke-dasharray="2 2"/>
+<circle cx="281.21" cy="228.00" r="3.20" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.8"/>
+<text x="287.21" y="222.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#a63d2f" text-anchor="start" font-weight="bold">2026-11 实算 165.65%</text>
+<text x="287.21" y="232.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#a63d2f" text-anchor="start" font-weight="normal">表里写 166%，同页正文 100%</text>
+<text x="529.20" y="162.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#2f5d7a" text-anchor="end" font-weight="normal">最高 2023-01 · 252.17%</text>
+<text x="262.88" y="296.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#2f5d7a" text-anchor="start" font-weight="normal">最低 2026-05 · 160.73%</text>
+<text x="72.00" y="296.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="start" font-weight="normal">● 每点 = 一期实算 B/A</text>
+<rect x="612.00" y="120.00" width="532.00" height="198.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="143.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold">二、73 期：6.42 亿个号，约走 3.16 亿</text>
+<text x="628.00" y="157.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">按年合计（万）；蓝＝放号量，红＝预约量；条上为预约率 C/B</text>
+<line x1="680.00" y1="282.00" x2="1110.00" y2="282.00" stroke="#e7e0cf" stroke-width="0.6"/>
+<text x="676.00" y="284.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="end" font-weight="normal">0</text>
+<line x1="680.00" y1="253.84" x2="1110.00" y2="253.84" stroke="#e7e0cf" stroke-width="0.6"/>
+<text x="676.00" y="255.84" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="end" font-weight="normal">4,000</text>
+<line x1="680.00" y1="225.68" x2="1110.00" y2="225.68" stroke="#e7e0cf" stroke-width="0.6"/>
+<text x="676.00" y="227.68" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="end" font-weight="normal">8,000</text>
+<line x1="680.00" y1="197.52" x2="1110.00" y2="197.52" stroke="#e7e0cf" stroke-width="0.6"/>
+<text x="676.00" y="199.52" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="end" font-weight="normal">12,000</text>
+<rect x="713.00" y="-668433.25" width="15.00" height="668715.25" rx="0" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<rect x="732.00" y="-304736.46" width="15.00" height="305018.46" rx="0" fill="#c25b3f" stroke="none" stroke-width="0"/>
+<text x="730.00" y="294.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">2022</text>
+<text x="730.00" y="304.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">45.61%</text>
+<rect x="800.00" y="-753059.56" width="15.00" height="753341.56" rx="0" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<rect x="819.00" y="-342352.41" width="15.00" height="342634.41" rx="0" fill="#c25b3f" stroke="none" stroke-width="0"/>
+<text x="817.00" y="294.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">2023</text>
+<text x="817.00" y="304.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">45.48%</text>
+<rect x="887.00" y="-819639.84" width="15.00" height="819921.84" rx="0" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<rect x="906.00" y="-386757.36" width="15.00" height="387039.36" rx="0" fill="#c25b3f" stroke="none" stroke-width="0"/>
+<text x="904.00" y="294.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">2024</text>
+<text x="904.00" y="304.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">47.20%</text>
+<rect x="974.00" y="-798096.04" width="15.00" height="798378.04" rx="0" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<rect x="993.00" y="-391696.39" width="15.00" height="391978.39" rx="0" fill="#c25b3f" stroke="none" stroke-width="0"/>
+<text x="991.00" y="294.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">2025</text>
+<text x="991.00" y="304.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">49.10%</text>
+<rect x="1061.00" y="-705635.35" width="15.00" height="705917.35" rx="0" fill="#2f5d7a" stroke="none" stroke-width="0"/>
+<rect x="1080.00" y="-378788.83" width="15.00" height="379070.83" rx="0" fill="#c25b3f" stroke="none" stroke-width="0"/>
+<text x="1078.00" y="294.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">2026*</text>
+<text x="1078.00" y="304.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">53.70%</text>
+<text x="1110.00" y="170.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="end" font-weight="normal">* 2026 为 1—11 月；2020 年 11—12 月另 1,334 万 / 取 716 万</text>
+<rect x="56.00" y="318.00" width="536.00" height="188.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="341.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold">三、57 期：放号量是门诊量的 1.91 倍</text>
+<text x="72.00" y="355.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">2021-12 至 2026-11；门诊不含社康、急诊、体检</text>
+<text x="72.00" y="389.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="bold">门诊量</text>
+<rect x="160.00" y="378.00" width="142.63" height="16.00" rx="0" fill="#2f5d7a" stroke="none" stroke-width="0" opacity="0.82"/>
+<text x="308.63" y="389.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">100.00%</text>
+<text x="360.63" y="389.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">2.70 亿</text>
+<text x="72.00" y="425.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="bold">放号量</text>
+<rect x="160.00" y="414.00" width="273.11" height="16.00" rx="0" fill="#2f5d7a" stroke="none" stroke-width="0" opacity="0.82"/>
+<text x="439.11" y="425.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">191.48%</text>
+<text x="491.11" y="425.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">5.17 亿</text>
+<text x="72.00" y="461.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="bold">预约量</text>
+<rect x="160.00" y="450.00" width="133.20" height="16.00" rx="0" fill="#c25b3f" stroke="none" stroke-width="0" opacity="0.75"/>
+<text x="299.20" y="461.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#c25b3f" text-anchor="start" font-weight="bold">93.38%</text>
+<text x="351.20" y="461.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">2.52 亿</text>
+<text x="72.00" y="486.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="normal">预约量 ÷ 放号量 = 48.77%；放号量 ÷ 门诊量 = 1.91；预约量 ÷ 门诊量 = 0.93</text>
+<rect x="612.00" y="318.00" width="532.00" height="198.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="341.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold">四、市属在提前约，区属还是一半</text>
+<text x="628.00" y="355.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">分市属/区属的预约率均值（%）；2023 只含 6—12 月，2026 含 1—11 月</text>
+<line x1="680.00" y1="474.00" x2="1110.00" y2="474.00" stroke="#e7e0cf" stroke-width="0.6"/>
+<text x="676.00" y="476.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">40</text>
+<line x1="680.00" y1="445.43" x2="1110.00" y2="445.43" stroke="#e7e0cf" stroke-width="0.6"/>
+<text x="676.00" y="447.43" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">50</text>
+<line x1="680.00" y1="416.86" x2="1110.00" y2="416.86" stroke="#e7e0cf" stroke-width="0.6"/>
+<text x="676.00" y="418.86" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">60</text>
+<line x1="680.00" y1="388.29" x2="1110.00" y2="388.29" stroke="#e7e0cf" stroke-width="0.6"/>
+<text x="676.00" y="390.29" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">70</text>
+<polyline points="700.0,437.5 808.0,448.2 916.0,430.9 1024.0,400.0" fill="none" stroke="#2f5d7a" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="700.0,463.5 808.0,458.7 916.0,458.9 1024.0,454.9" fill="none" stroke="#c25b3f" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="700.00" cy="437.54" r="2.40" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.0"/>
+<circle cx="700.00" cy="463.46" r="2.40" fill="#fbf8ee" stroke="#c25b3f" stroke-width="1.0"/>
+<text x="700.00" y="430.54" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#2f5d7a" text-anchor="middle" font-weight="bold">52.76</text>
+<text x="700.00" y="474.46" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#c25b3f" text-anchor="middle" font-weight="bold">43.69</text>
+<text x="700.00" y="496.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold">2023</text>
+<circle cx="808.00" cy="448.20" r="2.40" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.0"/>
+<circle cx="808.00" cy="458.74" r="2.40" fill="#fbf8ee" stroke="#c25b3f" stroke-width="1.0"/>
+<text x="808.00" y="441.20" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#2f5d7a" text-anchor="middle" font-weight="bold">49.03</text>
+<text x="808.00" y="469.74" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#c25b3f" text-anchor="middle" font-weight="bold">45.34</text>
+<text x="808.00" y="496.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold">2024</text>
+<circle cx="916.00" cy="430.94" r="2.40" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.0"/>
+<circle cx="916.00" cy="458.89" r="2.40" fill="#fbf8ee" stroke="#c25b3f" stroke-width="1.0"/>
+<text x="916.00" y="423.94" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#2f5d7a" text-anchor="middle" font-weight="bold">55.07</text>
+<text x="916.00" y="469.89" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#c25b3f" text-anchor="middle" font-weight="bold">45.29</text>
+<text x="916.00" y="496.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold">2025</text>
+<circle cx="1024.00" cy="400.03" r="2.40" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.0"/>
+<circle cx="1024.00" cy="454.89" r="2.40" fill="#fbf8ee" stroke="#c25b3f" stroke-width="1.0"/>
+<text x="1024.00" y="393.03" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#2f5d7a" text-anchor="middle" font-weight="bold">65.89</text>
+<text x="1024.00" y="465.89" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#c25b3f" text-anchor="middle" font-weight="bold">46.69</text>
+<text x="1024.00" y="496.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold">2026</text>
+<text x="628.00" y="371.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#2f5d7a" text-anchor="start" font-weight="bold">—● 市属</text>
+<text x="700.00" y="371.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#c25b3f" text-anchor="start" font-weight="bold">●— 区属</text>
+<text x="628.00" y="483.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#24303a" text-anchor="start" font-weight="normal">2026-06：市属 73.59 vs 区属 46.95，差 26.64 点；33 期点名榜首：儿童医院 20 次 / 罗湖妇幼 19 次</text>
+<rect x="56.00" y="516.00" width="536.00" height="188.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="539.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold">五、76 家医院，只算 70—73 家</text>
+<text x="72.00" y="553.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="start" font-weight="normal">实线＝计入统计；虚线＝全市公立医院。2022-09 起「政府办医院」改称「公立医院」</text>
+<line x1="88.00" y1="644.67" x2="552.00" y2="644.67" stroke="#e7e0cf" stroke-width="0.6"/>
+<text x="84.00" y="646.67" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">70</text>
+<line x1="88.00" y1="621.33" x2="552.00" y2="621.33" stroke="#e7e0cf" stroke-width="0.6"/>
+<text x="84.00" y="623.33" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">72</text>
+<line x1="88.00" y1="598.00" x2="552.00" y2="598.00" stroke="#e7e0cf" stroke-width="0.6"/>
+<text x="84.00" y="600.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">74</text>
+<line x1="88.00" y1="574.67" x2="552.00" y2="574.67" stroke="#e7e0cf" stroke-width="0.6"/>
+<text x="84.00" y="576.67" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="end" font-weight="normal">76</text>
+<line x1="108.00" y1="609.67" x2="190.00" y2="609.67" stroke="#716b5f" stroke-width="1.2" stroke-dasharray="3 2"/>
+<line x1="190.00" y1="609.67" x2="190.00" y2="598.00" stroke="#716b5f" stroke-width="1.2" stroke-dasharray="3 2"/>
+<line x1="108.00" y1="609.67" x2="190.00" y2="609.67" stroke="#2f5d7a" stroke-width="1.8"/>
+<line x1="190.00" y1="609.67" x2="190.00" y2="598.00" stroke="#2f5d7a" stroke-width="1.8"/>
+<line x1="190.00" y1="598.00" x2="272.00" y2="598.00" stroke="#716b5f" stroke-width="1.2" stroke-dasharray="3 2"/>
+<line x1="272.00" y1="598.00" x2="272.00" y2="586.33" stroke="#716b5f" stroke-width="1.2" stroke-dasharray="3 2"/>
+<line x1="190.00" y1="598.00" x2="272.00" y2="598.00" stroke="#2f5d7a" stroke-width="1.8"/>
+<line x1="272.00" y1="598.00" x2="272.00" y2="644.67" stroke="#2f5d7a" stroke-width="1.8"/>
+<line x1="272.00" y1="586.33" x2="354.00" y2="586.33" stroke="#716b5f" stroke-width="1.2" stroke-dasharray="3 2"/>
+<line x1="354.00" y1="586.33" x2="354.00" y2="574.67" stroke="#716b5f" stroke-width="1.2" stroke-dasharray="3 2"/>
+<line x1="272.00" y1="644.67" x2="354.00" y2="644.67" stroke="#2f5d7a" stroke-width="1.8"/>
+<line x1="354.00" y1="644.67" x2="354.00" y2="633.00" stroke="#2f5d7a" stroke-width="1.8"/>
+<line x1="354.00" y1="574.67" x2="436.00" y2="574.67" stroke="#716b5f" stroke-width="1.2" stroke-dasharray="3 2"/>
+<line x1="436.00" y1="574.67" x2="436.00" y2="574.67" stroke="#716b5f" stroke-width="1.2" stroke-dasharray="3 2"/>
+<line x1="354.00" y1="633.00" x2="436.00" y2="633.00" stroke="#2f5d7a" stroke-width="1.8"/>
+<line x1="436.00" y1="633.00" x2="436.00" y2="621.33" stroke="#2f5d7a" stroke-width="1.8"/>
+<line x1="436.00" y1="574.67" x2="518.00" y2="574.67" stroke="#716b5f" stroke-width="1.2" stroke-dasharray="3 2"/>
+<line x1="518.00" y1="574.67" x2="518.00" y2="574.67" stroke="#716b5f" stroke-width="1.2" stroke-dasharray="3 2"/>
+<line x1="436.00" y1="621.33" x2="518.00" y2="621.33" stroke="#2f5d7a" stroke-width="1.8"/>
+<line x1="518.00" y1="621.33" x2="518.00" y2="609.67" stroke="#2f5d7a" stroke-width="1.8"/>
+<line x1="108.00" y1="609.67" x2="108.00" y2="668.00" stroke="#716b5f" stroke-width="0"/>
+<line x1="26.00" y1="0.00" x2="26.00" y2="0.00" stroke="none" stroke-width="0.8"/>
+<circle cx="108.00" cy="609.67" r="1.80" fill="#fbf8ee" stroke="#716b5f" stroke-width="0.8"/>
+<circle cx="108.00" cy="609.67" r="2.20" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="108.00" y="688.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="middle" font-weight="normal">2020-11</text>
+<text x="108.00" y="602.67" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#2f5d7a" text-anchor="middle" font-weight="bold">73</text>
+<circle cx="190.00" cy="598.00" r="1.80" fill="#fbf8ee" stroke="#716b5f" stroke-width="0.8"/>
+<circle cx="190.00" cy="598.00" r="2.20" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="190.00" y="688.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="middle" font-weight="normal">2021-05</text>
+<text x="190.00" y="591.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#2f5d7a" text-anchor="middle" font-weight="bold">74</text>
+<circle cx="272.00" cy="586.33" r="1.80" fill="#fbf8ee" stroke="#716b5f" stroke-width="0.8"/>
+<circle cx="272.00" cy="644.67" r="2.20" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="272.00" y="688.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="middle" font-weight="normal">2022-09</text>
+<text x="272.00" y="637.67" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#2f5d7a" text-anchor="middle" font-weight="bold">70</text>
+<text x="272.00" y="580.33" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">75</text>
+<circle cx="354.00" cy="574.67" r="1.80" fill="#fbf8ee" stroke="#716b5f" stroke-width="0.8"/>
+<circle cx="354.00" cy="633.00" r="2.20" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="354.00" y="688.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="middle" font-weight="normal">2025-01</text>
+<text x="354.00" y="626.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#2f5d7a" text-anchor="middle" font-weight="bold">71</text>
+<text x="354.00" y="568.67" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">76</text>
+<circle cx="436.00" cy="574.67" r="1.80" fill="#fbf8ee" stroke="#716b5f" stroke-width="0.8"/>
+<circle cx="436.00" cy="621.33" r="2.20" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="436.00" y="688.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="middle" font-weight="normal">2026-01</text>
+<text x="436.00" y="614.33" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#2f5d7a" text-anchor="middle" font-weight="bold">72</text>
+<text x="436.00" y="568.67" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">76</text>
+<circle cx="518.00" cy="574.67" r="1.80" fill="#fbf8ee" stroke="#716b5f" stroke-width="0.8"/>
+<circle cx="518.00" cy="609.67" r="2.20" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="518.00" y="688.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="middle" font-weight="normal">2026-05</text>
+<text x="518.00" y="602.67" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#2f5d7a" text-anchor="middle" font-weight="bold">73</text>
+<text x="518.00" y="568.67" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">76</text>
+<text x="72.00" y="700.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="start" font-weight="normal">不列入 5 家：福田慢病、宝安慢病、龙岗七院、龙岗慢病、光明护理院；2026-01 福田回，2026-05 龙岗七院回</text>
+<rect x="612.00" y="516.00" width="532.00" height="188.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="539.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#24303a" text-anchor="start" font-weight="bold">六、取数三段</text>
+<text x="628.00" y="553.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">月报备注里的数据来源换了三次；2018 年底 74 家公立医疗卫生机构接入市号源池</text>
+<text x="628.00" y="582.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="start" font-weight="bold">2020-11—2025-08</text>
+<rect x="760.00" y="569.00" width="238.36" height="16.00" rx="0" fill="#2f5d7a" stroke="none" stroke-width="0" opacity="0.82"/>
+<text x="1005.36" y="582.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#24303a" text-anchor="start" font-weight="normal">直报系统 + 预约挂号平台</text>
+<text x="628.00" y="608.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="start" font-weight="bold">2025-09—2026-07</text>
+<rect x="760.00" y="595.00" width="45.21" height="16.00" rx="0" fill="#c25b3f" stroke="none" stroke-width="0" opacity="0.82"/>
+<text x="812.21" y="608.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#24303a" text-anchor="start" font-weight="normal">直报 + 医院报送 / 市号源池</text>
+<text x="628.00" y="634.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="start" font-weight="bold">2026-08—2026-11</text>
+<rect x="760.00" y="621.00" width="16.44" height="16.00" rx="0" fill="#3f7a58" stroke="none" stroke-width="0" opacity="0.82"/>
+<text x="783.44" y="634.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#24303a" text-anchor="start" font-weight="normal">三项均取市号源池</text>
+<text x="628.00" y="662.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="start" font-weight="normal">· 2018 年底 74 家公立医疗卫生机构接入市统一预约号源池（2018 年度法治政府建设报告）</text>
+<text x="628.00" y="676.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="start" font-weight="normal">· 2023 年卫生健康工作要点：优化升级预约挂号号源池，优化号源时段</text>
+<text x="628.00" y="690.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#a63d2f" text-anchor="start" font-weight="normal">· 账上的手印：2022-05 放号同 4 月；2022-09 两个率与表内数不符；2022-10 正文写 9 月</text>
+<text x="628.00" y="702.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#a63d2f" text-anchor="start" font-weight="normal">　2021-03 正文写 2 月；2021-06 放号环比写 +8.47%（实算 −27.63%）</text>
+<rect x="56.00" y="714.00" width="1088.00" height="44.00" rx="6" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="70.00" y="729.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#a63d2f" text-anchor="start" font-weight="normal">存疑：放号率 100% 是达标值还是封顶？（2026-11 同页正文仍写 100%）· 放号量为何约为门诊量 2 倍 · 预约比 110.62% / 108.97% 两月被写成 100%</text>
+<text x="70.00" y="745.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#a63d2f" text-anchor="start" font-weight="normal">· 2021-12 门诊 6,018,110 偏高未解释 · 2022-05 / 2022-09 / 2021-03 / 2021-06 抄错无更正 · 76 家医院全名单未公开</text>
+</svg>

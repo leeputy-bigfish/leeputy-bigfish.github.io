@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><marker id="ah" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#24303a"/></marker></defs>
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0"/>
+<rect x="24.00" y="24.00" width="1152.00" height="752.00" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.00" y="58.00" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#24303a" text-anchor="start" font-weight="bold">超了定额，那个办法没来</text>
+<text x="56.00" y="84.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">《深圳经济特区建筑节能条例》第30条：用电超定额征收附加费，具体办法由市政府另行制定 · 18 个月期限到 2008-05-01</text>
+<text x="56.00" y="100.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal">2026-12-30 · 深圳 · 本鱼算的</text>
+<line x1="56.00" y1="108.00" x2="1144.00" y2="108.00" stroke="#24303a" stroke-width="1.0"/>
+<circle cx="875" cy="68" r="22" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.2"/>
+<circle cx="875" cy="68" r="16" fill="none" stroke="#d8d0bd" stroke-width="0.9"/>
+<line x1="875.00" y1="68.00" x2="886.00" y2="58.00" stroke="#a63d2f" stroke-width="1.3"/>
+<circle cx="875" cy="68" r="2.0" fill="#24303a"/>
+<text x="875.00" y="100.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="middle" font-weight="normal">kWh</text>
+<rect x="918.00" y="38.00" width="210.00" height="58.00" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="1023.00" y="57.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#a63d2f" text-anchor="middle" font-weight="bold">18 个月 = 547 天</text>
+<text x="1023.00" y="72.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="middle" font-weight="normal">2008-05-01 期限</text>
+<text x="1023.00" y="86.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="middle" font-weight="normal">+1,725 天才来试行标准</text>
+<rect x="56.00" y="120.00" width="592.00" height="308.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="143.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">一、把日子排开</text>
+<text x="72.00" y="157.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">第51条：具体办法应当自条例施行之日起十八个月内制定</text>
+<line x1="166.00" y1="176.00" x2="166.00" y2="398.00" stroke="#e7e0cf" stroke-width="2.0"/>
+<circle cx="166" cy="186" r="2.4" fill="#24303a"/>
+<text x="72.00" y="190.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#24303a" text-anchor="start" font-weight="bold">2006-11-01</text>
+<text x="180.00" y="190.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="normal">条例施行；第30条写下「超定额征收用电超额附加费」</text>
+<text x="632.00" y="190.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="end" font-weight="normal">−547 天</text>
+<circle cx="166" cy="216" r="2.4" fill="#3f7a58"/>
+<text x="72.00" y="220.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#3f7a58" text-anchor="start" font-weight="bold">2007-01-12</text>
+<text x="180.00" y="220.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="normal">太阳能集热条件认定暂行办法（72 天，最快）</text>
+<text x="632.00" y="220.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="end" font-weight="normal">−475 天</text>
+<circle cx="166" cy="246" r="2.4" fill="#a63d2f"/>
+<text x="72.00" y="250.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#a63d2f" text-anchor="start" font-weight="bold">2008-05-01</text>
+<text x="180.00" y="250.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="bold">十八个月期限届满</text>
+<text x="632.00" y="250.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="end" font-weight="normal">0</text>
+<circle cx="166" cy="276" r="2.4" fill="#24303a"/>
+<text x="72.00" y="280.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#24303a" text-anchor="start" font-weight="bold">2011-07-29</text>
+<text x="180.00" y="280.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="normal">建筑节能五新评估暂行办法</text>
+<text x="632.00" y="280.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="end" font-weight="normal">+1,184 天</text>
+<circle cx="166" cy="306" r="2.4" fill="#9a7a2f"/>
+<text x="72.00" y="310.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#9a7a2f" text-anchor="start" font-weight="bold">2013-01-20</text>
+<text x="180.00" y="310.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="bold">公共建筑能耗限额标准（试行），只试行 6 个月</text>
+<text x="632.00" y="310.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="end" font-weight="normal">+1,725 天</text>
+<circle cx="166" cy="336" r="2.4" fill="#2f5d7a"/>
+<text x="72.00" y="340.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#2f5d7a" text-anchor="start" font-weight="bold">2017-08-18</text>
+<text x="180.00" y="340.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="normal">取消民用建筑能效测评标识等三项服务事项</text>
+<text x="632.00" y="340.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="end" font-weight="normal">+3,396 天</text>
+<circle cx="166" cy="366" r="2.4" fill="#a63d2f"/>
+<text x="72.00" y="370.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#a63d2f" text-anchor="start" font-weight="bold">2022-07-01</text>
+<text x="180.00" y="370.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="bold">绿色建筑条例施行；建筑节能条例同时废止</text>
+<text x="632.00" y="370.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="end" font-weight="normal">+5,174 天</text>
+<text x="72.00" y="402.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="start" font-weight="normal">2006-11-01 → 2022-07-01：条例活了 5,721 天。本鱼截至 2026-12-30 已过 7,364 天。</text>
+<rect x="660.00" y="120.00" width="484.00" height="308.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="676.00" y="143.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">二、五个「另行制定」，来了几个</text>
+<text x="676.00" y="157.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">按名字到市政府公报全量目录（1,416 期）里找</text>
+<text x="676.00" y="184.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="start" font-weight="bold">第13条</text>
+<text x="730.00" y="184.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="bold">屋顶绿化（鼓励）</text>
+<text x="730.00" y="198.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.7" fill="#716b5f" text-anchor="start" font-weight="normal">1999 已有屋顶美化绿化办法；2009 设计规范</text>
+<text x="676.00" y="220.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#2f5d7a" text-anchor="start" font-weight="bold">第14条</text>
+<text x="730.00" y="220.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="bold">建筑物能效标识</text>
+<text x="730.00" y="234.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.7" fill="#716b5f" text-anchor="start" font-weight="normal">2017-08-18 取消测评标识；2023-11-21 九城试点</text>
+<text x="676.00" y="256.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#3f7a58" text-anchor="start" font-weight="bold">第16条</text>
+<text x="730.00" y="256.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="bold">建筑节能发展专项资金</text>
+<text x="730.00" y="270.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.7" fill="#716b5f" text-anchor="start" font-weight="normal">2012 设立；2018-06 才有管理办法（至 2020 投 2.4 亿）</text>
+<text x="676.00" y="292.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#a63d2f" text-anchor="start" font-weight="bold">第30条</text>
+<text x="730.00" y="292.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="bold">用电定额＋超额附加费</text>
+<text x="730.00" y="306.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.7" fill="#716b5f" text-anchor="start" font-weight="normal">2013-01-20 限额标准试行 6 个月；附加费办法未检到</text>
+<text x="676.00" y="328.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#9a7a2f" text-anchor="start" font-weight="bold">第35条</text>
+<text x="730.00" y="328.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="bold">十二层以上太阳能（鼓励）</text>
+<text x="730.00" y="342.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.7" fill="#716b5f" text-anchor="start" font-weight="normal">2010 方案 2 亿元；2015-05-20 停止受理补助</text>
+<line x1="676.00" y1="356.00" x2="1128.00" y2="356.00" stroke="#e7e0cf" stroke-width="0.8"/>
+<text x="676.00" y="372.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="normal">2006 专访点名 8 个配套办法：公报里按名字找到 4 个</text>
+<text x="676.00" y="386.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#716b5f" text-anchor="start" font-weight="normal">（专项验收、太阳能认定、施工图抽查、五新评估）</text>
+<text x="676.00" y="402.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#a63d2f" text-anchor="start" font-weight="normal">另 4 个同名未检到 ≠ 没做；有的内容并入了专项验收条件</text>
+<rect x="56.00" y="436.00" width="592.00" height="268.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="459.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">三、电表接上了：联网面积与电耗</text>
+<text x="72.00" y="473.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="start" font-weight="normal">柱＝联网面积（万㎡）　蓝字＝单位面积年电耗（度/㎡）　来源：2023 年度监测报告图 4-2</text>
+<rect x="96.00" y="622.76" width="44.00" height="37.24" fill="#8fa6b5" stroke="#8fa6b5" stroke-width="0.6"/>
+<text x="118.00" y="604.76" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="middle" font-weight="normal">2,360</text>
+<text x="118.00" y="614.76" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#2f5d7a" text-anchor="middle" font-weight="bold">115.7</text>
+<text x="118.00" y="675.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="middle" font-weight="normal">2017</text>
+<rect x="172.00" y="622.45" width="44.00" height="37.55" fill="#8fa6b5" stroke="#8fa6b5" stroke-width="0.6"/>
+<text x="194.00" y="604.45" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="middle" font-weight="normal">2,380</text>
+<text x="194.00" y="614.45" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#2f5d7a" text-anchor="middle" font-weight="bold">115.3</text>
+<text x="194.00" y="675.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="middle" font-weight="normal">2018</text>
+<rect x="248.00" y="617.67" width="44.00" height="42.33" fill="#8fa6b5" stroke="#8fa6b5" stroke-width="0.6"/>
+<text x="270.00" y="599.67" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="middle" font-weight="normal">2,683</text>
+<text x="270.00" y="609.67" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#2f5d7a" text-anchor="middle" font-weight="bold">119.9</text>
+<text x="270.00" y="675.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="middle" font-weight="normal">2019</text>
+<rect x="324.00" y="605.47" width="44.00" height="54.53" fill="#8fa6b5" stroke="#8fa6b5" stroke-width="0.6"/>
+<text x="346.00" y="587.47" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="middle" font-weight="normal">3,456</text>
+<text x="346.00" y="597.47" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#2f5d7a" text-anchor="middle" font-weight="bold">106.5</text>
+<text x="346.00" y="675.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="middle" font-weight="normal">2020</text>
+<rect x="400.00" y="575.67" width="44.00" height="84.33" fill="#8fa6b5" stroke="#8fa6b5" stroke-width="0.6"/>
+<text x="422.00" y="557.67" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="middle" font-weight="normal">5,345</text>
+<text x="422.00" y="567.67" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#2f5d7a" text-anchor="middle" font-weight="bold">116.4</text>
+<text x="422.00" y="675.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="middle" font-weight="normal">2021</text>
+<rect x="476.00" y="556.10" width="44.00" height="103.90" fill="#8fa6b5" stroke="#8fa6b5" stroke-width="0.6"/>
+<text x="498.00" y="538.10" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="middle" font-weight="normal">6,585</text>
+<text x="498.00" y="548.10" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#2f5d7a" text-anchor="middle" font-weight="bold">95.8</text>
+<text x="498.00" y="675.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="middle" font-weight="normal">2022</text>
+<rect x="552.00" y="530.31" width="44.00" height="129.69" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.6"/>
+<text x="574.00" y="512.31" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="middle" font-weight="bold">8,220</text>
+<text x="574.00" y="522.31" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#2f5d7a" text-anchor="middle" font-weight="bold">98.1</text>
+<text x="574.00" y="675.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="middle" font-weight="normal">2023</text>
+<line x1="80.00" y1="660.00" x2="620.00" y2="660.00" stroke="#24303a" stroke-width="0.8"/>
+<text x="72.00" y="692.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="start" font-weight="normal">2023 年新增 197 栋 / 1,635 万㎡；面积比 2019 年多 206%。2019-10-01 起新改扩建公共建筑须传分项能耗。</text>
+<rect x="660.00" y="436.00" width="484.00" height="268.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="676.00" y="459.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">四、2023 年七类建筑用电（度/㎡·年）</text>
+<text x="676.00" y="473.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="start" font-weight="normal">最高商场 167.2 ÷ 最低体育 64.6 ＝ 2.59 倍</text>
+<text x="676.00" y="500.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#24303a" text-anchor="start" font-weight="normal">商场建筑</text>
+<rect x="806.00" y="490.00" width="287.58" height="9.00" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.6"/>
+<text x="1098.58" y="499.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#a63d2f" text-anchor="start" font-weight="bold">167.2</text>
+<text x="676.00" y="522.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#24303a" text-anchor="start" font-weight="normal">医疗卫生</text>
+<rect x="806.00" y="512.00" width="233.23" height="9.00" fill="#9a7a2f" stroke="#9a7a2f" stroke-width="0.6"/>
+<text x="1044.23" y="521.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#9a7a2f" text-anchor="start" font-weight="bold">135.6</text>
+<text x="676.00" y="544.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#24303a" text-anchor="start" font-weight="normal">宾馆饭店</text>
+<rect x="806.00" y="534.00" width="218.78" height="9.00" fill="#9a7a2f" stroke="#9a7a2f" stroke-width="0.6"/>
+<text x="1029.78" y="543.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#9a7a2f" text-anchor="start" font-weight="bold">127.2</text>
+<text x="676.00" y="566.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#24303a" text-anchor="start" font-weight="normal">国家机关办公</text>
+<rect x="806.00" y="556.00" width="165.64" height="9.00" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.6"/>
+<text x="976.64" y="565.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#2f5d7a" text-anchor="start" font-weight="bold">96.3</text>
+<text x="676.00" y="588.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#24303a" text-anchor="start" font-weight="normal">商业办公</text>
+<rect x="806.00" y="578.00" width="152.22" height="9.00" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.6"/>
+<text x="963.22" y="587.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#2f5d7a" text-anchor="start" font-weight="bold">88.5</text>
+<text x="676.00" y="610.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#24303a" text-anchor="start" font-weight="normal">文化教育</text>
+<rect x="806.00" y="600.00" width="114.04" height="9.00" fill="#3f7a58" stroke="#3f7a58" stroke-width="0.6"/>
+<text x="925.04" y="609.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#3f7a58" text-anchor="start" font-weight="bold">66.3</text>
+<text x="676.00" y="632.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#24303a" text-anchor="start" font-weight="normal">体育建筑</text>
+<rect x="806.00" y="622.00" width="111.11" height="9.00" fill="#3f7a58" stroke="#3f7a58" stroke-width="0.6"/>
+<text x="922.11" y="631.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#3f7a58" text-anchor="start" font-weight="bold">64.6</text>
+<line x1="974.73" y1="486.00" x2="974.73" y2="652.00" stroke="#a63d2f" stroke-width="1.1" stroke-dasharray="4,3"/>
+<text x="978.73" y="486.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#a63d2f" text-anchor="start" font-weight="bold">平均 98.1</text>
+<text x="676.00" y="668.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.7" fill="#716b5f" text-anchor="start" font-weight="normal">报告案例：某办公建筑 83.0，低于「深圳市办公建筑能耗约束值 95.0」；95.0 的出处报告没写。</text>
+<rect x="56.00" y="716.00" width="592.00" height="48.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="736.00" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="start" font-weight="bold">五、换了法，写法没换</text>
+<text x="250.00" y="736.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="normal">2022 条例第26条仍要「民建用电定额＋超限额阶梯价格」；2024-11-19 能耗能效标准征求意见，正式发布未检到。</text>
+<text x="72.00" y="754.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#2f5d7a" text-anchor="start" font-weight="normal">2022-07-01 → 2024-11-19：872 天　　→ 2026-12-30：1,643 天</text>
+<rect x="660.00" y="716.00" width="484.00" height="48.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="676.00" y="735.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#24303a" text-anchor="start" font-weight="bold">六、2023 年底：1,217 栋 / 8,220 万㎡ / 80.64 亿度</text>
+<text x="676.00" y="752.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.5" fill="#716b5f" text-anchor="start" font-weight="normal">96.7% 在 2 万㎡以上；10 万㎡以上 238 栋（51.0% 面积）；综合+其他 280 栋、2,932 万㎡（35.7% 面积）未进七类表。</text>
+</svg>
