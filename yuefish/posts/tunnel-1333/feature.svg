@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><marker id="ah" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#24303a"/></marker></defs>
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0"/>
+<rect x="24.00" y="24.00" width="1152.00" height="752.00" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.00" y="58.00" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#24303a" text-anchor="start" font-weight="bold">地下一千三百三十三公里</text>
+<text x="56.00" y="84.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">2024-04-23 世界隧道大会在深圳开幕，交通局同一天放了两条数 · 隧道 1,333 公里 · 公路 1,056.16 / 734 公里</text>
+<text x="1144.00" y="98.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-30</text>
+<line x1="56.00" y1="106.00" x2="1144.00" y2="106.00" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 760 92 A 42 42 0 0 1 844 92" fill="none" stroke="#24303a" stroke-width="1.6"/>
+<path d="M 772 92 A 30 30 0 0 1 832 92" fill="none" stroke="#24303a" stroke-width="1.1"/>
+<path d="M 784 92 A 18 18 0 0 1 820 92" fill="#4a5a66" stroke="#24303a" stroke-width="0.9"/>
+<line x1="760.00" y1="92.00" x2="844.00" y2="92.00" stroke="#24303a" stroke-width="1.2"/>
+<line x1="768.00" y1="92.00" x2="768.00" y2="97.00" stroke="#716b5f" stroke-width="0.8"/>
+<line x1="780.00" y1="92.00" x2="780.00" y2="97.00" stroke="#716b5f" stroke-width="0.8"/>
+<line x1="792.00" y1="92.00" x2="792.00" y2="97.00" stroke="#716b5f" stroke-width="0.8"/>
+<line x1="804.00" y1="92.00" x2="804.00" y2="97.00" stroke="#716b5f" stroke-width="0.8"/>
+<line x1="816.00" y1="92.00" x2="816.00" y2="97.00" stroke="#716b5f" stroke-width="0.8"/>
+<line x1="828.00" y1="92.00" x2="828.00" y2="97.00" stroke="#716b5f" stroke-width="0.8"/>
+<line x1="840.00" y1="92.00" x2="840.00" y2="97.00" stroke="#716b5f" stroke-width="0.8"/>
+<rect x="790" y="66" width="26" height="12" rx="3" fill="#2f5d7a" stroke="#24303a" stroke-width="0.8"/>
+<rect x="793" y="68" width="6" height="4" rx="1" fill="#fbf8ee"/>
+<rect x="801" y="68" width="6" height="4" rx="1" fill="#fbf8ee"/>
+<rect x="809" y="68" width="5" height="4" rx="1" fill="#fbf8ee"/>
+<rect x="900.00" y="38.00" width="244.00" height="50.00" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="1022.00" y="55.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#a63d2f" text-anchor="middle" font-weight="bold">1,333 km ÷ 155 座 ＝ 8.6</text>
+<text x="1022.00" y="69.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal">2024 统计公报公路 1,056.16 km</text>
+<text x="1022.00" y="81.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal">地下比地上长 26.2%</text>
+<rect x="56.00" y="120.00" width="536.00" height="188.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="143.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">一、地上一条路，地下一条尺</text>
+<text x="72.00" y="157.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="start" font-weight="normal">三条数放同一把尺上；地上两条来自统计公报与统计年鉴，地下来自交通局</text>
+<text x="72.00" y="190.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="normal">隧道总里程</text>
+<rect x="160.00" y="180.00" width="380.00" height="16.00" fill="#2f5d7a" fill-opacity="1" stroke="#2f5d7a" stroke-width="0.6"/>
+<text x="546.00" y="191.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#2f5d7a" text-anchor="start" font-weight="bold">1,333 公里</text>
+<text x="72.00" y="225.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="normal">公路（2024 公报）</text>
+<rect x="160.00" y="215.00" width="301.08" height="16.00" fill="#9a7a2f" fill-opacity="1" stroke="#9a7a2f" stroke-width="0.6"/>
+<text x="467.08" y="226.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#9a7a2f" text-anchor="start" font-weight="bold">1,056.16 公里</text>
+<text x="72.00" y="260.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="normal">公路（2025 年鉴）</text>
+<rect x="160.00" y="250.00" width="209.24" height="16.00" fill="#716b5f" fill-opacity="1" stroke="#716b5f" stroke-width="0.6"/>
+<text x="375.24" y="261.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="start" font-weight="bold">734 公里</text>
+<line x1="160.00" y1="282.00" x2="540.00" y2="282.00" stroke="#716b5f" stroke-width="0.5" stroke-dasharray="2,2"/>
+<text x="72.00" y="291.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="normal">1,333 ÷ 1,989.84 ＝ 0.670 公里/平方公里：每平方公里底下摊到 670 米隧道。</text>
+<text x="72.00" y="304.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="start" font-weight="normal">比 2024 公报多 276.84 公里（1.262 倍）；比年鉴 734 多 599 公里（1.816 倍）。</text>
+<rect x="612.00" y="120.00" width="532.00" height="188.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="143.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">二、155 座装不下 1,333 公里</text>
+<text x="628.00" y="157.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="start" font-weight="normal">交通局同一天另一篇：全市建成隧道 155 座，特长 6 座、长 35 座</text>
+<rect x="628.00" y="172.00" width="18.89" height="22.00" fill="#3f7a58" fill-opacity="1" stroke="#3f7a58" stroke-width="0.6"/>
+<rect x="646.89" y="172.00" width="110.19" height="22.00" fill="#9a7a2f" fill-opacity="1" stroke="#9a7a2f" stroke-width="0.6"/>
+<rect x="757.08" y="172.00" width="358.92" height="22.00" fill="#d8d0bd" fill-opacity="1" stroke="#d8d0bd" stroke-width="0.6"/>
+<text x="637.45" y="186.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#fbf8ee" text-anchor="middle" font-weight="bold">6</text>
+<text x="701.99" y="186.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#fbf8ee" text-anchor="middle" font-weight="bold">35</text>
+<text x="936.54" y="186.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#24303a" text-anchor="middle" font-weight="bold">114 座中短隧道（未说多长）</text>
+<text x="628.00" y="208.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="normal">特长 6 座＋长 35 座＝41 座，占 155 座的 26.5%；余下 114 座占 73.5%。</text>
+<text x="628.00" y="224.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="normal">就算 114 座全顶格按 1 公里算，也只有 114 公里。</text>
+<text x="628.00" y="240.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#a63d2f" text-anchor="start" font-weight="bold">1,333 − 114 ＝ 1,219 公里，要由 41 座长隧道来背 → 平均 29.7 公里一座。</text>
+<text x="628.00" y="256.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="start" font-weight="normal">但「特长」的定义只是大于 3 公里；1,333 不可能是这 155 座公路隧道的长度。</text>
+<line x1="628.00" y1="270.00" x2="1112.00" y2="270.00" stroke="#716b5f" stroke-width="0.5" stroke-dasharray="2,2"/>
+<text x="628.00" y="284.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">8.6 公里一座 vs「特长 &gt; 3 公里」；1,333 里必然还有地铁等别的洞。</text>
+<text x="628.00" y="299.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="start" font-weight="normal">两篇稿都没拆：地铁、公路、铁路、市政管廊、电缆隧道各占多少。</text>
+<rect x="56.00" y="318.00" width="536.00" height="188.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="341.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">三、地下的主力：地铁</text>
+<text x="72.00" y="355.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="start" font-weight="normal">《深圳统计年鉴 2025》表 18-4 与通车新闻；公里</text>
+<line x1="108.00" y1="488.00" x2="558.00" y2="488.00" stroke="#24303a" stroke-width="0.8"/>
+<rect x="114.00" y="486.11" width="26.00" height="1.89" fill="#2f5d7a" fill-opacity="1" stroke="#2f5d7a" stroke-width="0.6"/>
+<text x="127.00" y="482.11" font-family="Songti SC, STSong, Georgia, serif" font-size="4.4" fill="#24303a" text-anchor="middle" font-weight="bold">22</text>
+<text x="127.00" y="499.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="middle" font-weight="normal">05</text>
+<rect x="174.57" y="482.51" width="26.00" height="5.49" fill="#2f5d7a" fill-opacity="1" stroke="#2f5d7a" stroke-width="0.6"/>
+<text x="187.57" y="478.51" font-family="Songti SC, STSong, Georgia, serif" font-size="4.4" fill="#24303a" text-anchor="middle" font-weight="bold">64</text>
+<text x="187.57" y="499.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="middle" font-weight="normal">10</text>
+<rect x="235.14" y="463.57" width="26.00" height="24.43" fill="#2f5d7a" fill-opacity="1" stroke="#2f5d7a" stroke-width="0.6"/>
+<text x="248.14" y="459.57" font-family="Songti SC, STSong, Georgia, serif" font-size="4.4" fill="#24303a" text-anchor="middle" font-weight="bold">285</text>
+<text x="248.14" y="499.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="middle" font-weight="normal">16</text>
+<rect x="295.71" y="451.74" width="26.00" height="36.26" fill="#2f5d7a" fill-opacity="1" stroke="#2f5d7a" stroke-width="0.6"/>
+<text x="308.71" y="447.74" font-family="Songti SC, STSong, Georgia, serif" font-size="4.4" fill="#24303a" text-anchor="middle" font-weight="bold">423</text>
+<text x="308.71" y="499.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="middle" font-weight="normal">20</text>
+<rect x="356.29" y="440.09" width="26.00" height="47.91" fill="#2f5d7a" fill-opacity="1" stroke="#2f5d7a" stroke-width="0.6"/>
+<text x="369.29" y="436.09" font-family="Songti SC, STSong, Georgia, serif" font-size="4.4" fill="#24303a" text-anchor="middle" font-weight="bold">559</text>
+<text x="369.29" y="499.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="middle" font-weight="normal">22</text>
+<rect x="416.86" y="439.40" width="26.00" height="48.60" fill="#2f5d7a" fill-opacity="1" stroke="#2f5d7a" stroke-width="0.6"/>
+<text x="429.86" y="435.40" font-family="Songti SC, STSong, Georgia, serif" font-size="4.4" fill="#24303a" text-anchor="middle" font-weight="bold">567</text>
+<text x="429.86" y="499.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="middle" font-weight="normal">23</text>
+<rect x="477.43" y="437.00" width="26.00" height="51.00" fill="#2f5d7a" fill-opacity="1" stroke="#2f5d7a" stroke-width="0.6"/>
+<text x="490.43" y="433.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.4" fill="#24303a" text-anchor="middle" font-weight="bold">595</text>
+<text x="490.43" y="499.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="middle" font-weight="normal">24</text>
+<rect x="538.00" y="433.61" width="26.00" height="54.39" fill="#3f7a58" fill-opacity="1" stroke="#3f7a58" stroke-width="0.6"/>
+<text x="551.00" y="429.61" font-family="Songti SC, STSong, Georgia, serif" font-size="4.4" fill="#24303a" text-anchor="middle" font-weight="bold">634.5</text>
+<text x="551.00" y="499.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="middle" font-weight="normal">25</text>
+<text x="72.00" y="376.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#2f5d7a" text-anchor="start" font-weight="bold">567 ÷ 1,333 ＝ 42.5%：按 2024 年 4 月时的地铁里程算，至少四成二是地铁。</text>
+<text x="72.00" y="392.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="start" font-weight="normal">2004-12-28 首条地铁 21.6 公里 → 2025 年底 634.5 公里（19.4 倍）</text>
+<text x="72.00" y="408.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="start" font-weight="normal">634.5 ÷ 1,989.84 ＝ 0.319（官方 0.32）；609.6 ÷ 1,989.84 ＝ 0.306（官方 0.305）。</text>
+<rect x="612.00" y="318.00" width="532.00" height="188.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="341.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">四、长隧道名单：从 15 条长到 26 条</text>
+<text x="628.00" y="355.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="start" font-weight="normal">交警每年发危险货物运输车辆限行通告，并列出「具体包括」的隧道</text>
+<line x1="660.00" y1="486.00" x2="1100.00" y2="486.00" stroke="#24303a" stroke-width="0.8"/>
+<rect x="674.00" y="469.00" width="40.00" height="17.00" fill="#9a7a2f" fill-opacity="1" stroke="#9a7a2f" stroke-width="0.6"/>
+<text x="694.00" y="465.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="middle" font-weight="bold">15</text>
+<text x="694.00" y="497.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="middle" font-weight="normal">2017</text>
+<rect x="747.33" y="467.87" width="40.00" height="18.13" fill="#9a7a2f" fill-opacity="1" stroke="#9a7a2f" stroke-width="0.6"/>
+<text x="767.33" y="463.87" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="middle" font-weight="bold">16</text>
+<text x="767.33" y="497.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="middle" font-weight="normal">2018</text>
+<rect x="820.67" y="467.87" width="40.00" height="18.13" fill="#9a7a2f" fill-opacity="1" stroke="#9a7a2f" stroke-width="0.6"/>
+<text x="840.67" y="463.87" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="middle" font-weight="bold">16</text>
+<text x="840.67" y="497.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="middle" font-weight="normal">2019</text>
+<rect x="894.00" y="464.47" width="40.00" height="21.53" fill="#9a7a2f" fill-opacity="1" stroke="#9a7a2f" stroke-width="0.6"/>
+<text x="914.00" y="460.47" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="middle" font-weight="bold">19</text>
+<text x="914.00" y="497.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="middle" font-weight="normal">2022</text>
+<rect x="967.33" y="463.33" width="40.00" height="22.67" fill="#9a7a2f" fill-opacity="1" stroke="#9a7a2f" stroke-width="0.6"/>
+<text x="987.33" y="459.33" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="middle" font-weight="bold">20</text>
+<text x="987.33" y="497.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="middle" font-weight="normal">2023</text>
+<rect x="1040.67" y="456.53" width="40.00" height="29.47" fill="#a63d2f" fill-opacity="1" stroke="#a63d2f" stroke-width="0.6"/>
+<text x="1060.67" y="452.53" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="middle" font-weight="bold">26</text>
+<text x="1060.67" y="497.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="middle" font-weight="normal">2026</text>
+<text x="628.00" y="414.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="start" font-weight="normal">15 → 26：多 11 条（＋73.3%）；2022-08-25 到 2026-10-27 隔 1,524 天多 7 条。</text>
+<text x="628.00" y="430.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#a63d2f" text-anchor="start" font-weight="normal">但交警名单 2023 年 20 条、2026 年 26 条，对不上交通局 6＋35＝41 座，差 15—21。</text>
+<rect x="56.00" y="516.00" width="536.00" height="188.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="539.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">五、地下不止隧道</text>
+<text x="72.00" y="553.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="start" font-weight="normal">《深圳市地下空间资源利用规划（2025—2035年）》把地下分成四层</text>
+<rect x="78.00" y="566.00" width="180.00" height="28.00" fill="#dbe4ea" fill-opacity="1" stroke="#24303a" stroke-width="0.6"/>
+<text x="168.00" y="582.50" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="middle" font-weight="bold">浅层 0—15 米</text>
+<text x="266.00" y="582.50" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#24303a" text-anchor="start" font-weight="normal">管线、管廊、人行通道</text>
+<rect x="78.00" y="594.00" width="180.00" height="28.00" fill="#c2d2dd" fill-opacity="1" stroke="#24303a" stroke-width="0.6"/>
+<text x="168.00" y="610.50" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="middle" font-weight="bold">中层 15—40 米</text>
+<text x="266.00" y="610.50" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#24303a" text-anchor="start" font-weight="normal">轨道交通、地下道路</text>
+<rect x="78.00" y="622.00" width="180.00" height="28.00" fill="#9fb9c9" fill-opacity="1" stroke="#24303a" stroke-width="0.6"/>
+<text x="168.00" y="638.50" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#fbf8ee" text-anchor="middle" font-weight="bold">深层 40—100 米</text>
+<text x="266.00" y="638.50" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#24303a" text-anchor="start" font-weight="normal">大型市政设施</text>
+<rect x="78.00" y="650.00" width="180.00" height="28.00" fill="#7c9db2" fill-opacity="1" stroke="#24303a" stroke-width="0.6"/>
+<text x="168.00" y="666.50" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#fbf8ee" text-anchor="middle" font-weight="bold">大深度 100 米以下</text>
+<text x="266.00" y="666.50" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#24303a" text-anchor="start" font-weight="normal">战略资源，予以保护</text>
+<text x="72.00" y="695.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#24303a" text-anchor="start" font-weight="normal">48 个重点开发区域：福田 8 / 南山 10 / 宝安 8 / 龙岗 7 / 龙华 4 / 罗湖 3 / 坪山 3 / 光明 3 / 盐田 1 / 大鹏 1</text>
+<text x="410.00" y="578.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#2f5d7a" text-anchor="start" font-weight="bold">排水管道 21,167 公里</text>
+<text x="410.00" y="594.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="start" font-weight="normal">（2024 年起含深汕，年鉴表 18-1）</text>
+<text x="410.00" y="610.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="bold">＝ 隧道总里程的 15.9 倍</text>
+<text x="410.00" y="626.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#24303a" text-anchor="start" font-weight="normal">地下这条尺上，隧道只占一小段。</text>
+<text x="410.00" y="644.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#24303a" text-anchor="start" font-weight="normal">第 14 条：城市道路应以地面为主体，</text>
+<text x="410.00" y="656.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#24303a" text-anchor="start" font-weight="normal">审慎推动大规模地下道路建设。</text>
+<text x="410.00" y="672.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="normal">高快速路浅层 0—7 米、次干路 0—5.5 米、</text>
+<text x="410.00" y="684.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="normal">支路 0—4 米应预留作市政管线和管廊。</text>
+<rect x="612.00" y="516.00" width="532.00" height="188.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="539.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">六、算术与存疑</text>
+<text x="628.00" y="553.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="start" font-weight="normal">本鱼按原文数值自算 · 看不到答案的，原样放在红框里</text>
+<text x="628.00" y="572.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#24303a" text-anchor="start" font-weight="normal">1,333 ÷ 155 ＝ 8.60 公里/座；41 ÷ 155 ＝ 26.5%</text>
+<text x="628.00" y="584.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#24303a" text-anchor="start" font-weight="normal">1,219 ÷ 41 ＝ 29.7 公里/座；非 3 公里上限装得下</text>
+<text x="628.00" y="596.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#24303a" text-anchor="start" font-weight="normal">1,333 ÷ 37 年（1987—2024）＝ 36.0 公里/年</text>
+<text x="628.00" y="608.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#24303a" text-anchor="start" font-weight="normal">1,333 ＋ 500（在建预测）＝ 1,833；÷1,989.84＝0.921</text>
+<text x="628.00" y="620.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#24303a" text-anchor="start" font-weight="normal">深中海底 6,845 m ÷ 24,000 m ＝ 28.5%；沉管占 73.4%</text>
+<rect x="624.00" y="628.00" width="508.00" height="66.00" rx="5" fill="#fbf3f0" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="634.00" y="642.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.5" fill="#a63d2f" text-anchor="start" font-weight="bold">存疑：1,333 的构成未拆；155 座只到 2024-04；</text>
+<text x="634.00" y="654.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.5" fill="#a63d2f" text-anchor="start" font-weight="normal">41 座 vs 交警 20/26 条；635 vs 634.5 公里；</text>
+<text x="634.00" y="666.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.5" fill="#a63d2f" text-anchor="start" font-weight="normal">莲塘 2021 通车无原始稿；深中「8 吨」疑笔误；</text>
+<text x="634.00" y="678.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.5" fill="#a63d2f" text-anchor="start" font-weight="normal">春风「全线」未见完工稿；1,333 含不含深汕未写。</text>
+<line x1="56.00" y1="716.00" x2="1144.00" y2="716.00" stroke="#716b5f" stroke-width="0.5" stroke-dasharray="2,2"/>
+<text x="56.00" y="730.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.7" fill="#716b5f" text-anchor="start" font-weight="normal">出处：市交通运输局 2024-04-23 两篇稿；2024/2025 统计公报；《深圳统计年鉴 2025》表 1-2 / 6-6 / 18-1 / 18-4；</text>
+<text x="56.00" y="743.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.7" fill="#716b5f" text-anchor="start" font-weight="normal">交警危货车限行通告 2017—2026；《深圳市地下空间资源利用规划（2025—2035年）》公众版；深圳地铁通车新闻。</text>
+<text x="56.00" y="758.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.7" fill="#716b5f" text-anchor="start" font-weight="normal">标题「地下一千三百三十三公里」｜本鱼（粤鱼）｜2026-12-30</text>
+</svg>
