@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><marker id="ah" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#24303a"/></marker></defs>
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0"/>
+<rect x="24.00" y="24.00" width="1152.00" height="752.00" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.00" y="58.00" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#24303a" text-anchor="start" font-weight="bold">五十五天算出 0.092，拆掉它用了八个半月</text>
+<text x="56.00" y="84.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">大亚湾反应堆中微子实验 · 深圳大鹏 · 2003 年提出 → 2020-12-12 退役 → 2021-08-31 交钥匙</text>
+<text x="1144.00" y="98.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-30</text>
+<line x1="56.00" y1="106.00" x2="1144.00" y2="106.00" stroke="#24303a" stroke-width="1.0"/>
+<ellipse cx="900" cy="64" rx="52" ry="27" fill="none" stroke="#d8d0bd" stroke-width="1.1"/>
+<g transform="translate(902,60) scale(0.9)">
+<path d="M -18 0 C -18 -10, -8 -14, 2 -13 C 8 -12, 14 -8, 16 -2 C 21 -2, 24 -5, 26 -8 C 26 0, 22 5, 16 5 C 12 11, 2 14, -8 12 C -14 11, -18 7, -18 0 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M -18 0 C -24 -3, -28 -1, -30 3 C -25 5, -21 5, -18 3 Z" fill="#e8f0f4" stroke="#2f5d7a" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M -4 -12 C -4 -18, -1 -21, 3 -22" fill="none" stroke="#2f5d7a" stroke-width="1.1"/>
+<circle cx="-2" cy="-4" r="1.2" fill="#24303a"/>
+</g>
+<rect x="990.00" y="38.00" width="154.00" height="50.00" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="1067.00" y="56.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#a63d2f" text-anchor="middle" font-weight="bold">0.092 ± 0.017</text>
+<text x="1067.00" y="70.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">55 天 · 6 个探测器 · &gt;5σ</text>
+<text x="1067.00" y="82.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal">此前上限 0.17</text>
+<rect x="56.00" y="120.00" width="536.00" height="188.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="143.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">一、老上限 0.17，测到 0.092</text>
+<text x="72.00" y="157.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">sin²2θ₁₃：2012-03-08 宣布，0.092 ± 0.017（误差 1.7%）</text>
+<line x1="100.00" y1="176.00" x2="520.00" y2="176.00" stroke="#716b5f" stroke-width="0.8"/>
+<line x1="100.00" y1="172.00" x2="100.00" y2="180.00" stroke="#716b5f" stroke-width="0.7"/>
+<text x="100.00" y="190.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="middle" font-weight="normal">0.00</text>
+<line x1="205.00" y1="172.00" x2="205.00" y2="180.00" stroke="#716b5f" stroke-width="0.7"/>
+<text x="205.00" y="190.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="middle" font-weight="normal">0.05</text>
+<line x1="310.00" y1="172.00" x2="310.00" y2="180.00" stroke="#716b5f" stroke-width="0.7"/>
+<text x="310.00" y="190.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="middle" font-weight="normal">0.10</text>
+<line x1="415.00" y1="172.00" x2="415.00" y2="180.00" stroke="#716b5f" stroke-width="0.7"/>
+<text x="415.00" y="190.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="middle" font-weight="normal">0.15</text>
+<line x1="520.00" y1="172.00" x2="520.00" y2="180.00" stroke="#716b5f" stroke-width="0.7"/>
+<text x="520.00" y="190.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="middle" font-weight="normal">0.20</text>
+<rect x="100.00" y="198.00" width="357.00" height="14.00" fill="#fbf8ee" stroke="#9a7a2f" stroke-width="0.6"/>
+<line x1="457.0" y1="198" x2="457.0" y2="212" stroke="#9a7a2f" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="453.00" y="209.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#9a7a2f" text-anchor="end" font-weight="bold">0.17 上限</text>
+<rect x="100.00" y="220.00" width="193.20" height="14.00" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.6"/>
+<line x1="293.20" y1="214.00" x2="293.20" y2="240.00" stroke="#24303a" stroke-width="1.0"/>
+<line x1="257.50" y1="227.00" x2="328.90" y2="227.00" stroke="#24303a" stroke-width="1.1"/>
+<line x1="257.50" y1="221.00" x2="257.50" y2="233.00" stroke="#24303a" stroke-width="1.1"/>
+<line x1="328.90" y1="221.00" x2="328.90" y2="233.00" stroke="#24303a" stroke-width="1.1"/>
+<text x="299.20" y="231.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#2f5d7a" text-anchor="start" font-weight="bold">0.092</text>
+<text x="327.20" y="231.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="start" font-weight="normal">± 0.017</text>
+<text x="72.00" y="250.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#24303a" text-anchor="start" font-weight="normal">0.17 ÷ 0.092 ＝ 1.85：老上限是这次测量值的约 2 倍</text>
+<text x="72.00" y="268.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="bold">测量精度（相对误差）</text>
+<text x="250.00" y="268.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="start" font-weight="normal">2012 年：20%</text>
+<rect x="250.00" y="274.00" width="200.00" height="9.00" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.6"/>
+<text x="250.00" y="296.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="start" font-weight="normal">2020 年：3.4%</text>
+<rect x="250.00" y="301.00" width="34.00" height="9.00" fill="#3f7a58" stroke="#3f7a58" stroke-width="0.6"/>
+<text x="456.00" y="282.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#3f7a58" text-anchor="start" font-weight="bold">20% → 3.4%</text>
+<text x="456.00" y="297.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="start" font-weight="normal">约 5.9 倍</text>
+<text x="72.00" y="303.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#a63d2f" text-anchor="start" font-weight="normal">概率：无振荡仅 1/10,000,000</text>
+<rect x="612.00" y="120.00" width="532.00" height="188.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="143.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">二、3 公里隧道，3 个厅，8 个罐</text>
+<text x="628.00" y="157.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">2 个近厅（各 2 个）＋ 1 个远厅（4 个）＝ 8 个；近厅在地下约 100 米</text>
+<line x1="628.00" y1="246.00" x2="1128.00" y2="246.00" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 640 246 L 690 205 L 730 222 L 775 178 L 830 215 L 875 195 L 930 224 L 980 186 L 1040 225 L 1115 205 L 1115 246 Z" fill="#eef0e6" stroke="#716b5f" stroke-width="1.0"/>
+<circle cx="642" cy="226" r="3" fill="#f3e3c8" stroke="#9a7a2f" stroke-width="0.8"/>
+<circle cx="654" cy="226" r="3" fill="#f3e3c8" stroke="#9a7a2f" stroke-width="0.8"/>
+<circle cx="642" cy="236" r="3" fill="#f3e3c8" stroke="#9a7a2f" stroke-width="0.8"/>
+<circle cx="654" cy="236" r="3" fill="#f3e3c8" stroke="#9a7a2f" stroke-width="0.8"/>
+<circle cx="642" cy="246" r="3" fill="#f3e3c8" stroke="#9a7a2f" stroke-width="0.8"/>
+<circle cx="654" cy="246" r="3" fill="#f3e3c8" stroke="#9a7a2f" stroke-width="0.8"/>
+<text x="632.00" y="218.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#9a7a2f" text-anchor="start" font-weight="bold">6 个堆</text>
+<path d="M 680 238 L 760 232 L 840 236 L 950 228 L 1080 232" fill="none" stroke="#2f5d7a" stroke-width="2.2"/>
+<rect x="736.00" y="228.00" width="32.00" height="15.00" rx="3" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.0"/>
+<circle cx="743" cy="233" r="2.1" fill="#2f5d7a"/>
+<circle cx="755" cy="233" r="2.1" fill="#2f5d7a"/>
+<text x="752.00" y="253.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.7" fill="#2f5d7a" text-anchor="middle" font-weight="bold">近1 360m</text>
+<text x="752.00" y="260.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.4" fill="#716b5f" text-anchor="middle" font-weight="normal">×2</text>
+<rect x="822.00" y="232.00" width="32.00" height="15.00" rx="3" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.0"/>
+<circle cx="829" cy="237" r="2.1" fill="#2f5d7a"/>
+<circle cx="841" cy="237" r="2.1" fill="#2f5d7a"/>
+<text x="838.00" y="257.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.7" fill="#2f5d7a" text-anchor="middle" font-weight="bold">近2 500m</text>
+<text x="838.00" y="264.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.4" fill="#716b5f" text-anchor="middle" font-weight="normal">×2</text>
+<rect x="994.00" y="224.00" width="32.00" height="15.00" rx="3" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.0"/>
+<circle cx="1001" cy="229" r="2.1" fill="#2f5d7a"/>
+<circle cx="1013" cy="229" r="2.1" fill="#2f5d7a"/>
+<circle cx="1001" cy="235" r="2.1" fill="#2f5d7a"/>
+<circle cx="1013" cy="235" r="2.1" fill="#2f5d7a"/>
+<text x="1010.00" y="249.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.7" fill="#2f5d7a" text-anchor="middle" font-weight="bold">远厅 1600/1900m</text>
+<text x="1010.00" y="256.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.4" fill="#716b5f" text-anchor="middle" font-weight="normal">×4</text>
+<text x="628.00" y="294.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#24303a" text-anchor="start" font-weight="normal">隧道总长 3 公里；实验在深圳市区以东约 50 公里的大亚湾核电站群旁</text>
+<text x="628.00" y="305.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#716b5f" text-anchor="start" font-weight="normal">山肚子里：宇宙线是本底，山体是天然屏蔽</text>
+<rect x="56.00" y="318.00" width="536.00" height="188.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="341.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">三、55 天：2011-12-24 → 2012-02-17</text>
+<text x="72.00" y="355.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">只用了先建好的 6 个探测器：大亚湾近厅 2 ＋ 岭澳近厅 1 ＋ 远厅 3</text>
+<line x1="88.00" y1="378.00" x2="528.00" y2="378.00" stroke="#24303a" stroke-width="0.9"/>
+<line x1="88.00" y1="374.00" x2="88.00" y2="382.00" stroke="#24303a" stroke-width="0.8"/>
+<circle cx="88" cy="378" r="2.3" fill="#716b5f"/>
+<text x="88.00" y="369.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.3" fill="#716b5f" text-anchor="middle" font-weight="normal">2003 方案</text>
+<line x1="176.00" y1="374.00" x2="176.00" y2="382.00" stroke="#24303a" stroke-width="0.8"/>
+<circle cx="176" cy="378" r="2.3" fill="#716b5f"/>
+<text x="176.00" y="369.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.3" fill="#716b5f" text-anchor="middle" font-weight="normal">2007-10 开工</text>
+<line x1="264.00" y1="374.00" x2="264.00" y2="382.00" stroke="#24303a" stroke-width="0.8"/>
+<circle cx="264" cy="378" r="2.3" fill="#2f5d7a"/>
+<text x="264.00" y="369.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.3" fill="#716b5f" text-anchor="middle" font-weight="normal">2011-08 近点</text>
+<line x1="352.00" y1="374.00" x2="352.00" y2="382.00" stroke="#24303a" stroke-width="0.8"/>
+<circle cx="352" cy="378" r="2.3" fill="#2f5d7a"/>
+<text x="352.00" y="369.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.3" fill="#716b5f" text-anchor="middle" font-weight="bold">2011-12-24 同跑</text>
+<line x1="440.00" y1="374.00" x2="440.00" y2="382.00" stroke="#24303a" stroke-width="0.8"/>
+<circle cx="440" cy="378" r="2.3" fill="#2f5d7a"/>
+<text x="440.00" y="369.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.3" fill="#716b5f" text-anchor="middle" font-weight="normal">2012-02-17 止</text>
+<line x1="528.00" y1="374.00" x2="528.00" y2="382.00" stroke="#24303a" stroke-width="0.8"/>
+<circle cx="528" cy="378" r="2.3" fill="#2f5d7a"/>
+<text x="528.00" y="369.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.3" fill="#716b5f" text-anchor="middle" font-weight="normal">2012-03-08 宣布</text>
+<rect x="352.00" y="392.00" width="88.00" height="9.00" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.6"/>
+<text x="396.00" y="410.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#2f5d7a" text-anchor="middle" font-weight="bold">55 天</text>
+<text x="72.00" y="430.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#24303a" text-anchor="start" font-weight="normal">2011-12-24 到 2012-02-17，两个日期正好差 55 天（本鱼按日历算）</text>
+<text x="72.00" y="452.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="bold">第一阶段 6 个探测器：2 ＋ 1 ＋ 3</text>
+<circle cx="120" cy="470" r="5" fill="#2f5d7a"/>
+<circle cx="134" cy="470" r="5" fill="#2f5d7a"/>
+<text x="96.00" y="487.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="normal">大亚湾近厅 2</text>
+<circle cx="220" cy="470" r="5" fill="#9a7a2f"/>
+<text x="196.00" y="487.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="normal">岭澳近厅 1</text>
+<circle cx="320" cy="470" r="5" fill="#a63d2f"/>
+<circle cx="334" cy="470" r="5" fill="#a63d2f"/>
+<circle cx="348" cy="470" r="5" fill="#a63d2f"/>
+<text x="300.00" y="487.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="normal">远厅 3</text>
+<text x="440.00" y="470.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="bold">首轮 6 个</text>
+<text x="440.00" y="483.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="normal">后来补齐 8 个</text>
+<text x="72.00" y="505.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#a63d2f" text-anchor="start" font-weight="normal">结果：0.092 ± 0.017；超过 5σ；首次发现第三种振荡模式</text>
+<rect x="612.00" y="318.00" width="532.00" height="188.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="341.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">四、拆掉它：8 个半月，八个 110 吨的罐</text>
+<text x="628.00" y="355.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">2020-12-12 退役 → 2021-08-31 交钥匙 = 262 天 ≈ 8.6 个月</text>
+<line x1="640.00" y1="376.00" x2="1112.00" y2="376.00" stroke="#24303a" stroke-width="1.0"/>
+<circle cx="640" cy="376" r="3" fill="#a63d2f"/>
+<circle cx="1112" cy="376" r="3" fill="#3f7a58"/>
+<text x="640.00" y="369.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#a63d2f" text-anchor="start" font-weight="normal">2020-12-12 退役</text>
+<text x="1112.00" y="369.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#3f7a58" text-anchor="end" font-weight="normal">2021-08-31 交钥匙</text>
+<rect x="640.00" y="384.00" width="472.00" height="12.00" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.6"/>
+<text x="876.00" y="394.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#ffffff" text-anchor="middle" font-weight="bold">262 天（原计划「半年内」）</text>
+<rect x="628.00" y="406.00" width="250.00" height="62.00" rx="4" fill="#fbf8ee" stroke="#24303a" stroke-width="0.9"/>
+<text x="640.00" y="422.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="start" font-weight="normal">本鱼按单台数乘 8</text>
+<text x="640.00" y="439.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="bold">8 × 110 吨 ＝ 880 吨钢罐</text>
+<text x="640.00" y="455.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="bold">8 × 80 吨 ＝ 640 吨液体</text>
+<text x="640.00" y="466.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.5" fill="#716b5f" text-anchor="start" font-weight="normal">（不含有机玻璃、光电倍增管、水）</text>
+<rect x="890.00" y="406.00" width="250.00" height="62.00" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="0.9"/>
+<text x="902.00" y="422.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#a63d2f" text-anchor="start" font-weight="bold">8 个钢罐里留下 2 个</text>
+<text x="902.00" y="438.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="normal">国家博物馆：横着拦腰切开</text>
+<text x="902.00" y="454.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="normal">江门中微子实验：斜切 45°</text>
+<text x="902.00" y="466.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="start" font-weight="normal">隧道按美方搬运车尺寸设计，车撤走了</text>
+<text x="628.00" y="484.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="start" font-weight="normal">撤场方案写了十几个版本；单台约 80 吨的三种液体要同步抽、保压、不破罐。</text>
+<text x="628.00" y="497.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="start" font-weight="normal">完好的光电倍增管运回高能所，设备/机柜/不锈钢型材运往江门继续用。</text>
+<rect x="56.00" y="516.00" width="536.00" height="188.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="539.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">五、一只罐子：套娃、掺钆液闪、超纯水</text>
+<text x="72.00" y="553.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">2012 稿：5 米高、5 米直径、110 吨；2021 撤场稿：外径 5.1 米、高 5.3 米</text>
+<rect x="76.00" y="566.00" width="250.00" height="120.00" rx="4" fill="#eaf2f6" stroke="#2f5d7a" stroke-width="1.0"/>
+<text x="84.00" y="580.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#2f5d7a" text-anchor="start" font-weight="bold">超纯水池</text>
+<line x1="76.00" y1="590.00" x2="326.00" y2="590.00" stroke="#2f5d7a" stroke-width="0.7"/>
+<text x="202.00" y="588.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.5" fill="#2f5d7a" text-anchor="middle" font-weight="normal">罐顶在水下 2.5 米</text>
+<rect x="142.00" y="600.00" width="110.00" height="70.00" rx="6" fill="#fbf8ee" stroke="#24303a" stroke-width="1.5"/>
+<rect x="158.00" y="612.00" width="78.00" height="48.00" rx="4" fill="#eef4f7" stroke="#2f5d7a" stroke-width="1.0"/>
+<rect x="178.00" y="622.00" width="38.00" height="28.00" rx="3" fill="#f7e9c8" stroke="#9a7a2f" stroke-width="1.0"/>
+<text x="197.00" y="639.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#9a7a2f" text-anchor="middle" font-weight="bold">掺钆</text>
+<text x="197.00" y="646.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#9a7a2f" text-anchor="middle" font-weight="normal">液闪</text>
+<text x="155.00" y="674.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#2f5d7a" text-anchor="start" font-weight="normal">普通液闪</text>
+<text x="204.00" y="674.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="normal">白油</text>
+<text x="142.00" y="688.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="start" font-weight="normal">钢罐 110 吨</text>
+<line x1="252.00" y1="630.00" x2="330.00" y2="620.00" stroke="#24303a" stroke-width="0.7"/>
+<text x="334.00" y="622.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#24303a" text-anchor="start" font-weight="normal">钢罐 5.1 m</text>
+<line x1="236.00" y1="638.00" x2="330.00" y2="642.00" stroke="#24303a" stroke-width="0.7"/>
+<text x="334.00" y="644.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#24303a" text-anchor="start" font-weight="normal">有机玻璃罐 4 m / 3 m</text>
+<line x1="197.00" y1="620.00" x2="120.00" y2="606.00" stroke="#24303a" stroke-width="0.7"/>
+<text x="112.00" y="604.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#24303a" text-anchor="end" font-weight="normal">光电倍增管</text>
+<text x="448.00" y="580.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="bold">为什么用钆：</text>
+<text x="448.00" y="592.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="normal">反 β 衰变：正电子先亮，</text>
+<text x="448.00" y="602.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="normal">周围约 30 微秒后续亮 8 MeV 伽马；</text>
+<text x="448.00" y="612.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="normal">在能量和时间上对上，才算一个事件。</text>
+<text x="448.00" y="630.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="bold">探测器必须泡在水里：</text>
+<text x="448.00" y="642.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="normal">水屏蔽周围岩石和探测器的放射性。</text>
+<text x="448.00" y="662.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#2f5d7a" text-anchor="start" font-weight="bold">8 台先建 6 台，</text>
+<text x="448.00" y="674.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="normal">2012 首轮用了 2+1+3。</text>
+<rect x="612.00" y="516.00" width="532.00" height="188.00" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.2"/>
+<text x="628.00" y="539.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#a63d2f" text-anchor="start" font-weight="bold">六、存疑的地方</text>
+<text x="628.00" y="553.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">都写在正文里，都是公开稿子里对不齐的地方</text>
+<text x="628.00" y="572.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.55" fill="#24303a" text-anchor="start" font-weight="normal">1. 单台：2012 稿 5 米高/5 米直径 vs 2021 稿 5.3 米高/5.1 米外径；都写 110 吨</text>
+<text x="628.00" y="590.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.55" fill="#24303a" text-anchor="start" font-weight="normal">2. 项目网站早期简介画 4 个站（含中点站），建成稿只写 3 个地下大厅</text>
+<text x="628.00" y="608.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.55" fill="#24303a" text-anchor="start" font-weight="normal">3. 近厅写「地下 100 米」；远厅更深，公开稿只给山高约 400 米，没给埋深</text>
+<text x="628.00" y="626.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.55" fill="#24303a" text-anchor="start" font-weight="normal">4. 「9 年运行」：2011-12-24 → 2020-12-12 是 3,276 天，差 12 天满 9 年</text>
+<text x="628.00" y="644.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.55" fill="#24303a" text-anchor="start" font-weight="normal">5. 精度从 20% 到 3.4%：0.017÷0.092＝18.5%，四舍五入到 20% 对得上</text>
+<text x="628.00" y="662.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.55" fill="#24303a" text-anchor="start" font-weight="normal">6. 每秒 35 万亿亿个：本鱼按 6 堆、17.4 GW 热功率粗算约 32.6 万亿亿</text>
+<text x="628.00" y="692.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.55" fill="#a63d2f" text-anchor="start" font-weight="normal">「35 万亿亿」与「32.6 万亿亿」同量级，不算矛盾；每台尺寸差才是小数。</text>
+<rect x="56.00" y="714.00" width="1088.00" height="44.00" rx="8" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.1"/>
+<text x="72.00" y="732.00" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="bold">大亚湾退役后，设备和钢罐去了江门；江门中微子实验（JUNO）在江门，地下 700 米。</text>
+<text x="72.00" y="748.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="start" font-weight="normal">2015-01 开工，2025-08 建成并正式运行；2020 年稿子还写「预期 2022 年完成建设」，晚了约 3 年。</text>
+</svg>

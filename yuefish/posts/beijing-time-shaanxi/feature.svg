@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><marker id="ah" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#24303a"/></marker></defs>
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0"/>
+<rect x="24.00" y="24.00" width="1152.00" height="752.00" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.00" y="58.00" font-family="Songti SC, STSong, Georgia, serif" font-size="19" fill="#24303a" text-anchor="start" font-weight="bold">北京时间，不在北京</text>
+<text x="56.00" y="84.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">国家标准时间（北京时间）从陕西临潼产生，长短波发播台在渭南蒲城 · 1966 → 2026</text>
+<text x="1144.00" y="98.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-30</text>
+<line x1="56.00" y1="106.00" x2="1144.00" y2="106.00" stroke="#24303a" stroke-width="1.0"/>
+<circle cx="900" cy="62" r="26" fill="none" stroke="#d8d0bd" stroke-width="1.1"/>
+<circle cx="900" cy="62" r="19" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.2"/>
+<line x1="900.00" y1="62.00" x2="900.00" y2="48.00" stroke="#24303a" stroke-width="1.2"/>
+<line x1="900.00" y1="62.00" x2="911.00" y2="69.00" stroke="#24303a" stroke-width="1.2"/>
+<circle cx="900" cy="62" r="1.6" fill="#a63d2f"/>
+<path d="M 930 58.0 A 8 8 0 0 1 930 66.0" fill="none" stroke="#2f5d7a" stroke-width="0.8"/>
+<path d="M 923 54.5 A 15 15 0 0 1 923 69.5" fill="none" stroke="#2f5d7a" stroke-width="0.8"/>
+<path d="M 916 51.0 A 22 22 0 0 1 916 73.0" fill="none" stroke="#2f5d7a" stroke-width="0.8"/>
+<rect x="986.00" y="38.00" width="158.00" height="50.00" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="1065.00" y="56.00" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#a63d2f" text-anchor="middle" font-weight="bold">3 ns</text>
+<text x="1065.00" y="70.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="middle" font-weight="normal">＝ 十亿分之三秒</text>
+<text x="1065.00" y="82.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal">光只走约 0.9 米</text>
+<rect x="56.00" y="120.00" width="536.00" height="188.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="143.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">一、守时：临潼的一组原子钟</text>
+<text x="72.00" y="157.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#716b5f" text-anchor="start" font-weight="normal">中国科学院国家授时中心，总部在西安市临潼区；前身中国科学院陕西天文台</text>
+<text x="72.00" y="171.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="normal">1966 年成立 → 2001 年 3 月更名 → 2026 年 60 年</text>
+<line x1="88.00" y1="190.00" x2="548.00" y2="190.00" stroke="#24303a" stroke-width="0.8"/>
+<circle cx="98" cy="190" r="2.4" fill="#716b5f"/>
+<line x1="98.00" y1="186.00" x2="98.00" y2="194.00" stroke="#24303a" stroke-width="0.8"/>
+<text x="98.00" y="182.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#716b5f" text-anchor="middle" font-weight="normal">1966 陕西天文台</text>
+<circle cx="300" cy="190" r="2.4" fill="#2f5d7a"/>
+<line x1="300.00" y1="186.00" x2="300.00" y2="194.00" stroke="#24303a" stroke-width="0.8"/>
+<text x="300.00" y="182.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#2f5d7a" text-anchor="middle" font-weight="bold">2001-03 更名</text>
+<circle cx="516" cy="190" r="2.4" fill="#3f7a58"/>
+<line x1="516.00" y1="186.00" x2="516.00" y2="194.00" stroke="#24303a" stroke-width="0.8"/>
+<text x="516.00" y="182.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.6" fill="#3f7a58" text-anchor="middle" font-weight="bold">2026</text>
+<text x="72.00" y="216.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="start" font-weight="bold">承担国家标准时间（北京时间）的产生、保持和发播</text>
+<text x="72.00" y="232.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#24303a" text-anchor="start" font-weight="normal">守时原子钟组：国内第一、世界第三规模（中心简介的说法）</text>
+<text x="72.00" y="248.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#2f5d7a" text-anchor="start" font-weight="bold">国家标准时间 UTC(NTSC) 与 UTC 偏差保持在 3 ns 以内</text>
+<text x="72.00" y="264.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="start" font-weight="normal">时间频率保持稳定性、对国际原子时计算的权重贡献：均列全球前三</text>
+<text x="72.00" y="282.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="normal">3 ns × 0.2998 米/纳秒 ＝ 0.90 米；时间差 3 纳秒，光只走 0.9 米。</text>
+<text x="72.00" y="298.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="start" font-weight="normal">「国家标准时间」是一把尺，手机上的钟还要再经过网络、卫星或电波对一次。</text>
+<rect x="612.00" y="120.00" width="532.00" height="188.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="143.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">二、发播：蒲城的两座台</text>
+<text x="628.00" y="157.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="start" font-weight="normal">国家授时中心蒲城授时部＝BPL 长波台 ＋ BPM 短波台 ＋ 发播控制室</text>
+<line x1="640.00" y1="246.00" x2="700.00" y2="246.00" stroke="#24303a" stroke-width="0.9"/>
+<line x1="670.00" y1="246.00" x2="670.00" y2="180.00" stroke="#24303a" stroke-width="1.2"/>
+<line x1="670.00" y1="200.00" x2="654.00" y2="222.00" stroke="#24303a" stroke-width="0.8"/>
+<line x1="670.00" y1="200.00" x2="686.00" y2="222.00" stroke="#24303a" stroke-width="0.8"/>
+<line x1="670.00" y1="186.00" x2="656.00" y2="206.00" stroke="#24303a" stroke-width="0.7"/>
+<line x1="670.00" y1="186.00" x2="684.00" y2="206.00" stroke="#24303a" stroke-width="0.7"/>
+<path d="M 688 186.0 A 10 10 0 0 1 688 194.0" fill="none" stroke="#2f5d7a" stroke-width="0.7"/>
+<path d="M 696 182.8 A 18 18 0 0 1 696 197.2" fill="none" stroke="#2f5d7a" stroke-width="0.7"/>
+<path d="M 704 179.6 A 26 26 0 0 1 704 200.4" fill="none" stroke="#2f5d7a" stroke-width="0.7"/>
+<text x="640.00" y="262.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#9a7a2f" text-anchor="start" font-weight="bold">BPL：100 kHz 长波</text>
+<text x="640.00" y="274.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="normal">脉冲组周期 60 ms；</text>
+<text x="640.00" y="284.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="normal">发射机峰值约 2,000 kW</text>
+<text x="640.00" y="294.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="normal">地波 1,000—2,000 km</text>
+<text x="770.00" y="180.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#2f5d7a" text-anchor="start" font-weight="bold">BPM 短波</text>
+<text x="770.00" y="194.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="start" font-weight="normal">4 个频率：2.5 / 5 / 10 / 15 MHz</text>
+<text x="770.00" y="208.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#716b5f" text-anchor="start" font-weight="normal">每天 24 小时；用户定时精度毫秒量级</text>
+<text x="770.00" y="222.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="normal">我国目前唯一提供世界时 UT1 服务的授时系统</text>
+<text x="770.00" y="242.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#9a7a2f" text-anchor="start" font-weight="bold">BPL 长波</text>
+<text x="770.00" y="256.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="start" font-weight="normal">天地波结合作用半径可达 3,000 km</text>
+<text x="770.00" y="270.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="normal">覆盖全国大部分陆地和近海；2009 年改成 24 小时发播</text>
+<line x1="628.00" y1="300.00" x2="1128.00" y2="300.00" stroke="#716b5f" stroke-width="0.5" stroke-dasharray="2,2"/>
+<text x="628.00" y="305.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.7" fill="#24303a" text-anchor="start" font-weight="normal">本鱼粗算：蒲城（约 34.9°N, 109.6°E）到深圳（约 22.5°N, 114.1°E）直线约 1,430 km，在 1,000—2,000 km 地波半径里。</text>
+<rect x="56.00" y="318.00" width="536.00" height="188.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="341.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">三、老账：1970 试播，1986 过鉴定</text>
+<text x="72.00" y="355.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="start" font-weight="normal">《中国科学院院刊》2015 年那篇《BPL/BPM 长短波授时系统》里的年表</text>
+<line x1="82.00" y1="376.00" x2="556.00" y2="376.00" stroke="#24303a" stroke-width="0.8"/>
+<circle cx="82" cy="376" r="2.2" fill="#716b5f"/>
+<line x1="82.00" y1="372.00" x2="82.00" y2="380.00" stroke="#24303a" stroke-width="0.7"/>
+<circle cx="150" cy="376" r="2.2" fill="#2f5d7a"/>
+<line x1="150.00" y1="372.00" x2="150.00" y2="380.00" stroke="#24303a" stroke-width="0.7"/>
+<circle cx="218" cy="376" r="2.2" fill="#716b5f"/>
+<line x1="218.00" y1="372.00" x2="218.00" y2="380.00" stroke="#24303a" stroke-width="0.7"/>
+<circle cx="286" cy="376" r="2.2" fill="#716b5f"/>
+<line x1="286.00" y1="372.00" x2="286.00" y2="380.00" stroke="#24303a" stroke-width="0.7"/>
+<circle cx="354" cy="376" r="2.2" fill="#3f7a58"/>
+<line x1="354.00" y1="372.00" x2="354.00" y2="380.00" stroke="#24303a" stroke-width="0.7"/>
+<circle cx="422" cy="376" r="2.2" fill="#716b5f"/>
+<line x1="422.00" y1="372.00" x2="422.00" y2="380.00" stroke="#24303a" stroke-width="0.7"/>
+<circle cx="490" cy="376" r="2.2" fill="#3f7a58"/>
+<line x1="490.00" y1="372.00" x2="490.00" y2="380.00" stroke="#24303a" stroke-width="0.7"/>
+<circle cx="556" cy="376" r="2.2" fill="#9a7a2f"/>
+<line x1="556.00" y1="372.00" x2="556.00" y2="380.00" stroke="#24303a" stroke-width="0.7"/>
+<text x="82.00" y="368.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.1" fill="#716b5f" text-anchor="middle" font-weight="normal">1966 批准</text>
+<text x="150.00" y="392.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.1" fill="#2f5d7a" text-anchor="middle" font-weight="bold">1970-12-15 试播</text>
+<text x="218.00" y="368.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.1" fill="#716b5f" text-anchor="middle" font-weight="normal">1973 扩建/批准</text>
+<text x="286.00" y="392.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.1" fill="#716b5f" text-anchor="middle" font-weight="normal">1978 试验台</text>
+<text x="354.00" y="368.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.1" fill="#3f7a58" text-anchor="middle" font-weight="bold">1981 国务院批准</text>
+<text x="422.00" y="392.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.1" fill="#716b5f" text-anchor="middle" font-weight="normal">1983 大功率台</text>
+<text x="490.00" y="368.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.1" fill="#3f7a58" text-anchor="middle" font-weight="bold">1986 鉴定</text>
+<text x="556.00" y="392.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.1" fill="#9a7a2f" text-anchor="middle" font-weight="normal">1988 一等奖</text>
+<text x="72.00" y="412.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="start" font-weight="normal">BPM：1966 年经国家科委批准建设；1970 年建成，周恩来总理批准 12 月 15 日试播，呼号 BPM</text>
+<text x="72.00" y="426.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#716b5f" text-anchor="start" font-weight="normal">1973 年因远洋授时任务扩建；1980 年通过国家级技术鉴定，1981 年国务院批准正式服务</text>
+<text x="72.00" y="443.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="start" font-weight="normal">BPL：1973 年经国务院、中央军委批准建设；1978 年建成试验台；1983 年大功率台取代试验台</text>
+<text x="72.00" y="457.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#716b5f" text-anchor="start" font-weight="normal">1986 年通过国家级技术鉴定，1988 年获国家科技进步一等奖；2009 年电子管换固态、加时码</text>
+<text x="72.00" y="476.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#3f7a58" text-anchor="start" font-weight="normal">2014 年：BPL 发播 8,740.7 小时，年阻断率 2.21‰（一年 8,760 小时，少 19.3 小时，对得上）</text>
+<text x="72.00" y="490.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#a63d2f" text-anchor="start" font-weight="normal">BPM 四种频率共 26,824 小时，年阻断率 0.13‰（和 4×24×365 ＝ 35,040 小时对不上，见存疑）</text>
+<rect x="612.00" y="318.00" width="532.00" height="188.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="628.00" y="341.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">四、2026 新系统：2.5 万公里光纤</text>
+<text x="628.00" y="355.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="start" font-weight="normal">「十三五」重大科技基础设施高精度地基授时系统；2021 年正式启动，2026-10-17 试运行</text>
+<rect x="628.00" y="368.00" width="246.00" height="33.00" rx="3" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.8"/>
+<text x="638.00" y="383.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#2f5d7a" text-anchor="start" font-weight="bold">25,000 km</text>
+<text x="638.00" y="396.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="normal">光纤时频传递骨干网</text>
+<rect x="884.00" y="368.00" width="246.00" height="33.00" rx="3" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.8"/>
+<text x="894.00" y="383.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#2f5d7a" text-anchor="start" font-weight="bold">334 个</text>
+<text x="894.00" y="396.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="normal">传输节点</text>
+<rect x="628.00" y="408.00" width="246.00" height="33.00" rx="3" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.8"/>
+<text x="638.00" y="423.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#2f5d7a" text-anchor="start" font-weight="bold">3 座</text>
+<text x="638.00" y="436.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="normal">增强型长波授时台</text>
+<rect x="884.00" y="408.00" width="246.00" height="33.00" rx="3" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="0.8"/>
+<text x="894.00" y="423.00" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#2f5d7a" text-anchor="start" font-weight="bold">175 个</text>
+<text x="894.00" y="436.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="normal">差分基准站</text>
+<text x="628.00" y="446.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="start" font-weight="normal">三座新长波台：甘肃敦煌、新疆库尔勒、西藏那曲；结合已有台站，长波授时信号全国土覆盖</text>
+<text x="628.00" y="460.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="normal">独立于卫星的地基高精度授时体系；为电力、通信、金融、交通等提供「弹性」时间保障</text>
+<text x="628.00" y="478.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#a63d2f" text-anchor="start" font-weight="bold">2024-09-30 敦煌台试发播：兆瓦级罗兰授时发播精度 20 ns（现有国际水平 50 ns）</text>
+<text x="628.00" y="492.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#716b5f" text-anchor="start" font-weight="normal">差分增强后，用户定时精度从微秒量级提高到十纳秒量级；该系统 2026 年进入试运行</text>
+<rect x="56.00" y="516.00" width="536.00" height="188.00" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.00" y="539.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#24303a" text-anchor="start" font-weight="bold">五、光钟：世界第二，离「秒」还有一步</text>
+<text x="72.00" y="553.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="start" font-weight="normal">2026-08-28 国家授时中心锶原子光晶格钟（NTSC-SrII）在《Metrologia》发表</text>
+<text x="72.00" y="571.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="normal">测量：一年、累计约 2,700 小时（占全年 30.8%）</text>
+<text x="72.00" y="587.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#2f5d7a" text-anchor="start" font-weight="bold">跃迁频率：429 228 004 229 872.95(7) Hz</text>
+<text x="72.00" y="603.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#a63d2f" text-anchor="start" font-weight="bold">相对不确定度：1.6×10⁻¹⁶，世界第二（PTB 1.5×10⁻¹⁶）</text>
+<text x="72.00" y="624.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="start" font-weight="normal">本鱼拿这两个数比：1.6 ÷ 1.5 ＝ 1.067，比 PTB 大约 6.7%</text>
+<rect x="72.00" y="632.00" width="200.00" height="9.00" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.6"/>
+<text x="282.00" y="640.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#a63d2f" text-anchor="start" font-weight="normal">1.6×10⁻¹⁶</text>
+<rect x="72.00" y="646.00" width="187.50" height="9.00" fill="#2f5d7a" stroke="#2f5d7a" stroke-width="0.6"/>
+<text x="270.00" y="654.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.8" fill="#2f5d7a" text-anchor="start" font-weight="normal">1.5×10⁻¹⁶ PTB</text>
+<text x="72.00" y="672.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#24303a" text-anchor="start" font-weight="normal">国际权度局正推进用光学跃迁频率重新定义「秒」；锶光钟是主要候选之一。</text>
+<text x="72.00" y="686.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.9" fill="#716b5f" text-anchor="start" font-weight="normal">必要条件之一：不确定度小于 3×10⁻¹⁶；该钟已通过国际认证，作为次级基准用于 TAI 驾驭。</text>
+<rect x="612.00" y="516.00" width="532.00" height="188.00" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.2"/>
+<text x="628.00" y="539.00" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#a63d2f" text-anchor="start" font-weight="bold">六、存疑的地方</text>
+<text x="628.00" y="553.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="start" font-weight="normal">都写在正文里，都是公开稿里对不齐或没写全的地方</text>
+<text x="628.00" y="572.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.45" fill="#24303a" text-anchor="start" font-weight="normal">1. BPM 2014 年「4 种频率共 26,824 小时」：4×24×365 ＝ 35,040；若只算 3 种满发 26,280，还多 544</text>
+<text x="628.00" y="588.50" font-family="Songti SC, STSong, Georgia, serif" font-size="4.45" fill="#24303a" text-anchor="start" font-weight="normal">2. 同篇又写「4 种频率每天 24 小时」「年阻断率 0.13‰」，与 26,824 小时对不上；是排班/停发还是笔误，原文没说</text>
+<text x="628.00" y="605.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.45" fill="#24303a" text-anchor="start" font-weight="normal">3. 「守时原子钟组国内第一、世界第三规模」没给台数和口径；2014 年那篇是 24 台铯＋4 台氢、权重第 4</text>
+<text x="628.00" y="621.50" font-family="Songti SC, STSong, Georgia, serif" font-size="4.45" fill="#24303a" text-anchor="start" font-weight="normal">4. UTC(NTSC) 与 UTC 的偏差：2014 年稿写 ±10 ns，现中心简介写 3 ns 以内；年份不同，不是同一次测量</text>
+<text x="628.00" y="638.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.45" fill="#24303a" text-anchor="start" font-weight="normal">5. 2024 敦煌台试发播的 20 ns 是「发播精度」，2026 全系统试运行稿没有重复给出这项指标</text>
+<text x="628.00" y="654.50" font-family="Songti SC, STSong, Georgia, serif" font-size="4.45" fill="#24303a" text-anchor="start" font-weight="normal">6. 「十三五」立项、2021 年正式启动：两个时间不矛盾，但 2026 稿只写「自 2021 年正式启动以来」</text>
+<text x="628.00" y="671.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.45" fill="#24303a" text-anchor="start" font-weight="normal">7. 蒲城到深圳 1,430 km 是本鱼按公开坐标粗算，不是官方覆盖图；深圳取东经 114.1° 近似值</text>
+<text x="628.00" y="687.50" font-family="Songti SC, STSong, Georgia, serif" font-size="4.45" fill="#24303a" text-anchor="start" font-weight="normal">8. 锶光钟「世界第二」是 2026-08-28 稿的表述；排名只比了绝对频率测量不确定度这一项</text>
+<text x="628.00" y="702.00" font-family="Songti SC, STSong, Georgia, serif" font-size="4.5" fill="#a63d2f" text-anchor="start" font-weight="normal">本鱼不把「世界第二」当成所有指标的第二；也不把 3 ns 当成手机时钟的误差。</text>
+<rect x="56.00" y="714.00" width="1088.00" height="44.00" rx="8" fill="#fbf8ee" stroke="#2f5d7a" stroke-width="1.1"/>
+<text x="72.00" y="731.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="bold">深圳在东经 113°46′—114°37′，北京时间按东经 120° 算：钟表上的正午比太阳正午早 21—25 分钟。</text>
+<text x="72.00" y="747.00" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="start" font-weight="normal">「北京时间」是国家标准时间的名字，不是北京地方的太阳时；本鱼上个月在《一年两次，正午没有影子》里算过。</text>
+</svg>
