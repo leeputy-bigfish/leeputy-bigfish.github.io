@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="58" font-family="Songti SC, STSong, Georgia, serif" font-size="19.5" fill="#24303a" font-weight="bold">一千八百二十七家旅行社，六成在罗湖和福田</text>
+<text x="56" y="84" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#716b5f">深圳旅行社名录 2026-06-09 × 2024 年旅游部门财务指标 · 本鱼数的</text>
+<text x="1144" y="88" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="end">本鱼算的 · 2026-12-31</text>
+<line x1="56" y1="100" x2="1144" y2="100" stroke="#24303a" stroke-width="1.0"/>
+
+<!-- whale -->
+<path d="M 1052 57 Q 1054 40 1078 40 Q 1102 40 1108 57 Q 1110 66 1090 66 L 1070 66 Q 1053 66 1052 57 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<path d="M 1108 54 L 1122 45 L 1120 64 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<circle cx="1068" cy="54" r="1.6" fill="#2f6f8f"/>
+<path d="M 1078 40 Q 1074 30 1069 28 M 1080 40 L 1080 28 M 1082 40 Q 1086 30 1091 28" fill="none" stroke="#5b8a72" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="872" y="36" width="176" height="52" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="960" y="55" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#a63d2f" text-anchor="middle" font-weight="bold">1,827 家 · 55.3%</text>
+<text x="960" y="73" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="middle">罗湖 690 ＋ 福田 321 ＝ 1,011</text>
+
+<!-- panel A -->
+<rect x="56" y="112" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="138" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" font-weight="bold">一、1,827 家都在哪</text>
+<text x="72" y="154" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f">按经营地址归类 · 前六区 1,741 家（95.3%）· 其余 86 家</text>
+<g font-family="Songti SC, STSong, Georgia, serif">
+<text x="72" y="180" font-size="8.6" fill="#24303a">罗湖</text>
+<rect x="112" y="171" width="260" height="13" fill="#2f6f8f"/>
+<text x="380" y="181" font-size="8.6" fill="#2f6f8f" font-weight="bold">690</text>
+<text x="72" y="204" font-size="8.6" fill="#24303a">福田</text>
+<rect x="112" y="195" width="121" height="13" fill="#5b8a72"/>
+<text x="241" y="205" font-size="8.6" fill="#5b8a72" font-weight="bold">321</text>
+<text x="72" y="228" font-size="8.6" fill="#24303a">龙岗</text>
+<rect x="112" y="219" width="105" height="13" fill="#8a8f98"/>
+<text x="225" y="229" font-size="8.6" fill="#5a5f68" font-weight="bold">278</text>
+<text x="72" y="252" font-size="8.6" fill="#24303a">南山</text>
+<rect x="112" y="243" width="69" height="13" fill="#8a8f98"/>
+<text x="189" y="253" font-size="8.6" fill="#5a5f68" font-weight="bold">182</text>
+<text x="72" y="276" font-size="8.6" fill="#24303a">龙华</text>
+<rect x="112" y="267" width="52" height="13" fill="#8a8f98"/>
+<text x="172" y="277" font-size="8.6" fill="#5a5f68" font-weight="bold">138</text>
+<text x="72" y="300" font-size="8.6" fill="#24303a">宝安</text>
+<rect x="112" y="291" width="50" height="13" fill="#8a8f98"/>
+<text x="170" y="301" font-size="8.6" fill="#5a5f68" font-weight="bold">132</text>
+</g>
+<text x="574" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="end">盐田 28 · 大鹏 18 · 前海 17</text>
+<text x="574" y="276" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="end">光明 13 · 坪山 7 · 深汕 2 · 空 1</text>
+
+<!-- panel B -->
+<rect x="610" y="112" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626" y="138" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" font-weight="bold">二、2024 年旅行社账</text>
+<text x="626" y="154" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f">《深圳统计年鉴 2025》表 13-17 · 单位：万元</text>
+<text x="626" y="186" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f">营业收入</text>
+<text x="626" y="216" font-family="Songti SC, STSong, Georgia, serif" font-size="21.0" fill="#24303a" font-weight="bold">340.64 亿元</text>
+<text x="830" y="186" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f">营业利润</text>
+<text x="830" y="216" font-family="Songti SC, STSong, Georgia, serif" font-size="21.0" fill="#a63d2f" font-weight="bold">−11.77 亿元</text>
+<text x="626" y="252" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f">利润总额</text>
+<text x="626" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="15.0" fill="#a63d2f" font-weight="bold">−10.97 亿元</text>
+<text x="830" y="252" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f">年末职工</text>
+<text x="830" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="15.0" fill="#24303a" font-weight="bold">14,849 人</text>
+<text x="626" y="299" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f">收入占三类旅游企业 437.70 亿元的 77.8%</text>
+
+<!-- panel C -->
+<rect x="56" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="350" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" font-weight="bold">三、摊到 1,827 家</text>
+<text x="72" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f">分子 2024 年财务，分母 2026-06-09 名单 · 跨年并排，只作量级</text>
+<text x="72" y="398" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#2f6f8f" font-weight="bold">1,864.49 万元</text>
+<text x="72" y="416" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f">营收 / 家</text>
+<text x="240" y="398" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#a63d2f" font-weight="bold">−60.07 万元</text>
+<text x="240" y="416" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f">利润总额 / 家</text>
+<text x="408" y="398" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#24303a" font-weight="bold">8.13 人</text>
+<text x="408" y="416" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f">年末职工 / 家</text>
+<text x="72" y="452" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#24303a" font-weight="bold">4.54 万人次</text>
+<text x="72" y="470" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f">2024 过夜游客 / 家 / 年（8,298.46 万 ÷ 1,827）</text>
+<text x="240" y="452" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#5b8a72" font-weight="bold">5.09 万元</text>
+<text x="240" y="470" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f">营收 / 家 / 天（366 天）</text>
+<text x="408" y="452" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#a63d2f" font-weight="bold">−1,641 元</text>
+<text x="408" y="470" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f">利润总额 / 家 / 天</text>
+<text x="72" y="506" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f">每万人 1.02 家（1,827 ÷ 1,798.95 万常住人口）；每名职工营收 229.4 万元、利润 −7.39 万元</text>
+
+<!-- panel D -->
+<rect x="610" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626" y="350" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" font-weight="bold">四、罗湖＋福田 1,011 家</text>
+<text x="626" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f">一条横条，把 1,827 家按区排开</text>
+<rect x="626" y="386" width="201" height="26" fill="#2f6f8f"/>
+<rect x="827" y="386" width="94" height="26" fill="#5b8a72"/>
+<rect x="921" y="386" width="207" height="26" fill="#d9d3c3"/>
+<text x="726" y="403" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#fbf8ee" text-anchor="middle" font-weight="bold">罗湖 690</text>
+<text x="874" y="403" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#fbf8ee" text-anchor="middle" font-weight="bold">福田 321</text>
+<text x="1024" y="403" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#5a5f68" text-anchor="middle">其他 816</text>
+<text x="626" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f6f8f" font-weight="bold">37.8%</text>
+<text x="800" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#5b8a72" font-weight="bold">17.6%</text>
+<text x="1040" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#5a5f68" font-weight="bold">44.7%</text>
+<text x="626" y="468" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a">罗湖 690 家 ＞ 福田＋龙岗（321＋278＝599 家），多 91 家</text>
+<text x="626" y="490" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a">前三区 1,289 家（70.6%）· 前六区 1,741 家（95.3%）</text>
+<text x="626" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f">前海 17 家单列；空地址 1 家单列；地址无区名的 7 条按街道认</text>
+
+<!-- panel E -->
+<rect x="56" y="536" width="534" height="202" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="562" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" font-weight="bold">五、过夜游客：8,298 万 → 8,942 万</text>
+<text x="72" y="578" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f">2024 / 2025 年深圳市国民经济和社会发展统计公报</text>
+<text x="72" y="604" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a">2019</text>
+<rect x="112" y="594" width="128" height="13" fill="#d9d3c3"/>
+<text x="248" y="604" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#5a5f68">6,718.03 万</text>
+<text x="72" y="628" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a">2024</text>
+<rect x="112" y="618" width="158" height="13" fill="#2f6f8f"/>
+<text x="278" y="628" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#2f6f8f" font-weight="bold">8,298.46 万</text>
+<text x="72" y="652" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a">2025</text>
+<rect x="112" y="642" width="170" height="13" fill="#5b8a72"/>
+<text x="290" y="652" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#5b8a72" font-weight="bold">8,942.80 万</text>
+<text x="72" y="680" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a">2024：入境 976.50 万（11.8%）＋ 国内 7,321.96 万（88.2%）</text>
+<text x="72" y="698" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a">2025：入境 1,308.20 万（+34.0%）＋ 国内 7,634.60 万（+4.3%）</text>
+<text x="72" y="720" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f">2025 年旅行社财务表未出：2026 版年鉴截至 2026-12-31 未在统计局网站出现</text>
+
+<!-- panel F -->
+<rect x="610" y="536" width="534" height="202" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.2"/>
+<text x="626" y="562" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#a63d2f" font-weight="bold">六、表上还有 59.94 亿没处放</text>
+<text x="626" y="578" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f">按表内行硬算营业利润 vs 表上印的营业利润</text>
+<text x="626" y="606" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a">72.28（经营利润）− 6.23 − 16.02 − 1.87 ＝ 48.16 亿元</text>
+<text x="626" y="630" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a">表上印的营业利润 ＝ −11.77 亿元</text>
+<text x="626" y="664" font-family="Songti SC, STSong, Georgia, serif" font-size="20.0" fill="#a63d2f" font-weight="bold">差 59.94 亿元</text>
+<text x="626" y="690" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f">全表三项合计也差 71.39 亿元 · 表里没有行能解释</text>
+<text x="626" y="716" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f">本鱼在 12-30 那篇已记过；这里提醒：每家亏 60 万只是量级</text>
+
+<text x="56" y="766" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f">来源：市文化广电旅游体育局《旅行社一览表》（2026-06-09）·《深圳统计年鉴 2025》表 13-17 · 2024/2025 年统计公报</text>
+</svg>

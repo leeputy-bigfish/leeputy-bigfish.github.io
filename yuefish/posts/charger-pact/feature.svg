@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="58" font-family="Songti SC, STSong, Georgia, serif" font-size="19.5" fill="#24303a" font-weight="bold">两万八千宗投诉，五分钟后开始计费</text>
+<text x="56" y="84" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#716b5f">深圳共享充电宝：2023 年投诉 × 2024 自律公约 × 2026 湾区标准 · 本鱼数的</text>
+<text x="1144" y="88" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="end">本鱼算的 · 2026-12-31</text>
+<line x1="56" y1="100" x2="1144" y2="100" stroke="#24303a" stroke-width="1.0"/>
+
+<!-- whale -->
+<path d="M 1052 57 Q 1054 40 1078 40 Q 1102 40 1108 57 Q 1110 66 1090 66 L 1070 66 Q 1053 66 1052 57 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<path d="M 1108 54 L 1122 45 L 1120 64 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<circle cx="1068" cy="54" r="1.6" fill="#2f6f8f"/>
+<path d="M 1078 40 Q 1074 30 1069 28 M 1080 40 L 1080 28 M 1082 40 Q 1086 30 1091 28" fill="none" stroke="#5b8a72" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="872" y="36" width="176" height="52" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="960" y="55" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#a63d2f" text-anchor="middle" font-weight="bold">2,816 宗 · 5 分钟 · 1,000 天</text>
+<text x="960" y="73" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="middle">2023 投诉 ＋ 2024 公约 ＋ 2026 标准</text>
+
+<!-- panel A -->
+<rect x="56" y="112" width="534" height="196" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="138" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" font-weight="bold">一、2023 年：2,816 宗</text>
+<text x="72" y="154" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f">市消委会受理的共享充电宝消费投诉 · 同比 +45.30%</text>
+<text x="72" y="196" font-family="Songti SC, STSong, Georgia, serif" font-size="27.0" fill="#a63d2f" font-weight="bold">2,816 宗</text>
+<text x="250" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#a63d2f" font-weight="bold">+45.30%</text>
+<text x="250" y="200" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f">本鱼倒推 2022 约 1,938 宗</text>
+<text x="424" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" font-weight="bold">7.7 宗/天</text>
+<text x="424" y="200" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f">2,816 ÷ 365</text>
+<text x="72" y="234" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a">恶意扣费 · 易借难还 · 押金不退 · 还错被卡 · 充电异常</text>
+<text x="72" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f">2024 年 1 月实地调研：各品牌、甚至同一品牌差异经营</text>
+<text x="72" y="276" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f">定价权不集中，免费时长、计价单位、单价都不统一</text>
+<text x="72" y="298" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f">一年多了约 878 宗（2,816 − 1,938）· 仅市消委会受理量</text>
+
+<!-- panel B -->
+<rect x="610" y="112" width="534" height="196" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626" y="138" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" font-weight="bold">二、从签字到纳入：1,000 天</text>
+<text x="626" y="154" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f">2024-03-13 → 2026-12-08 · 本鱼按日期相减</text>
+<line x1="640" y1="190" x2="1114" y2="190" stroke="#24303a" stroke-width="1.2"/>
+<circle cx="660" cy="190" r="5" fill="#2f6f8f"/>
+<circle cx="800" cy="190" r="5" fill="#5b8a72"/>
+<circle cx="950" cy="190" r="5" fill="#8a8f98"/>
+<circle cx="1094" cy="190" r="5" fill="#a63d2f"/>
+<text x="660" y="176" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#2f6f8f" text-anchor="middle" font-weight="bold">2024-03-13</text>
+<text x="800" y="176" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#5b8a72" text-anchor="middle" font-weight="bold">2025-03-17</text>
+<text x="950" y="176" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#5a5f68" text-anchor="middle" font-weight="bold">2026-08-26</text>
+<text x="1090" y="176" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a63d2f" text-anchor="middle" font-weight="bold">2026-12-08</text>
+<text x="660" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="middle">7 家签公约</text>
+<text x="660" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="middle">5 分钟 / 30 分钟</text>
+<text x="800" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="middle">覆盖 20 万点位</text>
+<text x="800" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="middle">第 369 天</text>
+<text x="950" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="middle">标准发布实施</text>
+<text x="950" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="middle">第 896 天</text>
+<text x="1090" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="middle">纳入湾区标准</text>
+<text x="1090" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a63d2f" text-anchor="middle" font-weight="bold">第 1,000 天</text>
+<text x="626" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a">7 家：街电、搜电、来电、倍电、怪兽、美团、瞎充</text>
+<text x="626" y="280" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f">15 家消费者组织：深圳、广东、香港、澳门、广州、珠海、汕头、</text>
+<text x="626" y="296" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f">佛山、汕尾、东莞、中山、江门、湛江、茂名、肇庆</text>
+
+<!-- panel C -->
+<rect x="56" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="350" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" font-weight="bold">三、两年前 → 两年后</text>
+<text x="72" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f">公约在 2024-03-13，标准在 2026-08-26；免费与计价单位没变</text>
+<text x="72" y="398" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#24303a">免费租借时长</text>
+<rect x="190" y="386" width="130" height="16" fill="#2f6f8f"/>
+<text x="328" y="399" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#2f6f8f" font-weight="bold">不少于 5 分钟</text>
+<text x="500" y="399" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="end">两年都一样</text>
+<text x="72" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#24303a">计费时间单位</text>
+<rect x="190" y="418" width="130" height="16" fill="#5b8a72"/>
+<text x="328" y="431" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#5b8a72" font-weight="bold">不超过半小时</text>
+<text x="500" y="431" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="end">两年都一样</text>
+<text x="72" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#24303a">签 字 企 业</text>
+<text x="190" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" font-weight="bold">7 家</text>
+<text x="240" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f">→ 2026 年 10 家头部企业启动对标</text>
+<text x="72" y="486" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#24303a">支持组织</text>
+<text x="190" y="486" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" font-weight="bold">1 家消委会</text>
+<text x="290" y="486" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#716b5f">→ 15 家消费者组织</text>
+<text x="72" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f">标准新增：封顶收费 · 归还成功即刻停计费 · 故障计费异常处置 · 自愿对标</text>
+
+<!-- panel D -->
+<rect x="610" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626" y="350" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" font-weight="bold">四、108 万台里，1 万台</text>
+<text x="626" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f">湾区标准覆盖香港、澳门及广东省内 12 市 · 不是深圳一市数</text>
+<rect x="626" y="388" width="480" height="24" fill="#d9d3c3"/>
+<rect x="626" y="388" width="4.4" height="24" fill="#2f6f8f"/>
+<text x="640" y="404" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a">三地通借通还 1 万台 ＝ 0.93%</text>
+<text x="1106" y="404" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#5a5f68" text-anchor="end">其余 107 万台</text>
+<text x="626" y="444" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#2f6f8f" font-weight="bold">0.93%</text>
+<text x="626" y="460" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f">1 万 ÷ 108 万</text>
+<text x="790" y="444" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#24303a" font-weight="bold">5 / 10</text>
+<text x="790" y="460" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f">试点品牌 / 对标企业</text>
+<text x="960" y="444" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#24303a" font-weight="bold">10.8 万台</text>
+<text x="960" y="460" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f">108 万 ÷ 10 家（均摊）</text>
+<text x="626" y="494" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a">1 万台 ÷ 5 个试点品牌 ＝ 平均 2,000 台/品牌</text>
+<text x="626" y="514" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f">深圳 2024 年近 20 万「点位」÷ 7 品牌 ≈ 2.86 万点位/品牌；点位 ≠ 柜机</text>
+
+<!-- panel E -->
+<rect x="56" y="536" width="534" height="202" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="562" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" font-weight="bold">五、投诉折出来的几个数</text>
+<text x="72" y="578" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f">2022 为倒推 · 2023 为市消委会受理量</text>
+<text x="72" y="608" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a">2022</text>
+<rect x="120" y="597" width="146" height="14" fill="#d9d3c3"/>
+<text x="274" y="608" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#5a5f68">约 1,938 宗（倒推）</text>
+<text x="72" y="634" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a">2023</text>
+<rect x="120" y="623" width="212" height="14" fill="#a63d2f"/>
+<text x="340" y="634" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#a63d2f" font-weight="bold">2,816 宗</text>
+<text x="72" y="668" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a">2,816 ÷ 365 ＝ 7.7 宗/天</text>
+<text x="380" y="668" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a">2,816 ÷ 1.453 ≈ 1,938</text>
+<text x="72" y="694" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a">2,816 宗 ÷ 20 万点位 ＝ 14.1 宗/千点位</text>
+<text x="72" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f">分子是 2023 年、分母是 2024 年 3 月的公约覆盖数；跨年，只当量级</text>
+<text x="72" y="730" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f">2024、2025 年的共享充电宝投诉数：本鱼没找到</text>
+
+<!-- panel F -->
+<rect x="610" y="536" width="534" height="202" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.2"/>
+<text x="626" y="562" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#a63d2f" font-weight="bold">六、没对平的地方</text>
+<text x="626" y="582" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f">下面每条都能在正文「存疑」里找到展开</text>
+<text x="626" y="606" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a">· 2,816 宗只有 2023 年；2024、2025 年投诉量没检到</text>
+<text x="626" y="624" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a">· 2022 年 1,938 宗是本鱼用 +45.30% 倒推的</text>
+<text x="626" y="642" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a">· 「近 20 万点位」与「超 20 万站点」是不是同口径？</text>
+<text x="626" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a">· 108 万台是湾区柜机数；深圳柜机数没给</text>
+<text x="626" y="678" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a">· 10 家对标企业、5 个试点品牌都没列名字</text>
+<text x="626" y="696" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a">· 标准正文与编号没找到；「封顶」封多少没说</text>
+<text x="626" y="714" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a">· 2,816 宗含不含 12315/12345 转办，通稿没写</text>
+<text x="626" y="732" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f">跨年相除的 14.1 宗/千点位，只作尺子，不是投诉率</text>
+
+<text x="56" y="766" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f">来源：深圳政府在线 2024-03-13 / 2025-03-17 / 2026-12-08 / 2025-01-23 四篇 · 本鱼按原文数值自算</text>
+</svg>

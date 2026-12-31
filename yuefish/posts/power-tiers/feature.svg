@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0.0" y="0.0" width="1200.0" height="800.0" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0.0"/>
+<rect x="24.0" y="24.0" width="1152.0" height="752.0" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.0" y="58.0" font-family="Songti SC, STSong, Georgia, serif" font-size="19.5" fill="#24303a" text-anchor="start" font-weight="bold">峰谷电价先给了工厂，居民等了二十三年</text>
+<text x="56.0" y="84.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#716b5f" text-anchor="start" font-weight="normal">深圳居民电价账 · 1989—2027 · 一档 0.6542 元 · 峰 1.1121 / 谷 0.2486 · 本鱼算的</text>
+<text x="1144.0" y="88.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2027-01-01</text>
+<line x1="56.0" y1="100.0" x2="1144.0" y2="100.0" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 1052 57 Q 1054 40 1078 40 Q 1102 40 1108 57 Q 1110 66 1090 66 L 1070 66 Q 1053 66 1052 57 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<path d="M 1108 54 L 1122 45 L 1120 64 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<circle cx="1068" cy="54" r="1.6" fill="#2f6f8f"/>
+<path d="M 1078 40 Q 1074 30 1069 28 M 1080 40 L 1080 28 M 1082 40 Q 1086 30 1091 28" fill="none" stroke="#5b8a72" stroke-width="1.2"/>
+<rect x="850.0" y="38.0" width="196.0" height="50.0" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="948.0" y="55.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">居民等了 23 年 2 个月</text>
+<text x="948.0" y="73.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#a63d2f" text-anchor="middle" font-weight="bold">8,462 天 · 1.65→1.7</text>
+<rect x="56.0" y="112.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="138.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">一、1989 → 2012 → 2022：三步</text>
+<text x="72.0" y="154.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">深府[1989]166号 · 粤价〔2012〕135号 · 深发改 2021</text>
+<line x1="96.0" y1="212.0" x2="548.0" y2="212.0" stroke="#24303a" stroke-width="1.2"/>
+<circle cx="110" cy="212" r="4.2" fill="#2f6f8f"/>
+<text x="110.0" y="196.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="middle" font-weight="bold">1989-05-01</text>
+<circle cx="328" cy="212" r="4.2" fill="#2f6f8f"/>
+<text x="328.0" y="196.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="middle" font-weight="bold">2012-07-01</text>
+<circle cx="536" cy="212" r="4.2" fill="#2f6f8f"/>
+<text x="536.0" y="196.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="middle" font-weight="bold">2022-02-01</text>
+<text x="219.0" y="203.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a63d2f" text-anchor="middle" font-weight="bold">23 年 2 个月</text>
+<text x="432.0" y="203.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a63d2f" text-anchor="middle" font-weight="bold">9 年 7 个月</text>
+<text x="110.0" y="232.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="bold">峰谷电价实施</text>
+<text x="110.0" y="247.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="middle" font-weight="normal">居民、100kVA 以下</text>
+<text x="110.0" y="261.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a63d2f" text-anchor="middle" font-weight="bold">不实行</text>
+<text x="328.0" y="232.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="bold">居民可自愿选</text>
+<text x="328.0" y="247.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="middle" font-weight="normal">1.65 : 1 : 0.5</text>
+<text x="328.0" y="261.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="middle" font-weight="normal">峰 14-17 / 19-22</text>
+<text x="536.0" y="232.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="bold">新比价</text>
+<text x="536.0" y="247.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a63d2f" text-anchor="middle" font-weight="bold">1.7 : 1 : 0.38</text>
+<text x="536.0" y="261.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="middle" font-weight="normal">峰 10-12 / 14-19</text>
+<text x="72.0" y="284.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">通知 7-15 发，正文写从 5-1 起实施（追了 75 天）；100% 外汇、学校部队也不实行</text>
+<text x="72.0" y="300.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">1989 居民被排除；2012 才可自愿选；2022 改比价、时段。</text>
+<rect x="610.0" y="112.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="138.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">二、价目表上的数：2012 与 2021</text>
+<text x="626.0" y="154.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">单位：分/千瓦时，不含基金附加（合表 2023 答复仍 0.6912）</text>
+<text x="626.0" y="176.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal">项目</text>
+<text x="812.0" y="176.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="end" font-weight="normal">2012 年</text>
+<text x="940.0" y="176.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="end" font-weight="normal">2021 年</text>
+<line x1="626.0" y1="182.0" x2="1128.0" y2="182.0" stroke="#716b5f" stroke-width="0.7"/>
+<text x="626.0" y="200.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#24303a" text-anchor="start" font-weight="normal">第一档</text>
+<text x="812.0" y="200.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#24303a" text-anchor="end" font-weight="normal">65.47</text>
+<text x="940.0" y="200.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#24303a" text-anchor="end" font-weight="normal">65.42</text>
+<text x="626.0" y="216.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#24303a" text-anchor="start" font-weight="normal">第二档</text>
+<text x="812.0" y="216.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#24303a" text-anchor="end" font-weight="normal">70.47</text>
+<text x="940.0" y="216.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#24303a" text-anchor="end" font-weight="normal">70.42</text>
+<text x="626.0" y="233.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#24303a" text-anchor="start" font-weight="normal">第三档</text>
+<text x="812.0" y="233.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#24303a" text-anchor="end" font-weight="normal">95.47</text>
+<text x="940.0" y="233.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#24303a" text-anchor="end" font-weight="normal">95.42</text>
+<text x="626.0" y="249.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#a63d2f" text-anchor="start" font-weight="normal">峰期</text>
+<text x="812.0" y="249.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#a63d2f" text-anchor="end" font-weight="bold">108.0255</text>
+<text x="940.0" y="249.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#a63d2f" text-anchor="end" font-weight="bold">111.21</text>
+<text x="626.0" y="266.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#a63d2f" text-anchor="start" font-weight="normal">谷期</text>
+<text x="812.0" y="266.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#a63d2f" text-anchor="end" font-weight="normal">32.735</text>
+<text x="940.0" y="266.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#a63d2f" text-anchor="end" font-weight="normal">24.86</text>
+<text x="626.0" y="282.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#24303a" text-anchor="start" font-weight="normal">合表</text>
+<text x="812.0" y="282.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#24303a" text-anchor="end" font-weight="normal">69.17</text>
+<text x="940.0" y="282.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#24303a" text-anchor="end" font-weight="normal">69.12</text>
+<line x1="626.0" y1="282.0" x2="1128.0" y2="282.0" stroke="#716b5f" stroke-width="0.7"/>
+<text x="626.0" y="298.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">2012 合计 68.00（基金 2.53）；2016 基金 2.58、合计仍是 68.00</text>
+<rect x="56.0" y="324.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="350.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">三、三档：夏天多给 60 度，第二档多 200 度</text>
+<text x="72.0" y="366.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">5—10 月夏季标准；其余月份非夏季；按户/月，两个月抄表基数 ×2</text>
+<text x="80.0" y="397.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="bold">夏</text>
+<rect x="130.0" y="390.0" width="124.8" height="20.0" rx="0" fill="#dbe9f1" stroke="#24303a" stroke-width="0.7"/>
+<text x="192.4" y="404.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="middle" font-weight="normal">65.42</text>
+<rect x="254.8" y="390.0" width="163.2" height="20.0" rx="0" fill="#f0dfb8" stroke="#24303a" stroke-width="0.7"/>
+<text x="336.4" y="404.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="middle" font-weight="normal">70.42</text>
+<rect x="418.0" y="390.0" width="96.0" height="20.0" rx="0" fill="#f2c7bd" stroke="#24303a" stroke-width="0.7"/>
+<text x="466.0" y="404.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="middle" font-weight="normal">95.42</text>
+<text x="254.8" y="427.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">260</text>
+<text x="418.0" y="427.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">600</text>
+<text x="80.0" y="457.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold">非夏</text>
+<rect x="130.0" y="442.0" width="96.0" height="20.0" rx="0" fill="#dbe9f1" stroke="#24303a" stroke-width="0.7"/>
+<text x="178.0" y="456.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="middle" font-weight="normal">65.42</text>
+<rect x="226.0" y="442.0" width="96.0" height="20.0" rx="0" fill="#f0dfb8" stroke="#24303a" stroke-width="0.7"/>
+<text x="274.0" y="456.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="middle" font-weight="normal">70.42</text>
+<rect x="322.0" y="442.0" width="192.0" height="20.0" rx="0" fill="#f2c7bd" stroke="#24303a" stroke-width="0.7"/>
+<text x="418.0" y="456.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="middle" font-weight="normal">95.42</text>
+<text x="226.0" y="479.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">200</text>
+<text x="322.0" y="479.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">400</text>
+<text x="72.0" y="500.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">第三档 600 度以上（非夏 400 度以上）加 0.30 元；第二档各加 0.05 元。</text>
+<text x="72.0" y="514.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">低保/五保每月先扣 15 度再阶梯；合表 = 一档 + 0.037 元。</text>
+<rect x="610.0" y="324.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="350.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">四、同样 300 度、600 度，夏冬差多少</text>
+<text x="626.0" y="366.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">按不含基金的价目表算；同一户、同一月用电量</text>
+<text x="626.0" y="394.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="bold">300 度</text>
+<text x="720.0" y="394.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="start" font-weight="normal">夏</text>
+<rect x="748.0" y="385.0" width="79.3" height="12.0" rx="0" fill="#2f6f8f" stroke="none" stroke-width="0.0"/>
+<text x="834.0" y="394.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#2f6f8f" text-anchor="start" font-weight="normal">198.26</text>
+<text x="720.0" y="412.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="start" font-weight="normal">冬</text>
+<rect x="748.0" y="403.0" width="80.5" height="12.0" rx="0" fill="#a63d2f" stroke="none" stroke-width="0.0"/>
+<text x="834.0" y="412.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a63d2f" text-anchor="start" font-weight="normal">201.26</text>
+<text x="920.0" y="394.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold">差 3.00 元</text>
+<text x="920.0" y="412.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">+1.49%</text>
+<text x="626.0" y="444.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="bold">600 度</text>
+<text x="720.0" y="444.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="start" font-weight="normal">夏</text>
+<rect x="748.0" y="435.0" width="163.8" height="12.0" rx="0" fill="#2f6f8f" stroke="none" stroke-width="0.0"/>
+<text x="920.0" y="444.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#2f6f8f" text-anchor="start" font-weight="normal">409.52</text>
+<text x="720.0" y="462.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="start" font-weight="normal">冬</text>
+<rect x="748.0" y="453.0" width="185.0" height="12.0" rx="0" fill="#a63d2f" stroke="none" stroke-width="0.0"/>
+<text x="920.0" y="462.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a63d2f" text-anchor="start" font-weight="normal">462.52</text>
+<text x="1010.0" y="444.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold">差 53.00 元</text>
+<text x="1010.0" y="462.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">+11.46%</text>
+<text x="626.0" y="492.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">600 度冬天为什么跳：400 度以上进第三档（95.42），夏天 600 度还只到二档。</text>
+<text x="626.0" y="508.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">夏天 601 度 410.47；冬天 601 度 463.47；两季分界在 5 月 1 日、11 月 1 日。</text>
+<rect x="56.0" y="536.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="562.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">五、先分时、后阶梯：谷电要超过峰电才划算</text>
+<text x="72.0" y="578.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">2012 比价 1.65 : 1 : 0.5；2021 比价 1.7 : 1 : 0.38</text>
+<text x="72.0" y="600.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="start" font-weight="normal">把峰谷电价看成比例尺：平段 1.0000，峰 1.7000，谷 0.3800</text>
+<text x="72.0" y="624.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">峰 1.1121</text>
+<rect x="150.0" y="616.0" width="122.3" height="12.0" rx="0" fill="#a63d2f" stroke="none" stroke-width="0.0"/>
+<text x="278.3" y="625.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="normal">1.1121</text>
+<text x="72.0" y="644.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">平 0.6542</text>
+<rect x="150.0" y="636.0" width="72.0" height="12.0" rx="0" fill="#2f6f8f" stroke="none" stroke-width="0.0"/>
+<text x="228.0" y="645.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="normal">0.6542</text>
+<text x="72.0" y="664.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">谷 0.2486</text>
+<rect x="150.0" y="656.0" width="27.3" height="12.0" rx="0" fill="#5b8a72" stroke="none" stroke-width="0.0"/>
+<text x="183.3" y="665.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="normal">0.2486</text>
+<text x="72.0" y="684.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">设谷电是峰电的 v 倍、平段不计：谷 &gt; 1.129×峰 才比全平段便宜（2012 是 1.30×）。</text>
+<text x="72.0" y="700.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="normal">例：100 峰 + 100 平 + 100 谷 = 201.49 元；全平段 196.26 元；多 5.23 元（+2.66%）。</text>
+<text x="72.0" y="716.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">峰时 6h → 7h、平 10h → 9h、谷 8h → 8h；峰谷价差 3.30 倍 → 4.47 倍（+35.6%）。</text>
+<rect x="610.0" y="536.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="562.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">六、合表 0.6912：用超多少度反而更贵</text>
+<text x="626.0" y="578.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">一户一表进第三档 0.9542 后，合表 0.6912 反超（不含基金附加）</text>
+<text x="626.0" y="602.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">交叉点（月用度）</text>
+<text x="780.0" y="602.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="end" font-weight="normal">一户一表</text>
+<text x="900.0" y="602.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="end" font-weight="normal">7 人+（+100 档）</text>
+<text x="626.0" y="622.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="normal">夏季</text>
+<text x="780.0" y="622.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a63d2f" text-anchor="end" font-weight="bold">619.8 度</text>
+<text x="900.0" y="622.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#2f6f8f" text-anchor="end" font-weight="bold">733.8 度</text>
+<text x="626.0" y="640.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="normal">非夏季</text>
+<text x="780.0" y="640.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a63d2f" text-anchor="end" font-weight="bold">418.3 度</text>
+<text x="900.0" y="640.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#2f6f8f" text-anchor="end" font-weight="bold">532.3 度</text>
+<line x1="626.0" y1="652.0" x2="1128.0" y2="652.0" stroke="#716b5f" stroke-width="0.7"/>
+<text x="626.0" y="668.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">2025 年居民生活用电 214.96 亿度（+6.2%），占全市 16.9%；人均 1,178 度/年。</text>
+<text x="626.0" y="686.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">按一档 0.6542 / 合表 0.6912 粗算，全市居民电费最低 140.6–148.6 亿元；</text>
+<text x="626.0" y="702.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">人均约 771–814 元，占 2025 年人均可支配收入 84,945 元的 0.91%–0.96%。</text>
+<text x="626.0" y="720.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">2023 年 5 人+ 档位：夏 360/700、非夏 300/500；7 人+ 还可选合表。</text>
+<line x1="56.0" y1="744.0" x2="1144.0" y2="744.0" stroke="#716b5f" stroke-width="0.8"/>
+<text x="56.0" y="762.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="normal">存疑：65.47→65.42 那 5 分是口径挪到水库移民基金（2012 合计 68.00 / 2016 仍 68.00）；2021 附件未列基金；</text>
+<text x="56.0" y="774.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="normal">2026 年后未见新调价件；居民峰谷选择率、户数、低保 15 度与合表执行数均未公开；峰谷比价只按字面算，未含基金。</text>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.0" y="58.0" font-family="Songti SC, STSong, Georgia, serif" font-size="19.5" fill="#24303a" text-anchor="start" font-weight="bold">四万四千台，每十万人二百四十一台</text>
+<text x="56.0" y="84.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#716b5f" text-anchor="start" font-weight="normal">深圳公共场所 AED 2017—2026 · 市急救中心、地铁、宝安公开数字 · 本鱼算的</text>
+<text x="1144.0" y="88.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-31</text>
+<line x1="56" y1="100" x2="1144" y2="100" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 1052 57 Q 1054 40 1078 40 Q 1102 40 1108 57 Q 1110 66 1090 66 L 1070 66 Q 1053 66 1052 57 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<path d="M 1108 54 L 1122 45 L 1120 64 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<circle cx="1068" cy="54" r="1.6" fill="#2f6f8f"/>
+<path d="M 1078 40 Q 1074 30 1069 28 M 1080 40 L 1080 28 M 1082 40 Q 1086 30 1091 28" fill="none" stroke="#5b8a72" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="878" y="38" width="168" height="50" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="962.0" y="55.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">4.4 万台 · 241 / 十万人</text>
+<text x="962.0" y="73.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#a63d2f" text-anchor="middle" font-weight="bold">2021 年目标：100 / 十万人</text>
+<rect x="56" y="112" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="138.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">一、每十万人多少台</text>
+<text x="72.0" y="154.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">2021-06 说 5—10 年达到 100 台/十万人 · 分母用 2021 / 2025 年末常住人口</text>
+<text x="72.0" y="190.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal">2021-06</text>
+<rect x="150" y="179" width="38.9" height="13" fill="#d8d1bf"/>
+<text x="195.9" y="190.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="bold">5,500 台（公共场所） · 31.1</text>
+<text x="72.0" y="222.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal">2021-12</text>
+<rect x="150" y="211" width="100.1" height="13" fill="#2f6f8f"/>
+<text x="257.1" y="222.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#2f6f8f" text-anchor="start" font-weight="bold">14,158 台 · 80.1</text>
+<text x="72.0" y="254.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal">2025 末</text>
+<rect x="150" y="243" width="301.4" height="13" fill="#a63d2f"/>
+<text x="458.4" y="254.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#a63d2f" text-anchor="start" font-weight="bold">4.4 万余台 · 241.1</text>
+<text x="72.0" y="286.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="normal">目标</text>
+<rect x="150" y="275" width="125.0" height="13" fill="none" stroke="#24303a" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="282.0" y="286.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="bold">100 台/十万人 · ≈18,248 台</text>
+<text x="72.0" y="300.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">按 2025 年末 1,824.85 万人：1 台 / 415 人；2021-06 是 1 台 / 3,215 人；44,000 是目标的 2.41 倍（多 25,751.5 台）</text>
+<rect x="610" y="112" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="138.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">二、台数时间线</text>
+<text x="626.0" y="154.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">官方公开数 · 4.3 万 / 4.4 万余都是约数</text>
+<text x="626.0" y="181.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="start" font-weight="normal">2017</text>
+<text x="722.0" y="181.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal">启动「公众电除颤计划」，无台数</text>
+<text x="626.0" y="200.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="start" font-weight="normal">2021-06-16</text>
+<text x="722.0" y="200.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal">&gt; 5,500 台（公共场所）</text>
+<text x="626.0" y="219.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="start" font-weight="normal">2021-12-31</text>
+<text x="722.0" y="219.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal">14,158 台</text>
+<text x="626.0" y="238.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="start" font-weight="normal">2024-01-22</text>
+<text x="722.0" y="238.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal">超 4.3 万台</text>
+<text x="626.0" y="257.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="start" font-weight="normal">2025 年底</text>
+<text x="722.0" y="257.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal">4.4 万余台</text>
+<text x="626.0" y="276.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="start" font-weight="normal">2026-03-15</text>
+<text x="722.0" y="276.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal">4.4 万余台</text>
+<text x="626.0" y="294.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a63d2f" text-anchor="start" font-weight="normal">2021-06→12：+8,658 台（2.57 倍，198 天）；2024-01→2026-03：783 天最多 +不到 2,000 台</text>
+<rect x="56" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="350.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">三、救回来的人数</text>
+<text x="72.0" y="366.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">累计成功救治 · 2025 全年 59 人；2026 前 74 天 15 人（0.20/天 vs 0.16/天）</text>
+<text x="72.0" y="398.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">2022-06-12</text>
+<rect x="176" y="389" width="58.8" height="12" fill="#2f6f8f"/>
+<text x="240.8" y="398.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">49（168 次使用）</text>
+<text x="72.0" y="420.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">2023 年底</text>
+<rect x="176" y="411" width="99.6" height="12" fill="#2f6f8f"/>
+<text x="281.6" y="420.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">83</text>
+<text x="72.0" y="442.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">2024-06-11</text>
+<rect x="176" y="433" width="121.2" height="12" fill="#2f6f8f"/>
+<text x="303.2" y="442.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">101</text>
+<text x="72.0" y="464.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">2025 年底</text>
+<rect x="176" y="455" width="219.6" height="12" fill="#2f6f8f"/>
+<text x="401.6" y="464.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">183（797 人次）</text>
+<text x="72.0" y="486.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">2026-03-15</text>
+<rect x="176" y="477" width="237.6" height="12" fill="#a63d2f"/>
+<text x="419.6" y="486.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#a63d2f" text-anchor="start" font-weight="bold">198</text>
+<text x="72.0" y="512.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">49/168＝29.2% · 183/797＝23.0% · 198/797＝24.8%（797 停在 2025 年底，分母没更新）</text>
+<rect x="610" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="350.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">四、地铁 1,342 台</text>
+<text x="626.0" y="366.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">2025-06-19 深圳地铁 · 15 条线 / 367 座车站 / 7 个交通枢纽</text>
+<text x="626.0" y="402.0" font-family="Songti SC, STSong, Georgia, serif" font-size="26.0" fill="#2f6f8f" text-anchor="start" font-weight="bold">1,342 台</text>
+<text x="782.0" y="386.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="start" font-weight="bold">每站 3.66 台</text>
+<text x="782.0" y="404.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="start" font-weight="normal">占全市 4.4 万台的 3.05%</text>
+<text x="626.0" y="442.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal">按「3 分钟可以取用」原则 · 每站每班至少 2 人持证</text>
+<text x="626.0" y="464.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal">9,600 名持证初级救护员（26.2 人/站）</text>
+<text x="626.0" y="486.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal">6,735 人通过「应急第一响应人」考核（18.4 人/站）</text>
+<text x="626.0" y="508.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#a63d2f" text-anchor="start" font-weight="normal">2019 年以来员工救回 59 人；2025 年至 6 月 17 日第 11 人</text>
+<rect x="56" y="536" width="534" height="202" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="562.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">五、宝安 5,400 余台</text>
+<text x="72.0" y="578.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">2026-04-07 宝安区 · 全国率先「5 分钟社会救援圈」</text>
+<text x="72.0" y="614.0" font-family="Songti SC, STSong, Georgia, serif" font-size="24.0" fill="#2f6f8f" text-anchor="start" font-weight="bold">5,400 余台</text>
+<text x="270.0" y="598.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#24303a" text-anchor="start" font-weight="bold">占全市 4.4 万台的 12.3%</text>
+<text x="270.0" y="616.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">急救培训覆盖市民 50 余万人次</text>
+<text x="72.0" y="646.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal">「十四五」：经培训市民出手施救 837 例 → 最终出院存活 173 人（20.7%）</text>
+<text x="72.0" y="668.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal">区域院外心脏骤停心肺复苏实施率 26%，存活率 6%，是全国平均的 5 倍多</text>
+<text x="72.0" y="694.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#a63d2f" text-anchor="start" font-weight="bold">837 ÷ 26% ＝ 3,219 → 173 ÷ 3,219 ＝ 5.37%，不是 6%</text>
+<text x="72.0" y="714.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#a63d2f" text-anchor="start" font-weight="bold">173 ÷ 6% ＝ 2,883 → 837 ÷ 2,883 ＝ 29.0%，不是 26%</text>
+<text x="72.0" y="732.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">三个数都是约数，差 1.4 和 3.0 个百分点；口径未说明</text>
+<rect x="610" y="536" width="534" height="202" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.2"/>
+<text x="626.0" y="562.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#a63d2f" text-anchor="start" font-weight="bold">六、对不上的几处</text>
+<text x="626.0" y="578.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">本鱼把同一件事的几份稿子并排</text>
+<text x="626.0" y="600.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.15" fill="#24303a" text-anchor="start" font-weight="normal">① 2026-01-21 标题「超 4 万台」，正文「4.4 万余台」，差约 4,000 台</text>
+<text x="626.0" y="618.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.15" fill="#24303a" text-anchor="start" font-weight="normal">② 2022-06-15 同一篇：168 次 / 49 人既写「截至 6-12」又写「截至 2021-12-31」</text>
+<text x="626.0" y="637.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.15" fill="#24303a" text-anchor="start" font-weight="normal">③ 2022 年说铺 8,000 台一体机＋增配 3,000 台；2024 年初已超 4.3 万，中间约 1.78 万台没账单</text>
+<text x="626.0" y="655.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.15" fill="#24303a" text-anchor="start" font-weight="normal">④ 2024-06 说「连续五年」列民生实事；2022 有、2023/2024 没有，哪五年没写</text>
+<text x="626.0" y="674.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.15" fill="#24303a" text-anchor="start" font-weight="normal">⑤ 4.3 万 / 4.4 万都是约数；783 天最多加不到 2,000 台</text>
+<text x="626.0" y="692.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.15" fill="#24303a" text-anchor="start" font-weight="normal">⑥ 198 人（2026-03-15）÷ 797 人次（2025 年底）＝24.8%，分母没更新</text>
+<text x="626.0" y="711.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.15" fill="#24303a" text-anchor="start" font-weight="normal">⑦ 宝安 837 / 173 / 26% / 6% 四个数互相对不上（见左）</text>
+<text x="626.0" y="730.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">本鱼只把能追到稿子里的数摆出来；没检到的就不填</text>
+</svg>

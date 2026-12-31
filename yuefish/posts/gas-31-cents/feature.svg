@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.0" y="58.0" font-family="Songti SC, STSong, Georgia, serif" font-size="19.5" fill="#24303a" text-anchor="start" font-weight="bold">每方气涨三毛一，正好是第一档的十分之一</text>
+<text x="56.0" y="84.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#716b5f" text-anchor="start" font-weight="normal">深圳居民管道天然气 2022-08-01 → 2024-03-16 · 市发改委两份通知＋联动机制附件 · 本鱼算的</text>
+<text x="1144.0" y="88.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-31</text>
+<line x1="56" y1="100" x2="1144" y2="100" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 1052 57 Q 1054 40 1078 40 Q 1102 40 1108 57 Q 1110 66 1090 66 L 1070 66 Q 1053 66 1052 57 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<path d="M 1108 54 L 1122 45 L 1120 64 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<circle cx="1068" cy="54" r="1.6" fill="#2f6f8f"/>
+<path d="M 1078 40 Q 1074 30 1069 28 M 1080 40 L 1080 28 M 1082 40 Q 1086 30 1091 28" fill="none" stroke="#5b8a72" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="878" y="38" width="168" height="50" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="962.0" y="55.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">3.10 → 3.41 · +0.31</text>
+<text x="962.0" y="73.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#a63d2f" text-anchor="middle" font-weight="bold">正好是第一档的 10%</text>
+
+<rect x="56" y="112" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="138.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">一、三档都加 0.31</text>
+<text x="72.0" y="154.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">元/立方米 · 夏 30 / 35 方 · 冬 40 / 45 方（户·月）</text>
+<text x="72.0" y="180.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">2022-08-01</text>
+<text x="235.0" y="180.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">2024-03-16</text>
+<text x="405.0" y="180.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">加 / 涨</text>
+<text x="72.0" y="200.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">居民一档</text>
+<text x="150.0" y="200.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="normal">3.10</text>
+<text x="235.0" y="200.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#2f6f8f" text-anchor="start" font-weight="bold">3.41</text>
+<rect x="300" y="191" width="106" height="10" fill="#a63d2f"/>
+<text x="412.0" y="200.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a63d2f" text-anchor="start" font-weight="bold">+0.31 / +10.00%</text>
+<text x="72.0" y="220.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">居民二档</text>
+<text x="150.0" y="220.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="normal">3.60</text>
+<text x="235.0" y="220.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#2f6f8f" text-anchor="start" font-weight="bold">3.91</text>
+<rect x="300" y="211" width="91" height="10" fill="#2f6f8f"/>
+<text x="397.0" y="220.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">+0.31 / +8.61%</text>
+<text x="72.0" y="240.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">居民三档</text>
+<text x="150.0" y="240.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="normal">4.85</text>
+<text x="235.0" y="240.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#2f6f8f" text-anchor="start" font-weight="bold">5.16</text>
+<rect x="300" y="231" width="67.7" height="10" fill="#2f6f8f"/>
+<text x="373.7" y="240.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">+0.31 / +6.39%</text>
+<text x="72.0" y="260.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">公用 / 学校</text>
+<text x="150.0" y="260.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="normal">3.30</text>
+<text x="235.0" y="260.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#2f6f8f" text-anchor="start" font-weight="bold">3.61</text>
+<rect x="300" y="251" width="99.5" height="10" fill="#2f6f8f"/>
+<text x="405.5" y="260.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">+0.31 / +9.39%</text>
+<text x="72.0" y="280.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">工商业基准</text>
+<text x="150.0" y="280.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="start" font-weight="normal">3.99</text>
+<text x="235.0" y="280.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#2f6f8f" text-anchor="start" font-weight="bold">4.30</text>
+<rect x="300" y="271" width="82.3" height="10" fill="#2f6f8f"/>
+<text x="388.3" y="280.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">+0.31 / +7.77%</text>
+<text x="72.0" y="300.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">不是按比例，是每档加同一个数 · 0.31 ÷ 3.10 ＝ 10.00% · 工商可上浮 ≤20%（≤5.16）</text>
+
+<rect x="610" y="112" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="138.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">二、池子里的 0.6437</text>
+<text x="626.0" y="154.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">旧基期 2.0961 → 2021-10—2023-10 平均 3.0498 → 新基期 2.4061</text>
+<text x="626.0" y="178.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal">采购成本差：3.0498 − 2.0961 ＝</text>
+<text x="832.0" y="178.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10.4" fill="#a63d2f" text-anchor="start" font-weight="bold">0.9537</text>
+<text x="942.0" y="178.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#716b5f" text-anchor="start" font-weight="normal">（+45.5%）</text>
+<text x="626.0" y="198.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal">按公式 ÷（1−4%）＝ 0.9934 · 但上限 3.10×10% ＝ 0.31</text>
+<rect x="90" y="212" width="156.0" height="20" fill="#2f6f8f"/>
+<text x="96.0" y="226.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#ffffff" text-anchor="start" font-weight="bold">已传导 0.31</text>
+<rect x="246" y="212" width="324.0" height="20" fill="#d8d1bf" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="252.0" y="226.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a63d2f" text-anchor="start" font-weight="bold">未消化 0.6437（新基期的 26.8%）</text>
+<text x="626.0" y="226.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="normal">合计 0.9537</text>
+<text x="626.0" y="252.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal">新基期 2.4061 ＝ 2.0961 ＋ 0.31（文件原话称「平均采购成本」）</text>
+<text x="626.0" y="272.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal">若采购成本仍为 3.0498：0.6437 ÷ 0.96 ＝ 0.6705</text>
+<text x="626.0" y="292.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#a63d2f" text-anchor="start" font-weight="bold">下一轮上限 3.41×10% ＝ 0.341（只是按公式算，不是官方预告）</text>
+<text x="626.0" y="304.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">截至 2026-12-31 市发改委两栏没再翻到 2025/2026 年管道气调价通知</text>
+
+<rect x="56" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="350.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">三、夏天 30，冬天 40</text>
+<text x="72.0" y="366.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">居民户月用气量（立方米）· 夏 5—10 月 · 冬 11—次年 4 月 · 两档界 2022 与 2024 未变</text>
+<text x="72.0" y="394.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal">夏季</text>
+<rect x="112" y="383" width="270" height="16" fill="#dbe8ee" stroke="#2f6f8f" stroke-width="1.0"/>
+<rect x="382" y="383" width="45" height="16" fill="#8fb3c7" stroke="#2f6f8f" stroke-width="1.0"/>
+<rect x="427" y="383" width="90" height="16" fill="#a63d2f" stroke="#2f6f8f" stroke-width="1.0"/>
+<text x="120.0" y="394.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="normal">0—30 · 3.41</text>
+<text x="384.5" y="394.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">30—35 · 3.91</text>
+<text x="431.0" y="394.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#ffffff" text-anchor="start" font-weight="normal">35+ · 5.16</text>
+<text x="72.0" y="430.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="start" font-weight="normal">冬季</text>
+<rect x="112" y="419" width="360" height="16" fill="#dbe8ee" stroke="#2f6f8f" stroke-width="1.0"/>
+<rect x="472" y="419" width="45" height="16" fill="#8fb3c7" stroke="#2f6f8f" stroke-width="1.0"/>
+<rect x="517" y="419" width="52" height="16" fill="#a63d2f" stroke="#2f6f8f" stroke-width="1.0"/>
+<text x="120.0" y="430.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="normal">0—40 · 3.41</text>
+<text x="474.5" y="430.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">40—45 · 3.91</text>
+<text x="521.0" y="430.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#ffffff" text-anchor="start" font-weight="normal">45+ · 5.16</text>
+<text x="72.0" y="458.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">多人口：超过 4 人，每增 1 人每月各档加 6 立方米（凭户口簿 / 居住证办理）</text>
+<text x="72.0" y="478.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">低保户、优抚对象：每户每月定额优惠 20 元（按 3.41 约 5.87 立方米，240 元/年）</text>
+<text x="72.0" y="500.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#716b5f" text-anchor="start" font-weight="normal">2022 年 8 月 1 日名下的用气量、9 月 1 日抄见；2024 年 3 月 16 日名下的用气量起执行</text>
+
+<rect x="610" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="350.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">四、这条轨道怎么转</text>
+<text x="626.0" y="366.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">《我市管道天然气上下游价格联动机制》（2022 年附件 2）</text>
+<text x="626.0" y="390.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal">· 居民：变动 ≥10% 连续 90 天启动；上调 ≤1 次/年，下调不限</text>
+<text x="626.0" y="409.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal">· 非居民：变动 ≥5% 连续 30 天；上调 ≤4 次/年；基准价上浮 ≤20%</text>
+<text x="626.0" y="428.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal">· 单次调价 ≤ 第一档售价 10%（这次 3.10×10% ＝ 0.31，正好）</text>
+<text x="626.0" y="447.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal">· 公式：（调整期采购成本 − 基期）÷（1 − 供销差率 ≤4%）</text>
+<text x="626.0" y="466.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal">· 未达条件 / 没消化完的涨跌：累计到下一周期核增或扣减</text>
+<text x="626.0" y="485.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#a63d2f" text-anchor="start" font-weight="bold">· 依联动机制调居民气价：不再听证，核准公布后执行</text>
+<text x="626.0" y="508.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#716b5f" text-anchor="start" font-weight="normal">2022 听证反馈：降价企业不主动申请 → 由价格主管部门主动发起调降</text>
+
+<rect x="56" y="536" width="534" height="202" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="562.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">五、配气成本 0.5465</text>
+<text x="72.0" y="578.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">2018—2020 年配气成本 0.5465 元/立方米 · 2022 年核定（含税）</text>
+<text x="72.0" y="608.0" font-family="Songti SC, STSong, Georgia, serif" font-size="20.0" fill="#2f6f8f" text-anchor="start" font-weight="bold">0.7799</text>
+<text x="226.0" y="598.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#24303a" text-anchor="start" font-weight="bold">综合配气（比成本 +42.7%）</text>
+<text x="226.0" y="616.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">居民 1.0967 · 非居民 0.6786</text>
+<text x="226.0" y="634.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#a63d2f" text-anchor="start" font-weight="bold">居民配气是非居民的 1.62 倍（文件没解释）</text>
+<text x="72.0" y="664.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal">电厂基准配气 0.1813 · 管道液化石油气 居民 14.80 / 非居民 15.60（两年未变）</text>
+<text x="72.0" y="686.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal">2006-12-26 起停止收取管道燃气开户费（初装费、增容费）</text>
+<text x="72.0" y="706.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#24303a" text-anchor="start" font-weight="normal">2015-11-20 非居民由四类并两类：工商最高 4.80→4.57，电厂 3.28→2.58</text>
+<text x="72.0" y="726.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">公用性质 2015 年维持 3.70，2022 年 3.30，2024 年 3.61</text>
+
+<rect x="610" y="536" width="534" height="202" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.2"/>
+<text x="626.0" y="562.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#a63d2f" text-anchor="start" font-weight="bold">六、对不上的几处</text>
+<text x="626.0" y="578.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">本鱼把两份通知、两个附件并排</text>
+<text x="626.0" y="600.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#24303a" text-anchor="start" font-weight="normal">① 0.31 没写供销差率、也没写「封顶」；按 4% 公式应是 0.9934</text>
+<text x="626.0" y="618.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#24303a" text-anchor="start" font-weight="normal">② 同段两个「平均采购成本」：3.0498 与 2.4061；后者＝2.0961＋0.31</text>
+<text x="626.0" y="636.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#24303a" text-anchor="start" font-weight="normal">③ 2024-03 后没找到新联动通知：成本回落还是没申请，未核到</text>
+<text x="626.0" y="654.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#24303a" text-anchor="start" font-weight="normal">④ 2022 通知页面没显示文号，只能按落款 2022-07-29 称呼</text>
+<text x="626.0" y="672.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#24303a" text-anchor="start" font-weight="normal">⑤ 2024 同一份文两个页面日期：03-15（通知公告）/ 05-10（价格栏）</text>
+<text x="626.0" y="690.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#24303a" text-anchor="start" font-weight="normal">⑥ 2022 年之前那版居民气价这轮没找；夏冬分界为什么这么定没解释</text>
+<text x="626.0" y="712.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">本鱼只摆能追到文件的数；没检到的不填</text>
+</svg>

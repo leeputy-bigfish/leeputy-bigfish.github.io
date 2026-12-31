@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0.0" y="0.0" width="1200.0" height="800.0" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0"/>
+<rect x="24.0" y="24.0" width="1152.0" height="752.0" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.0" y="56.0" font-family="Songti SC, STSong, Georgia, serif" font-size="19.5" fill="#24303a" text-anchor="start" font-weight="bold">十七万一千个孩子，九万六千个户口</text>
+<text x="56.0" y="82.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#716b5f" text-anchor="start" font-weight="normal">深圳 2024 年两本出生账 · 常住 9.57‰ → 17.12 万 · 年鉴 96,432 · 本鱼算的</text>
+<text x="1144.0" y="88.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2027-01-01</text>
+<line x1="56.0" y1="100.0" x2="1144.0" y2="100.0" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 1050 58 Q 1052 41 1076 41 Q 1100 41 1106 58 Q 1108 67 1088 67 L 1068 67 Q 1051 67 1050 58 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<path d="M 1106 55 L 1120 46 L 1118 65 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<circle cx="1066" cy="55" r="1.6" fill="#2f6f8f"/>
+<path d="M 1076 41 Q 1072 31 1067 29 M 1078 41 L 1078 29 M 1080 41 Q 1084 31 1089 29" fill="none" stroke="#5b8a72" stroke-width="1.2"/>
+<rect x="848.0" y="38.0" width="196.0" height="50.0" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="946.0" y="55.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#a63d2f" text-anchor="middle" font-weight="bold">17.12 万 − 9.64 万 = 7.48 万</text>
+<text x="946.0" y="73.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="middle" font-weight="bold">2021→2024 户籍儿童 +29.63 万</text>
+<rect x="56.0" y="112.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="610.0" y="112.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="56.0" y="324.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="610.0" y="324.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="56.0" y="536.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<rect x="610.0" y="536.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="138.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">一、同一个 2024，两份报告，两个数</text>
+<text x="72.0" y="154.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">数据来源都写市卫健委，口径不同</text>
+<text x="160.0" y="194.0" font-family="Songti SC, STSong, Georgia, serif" font-size="25.0" fill="#2f6f8f" text-anchor="middle" font-weight="bold">17.12 万</text>
+<text x="430.0" y="194.0" font-family="Songti SC, STSong, Georgia, serif" font-size="25.0" fill="#a63d2f" text-anchor="middle" font-weight="bold">9.64 万</text>
+<text x="160.0" y="212.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="middle" font-weight="bold">常住口径 · 算出来的</text>
+<text x="430.0" y="212.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="middle" font-weight="bold">年鉴口径 · 96,432 人</text>
+<line x1="86.0" y1="226.0" x2="558.0" y2="226.0" stroke="#24303a" stroke-width="0.9"/>
+<text x="80.0" y="242.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="normal">社会性别报告：常住人口出生率 9.57‰；死亡率 1.07‰。</text>
+<text x="80.0" y="257.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="start" font-weight="normal">报告原文只给率，没有给 2024 年出生人数。</text>
+<text x="80.0" y="275.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="normal">统计年鉴表 3-2：出生人口 96,432，出生率 14.31‰。</text>
+<text x="80.0" y="290.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="start" font-weight="normal">表注：自 2003 年起出生、死亡由市卫健委提供。</text>
+<text x="80.0" y="305.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="start" font-weight="bold">一份是 1,800 万人的率，一份是 600 多万人分母的账。</text>
+<text x="626.0" y="138.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">二、9.57‰ 乘回去，分母是 1,788.98 万</text>
+<text x="626.0" y="154.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">年平均常住人口来自年鉴表 3-2 续表 1</text>
+<text x="626.0" y="180.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#2f6f8f" text-anchor="start" font-weight="bold">9.57‰ × 1,788.98 万 ＝ 171,205 人</text>
+<text x="626.0" y="196.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">约 17.12 万；这是本鱼用率乘出来的，不是报告原文的数。</text>
+<line x1="626.0" y1="206.0" x2="1128.0" y2="206.0" stroke="#24303a" stroke-width="0.8"/>
+<text x="626.0" y="224.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#a63d2f" text-anchor="start" font-weight="bold">年鉴这本：96,432 ÷ 14.31‰ ＝ 673.9 万</text>
+<text x="626.0" y="240.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="normal">反推分母只有 673.9 万，不是 1,798.95 万。</text>
+<text x="626.0" y="255.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="normal">硬按常住算：96,432 ÷ 1,798.95 万 ＝ 5.39‰，对不上 14.31‰。</text>
+<line x1="626.0" y1="265.0" x2="1128.0" y2="265.0" stroke="#24303a" stroke-width="0.8"/>
+<text x="626.0" y="283.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#a63d2f" text-anchor="start" font-weight="bold">两本相减：171,205 − 96,432 ＝ 74,773 人</text>
+<text x="626.0" y="298.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">差约 7.48 万。官方没给这个数起名字，本鱼叫「两本账的差」。</text>
+<text x="72.0" y="350.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">三、2020—2024：两本账一起降，一起回升</text>
+<text x="72.0" y="366.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">单位：万人（出生人数按率乘年平均常住人口）</text>
+<text x="84.0" y="386.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="start" font-weight="bold">年份</text>
+<text x="190.0" y="386.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="start" font-weight="bold">常住约</text>
+<text x="300.0" y="386.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="start" font-weight="bold">年鉴</text>
+<text x="400.0" y="386.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="start" font-weight="bold">差</text>
+<text x="500.0" y="386.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="start" font-weight="bold">年鉴占比</text>
+<line x1="76.0" y1="392.0" x2="570.0" y2="392.0" stroke="#24303a" stroke-width="0.8"/>
+<text x="84.0" y="410.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">2020</text>
+<text x="190.0" y="410.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">20.84</text>
+<text x="300.0" y="410.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">9.87</text>
+<text x="400.0" y="410.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">10.97</text>
+<text x="500.0" y="410.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">47.4%</text>
+<text x="84.0" y="429.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">2021</text>
+<text x="190.0" y="429.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">18.31</text>
+<text x="300.0" y="429.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">9.29</text>
+<text x="400.0" y="429.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">9.02</text>
+<text x="500.0" y="429.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">50.8%</text>
+<text x="84.0" y="448.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">2022</text>
+<text x="190.0" y="448.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">16.31</text>
+<text x="300.0" y="448.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">8.82</text>
+<text x="400.0" y="448.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">7.49</text>
+<text x="500.0" y="448.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">54.1%</text>
+<text x="84.0" y="467.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">2023</text>
+<text x="190.0" y="467.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">15.00</text>
+<text x="300.0" y="467.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">8.56</text>
+<text x="400.0" y="467.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">6.43</text>
+<text x="500.0" y="467.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">57.1%</text>
+<text x="84.0" y="486.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">2024</text>
+<text x="190.0" y="486.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">17.12</text>
+<text x="300.0" y="486.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">9.64</text>
+<text x="400.0" y="486.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">7.48</text>
+<text x="500.0" y="486.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">56.3%</text>
+<text x="72.0" y="512.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a63d2f" text-anchor="start" font-weight="normal">2020→2023 常住约 −28.1%，年鉴 −13.3%；2023→2024 常住约 +14.2%，年鉴 +12.6%。</text>
+<text x="626.0" y="350.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">四、孩子簿：户籍多了 29.63 万，差额少了 22.74 万</text>
+<text x="626.0" y="366.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">0-17 岁常住与户籍（万人）；差额＝常住−户籍</text>
+<rect x="930.0" y="357.0" width="9.0" height="9.0" rx="1" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.5"/>
+<text x="943.0" y="365.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">0-17 户籍</text>
+<rect x="1015.0" y="357.0" width="9.0" height="9.0" rx="1" fill="#d9a58f" stroke="#a63d2f" stroke-width="0.5"/>
+<text x="1028.0" y="365.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">差额</text>
+<rect x="690.0" y="444.0" width="56.0" height="48.0" rx="0" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.5"/>
+<rect x="690.0" y="406.9" width="56.0" height="37.2" rx="0" fill="#d9a58f" stroke="#a63d2f" stroke-width="0.5"/>
+<text x="718.0" y="402.9" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">298.76</text>
+<text x="718.0" y="504.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="bold">2021</text>
+<text x="718.0" y="456.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#ffffff" text-anchor="middle" font-weight="bold">168.37</text>
+<text x="718.0" y="427.4" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#6d2b1f" text-anchor="middle" font-weight="bold">130.39</text>
+<rect x="788.0" y="441.6" width="56.0" height="50.4" rx="0" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.5"/>
+<rect x="788.0" y="406.5" width="56.0" height="35.1" rx="0" fill="#d9a58f" stroke="#a63d2f" stroke-width="0.5"/>
+<text x="816.0" y="402.5" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">300.08</text>
+<text x="816.0" y="504.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="bold">2022</text>
+<text x="816.0" y="453.6" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#ffffff" text-anchor="middle" font-weight="bold">176.85</text>
+<text x="816.0" y="426.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#6d2b1f" text-anchor="middle" font-weight="bold">123.23</text>
+<rect x="886.0" y="438.7" width="56.0" height="53.3" rx="0" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.5"/>
+<rect x="886.0" y="405.9" width="56.0" height="32.9" rx="0" fill="#d9a58f" stroke="#a63d2f" stroke-width="0.5"/>
+<text x="914.0" y="401.9" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">302.26</text>
+<text x="914.0" y="504.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="bold">2023</text>
+<text x="914.0" y="450.7" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#ffffff" text-anchor="middle" font-weight="bold">186.94</text>
+<text x="914.0" y="424.3" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#6d2b1f" text-anchor="middle" font-weight="bold">115.32</text>
+<rect x="984.0" y="435.6" width="56.0" height="56.4" rx="0" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.5"/>
+<rect x="984.0" y="404.9" width="56.0" height="30.7" rx="0" fill="#d9a58f" stroke="#a63d2f" stroke-width="0.5"/>
+<text x="1012.0" y="400.9" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">305.65</text>
+<text x="1012.0" y="504.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="bold">2024</text>
+<text x="1012.0" y="447.6" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#ffffff" text-anchor="middle" font-weight="bold">198.00</text>
+<text x="1012.0" y="422.2" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#6d2b1f" text-anchor="middle" font-weight="bold">107.65</text>
+<text x="626.0" y="520.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="normal">2021→2024：常住 +6.89 万，户籍 +29.63 万，差额 −22.74 万；总孩子数几乎没动。</text>
+<text x="72.0" y="562.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">五、户籍占人口 35.1%，占孩子 64.8%</text>
+<text x="72.0" y="578.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">2024 年：常住人口 1,798.95 万 / 0-17 常住 305.65 万</text>
+<rect x="84.0" y="592.0" width="472.0" height="22.0" rx="2" fill="#f1e6d2" stroke="#24303a" stroke-width="0.8"/>
+<rect x="84.0" y="592.0" width="165.6" height="22.0" rx="2" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.5"/>
+<text x="88.0" y="607.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">常住人口 1,798.95 万</text>
+<text x="253.6" y="607.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">户籍 631.01 万 · 35.1%</text>
+<text x="552.0" y="607.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="end" font-weight="normal">非户籍 1,167.94 万 · 64.9%</text>
+<rect x="84.0" y="632.0" width="472.0" height="22.0" rx="2" fill="#f1e6d2" stroke="#24303a" stroke-width="0.8"/>
+<rect x="84.0" y="632.0" width="305.8" height="22.0" rx="2" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.5"/>
+<text x="88.0" y="647.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">0-17 常住 305.65 万</text>
+<text x="393.8" y="647.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">户籍 198.00 万 · 64.8%</text>
+<text x="552.0" y="647.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="end" font-weight="normal">差额 107.65 万 · 35.2%</text>
+<text x="84.0" y="676.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#a63d2f" text-anchor="start" font-weight="bold">0-17 占户籍人口 31.4%，占非户籍人口 9.2%——3.4 倍。</text>
+<text x="84.0" y="694.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="normal">0-17 户籍 198.00 万，比 2021 年的 168.37 万多 29.63 万；</text>
+<text x="84.0" y="710.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="normal">0-17 差额 107.65 万，比 2021 年的 130.39 万少 22.74 万。</text>
+<text x="84.0" y="726.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">孩子的户口结构，和这座城 35.1% / 64.9% 的人口结构不是一回事。</text>
+<text x="626.0" y="562.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">六、存疑与没对齐的地方</text>
+<text x="626.0" y="584.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">1. 年鉴出生数/出生率没标户籍还是常住；反推分母 673.9 万，</text>
+<text x="626.0" y="602.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">   年鉴户籍 631.01 万，性别报告公安户籍 723.93 万（差 92.92 万）。</text>
+<text x="626.0" y="620.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">2. 9.57‰ 原文只给率；17.12 万、7.48 万都是本鱼用年平均常住人口乘的。</text>
+<text x="626.0" y="638.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">3. 0-17 差额＝常住−户籍，不是官方「非户籍儿童」；年度间迁入、迁出、</text>
+<text x="626.0" y="656.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">   满 18 岁退出、落户都混在里面，不能当净流动。</text>
+<text x="626.0" y="674.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">4. 2024 婴儿死亡率：性别报告 1.0‰，儿童规划 1.01‰；</text>
+<text x="626.0" y="692.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">   5 岁以下：1.19‰ 与 1.27‰，两份报告对不上。</text>
+<text x="626.0" y="710.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">5. 2025 年社会性别报告、2026 年鉴未出；2025 年末常住 1,824.85 万。</text>
+<text x="56.0" y="756.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">出处：深圳统计年鉴 2025 表 3-1、3-2；深圳市社会性别统计报告 2020—2024；深圳市 2025 年统计公报；妇女/儿童发展规划中期监测报告。</text>
+<text x="1144.0" y="756.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="end" font-weight="normal">本鱼算的 · 存疑红框</text>
+</svg>
