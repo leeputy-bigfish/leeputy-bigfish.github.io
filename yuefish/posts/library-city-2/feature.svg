@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.0" y="58.0" font-family="Songti SC, STSong, Georgia, serif" font-size="22" fill="#24303a" text-anchor="start" font-weight="bold">九百一十八家，三十九家在门外</text>
+<text x="56.0" y="84.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#716b5f" text-anchor="start" font-weight="normal">深圳「图书馆之城」统一服务 · 2024→2025 · 957 家馆里 918 家在网 · 藏量两本账差 24.09 万册</text>
+<text x="1144.0" y="88.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-31</text>
+<line x1="56" y1="100" x2="1144" y2="100" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 1048 57 Q 1050 40 1074 40 Q 1098 40 1104 57 Q 1106 66 1086 66 L 1066 66 Q 1049 66 1048 57 Z" fill="none" stroke="#2f6f8f" stroke-width="1.4"/>
+<path d="M 1104 54 L 1118 45 L 1116 64 Z" fill="none" stroke="#2f6f8f" stroke-width="1.4"/>
+<circle cx="1064" cy="54" r="1.6" fill="#2f6f8f"/>
+<path d="M 1074 40 Q 1070 30 1065 28 M 1076 40 L 1076 28 M 1078 40 Q 1082 30 1087 28" fill="none" stroke="#2f6f8f" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="56" y="112" width="534" height="206" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="138.0" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">一、957 家里，918 家在网（95.9%）</text>
+<text x="72.0" y="155.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#716b5f" text-anchor="start" font-weight="normal">条形＝公共图书馆（室）；深色＝加入统一服务，红＝还没接入</text>
+<text x="120.0" y="195.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="end" font-weight="bold">2024 · 925</text>
+<rect x="132.0" y="176" width="400.5" height="30" fill="#24303a" stroke="#24303a" stroke-width="0.8"/>
+<text x="332.2" y="195.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="white" text-anchor="middle" font-weight="bold">879 家（95.0%）</text>
+<rect x="532.5" y="176" width="21.0" height="30" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.8"/>
+<text x="574.0" y="219.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="end" font-weight="normal">共 925 家</text>
+<text x="120.0" y="245.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="end" font-weight="bold">2025 · 957</text>
+<rect x="132.0" y="226" width="418.2" height="30" fill="#24303a" stroke="#24303a" stroke-width="0.8"/>
+<text x="341.1" y="245.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="white" text-anchor="middle" font-weight="bold">918 家（95.9%）</text>
+<rect x="550.2" y="226" width="17.8" height="30" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.8"/>
+<text x="574.0" y="269.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="end" font-weight="normal">共 957 家</text>
+<text x="572.0" y="168.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#a63d2f" text-anchor="end" font-weight="bold">红＝未接入：46 → 39 家</text>
+<line x1="553.4" y1="206" x2="212.0" y2="212" stroke="#a63d2f" stroke-width="0.8"/>
+<text x="72.0" y="282.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">2024：46 家没接（5.0%）；2025：39 家没接（4.1%）。一年多了 32 家馆，门外的少了 7 家。</text>
+<text x="72.0" y="299.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="start" font-weight="normal">统一服务＝统一读者证、统一规则、资源共享；2009 年启动建设，2012-04-23 平台正式启动。</text>
+<rect x="610" y="112" width="534" height="206" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="138.0" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">二、2025 年藏量：两本账差 24.09 万册</text>
+<text x="626.0" y="155.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#716b5f" text-anchor="start" font-weight="normal">统计公报 7,178.01 万册 ／ 图书馆之城简介 7,202.1 万余册（件）</text>
+<text x="716.0" y="195.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="end" font-weight="bold">2024 公报</text>
+<rect x="724.0" y="176" width="344.0" height="26" fill="#24303a" stroke="#24303a" stroke-width="0.8"/>
+<text x="1073.0" y="194.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="bold">6,824.13</text>
+<text x="716.0" y="237.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="end" font-weight="bold">2025 公报</text>
+<rect x="724.0" y="218" width="361.9" height="26" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.8"/>
+<text x="1090.9" y="236.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#2f6f8f" text-anchor="start" font-weight="bold">7,178.01</text>
+<text x="716.0" y="279.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="end" font-weight="bold">2025 简介</text>
+<rect x="724.0" y="260" width="363.1" height="26" fill="#5b8a72" stroke="#5b8a72" stroke-width="0.8"/>
+<text x="1092.1" y="278.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#5b8a72" text-anchor="start" font-weight="bold">7,202.1</text>
+<text x="626.0" y="294.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="normal">差 24.09 万册（0.34%）；2025 公报：957 座（+32），藏量 +353.88 万（+5.19%，引文写 +5.1%）。</text>
+<rect x="56" y="332" width="534" height="212" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="358.0" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">三、309 台自助设备，一年少 13 台</text>
+<text x="72.0" y="375.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#716b5f" text-anchor="start" font-weight="normal">2024 年末 322 台 → 2025 年末 309 台（城市街区／书香亭／其他）</text>
+<rect x="132" y="379" width="8" height="8" fill="#2f6f8f"/>
+<text x="145.0" y="387.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="normal">城市街区</text>
+<rect x="210" y="379" width="8" height="8" fill="#5b8a72"/>
+<text x="223.0" y="387.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="normal">24 小时书香亭</text>
+<rect x="318" y="379" width="8" height="8" fill="#a63d2f"/>
+<text x="331.0" y="387.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="normal">其他类型</text>
+<text x="120.0" y="419.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="end" font-weight="bold">2024 · 322</text>
+<rect x="132.0" y="400" width="286.1" height="27" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.8"/>
+<text x="275.0" y="418.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="white" text-anchor="middle" font-weight="bold">236</text>
+<rect x="418.1" y="400" width="86.1" height="27" fill="#5b8a72" stroke="#5b8a72" stroke-width="0.8"/>
+<text x="461.1" y="418.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="white" text-anchor="middle" font-weight="bold">71</text>
+<rect x="504.1" y="400" width="18.2" height="27" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.8"/>
+<text x="513.2" y="418.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="white" text-anchor="middle" font-weight="bold">15</text>
+<text x="526.3" y="419.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">= 322 台</text>
+<text x="120.0" y="461.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="end" font-weight="bold">2025 · 309</text>
+<rect x="132.0" y="442" width="271.5" height="27" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.8"/>
+<text x="267.8" y="460.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="white" text-anchor="middle" font-weight="bold">224</text>
+<rect x="403.5" y="442" width="86.1" height="27" fill="#5b8a72" stroke="#5b8a72" stroke-width="0.8"/>
+<text x="446.5" y="460.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="white" text-anchor="middle" font-weight="bold">71</text>
+<rect x="489.6" y="442" width="17.0" height="27" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.8"/>
+<text x="498.1" y="460.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="white" text-anchor="middle" font-weight="bold">14</text>
+<text x="510.5" y="461.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">= 309 台</text>
+<text x="72.0" y="496.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">城市街区 24 小时 -12 台、其他 -1 台；24 小时书香亭 71 个两年没动。</text>
+<text x="72.0" y="514.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="start" font-weight="normal">2025 年完成 120 台自助图书馆设备采购招标；自助借 113.9 万册次、还回 177.3 万册次。</text>
+<text x="72.0" y="532.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a63d2f" text-anchor="start" font-weight="normal">年报开头写「全市 223 台自助图书馆」，简介写 224 台，差 1 台。</text>
+<rect x="610" y="332" width="534" height="212" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="358.0" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">四、深圳图书馆 2025：钱少了，借得多了</text>
+<text x="626.0" y="375.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#716b5f" text-anchor="start" font-weight="normal">一家馆：年度经费 14,872 万元（2024 年 16,512.41 万元）</text>
+<text x="626.0" y="386.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="bold">项目</text>
+<text x="870.0" y="386.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="end" font-weight="bold">2024</text>
+<text x="980.0" y="386.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="end" font-weight="bold">2025</text>
+<text x="1138.0" y="386.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="end" font-weight="bold">变化</text>
+<line x1="626" y1="391" x2="1138" y2="391" stroke="#716b5f" stroke-width="0.6"/>
+<text x="626.0" y="408.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">项目及公用经费（万元）</text>
+<text x="870.0" y="408.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="end" font-weight="normal">16,512.41</text>
+<text x="980.0" y="408.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="end" font-weight="bold">14,872.00</text>
+<text x="1138.0" y="408.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a63d2f" text-anchor="end" font-weight="bold">-1,640.41 / -9.93%</text>
+<text x="626.0" y="427.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">新增注册读者（万人）</text>
+<text x="870.0" y="427.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="end" font-weight="normal">52.99</text>
+<text x="980.0" y="427.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="end" font-weight="bold">47.71</text>
+<text x="1138.0" y="427.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a63d2f" text-anchor="end" font-weight="bold">-5.28 / -9.96%</text>
+<text x="626.0" y="446.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">到馆读者（万人次）</text>
+<text x="870.0" y="446.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="end" font-weight="normal">685.45</text>
+<text x="980.0" y="446.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="end" font-weight="bold">716.21</text>
+<text x="1138.0" y="446.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#2f6f8f" text-anchor="end" font-weight="bold">+30.76 / +4.49%</text>
+<text x="626.0" y="465.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">文献外借（万册次）</text>
+<text x="870.0" y="465.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="end" font-weight="normal">949.36</text>
+<text x="980.0" y="465.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="end" font-weight="bold">1,076.19</text>
+<text x="1138.0" y="465.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#2f6f8f" text-anchor="end" font-weight="bold">+126.83 / +13.36%</text>
+<text x="626.0" y="484.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="normal">读者活动（场）</text>
+<text x="870.0" y="484.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="end" font-weight="normal">3,118</text>
+<text x="980.0" y="484.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="end" font-weight="bold">3,494</text>
+<text x="1138.0" y="484.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#2f6f8f" text-anchor="end" font-weight="bold">+376 / +12.06%</text>
+<text x="626.0" y="512.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="normal">占全市统一服务：新增注册读者 63.2%（75.55 万里 47.71 万）、外借 36.5%（2,947.52 万里 1,076.19 万）。</text>
+<text x="626.0" y="530.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal">2025 年下达预算 27,324 万元，年度项目及公用经费 14,872 万元；两者是否同一口径，报告没说明。</text>
+<rect x="56" y="558" width="534" height="194" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="584.0" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">五、新添 120.23 万册，116.35 万是电子的</text>
+<text x="72.0" y="601.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#716b5f" text-anchor="start" font-weight="normal">深圳图书馆馆藏：纸质 699.07 万册 ＋ 电子（含音像）849.34 万册/件 ＝ 1,548.41 万</text>
+<text x="120.0" y="635.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="end" font-weight="bold">2024 · 1,428.18</text>
+<rect x="132.0" y="616" width="165.1" height="27" fill="#24303a" stroke="#24303a" stroke-width="0.8"/>
+<text x="214.6" y="634.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="white" text-anchor="middle" font-weight="bold">纸 695.19</text>
+<rect x="297.1" y="616" width="174.1" height="27" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.8"/>
+<text x="384.2" y="634.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="white" text-anchor="middle" font-weight="bold">电 732.99</text>
+<text x="475.2" y="635.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">= 1428.18</text>
+<text x="120.0" y="677.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#24303a" text-anchor="end" font-weight="bold">2025 · 1,548.41</text>
+<rect x="132.0" y="658" width="166.0" height="27" fill="#24303a" stroke="#24303a" stroke-width="0.8"/>
+<text x="215.0" y="676.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="white" text-anchor="middle" font-weight="bold">纸 699.07</text>
+<rect x="298.0" y="658" width="201.7" height="27" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.8"/>
+<text x="398.9" y="676.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="white" text-anchor="middle" font-weight="bold">电 849.34</text>
+<text x="503.7" y="677.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">= 1548.41</text>
+<text x="72.0" y="708.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#24303a" text-anchor="start" font-weight="normal">一年 +120.23 万：纸 +3.88（占新增 3.2%）、电 +116.35（96.8%）；电子占比 51.3% → 54.9%。</text>
+<text x="72.0" y="726.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#716b5f" text-anchor="start" font-weight="normal">2025 年另有 11 家直属分馆、18 家青少年阅读基地、31 个换书网点、50 个图书服务站。</text>
+<text x="72.0" y="742.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#716b5f" text-anchor="start" font-weight="normal">馆舍：中心馆 4.96 万㎡ ＋ 北馆 7.24 万㎡ ＝ 约 12.2 万㎡；到馆 716.21 万人次 ≈ 每天 1.96 万。</text>
+<rect x="610" y="558" width="534" height="194" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="584.0" font-family="Songti SC, STSong, Georgia, serif" font-size="13" fill="#24303a" text-anchor="start" font-weight="bold">六、2025-10-20：借期短 10 天，总借期长 22 天</text>
+<text x="626.0" y="601.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#716b5f" text-anchor="start" font-weight="normal">「图书馆之城」统一服务规则调整</text>
+<text x="626.0" y="622.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="bold">单次借期　31 天 → 21 天（-10 天）　　续借 1 次 → 3 次</text>
+<text x="626.0" y="642.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="start" font-weight="bold">总借期　　31×2＝62 天 → 21×4＝84 天（+22 天）</text>
+<text x="626.0" y="662.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal">网借申请／包裹 3 册 → 6 册；中文借阅册数 +10 册；逾期费 0.3 → 0.1 元/册/天（-66.7%）</text>
+<text x="626.0" y="684.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal">统一服务全年：新增注册 75.55 万（-15.8%）、外借 2,947.52 万册次（+12.4%）；人均 1.46 → 1.62 册次。</text>
+<rect x="626" y="698" width="502" height="40" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="636.0" y="714.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="start" font-weight="normal">存疑：公报「比上年增长」2010 写 14.4%（实算 53.5%）、2017 写 5.4%（实算 12.9%）、</text>
+<text x="636.0" y="730.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="start" font-weight="normal">2019 写 6.5%（实算 10.5%）、2020 写 7.6%（实算 3.7%）——原因没写。</text>
+</svg>

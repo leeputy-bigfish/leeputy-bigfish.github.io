@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.0" y="58.0" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#24303a" text-anchor="start" font-weight="bold">说好机扫率一百，面积算出来六十五</text>
+<text x="56.0" y="84.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#716b5f" text-anchor="start" font-weight="normal">深圳道路清扫保洁 · 2021—2025 · 27,472.4 万㎡ 里 17,957.9 万㎡ 机械化（65.37%）</text>
+<text x="1144.0" y="88.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-31</text>
+<line x1="56" y1="100" x2="1144" y2="100" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 1052 57 Q 1054 40 1078 40 Q 1102 40 1108 57 Q 1110 66 1090 66 L 1070 66 Q 1053 66 1052 57 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<path d="M 1108 54 L 1122 45 L 1120 64 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<circle cx="1068" cy="54" r="1.6" fill="#2f6f8f"/>
+<path d="M 1078 40 Q 1074 30 1069 28 M 1080 40 L 1080 28 M 1082 40 Q 1086 30 1091 28" fill="none" stroke="#5b8a72" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="930" y="38" width="112" height="50" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="986.0" y="57.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">65.4% ≠ 100%</text>
+<text x="986.0" y="74.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">27,472.4 万㎡</text>
+<rect x="56" y="112" width="534" height="206" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="138.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.6" fill="#24303a" text-anchor="start" font-weight="bold">一、五年：机械化 +5,831.9 万㎡，人工 −5,866.5 万㎡</text>
+<text x="72.0" y="154.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">道路清扫保洁面积（万㎡）· 深色＝机械化，浅色＝非机械化</text>
+<text x="122.0" y="180.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="end" font-weight="bold">2021</text>
+<rect x="132.0" y="168" width="138.6" height="16" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.7"/>
+<rect x="270.6" y="168" width="175.8" height="16" fill="#d8d1bf" stroke="#d8d1bf" stroke-width="0.7"/>
+<text x="201.3" y="179.5" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="white" text-anchor="middle" font-weight="bold">12,126</text>
+<text x="358.5" y="179.5" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">15,381</text>
+<text x="460.0" y="180.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a63d2f" text-anchor="start" font-weight="bold">44.08%</text>
+<text x="122.0" y="206.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="end" font-weight="bold">2022</text>
+<rect x="132.0" y="194" width="171.2" height="16" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.7"/>
+<rect x="303.2" y="194" width="139.1" height="16" fill="#d8d1bf" stroke="#d8d1bf" stroke-width="0.7"/>
+<text x="217.6" y="205.5" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="white" text-anchor="middle" font-weight="bold">14,980</text>
+<text x="372.8" y="205.5" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">12,173</text>
+<text x="460.0" y="206.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a63d2f" text-anchor="start" font-weight="bold">55.17%</text>
+<text x="122.0" y="232.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="end" font-weight="bold">2023</text>
+<rect x="132.0" y="220" width="183.4" height="16" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.7"/>
+<rect x="315.4" y="220" width="129.4" height="16" fill="#d8d1bf" stroke="#d8d1bf" stroke-width="0.7"/>
+<text x="223.7" y="231.5" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="white" text-anchor="middle" font-weight="bold">16,048</text>
+<text x="380.1" y="231.5" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">11,323</text>
+<text x="460.0" y="232.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a63d2f" text-anchor="start" font-weight="bold">58.63%</text>
+<text x="122.0" y="258.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="end" font-weight="bold">2024</text>
+<rect x="132.0" y="246" width="197.3" height="16" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.7"/>
+<rect x="329.3" y="246" width="117.2" height="16" fill="#d8d1bf" stroke="#d8d1bf" stroke-width="0.7"/>
+<text x="230.6" y="257.5" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="white" text-anchor="middle" font-weight="bold">17,260</text>
+<text x="387.9" y="257.5" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">10,256</text>
+<text x="460.0" y="258.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a63d2f" text-anchor="start" font-weight="bold">62.73%</text>
+<text x="122.0" y="284.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="end" font-weight="bold">2025</text>
+<rect x="132.0" y="272" width="205.2" height="16" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.7"/>
+<rect x="337.2" y="272" width="108.7" height="16" fill="#d8d1bf" stroke="#d8d1bf" stroke-width="0.7"/>
+<text x="234.6" y="283.5" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="white" text-anchor="middle" font-weight="bold">17957.9</text>
+<text x="391.6" y="283.5" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold">9514.5</text>
+<text x="460.0" y="284.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a63d2f" text-anchor="start" font-weight="bold">65.37%</text>
+<text x="72.0" y="306.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="normal">总清扫面积 27,507 → 27,472.4（−0.13%）；机械化率 44.08% → 65.37%（+21.29 个点）。</text>
+<rect x="610" y="112" width="534" height="206" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="138.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.6" fill="#24303a" text-anchor="start" font-weight="bold">二、「100%」的分母，倒推只有一半多</text>
+<text x="626.0" y="154.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">报告说市政道路／适宜机扫 98%—100%；统计表算出来只有 55%—65%</text>
+<text x="690.0" y="193.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="end" font-weight="bold">2022</text>
+<text x="690.0" y="182.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="end" font-weight="normal"></text>
+<rect x="700.0" y="176" width="161.1" height="24" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.7"/>
+<rect x="861.1" y="176" width="130.9" height="24" fill="#d8d1bf" stroke="#d8d1bf" stroke-width="0.7"/>
+<text x="780.5" y="191.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="white" text-anchor="middle" font-weight="bold">14,980</text>
+<text x="926.5" y="191.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="middle" font-weight="bold">12,173</text>
+<text x="1000.0" y="187.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">倒推分母</text>
+<text x="1000.0" y="198.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#a63d2f" text-anchor="start" font-weight="bold">15,286</text>
+<text x="690.0" y="235.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="end" font-weight="bold">2023</text>
+<text x="690.0" y="224.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="end" font-weight="normal"></text>
+<rect x="700.0" y="218" width="171.2" height="24" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.7"/>
+<rect x="871.2" y="218" width="120.8" height="24" fill="#d8d1bf" stroke="#d8d1bf" stroke-width="0.7"/>
+<text x="785.6" y="233.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="white" text-anchor="middle" font-weight="bold">16,048</text>
+<text x="931.6" y="233.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="middle" font-weight="bold">11,323</text>
+<text x="1000.0" y="229.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">倒推分母</text>
+<text x="1000.0" y="240.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#a63d2f" text-anchor="start" font-weight="bold">16,048</text>
+<text x="690.0" y="277.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="end" font-weight="bold">2024</text>
+<text x="690.0" y="266.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="end" font-weight="normal"></text>
+<rect x="700.0" y="260" width="183.2" height="24" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.7"/>
+<rect x="883.2" y="260" width="108.8" height="24" fill="#d8d1bf" stroke="#d8d1bf" stroke-width="0.7"/>
+<text x="791.6" y="275.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="white" text-anchor="middle" font-weight="bold">17,260</text>
+<text x="937.6" y="275.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="middle" font-weight="bold">10,256</text>
+<text x="1000.0" y="271.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">倒推分母</text>
+<text x="1000.0" y="282.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#a63d2f" text-anchor="start" font-weight="bold">17,260</text>
+<text x="626.0" y="305.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">2022→2023 倒推分母 +5.0%、总面积 +0.8%；说法从「市政道路」扩到人行道、广场、城中村。</text>
+<rect x="56" y="332" width="534" height="212" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="358.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.6" fill="#24303a" text-anchor="start" font-weight="bold">三、机器人：60 余台 → 430 余台 → 700 台</text>
+<text x="72.0" y="374.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">环卫机器人台数 · 竖线内为人工智能清扫场景数 · 2026 为工作要点目标</text>
+<text x="176.0" y="400.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="end" font-weight="bold">2023 底</text>
+<rect x="184.0" y="388" width="25.7" height="16" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.7"/>
+<text x="214.7" y="400.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="start" font-weight="normal">60 余台 · 25 场景</text>
+<text x="176.0" y="423.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="end" font-weight="bold">2024-01</text>
+<rect x="184.0" y="411" width="60.0" height="16" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.7"/>
+<text x="249.0" y="423.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="start" font-weight="normal">140 台 · 市政道路机扫 100%</text>
+<text x="176.0" y="446.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="end" font-weight="bold">2024 底</text>
+<rect x="184.0" y="434" width="98.6" height="16" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.7"/>
+<text x="287.6" y="446.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="start" font-weight="normal">230 余台 · 80 余场景</text>
+<text x="176.0" y="469.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="end" font-weight="bold">2025 底</text>
+<rect x="184.0" y="457" width="184.3" height="16" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.7"/>
+<text x="373.3" y="469.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="start" font-weight="normal">430 余台 · 110 场景（+30）</text>
+<text x="176.0" y="492.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="end" font-weight="bold">2026 目标</text>
+<rect x="184.0" y="480" width="300.0" height="16" fill="#f3e7c8" stroke="#9a7a2f" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="489.0" y="492.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#9a7a2f" text-anchor="start" font-weight="normal">700 台 · 累计 150 场景（+40）</text>
+<text x="72.0" y="512.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="start" font-weight="normal">2025 大赛：新增近 1,600 台订单、约 3 亿元（本鱼除：18.75 万元/台），约为在用 430 余台的 3.7 倍。</text>
+<text x="72.0" y="529.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">2026-09 首批统一标识揭牌，覆盖准入、运行、监管、退出；2026-11 公布白底「人工智能+」样式。</text>
+<rect x="610" y="332" width="534" height="212" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="358.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.6" fill="#24303a" text-anchor="start" font-weight="bold">四、五万人，四百三十台</text>
+<text x="626.0" y="374.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">2026-10 全市近 5 万名市政环卫工人 · 2025 年底 430 余台机器人</text>
+<text x="626.0" y="390.0" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#a63d2f" text-anchor="start" font-weight="bold">0.86%</text>
+<text x="626.0" y="405.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">430 ÷ 5 万＝每 116 人 1 台</text>
+<text x="792.0" y="388.0" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#24303a" text-anchor="start" font-weight="bold">5,494.5 ㎡</text>
+<text x="792.0" y="404.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">总清扫面积 ÷ 5 万人</text>
+<text x="960.0" y="388.0" font-family="Songti SC, STSong, Georgia, serif" font-size="15" fill="#24303a" text-anchor="start" font-weight="bold">1,902.9 ㎡</text>
+<text x="960.0" y="404.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">非机械化部分 ÷ 5 万人</text>
+<text x="626.0" y="430.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="bold">人均面积（平方米/人）</text>
+<text x="690.0" y="452.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="end" font-weight="normal">总清扫 ÷ 5 万</text>
+<rect x="696.0" y="440" width="274.7" height="16" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.7"/>
+<text x="974.7" y="452.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#2f6f8f" text-anchor="start" font-weight="bold">5,494.5</text>
+<text x="690.0" y="478.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="end" font-weight="normal">非机扫 ÷ 5 万</text>
+<rect x="696.0" y="466" width="95.1" height="16" fill="#5b8a72" stroke="#5b8a72" stroke-width="0.7"/>
+<text x="795.1" y="478.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#5b8a72" text-anchor="start" font-weight="bold">1,902.9</text>
+<text x="626.0" y="502.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="start" font-weight="normal">2021 非机械工人均 3,076.2 ㎡ → 2025 1,902.9 ㎡（−38.1%）；等于每人少扫 1,173 ㎡。</text>
+<text x="626.0" y="520.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">5 万人含公厕保洁、垃圾清运、转运站、管理；道路清扫工单独人数未公开，以上为人均上限。</text>
+<text x="626.0" y="536.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">一台机器人对 17,957.9 万㎡ ÷ 430 ＝ 41.76 万㎡（粗除，未计是否满负荷、是否重复）。</text>
+<rect x="56" y="558" width="534" height="194" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="584.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.6" fill="#24303a" text-anchor="start" font-weight="bold">五、车少了 921 辆，站少了 162 座</text>
+<text x="72.0" y="600.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">市容环卫专用车辆（左）· 转运站座数与转运能力（右）</text>
+<text x="72.0" y="612.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold">车辆（辆）</text>
+<rect x="84" y="648.6" width="28" height="57.4" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.7"/>
+<text x="98.0" y="644.6" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="normal">4,203</text>
+<text x="98.0" y="719.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="middle" font-weight="normal">2021</text>
+<rect x="127" y="633.4" width="28" height="72.6" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.7"/>
+<text x="141.0" y="629.4" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="normal">5,322</text>
+<text x="141.0" y="719.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="middle" font-weight="normal">2022</text>
+<rect x="170" y="623.8" width="28" height="82.2" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.7"/>
+<text x="184.0" y="619.8" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="normal">6,020</text>
+<text x="184.0" y="719.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="middle" font-weight="normal">2023</text>
+<rect x="213" y="629.7" width="28" height="76.3" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.7"/>
+<text x="227.0" y="625.7" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="normal">5,589</text>
+<text x="227.0" y="719.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="middle" font-weight="normal">2024</text>
+<rect x="256" y="636.4" width="28" height="69.6" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.7"/>
+<text x="270.0" y="632.4" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="normal">5,099</text>
+<text x="270.0" y="719.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="middle" font-weight="normal">2025</text>
+<text x="72.0" y="737.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#24303a" text-anchor="start" font-weight="normal">2023 峰 6,020 → 2025 5,099（−15.3%）；同期机械化面积 +11.9%。</text>
+<text x="338.0" y="612.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold">转运站</text>
+<text x="334.0" y="634.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">站数 2021</text>
+<rect x="396" y="624" width="137.4" height="12" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.6"/>
+<text x="537.4" y="634.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">883 座</text>
+<text x="334.0" y="652.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">站数 2025</text>
+<rect x="396" y="642" width="112.2" height="12" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.6"/>
+<text x="512.2" y="652.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">721 座</text>
+<text x="334.0" y="670.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">能力 2021</text>
+<rect x="396" y="660" width="106.7" height="12" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.6"/>
+<text x="506.7" y="670.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">23,625 吨/日</text>
+<text x="334.0" y="688.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">能力 2025</text>
+<rect x="396" y="678" width="138.8" height="12" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.6"/>
+<text x="538.8" y="688.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">30,728.5 吨/日</text>
+<text x="338.0" y="704.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">平均每站 26.8 → 42.6 吨/日（+59.3%）</text>
+<text x="338.0" y="721.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#a63d2f" text-anchor="start" font-weight="normal">2025 净减 103 座，工作总结写「新建改造 20 座」</text>
+<text x="338.0" y="738.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">2023 能力 +27.8%，站数只少 5 座，原因未写</text>
+<rect x="610" y="558" width="534" height="194" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="584.0" font-family="Songti SC, STSong, Georgia, serif" font-size="12.6" fill="#24303a" text-anchor="start" font-weight="bold">六、账上对不齐的地方</text>
+<text x="626.0" y="600.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">照录原文数；差异为本鱼算的</text>
+<rect x="626" y="612" width="502" height="108" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="638.0" y="630.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#a63d2f" text-anchor="start" font-weight="normal">· 2022 车辆增速：正文 7.06% ／ 表 26.62%（5,322÷4,203−1）</text>
+<text x="638.0" y="648.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#a63d2f" text-anchor="start" font-weight="normal">· 2024 新能源占比：正文 90.2% ／ 4,954÷5,589＝88.64%</text>
+<text x="638.0" y="666.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#a63d2f" text-anchor="start" font-weight="normal">· 2024 底 230 余台 ＋ 2025 新增 200 余台 ＝ 430 余台，原文写「超 430 台」</text>
+<text x="638.0" y="684.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#a63d2f" text-anchor="start" font-weight="normal">· 2025 转运站净减 103 座，工作总结写「新建改造 20 座」，未对账</text>
+<text x="638.0" y="702.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#a63d2f" text-anchor="start" font-weight="normal">· 「适宜机扫」分母 15,286 / 16,048 / 17,260 均为本鱼倒推</text>
+<text x="626.0" y="738.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="normal">2026 目标：机器人 700 台 · 新增 AI 清扫场景 40 个 · 区域性集群 15 个。</text>
+</svg>

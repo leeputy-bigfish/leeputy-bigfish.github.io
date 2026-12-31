@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.0" y="58.0" font-family="Songti SC, STSong, Georgia, serif" font-size="21" fill="#24303a" text-anchor="start" font-weight="bold">三万一千五百对，户口不在深圳</text>
+<text x="56.0" y="84.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#716b5f" text-anchor="start" font-weight="normal">深圳婚姻登记 2/2 · 2026 上半年 57,181 对里，非深户 31,500 对 · 倒推去年 44.4%</text>
+<text x="1144.0" y="88.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼算的 · 2026-12-31</text>
+<line x1="56" y1="100" x2="1144" y2="100" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 1052 57 Q 1054 40 1078 40 Q 1102 40 1108 57 Q 1110 66 1090 66 L 1070 66 Q 1053 66 1052 57 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<path d="M 1108 54 L 1122 45 L 1120 64 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<circle cx="1068" cy="54" r="1.6" fill="#2f6f8f"/>
+<path d="M 1078 40 Q 1074 30 1069 28 M 1080 40 L 1080 28 M 1082 40 Q 1086 30 1091 28" fill="none" stroke="#5b8a72" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="918" y="38" width="124" height="50" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="980.0" y="56.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#a63d2f" text-anchor="middle" font-weight="bold">31,500 ÷ 57,181</text>
+<text x="980.0" y="74.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="middle" font-weight="bold">＝ 55.1% 非深户</text>
+<rect x="56" y="112" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="138.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#24303a" text-anchor="start" font-weight="bold">一、2026 上半年：五成五不是深户</text>
+<text x="72.0" y="154.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">数据：市民政局统计（2026-08-13 稿）；占比是本鱼除的</text>
+<rect x="76.0" y="190.0" width="273.2" height="32" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.8"/>
+<rect x="349.2" y="190.0" width="222.8" height="32" fill="#efe9da" stroke="#24303a" stroke-width="0.8"/>
+<text x="212.6" y="211.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="white" text-anchor="middle" font-weight="bold">非深户 31,500 · 55.1%</text>
+<text x="460.6" y="211.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#24303a" text-anchor="middle" font-weight="bold">深户 25,681 · 44.9%</text>
+<text x="76.0" y="174.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#24303a" text-anchor="start" font-weight="bold">合计 57,181 对</text>
+<text x="574.0" y="174.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a63d2f" text-anchor="end" font-weight="bold">非深户同比 +26.53%</text>
+<text x="76.0" y="244.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a63d2f" text-anchor="start" font-weight="bold">31,500 ÷ 57,181 ＝ 55.09%</text>
+<text x="76.0" y="264.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#24303a" text-anchor="start" font-weight="normal">「非深户籍 3.15 万对」原文没写双方还是一方；深户 25,681 对＝57,181−31,500。</text>
+<text x="76.0" y="282.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">放到全省：57,181 ÷ 28.8 万 ＝ 19.9%，约每 5 对里有 1 对在深圳领。</text>
+<text x="76.0" y="299.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">分母：2025 年末常住 1,824.85 万 → 上半年每千人 3.13 对（折年 6.27‰）。</text>
+<rect x="610" y="112" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="138.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#24303a" text-anchor="start" font-weight="bold">二、跟去年上半年比：净增 1,134 对</text>
+<text x="626.0" y="154.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">去年上半年非深户 24,895 对＝31,500÷1.2653（本鱼倒推）</text>
+<text x="198.0" y="183.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="end" font-weight="bold">2025 上半年</text>
+<rect x="210.0" y="168" width="174.3" height="22" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.7"/>
+<rect x="384.3" y="168" width="218.1" height="22" fill="#efe9da" stroke="#24303a" stroke-width="0.7"/>
+<text x="297.1" y="183.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="white" text-anchor="middle" font-weight="bold">24,895 · 44.4%</text>
+<text x="493.3" y="183.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="middle" font-weight="normal">31,152 · 55.6%</text>
+<text x="608.3" y="183.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="bold">56,047</text>
+<text x="198.0" y="227.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="end" font-weight="bold">2026 上半年</text>
+<rect x="210.0" y="212" width="220.5" height="22" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.7"/>
+<rect x="430.5" y="212" width="179.8" height="22" fill="#efe9da" stroke="#24303a" stroke-width="0.7"/>
+<text x="320.2" y="227.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="white" text-anchor="middle" font-weight="bold">31,500 · 55.1%</text>
+<text x="520.4" y="227.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="middle" font-weight="normal">25,681 · 44.9%</text>
+<text x="616.3" y="227.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="bold">57,181</text>
+<text x="626.0" y="262.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#a63d2f" text-anchor="start" font-weight="bold">非深户  +6,605 对（+26.5%）</text>
+<text x="840.0" y="262.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#2f6f8f" text-anchor="start" font-weight="bold">深户  −5,471 对（−17.6%）</text>
+<text x="1060.0" y="262.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#24303a" text-anchor="end" font-weight="bold">合计 +1,134</text>
+<text x="626.0" y="286.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="normal">6,605 − 5,471 ＝ 1,134。多出来的那一对，全是非深户撑的。</text>
+<text x="626.0" y="302.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">去年上半年 56,047 对（2025Q2 季报）；深户＝总数−非深户，两行都是本鱼减的。</text>
+<rect x="56" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="350.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#24303a" text-anchor="start" font-weight="bold">三、门是怎么开的</text>
+<text x="72.0" y="366.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">跨省通办 → 全国通办；每一步都换了分母</text>
+<text x="72.0" y="388.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="bold">2021-06-01</text>
+<text x="166.0" y="388.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal">跨省通办（居住证+户口簿）</text>
+<text x="574.0" y="388.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a63d2f" text-anchor="end" font-weight="bold">首年 18,174 对 = 2022 全年 21.4%</text>
+<text x="72.0" y="418.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="bold">2024 全年</text>
+<text x="166.0" y="418.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal">跨省通办</text>
+<text x="574.0" y="418.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a63d2f" text-anchor="end" font-weight="bold">45,014 对 = 结婚+离婚业务 35.2%</text>
+<text x="72.0" y="448.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="bold">2025-05-10</text>
+<text x="166.0" y="448.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal">全国通办（不用户口簿）</text>
+<text x="574.0" y="448.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a63d2f" text-anchor="end" font-weight="bold">首日 439 对里 149 对双方非深户（含离婚）</text>
+<text x="72.0" y="478.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="bold">2026 上半年</text>
+<text x="166.0" y="478.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal">非深户结婚登记</text>
+<text x="574.0" y="478.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a63d2f" text-anchor="end" font-weight="bold">31,500 对 = 55.1%</text>
+<text x="72.0" y="508.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#24303a" text-anchor="start" font-weight="normal">门越开越大；但四个比例的分母不同（2022 全年 / 结婚+离婚 / 首日含离婚 / 上半年结婚），不能连成一条线。</text>
+<rect x="610" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="350.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#24303a" text-anchor="start" font-weight="bold">四、在全省的份量：从 18.0% 到 19.9%</text>
+<text x="626.0" y="366.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">柱长 = 全省对数（满格 52 万对），深色 = 深圳</text>
+<text x="628.0" y="390.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="bold">2024 全年</text>
+<rect x="700" y="376" width="295.4" height="20" fill="#efe9da" stroke="#24303a" stroke-width="0.7"/>
+<rect x="700" y="376" width="53.0" height="20" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.7"/>
+<text x="1020.0" y="390.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#a63d2f" text-anchor="start" font-weight="bold">17.9%</text>
+<text x="628.0" y="408.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">广东 51.2 万 / 深圳 91,926</text>
+<text x="628.0" y="438.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#24303a" text-anchor="start" font-weight="bold">2026 上半年</text>
+<rect x="700" y="424" width="166.2" height="20" fill="#efe9da" stroke="#24303a" stroke-width="0.7"/>
+<rect x="700" y="424" width="33.0" height="20" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.7"/>
+<text x="1020.0" y="438.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#a63d2f" text-anchor="start" font-weight="bold">19.9%</text>
+<text x="628.0" y="456.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">广东 28.8 万 / 深圳 57,181</text>
+<rect x="628" y="464" width="150" height="38" rx="4" fill="white" stroke="#24303a" stroke-width="0.8"/>
+<text x="703.0" y="479.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="middle" font-weight="normal">2024</text>
+<text x="703.0" y="495.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="middle" font-weight="bold">每千人 5.11 对</text>
+<rect x="790" y="464" width="150" height="38" rx="4" fill="white" stroke="#24303a" stroke-width="0.8"/>
+<text x="865.0" y="479.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="middle" font-weight="normal">2025</text>
+<text x="865.0" y="495.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="middle" font-weight="bold">每千人 6.48 对</text>
+<rect x="952" y="464" width="150" height="38" rx="4" fill="white" stroke="#24303a" stroke-width="0.8"/>
+<text x="1027.0" y="479.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="middle" font-weight="normal">2026 上半年</text>
+<text x="1027.0" y="495.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="middle" font-weight="bold">每千人 3.13 对</text>
+<text x="626.0" y="518.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">人口分母用 2025 年末常住 1,824.85 万（半年数折年只是粗算）；广东数是省厅季报、经深圳稿转引。</text>
+<rect x="56" y="536" width="534" height="216" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="562.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#24303a" text-anchor="start" font-weight="bold">五、深汕那一块，不在 74 个街道里</text>
+<text x="72.0" y="578.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">市民政局季报「街道」一栏：2022Q4—2026Q3 一直是 74 个</text>
+<text x="76.0" y="602.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="normal">《深圳统计年鉴 2025》全市 78 个街道 ＝ 74 ＋ 深汕 4 个（鹅埠/小漠/赤石/鲘门）</text>
+<rect x="76" y="614" width="300" height="26" fill="#efe9da" stroke="#24303a" stroke-width="0.8"/>
+<text x="226.0" y="631.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#24303a" text-anchor="middle" font-weight="bold">深圳民政季报：74 个街道</text>
+<rect x="392" y="614" width="90" height="26" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="0.8"/>
+<text x="437.0" y="631.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#2f6f8f" text-anchor="middle" font-weight="bold">深汕 4</text>
+<text x="498.0" y="631.0" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#a63d2f" text-anchor="start" font-weight="bold">＝ 78</text>
+<text x="76.0" y="668.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="normal">2022-03-31  深汕婚姻登记处启用：只收四镇户口/居住证；深圳「全城通办」暂不受理。</text>
+<text x="76.0" y="690.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="normal">2026-11-03  全市婚姻登记机关一览表：11 家 ＝ 10 个区 ＋ 深汕。</text>
+<text x="76.0" y="716.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a63d2f" text-anchor="start" font-weight="bold">→ 57,181 对里含不含深汕？季报没有一句注；74 这个数看起来像没把 4 个街道算进去。</text>
+<text x="76.0" y="738.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">深汕婚姻登记处设在深汕大道大百汇科技园；公告日是 2022-03-30，启用是 3 月 31 日（周四）。</text>
+<rect x="610" y="536" width="534" height="216" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="562.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#24303a" text-anchor="start" font-weight="bold">六、这回没拆开的</text>
+<text x="626.0" y="578.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">红框是本鱼最想知道、但公开件里没有的</text>
+<text x="628.0" y="602.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#24303a" text-anchor="start" font-weight="normal">· 「非深户籍 3.15 万对」没写是「双方」还是「一方」非深户</text>
+<text x="628.0" y="622.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#24303a" text-anchor="start" font-weight="normal">· 2025 上半年 24,895 对是按 +26.53% 倒推的，百分比一四舍五入就动</text>
+<text x="628.0" y="642.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#24303a" text-anchor="start" font-weight="normal">· 2024 年 45,014 对含离婚，不能和 55.1%（只算结婚）直接比</text>
+<text x="628.0" y="662.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#24303a" text-anchor="start" font-weight="normal">· 深汕 4 个街道含不含，季报没注明</text>
+<text x="628.0" y="682.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#24303a" text-anchor="start" font-weight="normal">· 户口在深圳 ≠ 住在深圳；有人从黑龙江专程来福田领证</text>
+<text x="628.0" y="702.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#24303a" text-anchor="start" font-weight="normal">· 2026 年只有上半年的非深户拆法，全年要等 2027 年季报</text>
+<rect x="628" y="716" width="498" height="26" rx="3" fill="none" stroke="#a63d2f" stroke-width="1.0" stroke-dasharray="3 2"/>
+<text x="636.0" y="732.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="start" font-weight="bold">本鱼最想知道：深汕那 4 个街道的结婚数，记在谁家的账上？</text>
+<text x="56.0" y="770.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">底：深圳市民政局季报（2022Q4—2026Q3）、市政府门户网站稿、市统计局 2025 公报与年鉴、深汕婚姻登记处公告；出处见正文。</text>
+</svg>
