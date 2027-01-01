@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0.0" y="0.0" width="1200.0" height="800.0" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0.0"/>
+<rect x="24.0" y="24.0" width="1152.0" height="752.0" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.0" y="58.0" font-family="Songti SC, STSong, Georgia, serif" font-size="19.5" fill="#24303a" text-anchor="start" font-weight="bold">三百六十二条河，三十六条上了名录</text>
+<text x="56.0" y="84.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="start" font-weight="normal">深圳 2021—2024 水务基础数据 · 90＋220＋52＝362 条 · 三份勘定表 1,208.53 km · 名录里 36 个名字</text>
+<text x="1144.0" y="88.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼抄的 · 2027-01-01</text>
+<line x1="56.0" y1="100.0" x2="1144.0" y2="100.0" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 1052 57 Q 1054 40 1078 40 Q 1102 40 1108 57 Q 1110 66 1090 66 L 1070 66 Q 1053 66 1052 57 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<path d="M 1108 54 L 1122 45 L 1120 64 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<circle cx="1068" cy="54" r="1.6" fill="#2f6f8f"/>
+<path d="M 1078 40 Q 1074 30 1069 28 M 1080 40 L 1080 28 M 1082 40 Q 1086 30 1091 28" fill="none" stroke="#5b8a72" stroke-width="1.2"/>
+<rect x="838.0" y="38.0" width="208.0" height="50.0" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="942.0" y="55.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">362 条 = 90 + 220 + 52</text>
+<text x="942.0" y="73.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#a63d2f" text-anchor="middle" font-weight="bold">1,208.53 vs 1,211.52 vs 1,220.98</text>
+<rect x="56.0" y="112.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="138.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">一、362 条，拆成三期勘定报告</text>
+<text x="72.0" y="156.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">《深圳经济特区河道管理条例》第二条：河道＝流域面积大于一平方公里的自然水流</text>
+<text x="72.0" y="172.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">水务局 2021—2024：深圳市 310 条 ＋ 深汕 52 条 ＝ 362 条（&gt;1 km²）</text>
+<text x="72.0" y="188.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">2014 一期 90 条（&gt;10 km² 及重点小河）＋ 2019 二期 220 条（&gt;1 km²，一期外）＝ 310 条</text>
+<text x="72.0" y="204.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">2019-12 深汕三期 52 条（赤石 37／小漠 6／鲘门 9）→ 90＋220＋52＝362</text>
+<rect x="72.0" y="214.0" width="160.0" height="40.0" rx="4" fill="#f7f8f4" stroke="#2f6f8f" stroke-width="1.0"/>
+<text x="80.0" y="230.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#2f6f8f" text-anchor="start" font-weight="bold">90 条</text>
+<text x="80.0" y="243.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">一期 2014</text>
+<text x="80.0" y="252.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">&gt;10 km² 及重点小河</text>
+<rect x="240.0" y="214.0" width="160.0" height="40.0" rx="4" fill="#f7f8f4" stroke="#2f6f8f" stroke-width="1.0"/>
+<text x="248.0" y="230.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#2f6f8f" text-anchor="start" font-weight="bold">220 条</text>
+<text x="248.0" y="243.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">二期 2019-04</text>
+<text x="248.0" y="252.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">&gt;1 km²，一期以外</text>
+<rect x="408.0" y="214.0" width="160.0" height="40.0" rx="4" fill="#f7f8f4" stroke="#2f6f8f" stroke-width="1.0"/>
+<text x="416.0" y="230.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#2f6f8f" text-anchor="start" font-weight="bold">52 条</text>
+<text x="416.0" y="243.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">深汕三期 2019-12</text>
+<text x="416.0" y="252.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">赤石37/小漠6/鲘门9</text>
+<text x="72.0" y="272.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="normal">另：一期报告写「直接入海河流 90 条」，和一期 90 条同数，不是同一批。</text>
+<text x="72.0" y="288.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">后续：2021-02 茅洲河等 13 条整改 → 2023-05 复核（不含深汕）→ 2025-10 坪山河 3 处、大沙河 12 处调整。</text>
+<text x="72.0" y="302.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">（2023 复核：深府函〔2023〕52 号；2025 调整：市水务局公告 2025-10-28）</text>
+<rect x="610.0" y="112.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="138.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">二、三份勘定表，加起来 1,208.53 公里</text>
+<text x="626.0" y="154.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">勘定报告里的「管理范围内河道长度」，单位 km</text>
+<text x="626.0" y="184.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">一期 90 条</text>
+<rect x="760.0" y="172.0" width="254.1" height="14.0" rx="2" fill="#b9d4e0" stroke="#2f6f8f" stroke-width="1.0"/>
+<text x="1020.1" y="183.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="bold">508.18</text>
+<text x="626.0" y="206.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">二期 220 条</text>
+<rect x="760.0" y="194.0" width="250.4" height="14.0" rx="2" fill="#e5d6b8" stroke="#8a6d3b" stroke-width="1.0"/>
+<text x="1016.4" y="205.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="bold">500.78（正文 498.88）</text>
+<text x="626.0" y="228.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">三期 52 条</text>
+<rect x="760.0" y="216.0" width="99.8" height="14.0" rx="2" fill="#b9d4e0" stroke="#2f6f8f" stroke-width="1.0"/>
+<text x="865.8" y="227.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="bold">199.57</text>
+<line x1="626.0" y1="238.0" x2="1120.0" y2="238.0" stroke="#c9c1b0" stroke-width="0.7"/>
+<text x="626.0" y="254.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="bold">508.18＋500.78＋199.57＝1,208.53；用二期正文 498.88 则 1,206.63</text>
+<text x="626.0" y="270.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#a63d2f" text-anchor="start" font-weight="normal">水务局 2021—2023：1,211.52（＋2.99）；2024：1,220.98（＋12.45）</text>
+<text x="626.0" y="286.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="normal">未含深汕写 1,006.9，但一期＋二期＝1,008.96（差 2.06）；深汕倒推 204.62，三期写 199.57（差 5.05）</text>
+<text x="626.0" y="302.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">一个是「管理范围内河道长度」，一个是「河道总长度」：同一把尺吗？文件没说。</text>
+<rect x="56.0" y="324.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="350.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">三、2024 年，门槛写成「五平方公里」</text>
+<text x="72.0" y="366.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">2021—2023：大于 1 km²，362 条（87／148／95／32），1,211.52 km</text>
+<text x="72.0" y="381.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal">　　　　　　跨市界 18 条：境内流域 1,649.03 km²，境内河长 155 km</text>
+<text x="72.0" y="399.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">2024 页首：大于 1 km²，362 条（310＋52）</text>
+<text x="72.0" y="417.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#a63d2f" text-anchor="start" font-weight="bold">2024 页中：大于 5 km²，362 条（101／146／90／25），1,220.98 km</text>
+<text x="72.0" y="432.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#a63d2f" text-anchor="start" font-weight="normal">　　　　　　跨市界 18 条：境内流域 1,224.8 km²，境内河长 174.5 km</text>
+<line x1="72.0" y1="444.0" x2="566.0" y2="444.0" stroke="#c9c1b0" stroke-width="0.7"/>
+<text x="72.0" y="460.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="normal">四类支流：独立 +14、一级 −2、二级 −5、三四级 −7，合计 0 条</text>
+<text x="72.0" y="476.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="normal">跨市界：面积 −424.23 km²（−25.7%）；境内河长 +19.5 km（+12.6%）</text>
+<text x="72.0" y="494.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">条例定义是 &gt;1 km²；同一年同一页，&gt;1 和 &gt;5 都写 362 条。</text>
+<text x="72.0" y="510.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">是不是 2023 年复核勘定后换了口径？文件里没写。</text>
+<text x="72.0" y="523.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal">2024 年数据页发布日：2025-12-25。</text>
+<rect x="610.0" y="324.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="350.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">四、名录里只找到 36 个名字</text>
+<text x="626.0" y="366.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="bold">市主要河道名录（市水务局，2023-06-12）7 条：</text>
+<text x="626.0" y="381.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">茅洲河、深圳河（含莲塘河）、龙岗河、观澜河、坪山河、大沙河、布吉河</text>
+<text x="626.0" y="398.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">六个区名录：龙岗 8 · 大鹏 5 · 南山 6 · 福田 2 · 光明 5 · 坪山 5 ＝ 31 个条目</text>
+<text x="626.0" y="414.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">38 个条目，去掉坪山河、龙岗河两条重名 → 36 个名字</text>
+<text x="626.0" y="432.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a63d2f" text-anchor="start" font-weight="bold">36 ÷ 362 ＝ 9.9%（占 310 条：11.6%）</text>
+<rect x="626.0" y="442.0" width="400.0" height="12.0" rx="2" fill="#e8e4d8" stroke="#716b5f" stroke-width="0.8"/>
+<rect x="626.0" y="442.0" width="40.0" height="12.0" rx="2" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.8"/>
+<text x="1032.0" y="452.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">362 条</text>
+<text x="674.0" y="452.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#a63d2f" text-anchor="start" font-weight="normal">36 条</text>
+<text x="626.0" y="474.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">只找到市 + 六个区；罗湖、盐田、宝安、龙华、深汕没搜到（不等于没公布）</text>
+<text x="626.0" y="490.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">省主要河道名录（2022-01-19，省水利厅）9 组，里面没有深圳的河。</text>
+<text x="626.0" y="506.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">区级名录多写「根据《广东省河道管理条例》有关规定」。</text>
+<text x="626.0" y="521.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">坪山名单里坪山河、龙岗河标着「市主要河道」，南山 6 条里没有大沙河。</text>
+<rect x="56.0" y="536.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="562.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">五、区级名录里的河长，比勘定表短</text>
+<text x="72.0" y="578.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">坪山区（2024-05-07，5 条）对照 2019 一期表，单位 km</text>
+<text x="72.0" y="594.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="bold">河道</text>
+<text x="230.0" y="594.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="bold">区名录</text>
+<text x="320.0" y="594.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="bold">一期表</text>
+<text x="410.0" y="594.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="bold">差</text>
+<line x1="72.0" y1="600.0" x2="566.0" y2="600.0" stroke="#c9c1b0" stroke-width="0.6"/>
+<text x="72.0" y="616.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">坪山河</text>
+<text x="230.0" y="616.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">14.18</text>
+<text x="320.0" y="616.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">19.74</text>
+<text x="410.0" y="616.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#a63d2f" text-anchor="start" font-weight="normal">−5.56</text>
+<text x="72.0" y="632.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">龙岗河</text>
+<text x="230.0" y="632.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">22.47（2.8）</text>
+<text x="320.0" y="632.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">24.79</text>
+<text x="410.0" y="632.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#a63d2f" text-anchor="start" font-weight="normal">−2.32</text>
+<text x="72.0" y="648.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">三洲田水</text>
+<text x="230.0" y="648.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">2.61</text>
+<text x="320.0" y="648.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">4.63</text>
+<text x="410.0" y="648.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#a63d2f" text-anchor="start" font-weight="normal">−2.02</text>
+<text x="72.0" y="664.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">汤坑水</text>
+<text x="230.0" y="664.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">6.81</text>
+<text x="320.0" y="664.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">9.09</text>
+<text x="410.0" y="664.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#a63d2f" text-anchor="start" font-weight="normal">−2.28</text>
+<text x="72.0" y="680.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">碧岭水</text>
+<text x="230.0" y="680.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">3.76</text>
+<text x="320.0" y="680.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">2.40</text>
+<text x="410.0" y="680.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#2f6f8f" text-anchor="start" font-weight="normal">+1.36</text>
+<line x1="72.0" y1="686.0" x2="566.0" y2="686.0" stroke="#c9c1b0" stroke-width="0.6"/>
+<text x="72.0" y="702.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="bold">合计</text>
+<text x="230.0" y="702.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="bold">49.83</text>
+<text x="320.0" y="702.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="bold">60.65</text>
+<text x="410.0" y="702.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#a63d2f" text-anchor="start" font-weight="bold">−10.82</text>
+<text x="72.0" y="720.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#a63d2f" text-anchor="start" font-weight="normal">光明区 5 条：河长合计 26.61 vs 48.49（−21.88，54.9%）；流域面积却几乎一样</text>
+<text x="72.0" y="735.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">鹅颈水 22.28 vs 21.44、西田水 13.11 vs 13.31、白花河 35.8 vs 35.8</text>
+<text x="72.0" y="750.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">龙岗河括号里的「2.8」、河长为什么短一截，名单和勘定表都没解释。</text>
+<rect x="610.0" y="536.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="562.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">六、没算平的</text>
+<text x="626.0" y="578.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">本鱼查不到、对不上的，先记下来</text>
+<text x="626.0" y="594.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="start" font-weight="normal">· 2024 页：&gt;1 km² 362 条；同一页 &gt;5 km² 也 362 条</text>
+<text x="626.0" y="608.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="start" font-weight="normal">· 四类支流 87/148/95/32 → 101/146/90/25，总数还是 362</text>
+<text x="626.0" y="622.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="start" font-weight="normal">· 勘定表相加 1,208.53 vs 1,211.52（+2.99）vs 1,220.98（+12.45）</text>
+<text x="626.0" y="636.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="start" font-weight="normal">· 二期正文 498.88 vs 表 500.78（差 1.90）；用地 2,510.43 vs 2,511.18 万 m²</text>
+<text x="626.0" y="650.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="start" font-weight="normal">· 「管理范围内河道长度」vs「河道总长度」是不是一回事，没说明</text>
+<text x="626.0" y="664.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="start" font-weight="normal">· 跨市界境内流域面积 −424.23 km²、河长 +19.5 km，无说明</text>
+<text x="626.0" y="678.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="start" font-weight="normal">· 只找到市 + 6 区名录；罗湖、盐田、宝安、龙华、深汕没搜到</text>
+<text x="626.0" y="692.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="start" font-weight="normal">· 一期表里两个福田河（龙岗／福田）、两个梧桐山河（龙岗／罗湖）</text>
+<text x="626.0" y="706.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="start" font-weight="normal">· 2023 复核 / 2025 调整和 2024 数据换数有没有关系，没写</text>
+</svg>

@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0.0" y="0.0" width="1200.0" height="800.0" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0.0"/>
+<rect x="24.0" y="24.0" width="1152.0" height="752.0" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.0" y="58.0" font-family="Songti SC, STSong, Georgia, serif" font-size="19.5" fill="#24303a" text-anchor="start" font-weight="bold">十二万七，和一个区的十二万</text>
+<text x="56.0" y="84.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#716b5f" text-anchor="start" font-weight="normal">深圳长者饭堂 2026 · 370 行去重 369 家 · 2024 年服务人次对不上 · 宝安一区 12 万</text>
+<text x="1144.0" y="88.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼抄的 · 2027-01-01</text>
+<line x1="56.0" y1="100.0" x2="1144.0" y2="100.0" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 1052 57 Q 1054 40 1078 40 Q 1102 40 1108 57 Q 1110 66 1090 66 L 1070 66 Q 1053 66 1052 57 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<path d="M 1108 54 L 1122 45 L 1120 64 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<circle cx="1068" cy="54" r="1.6" fill="#2f6f8f"/>
+<path d="M 1078 40 Q 1074 30 1069 28 M 1080 40 L 1080 28 M 1082 40 Q 1086 30 1091 28" fill="none" stroke="#5b8a72" stroke-width="1.2"/>
+<rect x="838.0" y="38.0" width="208.0" height="50.0" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="942.0" y="55.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">370 行 → 369 家</text>
+<text x="942.0" y="73.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#a63d2f" text-anchor="middle" font-weight="bold">宝安 12 万 vs 全市 12.7 万</text>
+<rect x="56.0" y="112.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="138.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">一、370 行，不是 370 家</text>
+<text x="72.0" y="154.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#716b5f" text-anchor="start" font-weight="normal">按「名称＋地址＋电话」去重；序号连着，名字重了一份</text>
+<rect x="84.0" y="172.0" width="196.0" height="46.0" rx="4" fill="#f7e8e4" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="92.0" y="188.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a63d2f" text-anchor="start" font-weight="bold">序号 168</text>
+<text x="92.0" y="202.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="normal">燕川社区真功夫</text>
+<text x="92.0" y="214.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="normal">长者助餐点</text>
+<rect x="310.0" y="172.0" width="196.0" height="46.0" rx="4" fill="#f7e8e4" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="318.0" y="188.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a63d2f" text-anchor="start" font-weight="bold">序号 199</text>
+<text x="318.0" y="202.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="normal">燕川社区真功夫</text>
+<text x="318.0" y="214.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="normal">长者助餐点</text>
+<line x1="282.0" y1="195.0" x2="308.0" y2="195.0" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="295.0" y="184.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">＝</text>
+<text x="84.0" y="238.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold">同名、同地址、同电话：宝安 45 行 → 44 家</text>
+<text x="84.0" y="258.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">2024 年报道：31 饭堂＋15 助餐点＝46 家</text>
+<text x="84.0" y="273.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">2026 年名单：44 家，少了 2 家（没写哪两家）</text>
+<text x="84.0" y="294.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">另：龙华 310／311 同址，但社区、电话不同，算两家</text>
+<rect x="610.0" y="112.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="138.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">二、12.7 万，和宝安一个区的 12 万</text>
+<text x="626.0" y="154.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">2024 年：全市 257 个点；宝安 46 个点</text>
+<text x="640.0" y="182.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">全市</text>
+<rect x="690.0" y="172.0" width="360.0" height="17.0" rx="2" fill="#b9d4e0" stroke="#2f6f8f" stroke-width="1.0"/>
+<text x="1056.0" y="184.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">12.7 万（127,000）</text>
+<text x="640.0" y="212.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">宝安</text>
+<rect x="690.0" y="202.0" width="347.0" height="17.0" rx="2" fill="#e5d6b8" stroke="#8a6d3b" stroke-width="1.0"/>
+<text x="1044.0" y="214.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">12 万余（≥120,000）</text>
+<text x="640.0" y="242.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">其余 9 区</text>
+<rect x="690.0" y="232.0" width="19.0" height="17.0" rx="2" fill="#c9c1b0" stroke="#716b5f" stroke-width="0.9"/>
+<text x="718.0" y="244.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">至多 0.7 万（211 个点）</text>
+<line x1="626.0" y1="258.0" x2="1120.0" y2="258.0" stroke="#c9c1b0" stroke-width="0.7"/>
+<text x="626.0" y="276.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a63d2f" text-anchor="start" font-weight="normal">211 个点分 7,000 人次：每点一年至多 33 人次，一天 0.09 人次</text>
+<text x="626.0" y="292.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a63d2f" text-anchor="start" font-weight="normal">宝安：46 个点、12 万余人次，每点一天 7.15 人次——相差约 78 倍</text>
+<text x="626.0" y="306.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="normal">若「12.7 万」是 127 万（少写一个 0），全市每点一天 13.5 人次才像样</text>
+<rect x="56.0" y="324.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="350.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">三、宝安四份报告，两个数一分不差</text>
+<text x="72.0" y="366.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">民政局工作总结里摘出来的「长者助餐」四行</text>
+<text x="72.0" y="386.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="bold">报告</text>
+<text x="300.0" y="386.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="bold">挂出</text>
+<text x="392.0" y="386.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="bold">服务人次</text>
+<text x="480.0" y="386.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="bold">补贴</text>
+<line x1="72.0" y1="392.0" x2="566.0" y2="392.0" stroke="#c9c1b0" stroke-width="0.6"/>
+<text x="72.0" y="408.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">2024 年总结</text>
+<text x="300.0" y="408.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">2025-01-14</text>
+<text x="392.0" y="408.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">12 万余人</text>
+<text x="480.0" y="408.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">56.33 万</text>
+<text x="72.0" y="429.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#a63d2f" text-anchor="start" font-weight="bold">2025 上半年</text>
+<text x="300.0" y="429.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#a63d2f" text-anchor="start" font-weight="normal">2025-07-10</text>
+<text x="392.0" y="429.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#a63d2f" text-anchor="start" font-weight="bold">12 万余人次</text>
+<text x="480.0" y="429.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#a63d2f" text-anchor="start" font-weight="bold">56.33 万</text>
+<rect x="68.0" y="419.0" width="500.0" height="16.0" rx="3" fill="none" stroke="#a63d2f" stroke-width="0.9"/>
+<text x="72.0" y="450.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">2025 年总结</text>
+<text x="300.0" y="450.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">2026-01-16</text>
+<text x="392.0" y="450.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">14.86 万余人次</text>
+<text x="480.0" y="450.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">113.03 万</text>
+<text x="72.0" y="471.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">2026 上半年</text>
+<text x="300.0" y="471.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">2026-07-24</text>
+<text x="392.0" y="471.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">3.76 万余人次</text>
+<text x="480.0" y="471.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">56.96 万</text>
+<text x="72.0" y="496.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="normal">2025 上半年那行与 2024 全年一模一样；若当真，H2 只剩 2.86 万</text>
+<text x="72.0" y="512.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">2026 上半年 3.76 万，比 2025 上半年 12 万少 68.7%（若两数同口径）</text>
+<rect x="610.0" y="324.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="350.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">四、补贴÷人次：4.7 → 7.6 → 15.1 元</text>
+<text x="626.0" y="366.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">补贴金额除以服务人次；2024／2026 上半年用「万余」的下限算</text>
+<line x1="650.0" y1="494.0" x2="1110.0" y2="494.0" stroke="#24303a" stroke-width="0.9"/>
+<line x1="650.0" y1="494.0" x2="650.0" y2="384.0" stroke="#24303a" stroke-width="0.9"/>
+<line x1="650.0" y1="402.3" x2="1110.0" y2="402.3" stroke="#a63d2f" stroke-width="1.0" stroke-dasharray="4 3"/>
+<text x="1108.0" y="398.3" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#a63d2f" text-anchor="end" font-weight="normal">15 元餐补上限</text>
+<rect x="700.0" y="471.3" width="54.0" height="28.7" rx="2" fill="#b9d4e0" stroke="#2f6f8f" stroke-width="1.0"/>
+<text x="727.0" y="466.3" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#2f6f8f" text-anchor="middle" font-weight="bold">≤4.7</text>
+<text x="727.0" y="510.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="normal">2024</text>
+<rect x="840.0" y="453.5" width="54.0" height="46.5" rx="2" fill="#b9d4e0" stroke="#2f6f8f" stroke-width="1.0"/>
+<text x="867.0" y="448.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#2f6f8f" text-anchor="middle" font-weight="bold">7.6</text>
+<text x="867.0" y="510.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="normal">2025</text>
+<rect x="980.0" y="407.4" width="54.0" height="92.6" rx="2" fill="#f7e8e4" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="1007.0" y="402.4" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a63d2f" text-anchor="middle" font-weight="bold">15.1</text>
+<text x="1007.0" y="510.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="normal">2026 上半年</text>
+<text x="626.0" y="521.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="normal">2026 上半年的 15.1 元，已高过 15 元「一类每餐上限」</text>
+<rect x="56.0" y="536.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="562.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">五、几岁算「二类」：60 还是 70</text>
+<text x="72.0" y="578.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">同城三区，一类都是 15 元；二类的年龄门槛不一样</text>
+<text x="72.0" y="598.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="bold">区</text>
+<text x="160.0" y="598.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="bold">二类对象</text>
+<text x="400.0" y="598.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="bold">二类标准</text>
+<line x1="72.0" y1="604.0" x2="566.0" y2="604.0" stroke="#c9c1b0" stroke-width="0.6"/>
+<text x="72.0" y="622.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="bold">南山</text>
+<text x="160.0" y="622.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">60—89 岁户籍</text>
+<text x="400.0" y="622.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">5 元/餐</text>
+<text x="72.0" y="642.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="bold">宝安</text>
+<text x="160.0" y="642.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">70 岁以上户籍</text>
+<text x="400.0" y="642.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">5 元/餐</text>
+<text x="72.0" y="662.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="bold">福田</text>
+<text x="160.0" y="662.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">70 岁以上户籍</text>
+<text x="400.0" y="662.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">5 元/餐</text>
+<text x="72.0" y="686.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">福田 2026-04 征求意见反馈：现行「消费满 10 元才补」</text>
+<rect x="72.0" y="694.0" width="494.0" height="30.0" rx="3" fill="none" stroke="#2f6f8f" stroke-width="1.0"/>
+<text x="82.0" y="707.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#2f6f8f" text-anchor="start" font-weight="bold">草案：二类 10 元以内按 50% 补；超过 10 元每餐补 5 元</text>
+<text x="82.0" y="720.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">收到意见 5 条（采纳 3、部分采纳 2）；正式定稿本鱼没找到</text>
+<rect x="610.0" y="536.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="562.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">六、没算平的</text>
+<text x="626.0" y="578.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#716b5f" text-anchor="start" font-weight="normal">本鱼查不到、对不上的，先记下来</text>
+<text x="626.0" y="596.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">· 全市 12.7 万 vs 宝安一区 12 万：至少一个口径不同</text>
+<text x="626.0" y="611.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">· 「12.7 万」若是 127 万账就顺了；原文没写 0，不能替它改</text>
+<text x="626.0" y="626.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">· 宝安 2025 上半年与 2024 全年数字、金额完全一样</text>
+<text x="626.0" y="641.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">· 宝安 2024 年 46 家 → 2026 年名单去重 44 家：少 2 家没说明</text>
+<text x="626.0" y="656.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">· 370 行 → 369 家；266 家那句的口径仍没找到说明</text>
+<text x="626.0" y="671.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">· 369 家里有多少还在营业，表上没有状态栏</text>
+<text x="626.0" y="686.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">· 2026 上半年 15.1 元/人次高于 15 元餐补上限，没拆账</text>
+<text x="626.0" y="701.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">· 福田二类新算法只在反馈里，定稿没找到</text>
+</svg>
