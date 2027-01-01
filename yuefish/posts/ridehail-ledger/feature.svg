@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0.0" y="0.0" width="1200.0" height="800.0" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0.0"/>
+<rect x="24.0" y="24.0" width="1152.0" height="752.0" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.0" y="58.0" font-family="Songti SC, STSong, Georgia, serif" font-size="19.5" fill="#24303a" text-anchor="start" font-weight="bold">十四万三千八百三十七张证，八万八千六百五十五辆车</text>
+<text x="56.0" y="84.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="start" font-weight="normal">深圳网约车与巡游车 2022—2026 · 证、车、单、钱 · 最后一期月报停在 2026 年 4 月</text>
+<text x="1144.0" y="88.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼抄的 · 2027-01-01</text>
+<line x1="56.0" y1="100.0" x2="1144.0" y2="100.0" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 1052 57 Q 1054 40 1078 40 Q 1102 40 1108 57 Q 1110 66 1090 66 L 1070 66 Q 1053 66 1052 57 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<path d="M 1108 54 L 1122 45 L 1120 64 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<circle cx="1068.0" cy="54.0" r="1.6" fill="#2f6f8f"/>
+<path d="M 1078 40 Q 1074 30 1069 28 M 1080 40 L 1080 28 M 1082 40 Q 1086 30 1091 28" fill="none" stroke="#5b8a72" stroke-width="1.2"/>
+<rect x="826.0" y="38.0" width="220.0" height="50.0" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="936.0" y="55.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">143,837 张运输证</text>
+<text x="936.0" y="73.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.5" fill="#a63d2f" text-anchor="middle" font-weight="bold">88,655 辆当天有单（61.6%）</text>
+<rect x="56.0" y="112.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="138.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">一、一本会变薄的账</text>
+<text x="72.0" y="154.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">月报栏目：六个数字 → 五个 → 没有；半年报还在</text>
+<line x1="92.0" y1="172.0" x2="92.0" y2="278.0" stroke="#2f6f8f" stroke-width="1.2" stroke-dasharray="3,2"/>
+<circle cx="92.0" cy="174.0" r="2.6" fill="#24303a"/>
+<text x="104.0" y="176.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#24303a" text-anchor="start" font-weight="bold">2024-01（2024-02-28）</text>
+<text x="214.0" y="176.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">六个数：平台 / 运输证 / 驾驶员证 / 日均单 / 接单车辆 / 日均金额</text>
+<circle cx="92.0" cy="200.0" r="2.6" fill="#24303a"/>
+<text x="104.0" y="202.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#24303a" text-anchor="start" font-weight="bold">2024-05（2024-06-13）</text>
+<text x="214.0" y="202.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">单车日均订单金额没了，剩五个数</text>
+<circle cx="92.0" cy="226.0" r="2.6" fill="#24303a"/>
+<text x="104.0" y="228.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#24303a" text-anchor="start" font-weight="bold">2025-01（2025-02-27）</text>
+<text x="214.0" y="228.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">接单车辆数也没了，只剩日均单/车</text>
+<circle cx="92.0" cy="252.0" r="2.6" fill="#24303a"/>
+<text x="104.0" y="254.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#24303a" text-anchor="start" font-weight="bold">2026-04（2026-05-25）</text>
+<text x="214.0" y="254.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">最后一期月报；之后 5—11 月与 2026 下未见到</text>
+<circle cx="92.0" cy="278.0" r="2.6" fill="#24303a"/>
+<text x="104.0" y="280.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#24303a" text-anchor="start" font-weight="bold">2021 年 / 2022 上半年</text>
+<text x="214.0" y="280.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">2021 全年断过；2022 下恢复为半年报，2023 上起半年一本</text>
+<text x="72.0" y="301.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">本鱼在交通局通知公告栏与站内检索里数的：2024 年 10 期，2025 年 11 期，2026 年 4 期。</text>
+<rect x="610.0" y="112.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="138.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">二、2026 上半年：证多，车少</text>
+<text x="626.0" y="154.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">截至 2026-06-30 · 平台 25 家 · 运输证 143,837 张 · 驾驶员证 403,703 张</text>
+<rect x="626.0" y="178.0" width="202.1" height="32.0" rx="0" fill="#2f6f8f" stroke="#24303a" stroke-width="0.8"/>
+<rect x="828.1" y="178.0" width="98.7" height="32.0" rx="0" fill="#8fc0d4" stroke="#24303a" stroke-width="0.8"/>
+<rect x="926.8" y="178.0" width="187.2" height="32.0" rx="0" fill="#f0d7d0" stroke="#a63d2f" stroke-width="0.9" stroke-dasharray="4,2"/>
+<text x="727.1" y="198.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#ffffff" text-anchor="middle" font-weight="bold">≥10 单</text>
+<text x="877.5" y="198.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="bold">&lt;10 单</text>
+<text x="1020.4" y="198.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a63d2f" text-anchor="middle" font-weight="bold">没进这两档</text>
+<text x="626.0" y="226.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#2f6f8f" text-anchor="start" font-weight="normal">59,578 辆 · 41.4%</text>
+<text x="877.5" y="226.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="middle" font-weight="normal">29,077 辆 · 20.2%</text>
+<text x="1114.0" y="226.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a63d2f" text-anchor="end" font-weight="normal">55,182 张 · 38.4%</text>
+<text x="626.0" y="246.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold">有订单 88,655 辆（61.6%）＝ 59,578 + 29,077（本鱼加的）</text>
+<text x="626.0" y="264.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#24303a" text-anchor="start" font-weight="normal">运输证 96,541 → 143,837（2022 下 → 2026 上，+49.0%）</text>
+<text x="626.0" y="280.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.7" fill="#24303a" text-anchor="start" font-weight="normal">驾驶员证 237,350 → 403,703（+70.1%）；2.81 张驾驶员证 / 张运输证</text>
+<text x="626.0" y="296.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">接单占比 2024 上 68.3% → 2026 上 61.6%；平台 29 → 25 家</text>
+<rect x="56.0" y="324.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="350.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">三、每公里流水：3.66 → 2.81 元</text>
+<text x="72.0" y="366.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">≥10 单的网约车 · 单车日均订单金额 ÷ 日均运营里程 · 本鱼算的</text>
+<rect x="82.0" y="387.9" width="45.0" height="82.1" rx="0" fill="#2f6f8f" stroke="#24303a" stroke-width="0.7"/>
+<text x="104.5" y="382.9" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="bold">3.66</text>
+<text x="104.5" y="482.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="middle" font-weight="normal">22下</text>
+<rect x="137.0" y="398.5" width="45.0" height="71.5" rx="0" fill="#2f6f8f" stroke="#24303a" stroke-width="0.7"/>
+<text x="159.5" y="393.5" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="bold">3.51</text>
+<text x="159.5" y="482.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="middle" font-weight="normal">23上</text>
+<rect x="192.0" y="411.3" width="45.0" height="58.7" rx="0" fill="#2f6f8f" stroke="#24303a" stroke-width="0.7"/>
+<text x="214.5" y="406.3" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="bold">3.33</text>
+<text x="214.5" y="482.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="middle" font-weight="normal">23下</text>
+<rect x="247.0" y="423.3" width="45.0" height="46.7" rx="0" fill="#2f6f8f" stroke="#24303a" stroke-width="0.7"/>
+<text x="269.5" y="418.3" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="bold">3.16</text>
+<text x="269.5" y="482.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="middle" font-weight="normal">24上</text>
+<rect x="302.0" y="425.4" width="45.0" height="44.6" rx="0" fill="#5b8a72" stroke="#24303a" stroke-width="0.7"/>
+<text x="324.5" y="420.4" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="bold">3.13</text>
+<text x="324.5" y="482.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="middle" font-weight="normal">24下</text>
+<rect x="357.0" y="430.4" width="45.0" height="39.6" rx="0" fill="#5b8a72" stroke="#24303a" stroke-width="0.7"/>
+<text x="379.5" y="425.4" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="bold">3.06</text>
+<text x="379.5" y="482.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="middle" font-weight="normal">25上</text>
+<rect x="412.0" y="429.7" width="45.0" height="40.3" rx="0" fill="#5b8a72" stroke="#24303a" stroke-width="0.7"/>
+<text x="434.5" y="424.7" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="bold">3.07</text>
+<text x="434.5" y="482.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="middle" font-weight="normal">25下</text>
+<rect x="467.0" y="448.1" width="45.0" height="21.9" rx="0" fill="#a63d2f" stroke="#24303a" stroke-width="0.7"/>
+<text x="489.5" y="443.1" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a63d2f" text-anchor="middle" font-weight="bold">2.81</text>
+<text x="489.5" y="482.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="middle" font-weight="normal">26上</text>
+<line x1="82.0" y1="470.0" x2="512.0" y2="470.0" stroke="#24303a" stroke-width="0.8"/>
+<text x="72.0" y="500.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">同期日均订单金额（≥10 单车辆）：516.36 → 464.51 元；日均里程 141.26 → 165.26 公里</text>
+<text x="72.0" y="516.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">2024 上→2026 上：日均单 +15.1%，里程 +16.3%，每公里 −11.1%</text>
+<rect x="610.0" y="324.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="350.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">四、两张日账单：606 元 vs 464 元</text>
+<text x="626.0" y="366.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">2026 上半年 · 巡游车全体平均 vs 网约车 ≥10 单那档平均（口径不同）</text>
+<rect x="680.0" y="392.0" width="62.0" height="78.0" rx="0" fill="#2f6f8f" stroke="#24303a" stroke-width="0.8"/>
+<rect x="790.0" y="410.2" width="62.0" height="59.8" rx="0" fill="#e8b04a" stroke="#24303a" stroke-width="0.8"/>
+<text x="711.0" y="386.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#2f6f8f" text-anchor="middle" font-weight="bold">606.18</text>
+<text x="821.0" y="404.2" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#a63d2f" text-anchor="middle" font-weight="bold">464.51</text>
+<text x="711.0" y="483.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="bold">巡游车（22,402 辆）</text>
+<text x="821.0" y="483.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="bold">网约车 ≥10 单（59,578 辆）</text>
+<text x="711.0" y="498.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="normal">22.00 次/日 · 255.06 km</text>
+<text x="821.0" y="498.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="normal">165.26 km/日 · 流水</text>
+<text x="910.0" y="392.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">606.18 − 464.51 = 141.67 元</text>
+<text x="910.0" y="408.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a63d2f" text-anchor="start" font-weight="bold">巡游车高 30.5%</text>
+<text x="910.0" y="426.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">巡游车每单 27.55 元、每公里 2.377 元</text>
+<text x="910.0" y="442.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">2024 上→2026 上：趟数 −17.7%、</text>
+<text x="910.0" y="456.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">营收 −21.9%、车辆 +8.0%、司机 −4.8%</text>
+<text x="626.0" y="514.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">网约车 13.6 单/车是全部接单车平均；日均金额只给 ≥10 单那档；巡游车是全体平均，只并排，不相减。</text>
+<rect x="56.0" y="536.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="562.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">五、巡游车补贴：一个月约九百块</text>
+<text x="72.0" y="578.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">2026 年 11 月：55 家企业 · 20,937 台 · 25,660 人次 · 2,047.34 万元</text>
+<rect x="86.0" y="611.5" width="52.0" height="70.5" rx="0" fill="#2f6f8f" stroke="#24303a" stroke-width="0.7"/>
+<text x="112.0" y="606.5" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="bold">974</text>
+<text x="112.0" y="694.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="middle" font-weight="normal">25-11</text>
+<rect x="160.0" y="611.2" width="52.0" height="70.8" rx="0" fill="#2f6f8f" stroke="#24303a" stroke-width="0.7"/>
+<text x="186.0" y="606.2" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="bold">979</text>
+<text x="186.0" y="694.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="middle" font-weight="normal">26-01</text>
+<rect x="234.0" y="621.3" width="52.0" height="60.7" rx="0" fill="#2f6f8f" stroke="#24303a" stroke-width="0.7"/>
+<text x="260.0" y="616.3" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="bold">839</text>
+<text x="260.0" y="694.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="middle" font-weight="normal">26-02</text>
+<rect x="308.0" y="613.2" width="52.0" height="68.8" rx="0" fill="#2f6f8f" stroke="#24303a" stroke-width="0.7"/>
+<text x="334.0" y="608.2" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="bold">951</text>
+<text x="334.0" y="694.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="middle" font-weight="normal">26-03</text>
+<rect x="382.0" y="611.2" width="52.0" height="70.8" rx="0" fill="#a63d2f" stroke="#24303a" stroke-width="0.7"/>
+<text x="408.0" y="606.2" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a63d2f" text-anchor="middle" font-weight="bold">978</text>
+<text x="408.0" y="694.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="middle" font-weight="normal">26-11</text>
+<line x1="86.0" y1="682.0" x2="434.0" y2="682.0" stroke="#24303a" stroke-width="0.8"/>
+<text x="72.0" y="710.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">每台车（元）：总额 ÷ 符合标准车辆台数；每人次约 640—800 元。</text>
+<text x="72.0" y="725.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#a63d2f" text-anchor="start" font-weight="normal">977.86 ÷ 606.18 = 1.61 天；补贴依据、标准、期限没找到原文。</text>
+<rect x="610.0" y="536.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.2"/>
+<text x="626.0" y="562.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#a63d2f" text-anchor="start" font-weight="bold">六、没算平的</text>
+<text x="626.0" y="578.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">红框里的，都还悬着</text>
+<text x="626.0" y="598.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">1. 2022 下正文写平台 29 家，同篇统计表写 28 家</text>
+<text x="626.0" y="614.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">2. 月报 5—11 月没见到；2026 下半年报告未到日子</text>
+<text x="626.0" y="630.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">3. 2024-06 / 12、2025-06 单月月报没找到</text>
+<text x="626.0" y="646.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">4. 「有订单车辆」= 本鱼把两档相加，不是官方数</text>
+<text x="626.0" y="662.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">5. 平台 27→25 是哪两家；考核 23 家差在哪</text>
+<text x="626.0" y="678.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">6. 补贴依据、标准、期限；每台数字是本鱼除的</text>
+<text x="626.0" y="694.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">7. 非法营运案件 2024 下起不单列（不是 0）</text>
+<text x="626.0" y="710.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">8. 统计范围含不含深汕，报告没写</text>
+<text x="626.0" y="726.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">9. 2026 上违章 156 宗 vs 2025 下 1,960 宗，无解释</text>
+</svg>

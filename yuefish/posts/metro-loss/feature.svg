@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="58" font-family="Songti SC, STSong, Georgia, serif" font-size="19.5" fill="#24303a" text-anchor="start" font-weight="bold">两年亏了七百零六亿，资本公积多了四百二十二亿</text>
+<text x="56" y="84" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="start" font-weight="normal">深圳地铁集团 2023—2026 半年报 · 净亏损 706.58 亿元 · 资本公积 +422.63 亿元</text>
+<text x="1144" y="88" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼抄的 · 2027-01-01</text>
+<line x1="56" y1="100" x2="1144" y2="100" stroke="#24303a" stroke-width="1.0"/>
+<rect x="752" y="38" width="238" height="50" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="871" y="55" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">两年净亏 706.58 亿</text>
+<text x="871" y="73" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a63d2f" text-anchor="middle" font-weight="bold">资本公积 +422.63 亿</text>
+<rect x="56" y="112" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="138" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">一、三年利润：从 +7.89 到 -371.97</text>
+<text x="72" y="154" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">单位：亿元。2023 年 7.89 亿在 2024 年报里被写成 8.01 亿（差 0.12 亿）</text>
+<rect x="116" y="204.9" width="52" height="1.1" fill="#4f7f6b" opacity="0.55"/>
+<text x="142" y="198" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#4f7f6b" text-anchor="middle" font-weight="bold">2023  +7.89</text>
+<rect x="244" y="206" width="52" height="45.2" fill="#a63d2f" opacity="0.55"/>
+<text x="270" y="276" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">2024  -334.61</text>
+<rect x="372" y="206" width="52" height="50.2" fill="#a63d2f" opacity="0.55"/>
+<text x="398" y="292" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">2025  -371.97</text>
+<line x1="100" y1="206" x2="520" y2="206" stroke="#a63d2f" stroke-width="0.8"/>
+<text x="100" y="290" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#a63d2f" text-anchor="start" font-weight="bold">两年合计：-334.61 + -371.97 = -706.58 亿元</text>
+<text x="100" y="302" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">归母净亏损两年合计 -710.75 亿元；2023 年归母 +5.51 亿元</text>
+<text x="100" y="176" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#4f7f6b" text-anchor="start" font-weight="normal">2023 年净利 +7.89 亿；归母 +5.51 亿；站城开发毛利 55.07 亿</text>
+<rect x="610" y="112" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626" y="138" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">二、2025 板块：卖楼补地铁</text>
+<text x="626" y="154" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">单位：亿元。地铁板块口径含铁路、酒店、资源开发、物业、设计等</text>
+<text x="626" y="186" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">地铁·铁路·设计</text>
+<text x="626" y="200" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">收入 135.86 / 成本 164.62</text>
+<rect x="760" y="176" width="164.6787878787879" height="12" rx="0" fill="#2f6f8f" stroke="None" stroke-width="0" opacity="0.35"/>
+<rect x="760" y="190" width="199.53939393939396" height="12" rx="0" fill="#a63d2f" stroke="None" stroke-width="0" opacity="0.35"/>
+<text x="965.5393939393939" y="190" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#a63d2f" text-anchor="start" font-weight="bold">毛亏 -28.76（-21.17%）</text>
+<text x="626" y="232" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">站城一体化开发</text>
+<text x="626" y="246" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">收入 74.35 / 成本 40.45</text>
+<rect x="760" y="222" width="90.12121212121211" height="12" rx="0" fill="#2f6f8f" stroke="None" stroke-width="0" opacity="0.35"/>
+<rect x="760" y="236" width="49.03030303030304" height="12" rx="0" fill="#a63d2f" stroke="None" stroke-width="0" opacity="0.35"/>
+<text x="856.1212121212121" y="236" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#4f7f6b" text-anchor="start" font-weight="bold">毛利 +33.90（45.60%）</text>
+<text x="626" y="274" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">33.90 - 28.76 + 其他 1.17 = 6.31 亿元（毛利率 2.98%）</text>
+<text x="626" y="294" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">站城收入：2022 160.49 → 2023 147.23 → 2024 79.17 → 2025 74.35 → 2026H1 5.19</text>
+<rect x="56" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="350" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">三、票款：2023 年最后一次能拆开</text>
+<text x="72" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">单位：亿元。票款 + 可行性补贴，对比地铁运营成本</text>
+<text x="72" y="392" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">2022 年</text>
+<rect x="140" y="382" width="137.4352458215228" height="14" rx="0" fill="#efe8d7" stroke="None" stroke-width="0"/>
+<rect x="140" y="382" width="54.24689668654091" height="14" rx="0" fill="#2f6f8f" stroke="None" stroke-width="0" opacity="0.55"/>
+<rect x="194.2468966865409" y="382" width="0.8503567588701006" height="14" rx="0" fill="#a67c2e" stroke="None" stroke-width="0" opacity="0.75"/>
+<text x="283.4352458215228" y="392" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">票款 37.00（36.16%）+ 补贴 0.58 → 36.73%</text>
+<text x="72" y="426" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">2023 年</text>
+<rect x="140" y="416" width="137.4352458215228" height="14" rx="0" fill="#efe8d7" stroke="None" stroke-width="0"/>
+<rect x="140" y="416" width="81.34102238295377" height="14" rx="0" fill="#2f6f8f" stroke="None" stroke-width="0" opacity="0.55"/>
+<rect x="221.34102238295378" y="416" width="10.277587723585182" height="14" rx="0" fill="#a67c2e" stroke="None" stroke-width="0" opacity="0.75"/>
+<text x="283.4352458215228" y="426" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">票款 55.48（59.18%）+ 补贴 7.01 → 66.66%</text>
+<text x="72" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">2022 成本 102.31，2023 成本 93.74；票款两年涨 18.48 亿（+49.96%）</text>
+<text x="72" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">2025 年不再拆票款；公司所辖线路日均客流 821.65 万 × 365 = 29.99 亿人次</text>
+<text x="72" y="492" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">全市轨道 32.81 亿人次，差 2.82 亿；所辖线路占 91.41%（差口径存疑）</text>
+<text x="72" y="510" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">2026H1 日均 819.98 万，地铁公交分担率 70.6%</text>
+<rect x="610" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626" y="350" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">四、毛利 6.31 亿，财务费用 61.62 亿</text>
+<text x="626" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">单位：亿元。2025 年合并利润表</text>
+<text x="626" y="397" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">毛利（收入 - 营业成本）</text>
+<rect x="700" y="386" width="19.36662946428571" height="16" rx="0" fill="#efe8d7" stroke="None" stroke-width="0"/>
+<rect x="700" y="386" width="19.36662946428571" height="16" rx="0" fill="#4f7f6b" stroke="None" stroke-width="0" opacity="0.45"/>
+<text x="725.3666294642857" y="398" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#4f7f6b" text-anchor="start" font-weight="bold">6.31</text>
+<text x="626" y="429" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">财务费用（利息费用 65.10）</text>
+<rect x="700" y="418" width="189.12388392857142" height="16" rx="0" fill="#efe8d7" stroke="None" stroke-width="0"/>
+<rect x="700" y="418" width="189.12388392857142" height="16" rx="0" fill="#a63d2f" stroke="None" stroke-width="0" opacity="0.45"/>
+<text x="895.1238839285714" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="start" font-weight="bold">61.62</text>
+<text x="626" y="461" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="normal">其他收益（收入 33.78%）</text>
+<rect x="700" y="450" width="220.0" height="16" rx="0" fill="#efe8d7" stroke="None" stroke-width="0"/>
+<rect x="700" y="450" width="220.0" height="16" rx="0" fill="#a67c2e" stroke="None" stroke-width="0" opacity="0.45"/>
+<text x="926.0" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a67c2e" text-anchor="start" font-weight="bold">71.68</text>
+<text x="626" y="488" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">财务费用是毛利的 9.76 倍；其他收益 2023 7.30 → 2024 71.50 → 2025 71.68</text>
+<text x="626" y="504" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">2023 附注：7.30 亿里政府补助 7.21 亿，其中轨道交通建设补助资金 7.05 亿</text>
+<text x="626" y="518" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#a63d2f" text-anchor="start" font-weight="normal">2024/2025 年报无附注，71 亿的明细看不到（存疑）</text>
+<rect x="56" y="536" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="562" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">五、两年净亏 706.58 亿，这两项写了 -691.40 亿</text>
+<text x="72" y="578" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">单位：亿元。投资收益 + 资产减值损失，占净亏损 97.85%</text>
+<text x="72" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="bold">年份</text>
+<text x="132" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="bold">投资收益</text>
+<text x="240" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="bold">资产减值</text>
+<text x="348" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="bold">两项合计</text>
+<text x="462" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="bold">净亏损</text>
+<text x="72" y="622" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="bold">2024</text>
+<text x="132" y="622" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">-120.63</text>
+<text x="240" y="622" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">-201.22</text>
+<text x="348" y="622" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">-321.85</text>
+<text x="462" y="622" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">-334.61</text>
+<text x="72" y="642" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="bold">2025</text>
+<text x="132" y="642" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">-236.58</text>
+<text x="240" y="642" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">-132.97</text>
+<text x="348" y="642" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">-369.55</text>
+<text x="462" y="642" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">-371.97</text>
+<line x1="72" y1="649" x2="572" y2="649" stroke="#d5cbb4" stroke-width="0.8"/>
+<text x="72" y="662" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a63d2f" text-anchor="start" font-weight="bold">两年</text>
+<text x="132" y="662" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a63d2f" text-anchor="start" font-weight="bold">-357.21</text>
+<text x="240" y="662" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a63d2f" text-anchor="start" font-weight="bold">-334.19</text>
+<text x="348" y="662" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a63d2f" text-anchor="start" font-weight="bold">-691.40</text>
+<text x="462" y="662" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a63d2f" text-anchor="start" font-weight="bold">-706.58</text>
+<text x="72" y="690" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold">万科 2025 归母净亏 885.56 亿 × 27.18% = 240.70 亿</text>
+<text x="72" y="706" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">深铁对联营、合营企业投资收益 -240.58 亿；长期股权投资 823.51 → 532.97</text>
+<text x="72" y="722" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">长期股权投资 2022 1,155.21 → 2023 1,171.53 → 2024 823.51 → 2025 532.97</text>
+<rect x="610" y="536" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626" y="562" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">六、资本公积：两年多了 422.63 亿</text>
+<text x="626" y="578" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">单位：亿元。2024 +116.98，2025 +305.64；占两年归母亏损 59.46%</text>
+<rect x="654" y="671.2888571428571" width="64" height="22.711142857142885" rx="0" fill="#2f6f8f" stroke="None" stroke-width="0" opacity="0.35"/>
+<text x="686" y="666.2888571428571" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">2337.05</text>
+<text x="686" y="707" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2022</text>
+<rect x="766" y="659.1983428571428" width="64" height="34.80165714285718" rx="0" fill="#2f6f8f" stroke="None" stroke-width="0" opacity="0.35"/>
+<text x="798" y="654.1983428571428" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">2410.01</text>
+<text x="798" y="707" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2023</text>
+<rect x="878" y="639.8130857142858" width="64" height="54.18691428571425" rx="0" fill="#2f6f8f" stroke="None" stroke-width="0" opacity="0.35"/>
+<text x="910" y="634.8130857142858" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">2526.99</text>
+<text x="910" y="707" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2024</text>
+<rect x="990" y="589.1625142857143" width="64" height="104.83748571428569" rx="0" fill="#2f6f8f" stroke="None" stroke-width="0" opacity="0.55"/>
+<text x="1022" y="584.1625142857143" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">2832.64</text>
+<text x="1022" y="707" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2025</text>
+<line x1="640" y1="694" x2="1118" y2="694" stroke="#24303a" stroke-width="0.8"/>
+<text x="626" y="720" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">净资产 3,199.73（2023）→ 3,014.92（2024）→ 2,904.99（2025）</text>
+<text x="626" y="732" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">2025 资产负债率 64.00%（2024 59.60%）；有息债务 3,738.32 亿（+20.22%）</text>
+<line x1="56" y1="744" x2="1144" y2="744" stroke="#d5cbb4" stroke-width="0.9"/>
+<text x="56" y="761" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">存疑：官网年报附件 404 · 2024/2025 无附注 · 其他收益 2024 跳增 64.19 亿未解释 · 资本公积 +422.63 亿未见文件 · 2023 数在 2024 年报有 0.12 亿重述</text>
+</svg>

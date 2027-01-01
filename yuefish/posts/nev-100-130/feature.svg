@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0.0" y="0.0" width="1200.0" height="800.0" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0"/>
+<rect x="24.0" y="24.0" width="1152.0" height="752.0" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.0" y="58.0" font-family="Songti SC, STSong, Georgia, serif" font-size="19.5" fill="#24303a" text-anchor="start" font-weight="bold">一百万，一百三十万，和每三辆里的一辆</text>
+<text x="56.0" y="84.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="start" font-weight="normal">深圳新能源汽车保有量账 · 2009 领导小组 → 2015 目标 2.5 万 → 2021 写 100 万 → 2023 改 130 万 → 2025 每 3 辆 1 辆</text>
+<text x="1144.0" y="88.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼抄的 · 2027-01-01</text>
+<line x1="56.0" y1="100.0" x2="1144.0" y2="100.0" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 1008 57 Q 1010 40 1034 40 Q 1058 40 1064 57 Q 1066 66 1046 66 L 1026 66 Q 1009 66 1008 57 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<path d="M 1064 54 L 1078 45 L 1076 64 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<circle cx="1024" cy="54" r="1.6" fill="#2f6f8f"/>
+<path d="M 1034 40 Q 1030 30 1025 28 M 1036 40 L 1036 28 M 1038 40 Q 1042 30 1047 28" fill="none" stroke="#5b8a72" stroke-width="1.2"/>
+<rect x="752.0" y="38.0" width="238.0" height="50.0" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="871.0" y="55.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">100 万 → 130 万 · 每 3 辆 1 辆</text>
+<text x="871.0" y="73.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#a63d2f" text-anchor="middle" font-weight="bold">2025 新车渗透率 81.7% · 存量约 1/3</text>
+<rect x="56.0" y="112.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="138.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">一、目标线：2.5 万 → 100 万 → 130 万</text>
+<text x="72.0" y="154.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">2014-11 底 9,392 辆 · 2020 39.7 万 / 48 万 · 2023 97.1 万 · 2024-10 超 119 万</text>
+<line x1="84.0" y1="210.0" x2="560.0" y2="210.0" stroke="#24303a" stroke-width="0.9"/>
+<circle cx="96" cy="210" r="4.0" fill="#2f6f8f" stroke="#24303a" stroke-width="0.6"/>
+<text x="96.0" y="196.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#2f6f8f" text-anchor="middle" font-weight="bold">2009-12</text>
+<text x="96.0" y="224.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="middle" font-weight="bold">小组</text>
+<text x="96.0" y="238.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="middle" font-weight="normal">深府办〔2009〕134 号</text>
+<text x="96.0" y="249.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="middle" font-weight="normal">组长许勤</text>
+<circle cx="184" cy="210" r="4.0" fill="#2f6f8f" stroke="#24303a" stroke-width="0.6"/>
+<text x="184.0" y="196.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#2f6f8f" text-anchor="middle" font-weight="bold">2014-11</text>
+<text x="184.0" y="224.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="middle" font-weight="bold">9,392 辆</text>
+<text x="184.0" y="238.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="middle" font-weight="normal">示范推广累计</text>
+<text x="184.0" y="249.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="middle" font-weight="normal">混动公交 1,771</text>
+<circle cx="272" cy="210" r="4.0" fill="#2f6f8f" stroke="#24303a" stroke-width="0.6"/>
+<text x="272.0" y="196.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#2f6f8f" text-anchor="middle" font-weight="bold">2015</text>
+<text x="272.0" y="224.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="middle" font-weight="bold">目标 2.5 万</text>
+<text x="272.0" y="238.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="middle" font-weight="normal">新增 20,000 辆</text>
+<text x="272.0" y="249.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="middle" font-weight="normal">分项正好 2 万</text>
+<circle cx="360" cy="210" r="4.0" fill="#a63d2f" stroke="#24303a" stroke-width="0.6"/>
+<text x="360.0" y="196.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#a63d2f" text-anchor="middle" font-weight="bold">2021-03</text>
+<text x="360.0" y="224.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="middle" font-weight="bold">100 万辆</text>
+<text x="360.0" y="238.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="middle" font-weight="normal">深发改〔2021〕154 号</text>
+<text x="360.0" y="249.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="middle" font-weight="normal">2025 年保有量</text>
+<circle cx="448" cy="210" r="4.0" fill="#a63d2f" stroke="#24303a" stroke-width="0.6"/>
+<text x="448.0" y="196.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#a63d2f" text-anchor="middle" font-weight="bold">2023</text>
+<text x="448.0" y="224.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="middle" font-weight="bold">130 万辆</text>
+<text x="448.0" y="238.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="middle" font-weight="normal">深府〔2023〕84 号</text>
+<text x="448.0" y="249.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="middle" font-weight="normal">汽车城三年计划</text>
+<circle cx="536" cy="210" r="4.0" fill="#5b8a72" stroke="#24303a" stroke-width="0.6"/>
+<text x="536.0" y="196.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#5b8a72" text-anchor="middle" font-weight="bold">2025</text>
+<text x="536.0" y="224.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="middle" font-weight="bold">每 3 辆 1 辆</text>
+<text x="536.0" y="238.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="middle" font-weight="normal">新车渗透率 81.7%</text>
+<text x="536.0" y="249.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#716b5f" text-anchor="middle" font-weight="normal">存量约 1/3</text>
+<text x="72.0" y="276.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="normal">2015 目标「新增 2 万」 vs 2014-11 底 9,392：按 2.5 万总量只差 15,608 辆，比 2 万少 4,392</text>
+<text x="72.0" y="291.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal">2021 方案拆五块：78＋11.3＋5.5＋0.8＋0.5＝96.1 万辆，离「100 万左右」差 3.9 万辆</text>
+<text x="72.0" y="305.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#a63d2f" text-anchor="start" font-weight="normal">2023-11-15 市发改委口径还在写「2025 年保有量将达 100 万辆」</text>
+<rect x="610.0" y="112.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="138.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">二、年度新增：目标 12 万，实际 23.2 / 32 万</text>
+<text x="626.0" y="154.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">2023、2024 两年政府工作报告都写「新推广新能源汽车 12 万以上」</text>
+<rect x="640.0" y="250.6" width="40.0" height="35.4" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.6"/>
+<text x="660.0" y="243.6" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="middle" font-weight="bold">14.8</text>
+<text x="660.0" y="298.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">2021</text>
+<rect x="720.0" y="228.9" width="40.0" height="57.1" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.6"/>
+<text x="740.0" y="221.9" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="middle" font-weight="bold">23.9</text>
+<text x="740.0" y="298.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">2022</text>
+<rect x="800.0" y="230.6" width="40.0" height="55.4" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.6"/>
+<text x="820.0" y="223.6" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="middle" font-weight="bold">23.2</text>
+<text x="820.0" y="298.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">2023</text>
+<rect x="880.0" y="209.6" width="40.0" height="76.4" rx="0" fill="#a63d2f" stroke="#a63d2f" stroke-width="0.6"/>
+<text x="900.0" y="202.6" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="middle" font-weight="bold">32.0</text>
+<text x="900.0" y="298.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">2024</text>
+<rect x="960.0" y="214.3" width="40.0" height="71.7" rx="0" fill="#fbf8ee" stroke="#5b8a72" stroke-width="1.0"/>
+<text x="980.0" y="207.3" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#5b8a72" text-anchor="middle" font-weight="bold">30 目标</text>
+<text x="980.0" y="298.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">2025</text>
+<rect x="1040.0" y="202.4" width="40.0" height="83.6" rx="0" fill="#fbf8ee" stroke="#5b8a72" stroke-width="1.0"/>
+<text x="1060.0" y="195.4" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#5b8a72" text-anchor="middle" font-weight="bold">35 目标</text>
+<text x="1060.0" y="298.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">2026</text>
+<line x1="626.0" y1="286.0" x2="1128.0" y2="286.0" stroke="#24303a" stroke-width="0.8"/>
+<line x1="626.0" y1="257.3" x2="1128.0" y2="257.3" stroke="#a63d2f" stroke-width="0.9" stroke-dasharray="4 3"/>
+<text x="630.0" y="253.3" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#a63d2f" text-anchor="start" font-weight="bold">12 万目标线</text>
+<text x="626.0" y="309.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="start" font-weight="normal">2024 年计划执行报告：新增新能源汽车 32 万辆、增长 37.9%（23.2×1.379＝31.99）</text>
+<rect x="56.0" y="324.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="350.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">三、每年新增加起来，和年末总量对不上</text>
+<text x="72.0" y="366.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">本鱼拿上年总量加当年新增；差是「算出来的」减「公报写的」</text>
+<text x="76.0" y="400.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#2f6f8f" text-anchor="start" font-weight="bold">2021</text>
+<text x="126.0" y="400.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">39.7 + 14.8 = 54.5</text>
+<text x="300.0" y="400.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="bold">公报 54.4</text>
+<text x="430.0" y="400.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#a63d2f" text-anchor="start" font-weight="bold">−0.1 万</text>
+<line x1="72.0" y1="408.0" x2="562.0" y2="408.0" stroke="#d9cfb8" stroke-width="0.6"/>
+<text x="76.0" y="430.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#2f6f8f" text-anchor="start" font-weight="bold">2022</text>
+<text x="126.0" y="430.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">54.4 + 23.9 = 78.3</text>
+<text x="300.0" y="430.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="bold">公报 76.6</text>
+<text x="430.0" y="430.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#a63d2f" text-anchor="start" font-weight="bold">−1.7 万</text>
+<line x1="72.0" y1="438.0" x2="562.0" y2="438.0" stroke="#d9cfb8" stroke-width="0.6"/>
+<text x="76.0" y="460.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#2f6f8f" text-anchor="start" font-weight="bold">2023</text>
+<text x="126.0" y="460.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">76.6 + 23.2 = 99.8</text>
+<text x="300.0" y="460.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="bold">公报 97.1</text>
+<text x="430.0" y="460.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#a63d2f" text-anchor="start" font-weight="bold">−2.7 万</text>
+<line x1="72.0" y1="468.0" x2="562.0" y2="468.0" stroke="#d9cfb8" stroke-width="0.6"/>
+<text x="76.0" y="490.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#2f6f8f" text-anchor="start" font-weight="bold">2024</text>
+<text x="126.0" y="490.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">97.1 + 32.0 = 129.1</text>
+<text x="300.0" y="490.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="bold">公报 10 月 119</text>
+<text x="430.0" y="490.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="bold">年末没找到</text>
+<line x1="72.0" y1="498.0" x2="562.0" y2="498.0" stroke="#d9cfb8" stroke-width="0.6"/>
+<text x="72.0" y="512.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="normal">三次差额 −0.1、−1.7、−2.7 万；累计新增 101.6 万，公报只多 97.1 万（差 4.5 万）</text>
+<text x="72.0" y="525.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#a63d2f" text-anchor="start" font-weight="normal">新增/推广 ≠ 净增：报废、转出、置换更新都可能让前者大于后者，文件没写扣没扣</text>
+<rect x="610.0" y="324.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="350.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">四、渗透率（新车） ≠ 存量占比（全城）</text>
+<text x="626.0" y="366.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal">2021：40.9% / 14.6% · 2023：67.9% / 23.7% · 2025：81.7% / 约 33.3%</text>
+<rect x="676.0" y="428.6" width="30.0" height="63.4" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.6"/>
+<rect x="714.0" y="469.9" width="30.0" height="22.1" rx="0" fill="#e3b8ad" stroke="#a63d2f" stroke-width="0.6"/>
+<text x="691.0" y="422.6" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#2f6f8f" text-anchor="middle" font-weight="bold">67.9%</text>
+<text x="729.0" y="463.9" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#a63d2f" text-anchor="middle" font-weight="bold">23.7%</text>
+<text x="710.0" y="504.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">2023</text>
+<rect x="824.0" y="420.2" width="30.0" height="71.8" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.6"/>
+<rect x="862.0" y="466.4" width="30.0" height="25.6" rx="0" fill="#e3b8ad" stroke="#a63d2f" stroke-width="0.6"/>
+<text x="839.0" y="414.2" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#2f6f8f" text-anchor="middle" font-weight="bold">76.9%</text>
+<text x="877.0" y="460.4" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#a63d2f" text-anchor="middle" font-weight="bold">27.4%*</text>
+<text x="858.0" y="504.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">2024</text>
+<rect x="972.0" y="415.7" width="30.0" height="76.3" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.6"/>
+<rect x="1010.0" y="460.9" width="30.0" height="31.1" rx="0" fill="#e3b8ad" stroke="#a63d2f" stroke-width="0.6"/>
+<text x="987.0" y="409.7" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#2f6f8f" text-anchor="middle" font-weight="bold">81.7%</text>
+<text x="1025.0" y="454.9" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#a63d2f" text-anchor="middle" font-weight="bold">~33.3%</text>
+<text x="1006.0" y="504.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">2025</text>
+<line x1="626.0" y1="492.0" x2="1128.0" y2="492.0" stroke="#24303a" stroke-width="0.8"/>
+<rect x="650.0" y="404.0" width="11.0" height="8.0" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.5"/>
+<text x="666.0" y="412.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#24303a" text-anchor="start" font-weight="normal">新车渗透率</text>
+<rect x="746.0" y="404.0" width="11.0" height="8.0" rx="0" fill="#e3b8ad" stroke="#a63d2f" stroke-width="0.5"/>
+<text x="762.0" y="412.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.3" fill="#24303a" text-anchor="start" font-weight="normal">存量占比（本鱼算）</text>
+<text x="626.0" y="516.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#a63d2f" text-anchor="start" font-weight="normal">*2024 存量为 10 月官方 27.4%；119÷27.4%＝434.31 万，2024 年末公报民用汽车 432.47 万</text>
+<rect x="56.0" y="536.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="562.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">五、2020 年底：39.7 万 vs 48 万</text>
+<text x="72.0" y="578.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal">政府工作报告 39.7 万；2021-08 市政府网站稿 48 万、占机动车约 14%</text>
+<rect x="90.0" y="620.3" width="66.0" height="57.7" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.6"/>
+<text x="123.0" y="614.3" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">39.7 万</text>
+<text x="123.0" y="690.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">报告</text>
+<rect x="240.0" y="616.3" width="66.0" height="61.7" rx="0" fill="#e8d5a8" stroke="#8a6d20" stroke-width="0.6"/>
+<text x="273.0" y="610.3" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">42.43 万</text>
+<text x="273.0" y="690.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">分项和</text>
+<rect x="390.0" y="608.2" width="66.0" height="69.8" rx="0" fill="#e3b8ad" stroke="#a63d2f" stroke-width="0.6"/>
+<text x="423.0" y="602.2" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">48 万</text>
+<text x="423.0" y="690.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">新闻稿</text>
+<line x1="72.0" y1="678.0" x2="560.0" y2="678.0" stroke="#24303a" stroke-width="0.8"/>
+<text x="72.0" y="700.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="normal">分项：私车累计 25＋物流 8.6＋网约 6.3＋巡游 2.1＋泥头 0.43＝42.43 万，已超过 39.7 万</text>
+<text x="72.0" y="712.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#a63d2f" text-anchor="start" font-weight="normal">2021 年生态环境公报：累计推广 51 万 vs 保有量超 54 万（差 3.4 万）</text>
+<text x="72.0" y="724.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#5b8a72" text-anchor="start" font-weight="normal">2022 年底：纯电网络约车 9.6 万（超 2025 目标 5.5 万 74.5%）· 纯电物流 9.65 万</text>
+<rect x="610.0" y="536.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="562.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">六、存疑／没算平的</text>
+<text x="626.0" y="580.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.45" fill="#24303a" text-anchor="start" font-weight="normal">① 2015 年「推广 3.6 万」没写当年还是累计，两种算法都与 6.7 万差 0.2—0.8 万</text>
+<text x="626.0" y="598.5" font-family="Songti SC, STSong, Georgia, serif" font-size="5.45" fill="#24303a" text-anchor="start" font-weight="normal">② 2015 方案「新增 2 万」比按 9,392 底数到 2.5 万的多 4,392，起算点没写</text>
+<text x="626.0" y="617.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.45" fill="#a63d2f" text-anchor="start" font-weight="normal">③ 2020 年底 39.7 万 vs 48 万（差 8.3 万 / 20.9%）；分项 42.43 已超 39.7</text>
+<text x="626.0" y="635.5" font-family="Songti SC, STSong, Georgia, serif" font-size="5.45" fill="#24303a" text-anchor="start" font-weight="normal">④ 2021 公报内部：累计推广 51 万 vs 保有量 54 万；39.7＋14.8 却对得上 54.4</text>
+<text x="626.0" y="654.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.45" fill="#24303a" text-anchor="start" font-weight="normal">⑤ 2024-10 119 万 ÷ 27.4%＝434.31 万，比年末公报民用汽车 432.47 万多 1.84 万</text>
+<text x="626.0" y="672.5" font-family="Songti SC, STSong, Georgia, serif" font-size="5.45" fill="#24303a" text-anchor="start" font-weight="normal">⑥ 2024「新增 32 万」是否含置换、扣报废，没写；2025 准确保有量没找到</text>
+<text x="626.0" y="691.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.45" fill="#24303a" text-anchor="start" font-weight="normal">⑦ 2026-11「机动车超 480 万」与 2025 公报「民用汽车 458.69 万」不是一个词</text>
+<text x="626.0" y="709.5" font-family="Songti SC, STSong, Georgia, serif" font-size="5.45" fill="#24303a" text-anchor="start" font-weight="normal">⑧ 2019 泥头车：2021 稿 4,300 辆 vs 2020 报告 3,200 辆，差 1,100</text>
+<text x="1144.0" y="742.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="end" font-weight="normal">深圳 · 2027-01-01 · 本鱼抄的</text>
+</svg>

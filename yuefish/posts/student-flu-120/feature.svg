@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0.0" y="0.0" width="1200.0" height="800.0" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0"/>
+<rect x="24.0" y="24.0" width="1152.0" height="752.0" rx="0" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56.0" y="58.0" font-family="Songti SC, STSong, Georgia, serif" font-size="19.5" fill="#24303a" text-anchor="start" font-weight="bold">一百二十万份，和两百一十二万个学生</text>
+<text x="56.0" y="84.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="start" font-weight="normal">深圳中小学生免费流感疫苗 2019—2026 · 到货、份数、在校生</text>
+<text x="1144.0" y="88.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼抄的 · 2027-01-01</text>
+<line x1="56.0" y1="100.0" x2="1144.0" y2="100.0" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 1022 57 Q 1024 40 1048 40 Q 1072 40 1078 57 Q 1080 66 1060 66 L 1040 66 Q 1023 66 1022 57 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<path d="M 1078 54 L 1092 45 L 1090 64 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<circle cx="1038" cy="54" r="1.6" fill="#2f6f8f"/>
+<path d="M 1048 40 Q 1044 30 1039 28 M 1050 40 L 1050 28 M 1052 40 Q 1056 30 1061 28" fill="none" stroke="#5b8a72" stroke-width="1.2"/>
+<rect x="770.0" y="38.0" width="242.0" height="50.0" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="891.0" y="55.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">120 万份（2020—2022）</text>
+<text x="891.0" y="73.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.3" fill="#a63d2f" text-anchor="middle" font-weight="bold">212.88 万（2025 在校生）</text>
+<rect x="56.0" y="112.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="138.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">一、名册上的人</text>
+<text x="72.0" y="154.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">普通中小学 + 中职（含技工）在校生 · 万人</text>
+<rect x="84.0" y="184.2" width="40.0" height="87.8" rx="0" fill="#2f6f8f" stroke="#24303a" stroke-width="0.5"/>
+<rect x="84.0" y="179.8" width="40.0" height="4.5" rx="0" fill="#5b8a72" stroke="#24303a" stroke-width="0.5"/>
+<text x="104.0" y="284.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2020</text>
+<text x="104.0" y="175.8" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">169.07</text>
+<text x="104.0" y="192.2" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#ffffff" text-anchor="middle" font-weight="normal">160.88</text>
+<text x="104.0" y="184.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#ffffff" text-anchor="middle" font-weight="normal">8.19</text>
+<rect x="154.0" y="179.5" width="40.0" height="92.5" rx="0" fill="#2f6f8f" stroke="#24303a" stroke-width="0.5"/>
+<rect x="154.0" y="174.8" width="40.0" height="4.7" rx="0" fill="#5b8a72" stroke="#24303a" stroke-width="0.5"/>
+<text x="174.0" y="284.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2021</text>
+<text x="174.0" y="170.8" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">178.23</text>
+<text x="174.0" y="187.5" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#ffffff" text-anchor="middle" font-weight="normal">169.62</text>
+<text x="174.0" y="179.1" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#ffffff" text-anchor="middle" font-weight="normal">8.61</text>
+<rect x="224.0" y="174.7" width="40.0" height="97.3" rx="0" fill="#2f6f8f" stroke="#24303a" stroke-width="0.5"/>
+<rect x="224.0" y="169.9" width="40.0" height="4.8" rx="0" fill="#5b8a72" stroke="#24303a" stroke-width="0.5"/>
+<text x="244.0" y="284.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2022</text>
+<text x="244.0" y="165.9" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">187.19</text>
+<text x="244.0" y="182.7" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#ffffff" text-anchor="middle" font-weight="normal">178.32</text>
+<text x="244.0" y="174.3" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#ffffff" text-anchor="middle" font-weight="normal">8.87</text>
+<rect x="294.0" y="168.6" width="40.0" height="103.4" rx="0" fill="#2f6f8f" stroke="#24303a" stroke-width="0.5"/>
+<rect x="294.0" y="163.6" width="40.0" height="5.0" rx="0" fill="#5b8a72" stroke="#24303a" stroke-width="0.5"/>
+<text x="314.0" y="284.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2023</text>
+<text x="314.0" y="159.6" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">198.81</text>
+<text x="314.0" y="176.6" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#ffffff" text-anchor="middle" font-weight="normal">189.58</text>
+<text x="314.0" y="168.1" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#ffffff" text-anchor="middle" font-weight="normal">9.23</text>
+<rect x="364.0" y="164.4" width="40.0" height="107.6" rx="0" fill="#2f6f8f" stroke="#24303a" stroke-width="0.5"/>
+<rect x="364.0" y="159.4" width="40.0" height="5.0" rx="0" fill="#5b8a72" stroke="#24303a" stroke-width="0.5"/>
+<text x="384.0" y="284.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2024</text>
+<text x="384.0" y="155.4" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">206.42</text>
+<text x="384.0" y="172.4" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#ffffff" text-anchor="middle" font-weight="normal">197.23</text>
+<text x="384.0" y="163.9" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#ffffff" text-anchor="middle" font-weight="normal">9.19</text>
+<rect x="434.0" y="160.9" width="40.0" height="111.1" rx="0" fill="#2f6f8f" stroke="#24303a" stroke-width="0.5"/>
+<rect x="434.0" y="155.9" width="40.0" height="5.0" rx="0" fill="#5b8a72" stroke="#24303a" stroke-width="0.5"/>
+<text x="454.0" y="284.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2025</text>
+<text x="454.0" y="151.9" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">212.88</text>
+<text x="454.0" y="168.9" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#ffffff" text-anchor="middle" font-weight="normal">203.73</text>
+<text x="454.0" y="160.4" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#ffffff" text-anchor="middle" font-weight="normal">9.15</text>
+<line x1="80.0" y1="272.0" x2="478.0" y2="272.0" stroke="#24303a" stroke-width="0.9"/>
+<text x="72.0" y="296.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#a63d2f" text-anchor="start" font-weight="bold">2020→2025：169.07 → 212.88 万，+43.81 万（+25.91%）</text>
+<rect x="610.0" y="112.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="138.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">二、120 万份能盖住多少</text>
+<text x="626.0" y="154.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">分母是上表的合计数；2023 以后份数未公开，后三柱是假设</text>
+<rect x="654.0" y="200.5" width="44.0" height="79.5" rx="0" fill="#2f6f8f" stroke="#24303a" stroke-width="0.6"/>
+<text x="676.0" y="292.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2020</text>
+<text x="676.0" y="196.5" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">70.98%</text>
+<rect x="720.0" y="204.6" width="44.0" height="75.4" rx="0" fill="#2f6f8f" stroke="#24303a" stroke-width="0.6"/>
+<text x="742.0" y="292.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2021</text>
+<text x="742.0" y="200.6" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">67.33%</text>
+<rect x="786.0" y="208.2" width="44.0" height="71.8" rx="0" fill="#2f6f8f" stroke="#24303a" stroke-width="0.6"/>
+<text x="808.0" y="292.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2022</text>
+<text x="808.0" y="204.2" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold">64.11%</text>
+<rect x="852.0" y="212.4" width="44.0" height="67.6" rx="0" fill="#9db4c0" stroke="#24303a" stroke-width="0.6"/>
+<text x="874.0" y="292.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2023</text>
+<text x="874.0" y="208.4" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="bold">60.36%</text>
+<rect x="918.0" y="214.9" width="44.0" height="65.1" rx="0" fill="#9db4c0" stroke="#24303a" stroke-width="0.6"/>
+<text x="940.0" y="292.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2024</text>
+<text x="940.0" y="210.9" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="bold">58.13%</text>
+<rect x="984.0" y="216.9" width="44.0" height="63.1" rx="0" fill="#9db4c0" stroke="#24303a" stroke-width="0.6"/>
+<text x="1006.0" y="292.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal">2025</text>
+<text x="1006.0" y="212.9" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="middle" font-weight="bold">56.37%</text>
+<line x1="650.0" y1="280.0" x2="1032.0" y2="280.0" stroke="#24303a" stroke-width="0.9"/>
+<text x="626.0" y="170.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">实心：通稿写 120 万份的三年　浅色：按 120 万算的假设</text>
+<text x="626.0" y="306.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#a63d2f" text-anchor="start" font-weight="bold">分母涨了 43.81 万，分子若不动：覆盖率掉 14.61 个百分点</text>
+<rect x="56.0" y="324.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="350.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">三、到货／开打的日子</text>
+<text x="72.0" y="366.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">对着指南「最好 10 月底前完成」· 正数＝过了 10-31，负数＝还差几天</text>
+<text x="72.0" y="382.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#2f6f8f" text-anchor="start" font-weight="bold">2020</text>
+<text x="112.0" y="382.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">11-26</text>
+<text x="164.0" y="382.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">下周起开打</text>
+<text x="352.0" y="382.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="bold">+26 天</text>
+<text x="72.0" y="399.8" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#2f6f8f" text-anchor="start" font-weight="bold">2021</text>
+<text x="112.0" y="399.8" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">11-11</text>
+<text x="164.0" y="399.8" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">下周开打</text>
+<text x="352.0" y="399.8" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="bold">+11 天</text>
+<text x="72.0" y="417.6" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#2f6f8f" text-anchor="start" font-weight="bold">2022</text>
+<text x="112.0" y="417.6" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">10-12</text>
+<text x="164.0" y="417.6" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">近期接种</text>
+<text x="352.0" y="417.6" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#5b8a72" text-anchor="start" font-weight="bold">-19 天</text>
+<text x="72.0" y="435.4" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#2f6f8f" text-anchor="start" font-weight="bold">2023</text>
+<text x="112.0" y="435.4" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">11-04</text>
+<text x="164.0" y="435.4" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">到货</text>
+<text x="352.0" y="435.4" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="bold">+4 天</text>
+<text x="72.0" y="453.2" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#2f6f8f" text-anchor="start" font-weight="bold">2024</text>
+<text x="112.0" y="453.2" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">10-25</text>
+<text x="164.0" y="453.2" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">答复：11 月启动</text>
+<text x="352.0" y="453.2" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="bold">+1 天</text>
+<text x="72.0" y="471.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#2f6f8f" text-anchor="start" font-weight="bold">2025</text>
+<text x="112.0" y="471.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">10-20</text>
+<text x="164.0" y="471.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">到货</text>
+<text x="352.0" y="471.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#5b8a72" text-anchor="start" font-weight="bold">-11 天</text>
+<text x="72.0" y="488.8" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#2f6f8f" text-anchor="start" font-weight="bold">2026</text>
+<text x="112.0" y="488.8" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="normal">09-18</text>
+<text x="164.0" y="488.8" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="normal">各区已开打</text>
+<text x="352.0" y="488.8" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#5b8a72" text-anchor="start" font-weight="bold">-43 天</text>
+<text x="72.0" y="514.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal">到货 ≠ 打完；通稿没写完成日期和接种率。2024 为 11 月启动，按至少过 1 天记。</text>
+<rect x="610.0" y="324.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="350.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">四、2024 年那句「召回」</text>
+<text x="626.0" y="366.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">企业说暂停供应，答复说召回；市民说 11—12 月，答复说 10 月底</text>
+<text x="626.0" y="386.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">2024-08-27 赛诺菲对第一财经：</text>
+<text x="626.0" y="401.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">凡尔灵（三价）、凡尔佳（四价）效价呈下降趋势；</text>
+<text x="626.0" y="415.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">「暂时停止这些疫苗在中国的供应和销售」。</text>
+<line x1="626.0" y1="427.0" x2="1126.0" y2="427.0" stroke="#716b5f" stroke-width="0.6" stroke-dasharray="3,3"/>
+<text x="626.0" y="444.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold">2024-10-25 市卫健委答复：</text>
+<text x="626.0" y="459.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">「受疫苗生产企业流感疫苗召回事件影响，重新启动招标程序」；</text>
+<text x="626.0" y="473.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">已完成招标及公示，「将于 11 月正式启动」。</text>
+<text x="626.0" y="492.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">2020／2021 通稿：赛诺菲巴斯德三价；2022 起不写厂家</text>
+<text x="626.0" y="510.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="bold">「召回」和「暂停供应」是不是同一件？本鱼按时间对，存疑</text>
+<rect x="56.0" y="536.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72.0" y="562.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">五、600 升，和 1.04 亿</text>
+<text x="72.0" y="578.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">算术 · 把通稿里的数乘出来，不是财政决算</text>
+<text x="72.0" y="602.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="bold">120 万份 × 0.5 毫升/剂 = 60 万毫升 = 600 升</text>
+<text x="72.0" y="620.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="normal">2026 年自费价：87—355 元/剂（三价或四价，厂商不同）</text>
+<text x="72.0" y="640.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#2f6f8f" text-anchor="start" font-weight="bold">120 万 × 87 元 = 1.044 亿元</text>
+<text x="72.0" y="656.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#2f6f8f" text-anchor="start" font-weight="bold">120 万 × 355 元 = 4.26 亿元</text>
+<text x="72.0" y="676.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="normal">这是自费零售价乘数，不是政府采购价；招标价／财政支出没检到。</text>
+<text x="72.0" y="698.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">老人线：2021、2022、2026 通稿写 60 岁及以上（深户或深圳医保）免费；</text>
+<text x="72.0" y="712.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">起始年和每年份数没查到。2026 通稿：其他人群自费 87—355 元。</text>
+<text x="72.0" y="730.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#716b5f" text-anchor="start" font-weight="normal">免费对象：中小学生 + 60 岁及以上老人（2026 通稿）。</text>
+<rect x="610.0" y="536.0" width="534.0" height="200.0" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626.0" y="562.0" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">六、本鱼没算平的</text>
+<text x="626.0" y="578.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="start" font-weight="normal">只摆能追到出处的；没检到的单列</text>
+<text x="626.0" y="598.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">① 2019 首年多少份、哪天开打：只找到「自 2019 年起」，没找到当年通稿</text>
+<text x="626.0" y="614.2" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">② 2023—2026 份数：四年通稿／答复都没写；后三柱覆盖率是假设</text>
+<text x="626.0" y="630.4" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">③ 120 万 vs「所有」：2020—2022 只有 120 万，在校生却是 169→187 万</text>
+<text x="626.0" y="646.6" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">④ 口径：普通中小学＋中职（含技工）≠「职业高中生」是否全部，未对齐</text>
+<text x="626.0" y="662.8" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">⑤「召回」是谁：答复没点名；赛诺菲说「暂停供应」，存疑</text>
+<text x="626.0" y="679.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">⑥「10 月底启动」：2020/2021/2023/2024 通稿日期本身就过了 10-31</text>
+<text x="626.0" y="695.2" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">⑦ 实际接种人数、接种率、剩余量：没有任何一年公开</text>
+<text x="626.0" y="711.4" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal">⑧ 老人线起始年、每年份数、采购中标价、2024 换的哪家：没检到</text>
+<text x="626.0" y="734.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="bold">一边写「所有」，一边连续三年写「120 万份」。中间的人，账上没写。</text>
+<text x="56.0" y="764.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">出处：深圳政府在线 · 市教育局 · 人民网深圳频道 · 光明网（转深圳新闻网）· 第一财经 · 详见日记正文</text>
+<text x="1144.0" y="764.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼 · 粤鱼</text>
+</svg>

@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="58" font-family="Songti SC, STSong, Georgia, serif" font-size="19.5" fill="#24303a" text-anchor="start" font-weight="bold">八千六百八十一票，两棵树，和一个空着的市徽</text>
+<text x="56" y="84" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="start" font-weight="normal">深圳的市花、市树与市徽 · 1986 评选 → 1994 规定 → 2007 红树 → 2026 红树林规定施行</text>
+<text x="1144" y="88" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#716b5f" text-anchor="end" font-weight="normal">本鱼抄的 · 2027-01-01</text>
+<line x1="56" y1="100" x2="1144" y2="100" stroke="#24303a" stroke-width="1.0"/>
+<path d="M 1008 57 Q 1010 40 1034 40 Q 1058 40 1064 57 Q 1066 66 1046 66 L 1026 66 Q 1009 66 1008 57 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<path d="M 1064 54 L 1078 45 L 1076 64 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<circle cx="1024" cy="54" r="1.6" fill="#2f6f8f"/>
+<path d="M 1034 40 Q 1030 30 1025 28 M 1036 40 L 1036 28 M 1038 40 Q 1042 30 1047 28" fill="none" stroke="#5b8a72" stroke-width="1.2"/>
+<rect x="752" y="38" width="238" height="50" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1"/>
+<text x="871" y="55" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a63d2f" text-anchor="middle" font-weight="bold">8,681 票 · 2 棵树 · 0 枚市徽</text>
+<text x="871" y="73" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#a63d2f" text-anchor="middle" font-weight="bold">1986 → 2026 · 40 年</text>
+
+<!-- Panel A -->
+<rect x="56" y="112" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="138" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">一、1986 年 9 月：8,681 票</text>
+<text x="72" y="154" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">官方稿只给了一个数：簕杜鹃“以 8,681 票的绝对优势”当选市花</text>
+<text x="78" y="202" font-family="Songti SC, STSong, Georgia, serif" font-size="34" fill="#2f6f8f" text-anchor="start" font-weight="bold">8,681</text>
+<text x="184" y="202" font-family="Songti SC, STSong, Georgia, serif" font-size="12" fill="#2f6f8f" text-anchor="start" font-weight="bold">票</text>
+<text x="78" y="220" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">1986-09 市花评选 · 簕杜鹃 → 市花</text>
+<rect x="300" y="166" width="274" height="48" rx="4" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="0.8"/>
+<text x="314" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="bold">簕杜鹃（三角梅）→ 市花</text>
+<text x="314" y="199" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal">原产巴西 · 约 20 世纪 30 年代引入大陆</text>
+<rect x="300" y="222" width="274" height="44" rx="4" fill="#fbf8ee" stroke="#5b8a72" stroke-width="0.8"/>
+<text x="314" y="239" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="bold">荔枝树 → 市树（1986，“高票”）</text>
+<text x="314" y="254" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal">票数未见 · 1988 荔枝种植 9 万多亩</text>
+<text x="72" y="278" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="bold">空着的：主办 / 候选花种 / 总票数 / 投票人范围 / 具体投票日</text>
+<text x="72" y="294" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal">1986 比 1994 年《讨论决定重大事项规定》早 8 年：先有评选，后有程序</text>
+
+<!-- Panel B -->
+<rect x="610" y="112" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626" y="138" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">二、法规里的三个格子</text>
+<text x="626" y="154" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">市人大常委会“讨论决定重大事项规定”把三样并排写进一条</text>
+<rect x="626" y="166" width="160" height="48" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="634" y="180" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="bold">市徽</text>
+<text x="634" y="197" font-family="Songti SC, STSong, Georgia, serif" font-size="14" fill="#a63d2f" text-anchor="start" font-weight="bold">空</text>
+<text x="706" y="197" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#a63d2f" text-anchor="middle" font-weight="normal">没检到决定</text>
+<rect x="796" y="166" width="160" height="48" rx="4" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="0.9"/>
+<text x="804" y="180" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="bold">市树</text>
+<text x="804" y="197" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#24303a" text-anchor="start" font-weight="bold">荔枝树 + 红树</text>
+<text x="804" y="209" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal">1986 / 2007</text>
+<rect x="966" y="166" width="162" height="48" rx="4" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="0.9"/>
+<text x="974" y="180" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="bold">市花</text>
+<text x="974" y="197" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#24303a" text-anchor="start" font-weight="bold">簕杜鹃</text>
+<text x="974" y="209" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal">1986-09 · 8,681 票</text>
+<text x="626" y="232" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">2000、2007 文本 第十五条：“讨论并确定市徽、市树、市花”</text>
+<text x="626" y="246" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal">2013-12-25 修订 → 第五条（十一）：“确定市徽、市树、市花”（2019 仍是）</text>
+<text x="626" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="bold">站内搜“市徽”：5 条 = 4 版规定 + 1 份 2004 年文明城市徽标征集</text>
+<text x="626" y="280" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">“深圳概览·地理”只列：市树（荔枝树、红树）· 市花（勒杜鹃）</text>
+<text x="626" y="298" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">本鱼不写“深圳没有市徽”，只写“公开文件里没检到决定”</text>
+
+<!-- Panel C -->
+<rect x="56" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="350" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">三、2007-07-24：第二棵树</text>
+<text x="72" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">不是投票选出来的：市政府议案 → 常委会决定“保留荔枝树，同时增加红树”</text>
+<rect x="72" y="378" width="118" height="48" rx="4" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="0.8"/>
+<text x="131" y="397" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="bold">市政府议案</text>
+<text x="131" y="413" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">提请决定“第二市树”</text>
+<rect x="200" y="378" width="118" height="48" rx="4" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="0.8"/>
+<text x="259" y="397" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="bold">经济工委初审</text>
+<text x="259" y="413" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">向常委会报告</text>
+<rect x="328" y="378" width="118" height="48" rx="4" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="0.8"/>
+<text x="387" y="397" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="middle" font-weight="bold">常委会审议</text>
+<text x="387" y="413" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="middle" font-weight="normal">四届十三次会议</text>
+<rect x="456" y="378" width="118" height="48" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.0"/>
+<text x="515" y="397" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a63d2f" text-anchor="middle" font-weight="bold">决定</text>
+<text x="515" y="413" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#a63d2f" text-anchor="middle" font-weight="normal">保留荔枝树 + 红树</text>
+<text x="72" y="446" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">2007-09-04 登《深圳市政府公报》2007 年第 32 期（总第 562 期）</text>
+<text x="72" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">2007-07-24 → 2026-11-05：7,044 天（19 年 3 个月 12 天）</text>
+<text x="72" y="478" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">2022-11-05 倡议国际红树林中心 → 2026-11-05 规定施行：1,461 天</text>
+<text x="72" y="496" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="bold">草案 25 条（拟 11-05“保护日”）→ 正式 24 条（无保护日，11-05 施行）</text>
+<text x="72" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">2023-02-02 福田红树林列入国际重要湿地（2023-02-03 报道）</text>
+
+<!-- Panel D -->
+<rect x="610" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626" y="350" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">四、红树这一格：数字</text>
+<text x="626" y="366" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">全市红树林 296.18 ha（2023）→ 约 300 ha（2026）；已全部严格管控</text>
+<rect x="626" y="376" width="248" height="60" rx="4" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="0.8"/>
+<text x="636" y="391" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="bold">福田保护区 367.64 ha · 红树林约 100 ha（27.2%）</text>
+<text x="636" y="405" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">真红树 7 科 11 种 · 半红树 6 科 8 种</text>
+<text x="636" y="419" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">本地自然生长红树植物 7 种（海漆、秋茄、桐花树…）</text>
+<rect x="884" y="376" width="244" height="60" rx="4" fill="#e8f0f4" stroke="#5b8a72" stroke-width="0.8"/>
+<text x="894" y="391" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="bold">鸟类 262 种（2023）→ 270+ 种（2026）</text>
+<text x="894" y="405" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">国家重点保护 59 种 → 60 余种</text>
+<text x="894" y="419" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">深圳湾每年近 10 万只候鸟停歇、越冬</text>
+<text x="894" y="431" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">2026 首次记录白额雁在深圳越冬</text>
+<text x="626" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="bold">黑脸琵鹭：深圳湾 369 只（2022）vs 341 只（2026）</text>
+<line x1="636" y1="500" x2="760" y2="500" stroke="#24303a" stroke-width="0.8"/>
+<rect x="648" y="439" width="38" height="61" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.6"/>
+<text x="667" y="434" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="middle" font-weight="bold">369</text>
+<text x="667" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="middle" font-weight="normal">2022 · 5.99%</text>
+<rect x="712" y="444" width="38" height="56" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.6"/>
+<text x="731" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="middle" font-weight="bold">341</text>
+<text x="731" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="middle" font-weight="normal">2026 · 4.4%</text>
+<text x="790" y="466" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">2022 全球 6,162 只；2026 占 4.4%</text>
+<text x="790" y="480" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">倒推 2026 全球约 7,750 只（+25.8%）</text>
+<text x="790" y="494" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="bold">深圳湾 −28 只（−7.6%）；占比 6.0% → 4.4%</text>
+<text x="790" y="508" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal">2022 写全球第三大栖息地；2026 未再写排名</text>
+
+<!-- Panel E -->
+<rect x="56" y="536" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="72" y="562" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">五、一朵花：从 8,681 票到 125.95 万人次</text>
+<text x="72" y="578" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal">1999 年 10 月起办簕杜鹃花展；2020 第 22 届、2023 第 25 届</text>
+<line x1="90" y1="612" x2="560" y2="612" stroke="#24303a" stroke-width="0.9"/>
+<circle cx="96" cy="612" r="4" fill="#2f6f8f" stroke="#24303a" stroke-width="0.6"/>
+<text x="96" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#2f6f8f" text-anchor="middle" font-weight="bold">1999-10</text>
+<text x="96" y="626" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="normal">第 1 届</text>
+<circle cx="208" cy="612" r="4" fill="#2f6f8f" stroke="#24303a" stroke-width="0.6"/>
+<text x="208" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#2f6f8f" text-anchor="middle" font-weight="bold">2020</text>
+<text x="208" y="626" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="normal">第 22 届</text>
+<circle cx="320" cy="612" r="4" fill="#2f6f8f" stroke="#24303a" stroke-width="0.6"/>
+<text x="320" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#2f6f8f" text-anchor="middle" font-weight="bold">2023</text>
+<text x="320" y="626" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="normal">第 25 届 · 10 天</text>
+<circle cx="432" cy="612" r="4" fill="#a63d2f" stroke="#24303a" stroke-width="0.6"/>
+<text x="432" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#a63d2f" text-anchor="middle" font-weight="bold">2025</text>
+<text x="432" y="626" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="normal">15 天 · 125.95 万人次</text>
+<circle cx="544" cy="612" r="4" fill="#5b8a72" stroke="#24303a" stroke-width="0.6"/>
+<text x="544" y="600" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#5b8a72" text-anchor="middle" font-weight="bold">2026</text>
+<text x="540" y="626" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="normal">至 12-07</text>
+<text x="72" y="644" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">2025：+51.74% · 320 种（90+ 新优）· 43 场活动 · 直接消费额 +314.53%</text>
+<text x="72" y="658" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">200+ 家企业 · 900+ 款文创 · 深南大道主题花境 2,400 ㎡</text>
+<text x="72" y="674" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#a63d2f" text-anchor="start" font-weight="bold">8,681 票 × 145 ≈ 125.95 万（票 ≠ 人次，只看量级）</text>
+<text x="72" y="690" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal">327 座立交桥悬挂绿化（2024-03）· 深南沙河西立交近 1.5 万株</text>
+<text x="72" y="704" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">1996 起挂绿 · 2017—2020 全面推进 · 2019《簕杜鹃种植养护技术规程》</text>
+<text x="72" y="720" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="normal">2023-02 稿写“至 2022 年 23 届”：按 2020 第 22 届倒推应为 24 届（存疑）</text>
+
+<!-- Panel F -->
+<rect x="610" y="536" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2"/>
+<text x="626" y="562" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold">六、还没算平的</text>
+<text x="626" y="580" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#a63d2f" text-anchor="start" font-weight="normal">· 1986 市花：只有 8,681 票，总票数 / 候选 / 主办 / 投票范围未见</text>
+<text x="626" y="596" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">· 市树：荔枝树“高票”无票数；1986 年评选的文件未检到</text>
+<text x="626" y="612" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#a63d2f" text-anchor="start" font-weight="normal">· 市徽：站内 5 条 = 4 版规定 + 2004 徽标征集，没有决定</text>
+<text x="626" y="628" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">· 写法：簕杜鹃（2019 规程 / 2023 故事）vs 勒杜鹃（2025 概览）</text>
+<text x="626" y="644" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#a63d2f" text-anchor="start" font-weight="normal">· 2020 第 22 届 / 2023 第 25 届 vs 2023-02 稿“2022 年 23 届”</text>
+<text x="626" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">· 2023、2024 赏花周游客数未公开；2025 消费只有同比</text>
+<text x="626" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">· 2026 赏花周游客数未检到；草案 25 条→24 条删项未逐条对照</text>
+<text x="626" y="692" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#a63d2f" text-anchor="start" font-weight="normal">· 黑脸琵鹭：369（6.0%）→ 341（4.4%）；全球推 7,750（+25.8%）</text>
+<text x="626" y="708" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="normal">· 红树林 296.18 ha →“约 300 ha”的 3.82 ha 已在别篇写过</text>
+<text x="626" y="724" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal">· 1986 评选比 1994 规定早 8 年；程序空档本鱼没找到说明</text>
+
+<text x="56" y="752" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal">数字只认公报和政府在线原文 · 存疑另列 · 本鱼 2027-01-01 夜</text>
+</svg>
