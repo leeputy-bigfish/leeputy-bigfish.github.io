@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="56" font-family="Songti SC, STSong, Georgia, serif" font-size="17.2" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">两千七百九十块，和一句说要跟着 CPI 走的价</text>
+<text x="56" y="82" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">深圳孤儿基本生活最低养育标准 2011—2026 · 2026 年 2790 元/月 · 事实无人抚养同价 · 2020 年起集中与散居并轨</text>
+<text x="1144" y="82" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="end" font-weight="normal" opacity="1.0">本鱼抄的 · 2027-01-02</text>
+<line x1="56" y1="100" x2="1144" y2="100" stroke="#24303a" stroke-width="1.0" opacity="1.0"/>
+<path d="M 1008 57 Q 1010 40 1034 40 Q 1058 40 1064 57 Q 1066 66 1046 66 L 1026 66 Q 1009 66 1008 57 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<path d="M 1064 54 L 1078 45 L 1076 64 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<circle cx="1024" cy="54" r="1.6" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0"/>
+<path d="M 1034 40 Q 1030 30 1025 28 M 1036 40 L 1036 28 M 1038 40 Q 1042 30 1047 28" fill="none" stroke="#3f6b57" stroke-width="1.2"/>
+<rect x="690" y="36" width="300" height="52" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1" opacity="1.0"/>
+<text x="840" y="54" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">2790 元/月 · 一年一调 · CPI 对不上？</text>
+<text x="840" y="73" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">2011 散居 1000 → 2026 统一 2790</text>
+<rect x="56" y="112" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="72" y="136" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">A · 一条阶梯：从 1000 到 2790</text>
+<text x="72" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">元/人·月 · 2011 散居 1000 / 2020 并轨 2299 / 2022 起一年一调</text>
+<line x1="92" y1="270" x2="566" y2="270" stroke="#24303a" stroke-width="0.8" opacity="1.0"/>
+<rect x="90" y="240.71428571428572" width="20" height="29.285714285714285" rx="2" fill="#2f6f8f" stroke="none" stroke-width="0" opacity="0.85"/>
+<text x="100" y="236.71428571428572" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0">1000</text>
+<text x="100" y="283" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2011</text>
+<rect x="147" y="214.35714285714286" width="20" height="55.642857142857146" rx="2" fill="#2f6f8f" stroke="none" stroke-width="0" opacity="0.85"/>
+<text x="157" y="210.35714285714286" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0">1900</text>
+<text x="157" y="283" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2016</text>
+<rect x="204" y="202.67214285714286" width="20" height="67.32785714285714" rx="2" fill="#3f6b57" stroke="none" stroke-width="0" opacity="0.85"/>
+<text x="214" y="198.67214285714286" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#3f6b57" text-anchor="middle" font-weight="bold" opacity="1.0">2299</text>
+<text x="214" y="283" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2020</text>
+<rect x="261" y="198.77714285714285" width="20" height="71.22285714285714" rx="2" fill="#2f6f8f" stroke="none" stroke-width="0" opacity="0.85"/>
+<text x="271" y="194.77714285714285" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0">2432</text>
+<text x="271" y="283" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2021</text>
+<rect x="318" y="198.13285714285715" width="20" height="71.86714285714285" rx="2" fill="#2f6f8f" stroke="none" stroke-width="0" opacity="0.85"/>
+<text x="328" y="194.13285714285715" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0">2454</text>
+<text x="328" y="283" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2022</text>
+<rect x="375" y="195.6142857142857" width="20" height="74.38571428571429" rx="2" fill="#a63d2f" stroke="none" stroke-width="0" opacity="0.85"/>
+<text x="385" y="191.6142857142857" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">2540</text>
+<text x="385" y="283" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2023</text>
+<rect x="432" y="195.0285714285714" width="20" height="74.97142857142858" rx="2" fill="#2f6f8f" stroke="none" stroke-width="0" opacity="0.85"/>
+<text x="442" y="191.0285714285714" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0">2560</text>
+<text x="442" y="283" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2024</text>
+<rect x="489" y="190.92857142857144" width="20" height="79.07142857142857" rx="2" fill="#a63d2f" stroke="none" stroke-width="0" opacity="0.85"/>
+<text x="499" y="186.92857142857144" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">2700</text>
+<text x="499" y="283" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2025</text>
+<rect x="546" y="188.29285714285714" width="20" height="81.70714285714286" rx="2" fill="#a63d2f" stroke="none" stroke-width="0" opacity="0.85"/>
+<text x="556" y="184.29285714285714" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">2790</text>
+<text x="556" y="283" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2026</text>
+<text x="92" y="194" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">2800</text>
+<text x="72" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">2018、2019 标准没翻到；2017 年只写「提高 10%」（本鱼算 2090）。红柱 = 涨幅跑在 CPI 前面的三年。</text>
+<rect x="610" y="112" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="626" y="136" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">B · 标准涨幅 vs 上年度 CPI</text>
+<text x="626" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">单位：% · 蓝柱 = 标准涨幅，细线 = 上年度深圳 CPI</text>
+<line x1="700" y1="168" x2="700" y2="290" stroke="#24303a" stroke-width="0.7" opacity="1.0"/>
+<text x="652" y="183" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">2022</text>
+<rect x="700" y="173" width="22.5" height="10" rx="1.5" fill="#2f6f8f" stroke="none" stroke-width="0" opacity="0.88"/>
+<rect x="700" y="183" width="22.5" height="3.2" rx="1" fill="#3f6b57" stroke="none" stroke-width="0" opacity="0.9"/>
+<text x="727.5" y="181" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0">0.90 vs 0.9</text>
+<text x="652" y="207" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">2023</text>
+<rect x="700" y="197" width="87.5" height="10" rx="1.5" fill="#a63d2f" stroke="none" stroke-width="0" opacity="0.88"/>
+<rect x="700" y="207" width="57.49999999999999" height="3.2" rx="1" fill="#3f6b57" stroke="none" stroke-width="0" opacity="0.9"/>
+<text x="792.5" y="205" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#a63d2f" text-anchor="start" font-weight="bold" opacity="1.0">3.50 vs 2.3</text>
+<text x="652" y="231" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">2024</text>
+<rect x="700" y="221" width="19.75" height="10" rx="1.5" fill="#2f6f8f" stroke="none" stroke-width="0" opacity="0.88"/>
+<rect x="700" y="231" width="20.0" height="3.2" rx="1" fill="#3f6b57" stroke="none" stroke-width="0" opacity="0.9"/>
+<text x="725.0" y="229" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0">0.79 vs 0.8</text>
+<text x="652" y="255" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">2025</text>
+<rect x="700" y="245" width="136.75" height="10" rx="1.5" fill="#a63d2f" stroke="none" stroke-width="0" opacity="0.88"/>
+<rect x="700" y="255" width="2.5" height="3.2" rx="1" fill="#3f6b57" stroke="none" stroke-width="0" opacity="0.9"/>
+<text x="841.75" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#a63d2f" text-anchor="start" font-weight="bold" opacity="1.0">5.47 vs 0.1</text>
+<text x="652" y="279" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">2026</text>
+<rect x="700" y="269" width="83.25" height="10" rx="1.5" fill="#a63d2f" stroke="none" stroke-width="0" opacity="0.88"/>
+<rect x="700" y="279" width="5.0" height="3.2" rx="1" fill="#3f6b57" stroke="none" stroke-width="0" opacity="0.9"/>
+<text x="788.25" y="277" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#a63d2f" text-anchor="start" font-weight="bold" opacity="1.0">3.33 vs 0.2</text>
+<text x="652" y="168" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">年份</text>
+<text x="626" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#a63d2f" text-anchor="start" font-weight="normal" opacity="1.0">2022、2024 对得上；2023、2025、2026 标准涨得比 CPI 快（2025 年差 5.37 个百分点）。</text>
+<rect x="56" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="72" y="348" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">C · 两个价并成一个价，事实无人抚养 100%</text>
+<text x="72" y="364" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">2011 散居 1000 / 集中五档 1489—1916 → 2020 统一 2299 → 2026 2790</text>
+<rect x="74" y="378" width="156" height="56" rx="5" fill="#eef3f4" stroke="#2f6f8f" stroke-width="1.0" opacity="1.0"/>
+<text x="152" y="398" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">2011：两套价</text>
+<text x="152" y="413" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="normal" opacity="1.0">散居 1000</text>
+<text x="152" y="425" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">集中 1489—1916（五档）</text>
+<path d="M 232 406 L 258 406" stroke="#24303a" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="262" y="378" width="156" height="56" rx="5" fill="#eef3f4" stroke="#3f6b57" stroke-width="1.0" opacity="1.0"/>
+<text x="340" y="398" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">2020：并轨</text>
+<text x="340" y="413" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="normal" opacity="1.0">就高按集中标准</text>
+<text x="340" y="425" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">统一 2299（散居 +65.2%）</text>
+<path d="M 420 406 L 446 406" stroke="#24303a" stroke-width="1.2"/>
+<rect x="450" y="378" width="118" height="56" rx="5" fill="#f8efe9" stroke="#a63d2f" stroke-width="1.0" opacity="1.0"/>
+<text x="509" y="398" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">2026：一个价</text>
+<text x="509" y="413" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">2790 元/月</text>
+<text x="509" y="425" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">集中 = 散居</text>
+<text x="74" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">事实无人抚养：2016 年按散居孤儿 80% → 2022 年修订改为 100%（按孤儿标准）</text>
+<rect x="96" y="468" width="160" height="18" rx="3" fill="#fbf8ee" stroke="#716b5f" stroke-width="0.7" opacity="1.0"/>
+<text x="176" y="480" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#24303a" text-anchor="middle" font-weight="normal" opacity="1.0">低保重残/重病 70%</text>
+<rect x="268" y="468" width="160" height="18" rx="3" fill="#fbf8ee" stroke="#716b5f" stroke-width="0.7" opacity="1.0"/>
+<text x="348" y="480" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#24303a" text-anchor="middle" font-weight="normal" opacity="1.0">低保边缘重残/重病 50%</text>
+<rect x="96" y="492" width="160" height="18" rx="3" fill="#fbf8ee" stroke="#716b5f" stroke-width="0.7" opacity="1.0"/>
+<text x="176" y="504" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#24303a" text-anchor="middle" font-weight="normal" opacity="1.0">低保 一方重残/病 60%</text>
+<rect x="268" y="492" width="160" height="18" rx="3" fill="#fbf8ee" stroke="#716b5f" stroke-width="0.7" opacity="1.0"/>
+<text x="348" y="504" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#24303a" text-anchor="middle" font-weight="normal" opacity="1.0">低保边缘 一方重残/病 40%</text>
+<text x="74" y="518" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">同时符合几类的就高不就低；已领低保/特困/残疾补贴未达标的补差发放；申请发放不设公示环节。</text>
+<defs><marker id="ar" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#24303a"/></marker></defs>
+<rect x="610" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="626" y="348" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">D · 2026 年三条线：孤儿 2790 最高</text>
+<text x="626" y="364" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">单位：元/人·月 · 低保与特困为深民〔2026〕37 号，孤儿为深民〔2026〕34 号</text>
+<text x="626" y="394" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">孤儿基本生活费</text>
+<rect x="716" y="382" width="318.8571428571429" height="16" rx="2" fill="#a63d2f" stroke="none" stroke-width="0" opacity="0.85"/>
+<text x="1039.857142857143" y="394" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="bold" opacity="1.0">2790</text>
+<text x="626" y="428" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">特困人员供养</text>
+<rect x="716" y="416" width="285.8285714285714" height="16" rx="2" fill="#3f6b57" stroke="none" stroke-width="0" opacity="0.85"/>
+<text x="1006.8285714285714" y="428" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#3f6b57" text-anchor="start" font-weight="bold" opacity="1.0">2501</text>
+<text x="626" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">最低生活保障</text>
+<rect x="716" y="450" width="178.6285714285714" height="16" rx="2" fill="#2f6f8f" stroke="none" stroke-width="0" opacity="0.85"/>
+<text x="899.6285714285714" y="462" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0">1563</text>
+<line x1="716" y1="478" x2="716" y2="486" stroke="#24303a" stroke-width="0.7" opacity="1.0"/>
+<text x="626" y="505" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">孤儿比特困高 289 元（+11.6%），是低保的 1.79 倍；三条线对象不同，只放在一张纸上比。</text>
+<text x="626" y="519" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">特困 = 低保 1563 × 1.6 = 2501（本鱼对上）；孤儿标准在 2026 年 1 月起执行。</text>
+<rect x="56" y="536" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="72" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">E · 标准从 1 月算，通知年中才来</text>
+<text x="72" y="576" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">执行日都是当年 1 月 1 日；差额后补</text>
+<line x1="88" y1="620" x2="562" y2="620" stroke="#24303a" stroke-width="0.9" opacity="1.0"/>
+<circle cx="100" cy="620" r="3.6" fill="#a63d2f" stroke="#24303a" stroke-width="0.6"/>
+<text x="100" y="608" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">2024</text>
+<text x="100" y="640" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">8-22 见报</text>
+<text x="100" y="653" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">从 1 月补起</text>
+<circle cx="260" cy="620" r="3.6" fill="#a63d2f" stroke="#24303a" stroke-width="0.6"/>
+<text x="260" y="608" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">2025</text>
+<text x="260" y="640" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">7-11 答复 2700</text>
+<text x="260" y="653" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">3-20 还写 2560</text>
+<circle cx="420" cy="620" r="3.6" fill="#a63d2f" stroke="#24303a" stroke-width="0.6"/>
+<text x="420" y="608" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">2026</text>
+<text x="420" y="640" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">5-21 发文</text>
+<text x="420" y="653" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">6 月补发到位</text>
+<circle cx="520" cy="620" r="3.6" fill="#3f6b57" stroke="#24303a" stroke-width="0.6"/>
+<text x="520" y="608" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#3f6b57" text-anchor="middle" font-weight="bold" opacity="1.0">2026</text>
+<text x="520" y="640" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">1-1 执行日</text>
+<text x="520" y="653" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">—</text>
+<text x="72" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">当年通知公开日距 1 月 1 日的天数（本鱼算）：2024 年 234 天，2025 年至少 102 天（3/20 仍写旧数，7/11 见新数），2026 年 146 天。</text>
+<text x="72" y="692" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">2011 年原文件写「每两年调整一次」；2018 年行动计划写「建立自然增长机制」；2024 年官方说自 2021 年起一年一调、按上年 CPI。</text>
+<text x="72" y="708" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">2014 年报告写「总体提高 15%」，2017 年决算写「提高 10%」，都没写调整后的绝对数。</text>
+<rect x="610" y="536" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="626" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">F · 钱有多少，孩子有多少？</text>
+<text x="626" y="576" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">龙华区 2020—2022 累计发放 47.67 万元（区民政局总结）</text>
+<rect x="626" y="588" width="500" height="38" rx="4" fill="#f8efe9" stroke="#a63d2f" stroke-width="0.9" opacity="1.0"/>
+<text x="650" y="610" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a63d2f" text-anchor="start" font-weight="bold" opacity="1.0">47.67 万元 ÷（2299+2432+2454）×12 = 47.67 万 ÷ 8.622 万 ≈ 5.5</text>
+<text x="650" y="623" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#a63d2f" text-anchor="start" font-weight="normal" opacity="1.0">即约 5 个半「孩子·三年」——只是算术，不是人数</text>
+<text x="626" y="645" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">市民政局「弃婴服务项目」预算（万元）：</text>
+<rect x="636" y="656.0" width="46" height="44.0" rx="2" fill="#2f6f8f" stroke="none" stroke-width="0" opacity="0.8"/>
+<text x="659" y="652.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0">825</text>
+<text x="659" y="713" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2023</text>
+<rect x="758" y="660.8533333333334" width="46" height="39.14666666666667" rx="2" fill="#2f6f8f" stroke="none" stroke-width="0" opacity="0.8"/>
+<text x="781" y="656.8533333333334" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0">734</text>
+<text x="781" y="713" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2024</text>
+<rect x="880" y="672.6933333333334" width="46" height="27.306666666666665" rx="2" fill="#2f6f8f" stroke="none" stroke-width="0" opacity="0.8"/>
+<text x="903" y="668.6933333333334" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0">512</text>
+<text x="903" y="713" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2025</text>
+<rect x="1002" y="674.7317333333333" width="46" height="25.26826666666667" rx="2" fill="#2f6f8f" stroke="none" stroke-width="0" opacity="0.8"/>
+<text x="1025" y="670.7317333333333" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0">473.78</text>
+<text x="1025" y="713" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2026</text>
+<text x="626" y="731" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#a63d2f" text-anchor="start" font-weight="normal" opacity="1.0">口径不是孤儿基本生活费，不能直接除；全市在册孤儿/事实无人抚养儿童人数：季报、年鉴、项目资金信息都没有一行。</text>
+</svg>

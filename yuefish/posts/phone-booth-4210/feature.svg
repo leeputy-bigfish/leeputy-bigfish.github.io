@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="56" font-family="Songti SC, STSong, Georgia, serif" font-size="17.2" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">四千二百一十个电话亭，两千个，和一句「已无法使用价值」</text>
+<text x="56" y="82" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">深圳公用电话亭账 · 1988 每百米一座 → 2011 拆 4,210 个 → 2018 剩 2,000 余 → 2020 招标拆除 → 2026 双年展 100 多个设计</text>
+<text x="1144" y="82" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="end" font-weight="normal" opacity="1.0">本鱼抄的 · 2027-01-02</text>
+<line x1="56" y1="100" x2="1144" y2="100" stroke="#24303a" stroke-width="1.0" opacity="1.0"/>
+<path d="M 1008 57 Q 1010 40 1034 40 Q 1058 40 1064 57 Q 1066 66 1046 66 L 1026 66 Q 1009 66 1008 57 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<path d="M 1064 54 L 1078 45 L 1076 64 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<circle cx="1024" cy="54" r="1.6" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0"/>
+<path d="M 1034 40 Q 1030 30 1025 28 M 1036 40 L 1036 28 M 1038 40 Q 1042 30 1047 28" fill="none" stroke="#3f6b57" stroke-width="1.2"/>
+<rect x="716" y="36" width="274" height="52" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1" opacity="1.0"/>
+<text x="853" y="54" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">4,210 → 2,000 余 → 298—318</text>
+<text x="853" y="73" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">2011 拆除 / 2018 剩余 / 2020 招标折算</text>
+<rect x="56" y="112" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="72" y="136" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">A · 时间线：从每百米一座到一句「已无法使用价值」</text>
+<text x="72" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">1988 起步 · 1998 写进十件实事 · 2003 特区内 7,300 亭 · 2011 大运前大拆 · 2020 拆除标 · 2026 展品</text>
+<line x1="84" y1="214" x2="560" y2="214" stroke="#24303a" stroke-width="0.9" opacity="1.0"/>
+<circle cx="92" cy="214" r="3.6" fill="#2f6f8f" stroke="#24303a" stroke-width="0.6"/>
+<text x="92" y="199" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0">1988</text>
+<text x="92" y="232" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">起步</text>
+<text x="92" y="245" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">IC 卡亭</text>
+<text x="92" y="255" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">每百米一座</text>
+<circle cx="166" cy="214" r="3.6" fill="#3f6b57" stroke="#24303a" stroke-width="0.6"/>
+<text x="166" y="199" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#3f6b57" text-anchor="middle" font-weight="bold" opacity="1.0">1998</text>
+<text x="166" y="232" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">+2,000</text>
+<text x="166" y="245" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">新建 2,000</text>
+<text x="166" y="255" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">改造 1,000</text>
+<circle cx="240" cy="214" r="3.6" fill="#2f6f8f" stroke="#24303a" stroke-width="0.6"/>
+<text x="240" y="199" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0">2003</text>
+<text x="240" y="232" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">7,300 亭</text>
+<text x="240" y="245" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">特区内</text>
+<text x="240" y="255" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">11,800 部</text>
+<circle cx="314" cy="214" r="3.6" fill="#a63d2f" stroke="#24303a" stroke-width="0.6"/>
+<text x="314" y="199" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">2011</text>
+<text x="314" y="232" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">拆 4,210</text>
+<text x="314" y="245" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">占总近 1/3</text>
+<text x="314" y="255" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">报刊亭 1,366</text>
+<circle cx="388" cy="214" r="3.6" fill="#2f6f8f" stroke="#24303a" stroke-width="0.6"/>
+<text x="388" y="199" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0">2018</text>
+<text x="388" y="232" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">2,000 余</text>
+<text x="388" y="245" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2014 起拆除</text>
+<text x="388" y="255" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">主要在 4 区</text>
+<circle cx="462" cy="214" r="3.6" fill="#a63d2f" stroke="#24303a" stroke-width="0.6"/>
+<text x="462" y="199" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">2020</text>
+<text x="462" y="232" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">招标拆除</text>
+<text x="462" y="245" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">预算 21.28 万</text>
+<text x="462" y="255" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">45 天/批</text>
+<circle cx="536" cy="214" r="3.6" fill="#3f6b57" stroke="#24303a" stroke-width="0.6"/>
+<text x="536" y="199" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#3f6b57" text-anchor="middle" font-weight="bold" opacity="1.0">2026</text>
+<text x="536" y="232" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">100 多个</text>
+<text x="536" y="245" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">深双展</text>
+<text x="536" y="255" font-family="Songti SC, STSong, Georgia, serif" font-size="5.1" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">「记忆剧场」</text>
+<text x="72" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#a63d2f" text-anchor="start" font-weight="bold" opacity="1.0">拆 4,210 个 · 刷 3,264 座：2010 年白皮书还在报刷新数，2011 年 7 月已拆掉近 1/3</text>
+<text x="72" y="297" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">2003 年 7—10 月盗损 44 万元；白铝亭 820 个、顶盖被偷 405 个</text>
+<rect x="610" y="112" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="626" y="136" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">B · 数量：同一座城，几本账（个）</text>
+<text x="626" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">不同年份、不同口径，不是同一把尺</text>
+<text x="740" y="180" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="end" font-weight="normal" opacity="1.0">2003 特区内</text>
+<rect x="756" y="171" width="150.27711797307998" height="14" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.5" opacity="1.0"/>
+<text x="912.27711797308" y="181" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">7,300 多个亭</text>
+<text x="740" y="201" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="end" font-weight="normal" opacity="1.0">2011 前 · 倒推</text>
+<rect x="756" y="192" width="260.0" height="14" rx="0" fill="#d8e4ec" stroke="#2f6f8f" stroke-width="0.5" opacity="1.0"/>
+<text x="1022.0" y="202" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">约 12,630（按近 1/3）</text>
+<text x="740" y="222" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="end" font-weight="normal" opacity="1.0">2011 拆后 · 倒推</text>
+<rect x="756" y="213" width="173.33333333333334" height="14" rx="0" fill="#ead9b8" stroke="#716b5f" stroke-width="0.5" opacity="1.0"/>
+<text x="935.3333333333334" y="223" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">约 8,420</text>
+<text x="740" y="243" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="end" font-weight="normal" opacity="1.0">2018 报道</text>
+<rect x="756" y="234" width="41.17181314330958" height="14" rx="0" fill="#cfe0cc" stroke="#716b5f" stroke-width="0.5" opacity="1.0"/>
+<text x="803.1718131433096" y="244" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">2,000 余个</text>
+<text x="740" y="264" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="end" font-weight="normal" opacity="1.0">2020 招标折算</text>
+<rect x="756" y="255" width="6.340459224069676" height="14" rx="0" fill="#f0c9be" stroke="#716b5f" stroke-width="0.5" opacity="1.0"/>
+<text x="768.3404592240697" y="265" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">298—318（按单价上限）</text>
+<text x="740" y="285" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#24303a" text-anchor="end" font-weight="normal" opacity="1.0">2026 展品设计</text>
+<rect x="756" y="276" width="2.161520190023753" height="14" rx="0" fill="#e3dccb" stroke="#716b5f" stroke-width="0.5" opacity="1.0"/>
+<text x="764.1615201900238" y="286" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">100 多个（不是现存）</text>
+<line x1="752" y1="168" x2="752" y2="293" stroke="#24303a" stroke-width="0.7" opacity="1.0"/>
+<text x="626" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="5.7" fill="#a63d2f" text-anchor="start" font-weight="normal" opacity="1.0">2020 年 298—318 是按预算 212,824.88 元 ÷ 单价上限 668.78 / 714.26 元折出来的</text>
+<rect x="56" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="72" y="348" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">C · 密度：每百米一座 → 关内 300 米 / 关外 500 米</text>
+<text x="72" y="364" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">1 公里路段上理论上的亭点个数（2011 年 4 月深圳电信规划口径）</text>
+<line x1="120" y1="466" x2="540" y2="466" stroke="#24303a" stroke-width="0.7" opacity="0.6"/>
+<text x="108" y="391" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="end" font-weight="bold" opacity="1.0">老标准 100 m</text>
+<line x1="120" y1="388" x2="540" y2="388" stroke="#24303a" stroke-width="0.6" opacity="0.5" stroke-dasharray="2 3"/>
+<circle cx="120.0" cy="388" r="3.4" fill="#2f6f8f" stroke="#f6f2e6" stroke-width="0.8"/>
+<circle cx="166.66666666666666" cy="388" r="3.4" fill="#2f6f8f" stroke="#f6f2e6" stroke-width="0.8"/>
+<circle cx="213.33333333333331" cy="388" r="3.4" fill="#2f6f8f" stroke="#f6f2e6" stroke-width="0.8"/>
+<circle cx="260.0" cy="388" r="3.4" fill="#2f6f8f" stroke="#f6f2e6" stroke-width="0.8"/>
+<circle cx="306.66666666666663" cy="388" r="3.4" fill="#2f6f8f" stroke="#f6f2e6" stroke-width="0.8"/>
+<circle cx="353.3333333333333" cy="388" r="3.4" fill="#2f6f8f" stroke="#f6f2e6" stroke-width="0.8"/>
+<circle cx="400.0" cy="388" r="3.4" fill="#2f6f8f" stroke="#f6f2e6" stroke-width="0.8"/>
+<circle cx="446.66666666666663" cy="388" r="3.4" fill="#2f6f8f" stroke="#f6f2e6" stroke-width="0.8"/>
+<circle cx="493.3333333333333" cy="388" r="3.4" fill="#2f6f8f" stroke="#f6f2e6" stroke-width="0.8"/>
+<circle cx="540.0" cy="388" r="3.4" fill="#2f6f8f" stroke="#f6f2e6" stroke-width="0.8"/>
+<text x="546" y="391" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0">10 个/km</text>
+<text x="108" y="423" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="end" font-weight="bold" opacity="1.0">关内 300 m</text>
+<line x1="120" y1="420" x2="540" y2="420" stroke="#24303a" stroke-width="0.6" opacity="0.5" stroke-dasharray="2 3"/>
+<circle cx="120.0" cy="420" r="3.4" fill="#a66a2a" stroke="#f6f2e6" stroke-width="0.8"/>
+<circle cx="166.66666666666666" cy="420" r="3.4" fill="#a66a2a" stroke="#f6f2e6" stroke-width="0.8"/>
+<circle cx="213.33333333333331" cy="420" r="3.4" fill="#a66a2a" stroke="#f6f2e6" stroke-width="0.8"/>
+<text x="546" y="423" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#a66a2a" text-anchor="start" font-weight="bold" opacity="1.0">3.33 个/km</text>
+<text x="108" y="455" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="end" font-weight="bold" opacity="1.0">关外 500 m</text>
+<line x1="120" y1="452" x2="540" y2="452" stroke="#24303a" stroke-width="0.6" opacity="0.5" stroke-dasharray="2 3"/>
+<circle cx="120.0" cy="452" r="3.4" fill="#3f6b57" stroke="#f6f2e6" stroke-width="0.8"/>
+<circle cx="166.66666666666666" cy="452" r="3.4" fill="#3f6b57" stroke="#f6f2e6" stroke-width="0.8"/>
+<text x="546" y="455" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#3f6b57" text-anchor="start" font-weight="bold" opacity="1.0">2 个/km</text>
+<text x="72" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">密度降为原来的 1/3（关内）和 1/5（关外）；500 米 5 个亭 → 按新标准只留 1—2 个</text>
+<rect x="610" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="626" y="348" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">D · 2020 年拆除标：21.28 万元，折 298—318 个</text>
+<text x="626" y="364" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">采购人：中国电信深圳分公司 · 2020-08-06 公告转载</text>
+<text x="626" y="382" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">预算 212,824.88 元（不含税）→ ×1.09 → 231,979.12 元（含税）</text>
+<rect x="626" y="394" width="244" height="66" rx="4" fill="#fbf8ee" stroke="#2f6f8f" stroke-width="0.9" opacity="1.0"/>
+<text x="640" y="412" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">全按大鹏亭</text>
+<text x="640" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0">668.78 元/个</text>
+<text x="640" y="449" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">212,824.88 ÷ 668.78 = 318 个</text>
+<rect x="884" y="394" width="244" height="66" rx="4" fill="#fbf8ee" stroke="#a66a2a" stroke-width="0.9" opacity="1.0"/>
+<text x="898" y="412" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">全按广告亭</text>
+<text x="898" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a66a2a" text-anchor="start" font-weight="bold" opacity="1.0">714.26 元/个</text>
+<text x="898" y="449" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">212,824.88 ÷ 714.26 = 298 个</text>
+<rect x="626" y="470" width="502" height="30" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="0.9" opacity="1.0"/>
+<text x="640" y="489" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#a63d2f" text-anchor="start" font-weight="bold" opacity="1.0">采购内容：「目前市内公话亭已无法使用价值，消除安全隐患和提升市容市貌，需对室外公话亭进行拆除」</text>
+<text x="626" y="518" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">工期：分批完成，单项接到开工通知后 45 天内；不划分标段；要求通信工程施工总承包叁级＋安全生产许可证</text>
+<rect x="56" y="536" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="72" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">E · 养它：3,000 万元/年、160 人、4 个月偷 405 个顶盖</text>
+<text x="72" y="576" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">2010—2011 年公开报道里的成本、人力与盗损</text>
+<rect x="72" y="588" width="158" height="64" rx="4" fill="#fbf8ee" stroke="#d8d0bf" stroke-width="0.8" opacity="1.0"/>
+<text x="151" y="612" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0">120 万人次/月</text>
+<text x="151" y="629" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2010 年 IC 卡电话</text>
+<text x="151" y="641" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">≈每亭 3.2—4 人次/天</text>
+<rect x="238" y="588" width="158" height="64" rx="4" fill="#fbf8ee" stroke="#d8d0bf" stroke-width="0.8" opacity="1.0"/>
+<text x="317" y="612" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0">3,000 万元/年</text>
+<text x="317" y="629" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2011 年维护成本</text>
+<text x="317" y="641" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">≈3,000 元/亭/年</text>
+<rect x="404" y="588" width="158" height="64" rx="4" fill="#fbf8ee" stroke="#d8d0bf" stroke-width="0.8" opacity="1.0"/>
+<text x="483" y="612" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0">160 人</text>
+<text x="483" y="629" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">专职维护队伍</text>
+<text x="483" y="641" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">≈18.75 万元/人/年</text>
+<rect x="72" y="660" width="158" height="64" rx="4" fill="#fbf8ee" stroke="#d8d0bf" stroke-width="0.8" opacity="1.0"/>
+<text x="151" y="684" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0">300 万元</text>
+<text x="151" y="701" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2009 年维修材料费</text>
+<text x="151" y="713" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">近 3 年每年上千万</text>
+<rect x="238" y="660" width="158" height="64" rx="4" fill="#fbf8ee" stroke="#d8d0bf" stroke-width="0.8" opacity="1.0"/>
+<text x="317" y="684" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">405 / 820</text>
+<text x="317" y="701" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2003 年 4 个月顶盖被偷</text>
+<text x="317" y="713" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">占 49.4%</text>
+<rect x="404" y="660" width="158" height="64" rx="4" fill="#fbf8ee" stroke="#d8d0bf" stroke-width="0.8" opacity="1.0"/>
+<text x="483" y="684" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">44 万元</text>
+<text x="483" y="701" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2003 年 4 个月盗损</text>
+<text x="483" y="713" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">≈60 元/亭/4 个月</text>
+<rect x="610" y="536" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="626" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">F · 规矩：罚 1,000 元 → 减量化 → 举报清单 → 展品</text>
+<text x="626" y="576" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">电话亭在官方文本里的位置</text>
+<text x="630" y="596" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">1994 交通整治：电话亭占用人行道设立</text>
+<text x="630" y="612" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">1999 市容条例：须经同意，违规罚 1,000 元/处</text>
+<text x="630" y="628" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">2003 深府办 97 号：整治「黑公话」「48 秒公话」</text>
+<text x="630" y="644" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">2004 深府 41 号：取缔擅自设置的电话亭</text>
+<text x="630" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">2009 深府 193 号：街道家具清洗、拆除</text>
+<text x="890" y="596" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">2012 深府 8 号：减量化；要求出台管理办法</text>
+<text x="890" y="612" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">2015 罗湖提案：东门 17.6 万 m² 有 59 个僵尸亭</text>
+<text x="890" y="628" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">2019 举报奖励办法：电话亭不洁/破损可举报</text>
+<text x="890" y="644" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">2026 深双展：100 多个电话亭设计</text>
+<rect x="626" y="678" width="502" height="46" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="0.9" opacity="1.0"/>
+<text x="638" y="694" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#a63d2f" text-anchor="start" font-weight="bold" opacity="1.0">空档：年鉴 2025 共 395 页，「公用电话 / 电话亭 / 公话」0 次</text>
+<text x="638" y="707" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#a63d2f" text-anchor="start" font-weight="normal" opacity="1.0">《街道家具管理规定》《公共电话亭管理办法》：公报标题 0 条、未检到正文</text>
+<text x="638" y="719" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#a63d2f" text-anchor="start" font-weight="normal" opacity="1.0">2020 年后还剩多少、2021—2026 年还拆没拆：未检到公开数</text>
+</svg>

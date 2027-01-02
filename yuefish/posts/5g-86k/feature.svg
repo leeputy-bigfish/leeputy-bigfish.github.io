@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#f6f2e6" stroke="none" stroke-width="0" opacity="1.0"/>
+<rect x="24" y="24" width="1152" height="752" rx="0" fill="none" stroke="#24303a" stroke-width="1.5" opacity="1.0"/>
+<text x="56" y="56" font-family="Songti SC, STSong, Georgia, serif" font-size="18.5" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">一万五千，八万六千，和一句每万人三十个</text>
+<text x="56" y="82" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">深圳 5G 基站 2019—2025 · 1.5 万 → 8.6 万 · 2025-12-18 发布会称「覆盖密度全国第一」</text>
+<text x="1144" y="88" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="end" font-weight="normal" opacity="1.0">本鱼抄的 · 2027-01-02</text>
+<line x1="56" y1="100" x2="1144" y2="100" stroke="#24303a" stroke-width="1.0" opacity="1.0"/>
+<path d="M 1008 57 Q 1010 40 1034 40 Q 1058 40 1064 57 Q 1066 66 1046 66 L 1026 66 Q 1009 66 1008 57 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4" opacity="1.0"/>
+<path d="M 1064 54 L 1078 45 L 1076 64 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4" opacity="1.0"/>
+<circle cx="1024" cy="54" r="1.6" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0" opacity="1.0"/>
+<path d="M 1034 40 Q 1030 30 1025 28 M 1036 40 L 1036 28 M 1038 40 Q 1042 30 1047 28" fill="none" stroke="#3f6b57" stroke-width="1.2" opacity="1.0"/>
+<rect x="730" y="36" width="250" height="52" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1" opacity="1.0"/>
+<text x="855" y="54" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">8.6 万个 5G 基站</text>
+<text x="855" y="73" font-family="Songti SC, STSong, Georgia, serif" font-size="7.1" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">每万人 47.13 个 · 官方说覆盖密度全国第一</text>
+<rect x="56" y="112" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="72" y="136" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">A · 累计建成 5G 基站（万个）</text>
+<text x="72" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">2019—2025 · 2019 年 1.5 万 → 2025 年 8.6 万</text>
+<line x1="76" y1="270" x2="574" y2="270" stroke="#24303a" stroke-width="0.8" opacity="1.0"/>
+<rect x="88" y="254.16666666666666" width="38" height="15.833333333333332" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.7" opacity="1.0"/>
+<text x="107.0" y="250.16666666666666" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">1.5</text>
+<text x="107.0" y="281" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2019</text>
+<rect x="154" y="220.91666666666666" width="38" height="49.083333333333336" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.7" opacity="1.0"/>
+<text x="173.0" y="216.91666666666666" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">4.65</text>
+<text x="173.0" y="281" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2020</text>
+<rect x="220" y="216.16666666666669" width="38" height="53.83333333333333" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.7" opacity="1.0"/>
+<text x="239.0" y="212.16666666666669" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">5.1</text>
+<text x="239.0" y="281" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2021</text>
+<rect x="286" y="201.38888888888889" width="38" height="68.61111111111111" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.7" opacity="1.0"/>
+<text x="305.0" y="197.38888888888889" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">6.5</text>
+<text x="305.0" y="281" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2022</text>
+<rect x="352" y="190.83333333333331" width="38" height="79.16666666666667" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.7" opacity="1.0"/>
+<text x="371.0" y="186.83333333333331" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">7.5</text>
+<text x="371.0" y="281" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2023</text>
+<rect x="418" y="184.5" width="38" height="85.5" rx="0" fill="#b9d3c0" stroke="#3f6b57" stroke-width="0.7" opacity="1.0"/>
+<text x="437.0" y="180.5" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">8.1</text>
+<text x="437.0" y="281" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2024</text>
+<rect x="484" y="179.22222222222223" width="38" height="90.77777777777777" rx="0" fill="#a66a2a" stroke="#a66a2a" stroke-width="0.7" opacity="1.0"/>
+<text x="503.0" y="175.22222222222223" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">8.6</text>
+<text x="503.0" y="281" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2025</text>
+<text x="72" y="294" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">2024 年答问写「约 8.1 万」；2025 年为 12-18 发布会数</text>
+<text x="72" y="305" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">2022 年 11 月大会数：6.4 万</text>
+<rect x="610" y="112" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="626" y="136" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">B · 每万人拥有 5G 基站（个）</text>
+<text x="626" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">5G 基站数 ÷ 年末常住人口（本鱼算）· 红线＝2022 年计划的 2025 年目标 30 个</text>
+<line x1="632" y1="270" x2="1126" y2="270" stroke="#24303a" stroke-width="0.8" opacity="1.0"/>
+<line x1="632" y1="222.0" x2="1126" y2="222.0" stroke="#a63d2f" stroke-width="1.0" opacity="0.8" stroke-dasharray="4 3"/>
+<text x="1126" y="218.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="end" font-weight="normal" opacity="1.0">30 个/万人（2025 年目标）</text>
+<line x1="660" y1="223.85033028685186" x2="760" y2="211.11585455616074" stroke="#2f6f8f" stroke-width="1.4" opacity="0.8"/>
+<line x1="760" y1="211.11585455616074" x2="860" y2="202.5467535314585" stroke="#2f6f8f" stroke-width="1.4" opacity="0.8"/>
+<line x1="860" y1="202.5467535314585" x2="960" y2="197.9579754857" stroke="#2f6f8f" stroke-width="1.4" opacity="0.8"/>
+<line x1="960" y1="197.9579754857" x2="1060" y2="194.59654218154915" stroke="#2f6f8f" stroke-width="1.4" opacity="0.8"/>
+<circle cx="660" cy="223.85033028685186" r="3.0" fill="#2f6f8f" stroke="#f6f2e6" stroke-width="0.8" opacity="1.0"/>
+<text x="660" y="237.85033028685186" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">28.8</text>
+<text x="660" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2021</text>
+<circle cx="760" cy="211.11585455616074" r="3.0" fill="#2f6f8f" stroke="#f6f2e6" stroke-width="0.8" opacity="1.0"/>
+<text x="760" y="204.11585455616074" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">36.8</text>
+<text x="760" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2022</text>
+<circle cx="860" cy="202.5467535314585" r="3.0" fill="#2f6f8f" stroke="#f6f2e6" stroke-width="0.8" opacity="1.0"/>
+<text x="860" y="195.5467535314585" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">42.2</text>
+<text x="860" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2023</text>
+<circle cx="960" cy="197.9579754857" r="3.0" fill="#2f6f8f" stroke="#f6f2e6" stroke-width="0.8" opacity="1.0"/>
+<text x="960" y="190.9579754857" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">45.0</text>
+<text x="960" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2024</text>
+<circle cx="1060" cy="194.59654218154915" r="3.0" fill="#a66a2a" stroke="#f6f2e6" stroke-width="0.8" opacity="1.0"/>
+<text x="1060" y="187.59654218154915" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">47.1</text>
+<text x="1060" y="282" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2025</text>
+<text x="660" y="180" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="normal" opacity="1.0">2022 年底就 36.8，超过 2025 年目标</text>
+<text x="660" y="294" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">2021 年 5.1 万 / 1,768.16 万 = 28.84</text>
+<text x="1126" y="294" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="end" font-weight="normal" opacity="1.0">2025 年 8.6 万 / 1,824.85 万 = 47.13</text>
+<rect x="56" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="72" y="346" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">C · 2025 年计划的 5G-A 与通感：目标 vs 实绩</text>
+<text x="72" y="362" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">上：5G-A（满格 10,000 个）· 下：通感（满格 500 个）· 实绩来自 2026 年报告</text>
+<text x="72" y="384" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">5G-A</text>
+<text x="72" y="400" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">目标</text>
+<text x="72" y="422" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">实绩</text>
+<line x1="120" y1="400" x2="540" y2="400" stroke="#d8d0bf" stroke-width="0.6" opacity="1.0"/>
+<line x1="120" y1="422" x2="540" y2="422" stroke="#d8d0bf" stroke-width="0.6" opacity="1.0"/>
+<rect x="120" y="392" width="160.0" height="16" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.7" opacity="1.0"/>
+<rect x="120" y="414" width="379.4" height="16" rx="0" fill="#ead9b8" stroke="#a66a2a" stroke-width="0.7" opacity="1.0"/>
+<text x="286.0" y="404" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">4,000</text>
+<text x="505.4" y="426" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a66a2a" text-anchor="start" font-weight="bold" opacity="1.0">9,485（2.37×）</text>
+<text x="72" y="458" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">通感</text>
+<text x="72" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">目标</text>
+<text x="72" y="496" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">实绩</text>
+<line x1="120" y1="474" x2="540" y2="474" stroke="#d8d0bf" stroke-width="0.6" opacity="1.0"/>
+<line x1="120" y1="496" x2="540" y2="496" stroke="#d8d0bf" stroke-width="0.6" opacity="1.0"/>
+<rect x="120" y="466" width="352.0" height="16" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.7" opacity="1.0"/>
+<rect x="120" y="488" width="161.60000000000002" height="16" rx="0" fill="#efd3cf" stroke="#a63d2f" stroke-width="0.7" opacity="1.0"/>
+<text x="478.0" y="478" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">440+</text>
+<text x="287.6" y="500" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="start" font-weight="bold" opacity="1.0">202（45.9%）</text>
+<text x="72" y="516" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="bold" opacity="1.0">少 238 个</text>
+<rect x="610" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="626" y="346" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">D · 目标 vs 实绩：几处对得上，几处对不上</text>
+<text x="626" y="362" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">蓝＝踩线或超出；红＝明显对不上（按公开数）</text>
+<text x="636" y="386" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">2019　目标 1.5 万 → 实绩 1.5 万（踩线）</text>
+<text x="636" y="408" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#2f6f8f" text-anchor="start" font-weight="normal" opacity="1.0">2020　目标 4.5 万 → 实绩 4.65 万（+3.3%）</text>
+<text x="636" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#a63d2f" text-anchor="start" font-weight="normal" opacity="1.0">2022 计划　2025 年每万人 30 → 2022 年 36.8（提前）</text>
+<text x="636" y="452" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#2f6f8f" text-anchor="start" font-weight="normal" opacity="1.0">2023　目标每万人 42 → 实绩 42.16</text>
+<text x="636" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#2f6f8f" text-anchor="start" font-weight="normal" opacity="1.0">2024　5G-A 升级 5,000 → 实绩 2.7 万（5.4×）</text>
+<text x="636" y="496" font-family="Songti SC, STSong, Georgia, serif" font-size="7.7" fill="#a63d2f" text-anchor="start" font-weight="normal" opacity="1.0">2025　5G-A 4,000 / 通感 440 → 9,485 / 202（45.9%）</text>
+<text x="626" y="510" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">注：同一年的目标分别来自行动计划与计划报告，口径见正文。</text>
+<rect x="56" y="536" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="72" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">E · 八万六千个基站，摊到人和手机</text>
+<text x="72" y="576" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">2025 年末：常住人口 1,824.85 万；移动电话用户 3,281.48 万</text>
+<line x1="145" y1="700" x2="145" y2="610" stroke="#2f6f8f" stroke-width="1.8" opacity="1.0"/>
+<line x1="127" y1="700" x2="163" y2="700" stroke="#2f6f8f" stroke-width="1.8" opacity="1.0"/>
+<path d="M 135 700 L 145 672 L 155 700 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.0" opacity="1.0"/>
+<path d="M 127 600 A 18 18 0 0 1 163 600" fill="none" stroke="#3f6b57" stroke-width="1.0" opacity="0.55"/>
+<path d="M 115 600 A 30 30 0 0 1 175 600" fill="none" stroke="#3f6b57" stroke-width="1.0" opacity="0.55"/>
+<path d="M 103 600 A 42 42 0 0 1 187 600" fill="none" stroke="#3f6b57" stroke-width="1.0" opacity="0.55"/>
+<circle cx="145" cy="610" r="3.0" fill="#a66a2a" stroke="#a66a2a" stroke-width="0" opacity="1.0"/>
+<text x="244" y="612" font-family="Songti SC, STSong, Georgia, serif" font-size="13.0" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">每万人 47.13 个</text>
+<text x="244" y="642" font-family="Songti SC, STSong, Georgia, serif" font-size="13.0" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">每个基站摊 212 个人</text>
+<text x="244" y="672" font-family="Songti SC, STSong, Georgia, serif" font-size="13.0" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">每个基站摊 382 个手机用户</text>
+<text x="244" y="706" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">本鱼除的：8.6 万 ÷ 1,824.85 万；3,281.48 万 ÷ 8.6 万</text>
+<rect x="610" y="536" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="626" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">F · 口径的毛边（都标在正文存疑）</text>
+<text x="626" y="576" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">同一件事，官方文件里有几套写法</text>
+<circle cx="632" cy="596" r="1.8" fill="#a63d2f" stroke="#a63d2f" stroke-width="0" opacity="1.0"/>
+<text x="642" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">8 万 / 8.1 万：2024 年底官方两个说法</text>
+<circle cx="632" cy="616" r="1.8" fill="#a63d2f" stroke="#a63d2f" stroke-width="0" opacity="1.0"/>
+<text x="642" y="618" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">3,000 / 8,000：同年两份文件两个目标</text>
+<circle cx="632" cy="636" r="1.8" fill="#a63d2f" stroke="#a63d2f" stroke-width="0" opacity="1.0"/>
+<text x="642" y="638" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">新增 / 新建改造：同一年里的两种动词</text>
+<circle cx="632" cy="656" r="1.8" fill="#a63d2f" stroke="#a63d2f" stroke-width="0" opacity="1.0"/>
+<text x="642" y="658" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">8.6 万与 9,485：是否同一本账未写</text>
+<circle cx="632" cy="676" r="1.8" fill="#a63d2f" stroke="#a63d2f" stroke-width="0" opacity="1.0"/>
+<text x="642" y="678" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">全国第一：没找到同口径城市对比表</text>
+<circle cx="632" cy="696" r="1.8" fill="#a63d2f" stroke="#a63d2f" stroke-width="0" opacity="1.0"/>
+<text x="642" y="698" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">5G 储能：2022 说 2023 全部接入；2024 报道 5,100 个</text>
+<line x1="56" y1="748" x2="1144" y2="748" stroke="#24303a" stroke-width="1.0" opacity="1.0"/>
+<text x="56" y="762" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">本鱼据深圳政府在线、政府公报、统计公报、政府工作报告抄算 · 2027-01-02 · 口径与来源见正文</text>
+<text x="1144" y="762" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="end" font-weight="normal" opacity="1.0">数字以正文出处为准</text>
+</svg>

@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="56" font-family="Songti SC, STSong, Georgia, serif" font-size="18.5" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">十一万吨，二十万吨，同一片海</text>
+<text x="56" y="82" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">深圳水产品产量：统计公报、深圳年鉴、广东农村统计年鉴，三本账 · 2023—2025</text>
+<text x="1144" y="82" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="end" font-weight="normal" opacity="1.0">本鱼抄的 · 2027-01-02</text>
+<line x1="56" y1="100" x2="1144" y2="100" stroke="#24303a" stroke-width="1.0" opacity="1.0"/>
+<path d="M 1008 57 Q 1010 40 1034 40 Q 1058 40 1064 57 Q 1066 66 1046 66 L 1026 66 Q 1009 66 1008 57 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<path d="M 1064 54 L 1078 45 L 1076 64 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<circle cx="1024" cy="54" r="1.6" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0"/>
+<path d="M 1034 40 Q 1030 30 1025 28 M 1036 40 L 1036 28 M 1038 40 Q 1042 30 1047 28" fill="none" stroke="#3f6b57" stroke-width="1.2"/>
+<rect x="708" y="36" width="282" height="52" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1" opacity="1.0"/>
+<text x="849" y="54" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">20.24 万吨 − 11.24 万吨</text>
+<text x="849" y="73" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">2024 年 · 同一座城，差 9.00 万吨</text>
+<rect x="56" y="112" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="72" y="136" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">A · 同一本广东农村年鉴：表 11-3 vs 表 11-4</text>
+<text x="72" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">深圳海洋捕捞（吨）· 2022、2023 两表相同；2024 起裂开</text>
+<rect x="96" y="262.92264" width="28" height="29.07736" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.8" opacity="1.0"/>
+<rect x="130" y="262.92264" width="28" height="29.07736" rx="0" fill="#ead9b8" stroke="#a66a2a" stroke-width="0.8" opacity="1.0"/>
+<text x="127" y="305" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2022</text>
+<text x="110" y="258.92264" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">5.6</text>
+<text x="144" y="258.92264" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#a66a2a" text-anchor="middle" font-weight="bold" opacity="1.0">5.6</text>
+<rect x="224" y="258.80528" width="28" height="33.19472" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.8" opacity="1.0"/>
+<rect x="258" y="258.80528" width="28" height="33.19472" rx="0" fill="#ead9b8" stroke="#a66a2a" stroke-width="0.8" opacity="1.0"/>
+<text x="255" y="305" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2023</text>
+<text x="238" y="254.80527999999998" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">6.4</text>
+<text x="272" y="254.80527999999998" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#a66a2a" text-anchor="middle" font-weight="bold" opacity="1.0">6.4</text>
+<rect x="352" y="198.2492" width="28" height="93.7508" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.8" opacity="1.0"/>
+<rect x="386" y="278.14512" width="28" height="13.85488" rx="0" fill="#ead9b8" stroke="#a66a2a" stroke-width="0.8" opacity="1.0"/>
+<text x="383" y="305" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2024</text>
+<text x="366" y="194.2492" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">18.0</text>
+<text x="400" y="274.14512" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#a66a2a" text-anchor="middle" font-weight="bold" opacity="1.0">2.7</text>
+<rect x="480" y="202.66036000000003" width="28" height="89.33963999999999" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.8" opacity="1.0"/>
+<rect x="514" y="278.155" width="28" height="13.844999999999999" rx="0" fill="#ead9b8" stroke="#a66a2a" stroke-width="0.8" opacity="1.0"/>
+<text x="511" y="305" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2025</text>
+<text x="494" y="198.66036000000003" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">17.2</text>
+<text x="528" y="274.155" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#a66a2a" text-anchor="middle" font-weight="bold" opacity="1.0">2.7</text>
+<line x1="84" y1="292" x2="570" y2="292" stroke="#24303a" stroke-width="0.8" opacity="1.0"/>
+<rect x="390" y="160" width="12" height="9" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.6" opacity="1.0"/>
+<text x="406" y="168" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">表 11-3</text>
+<rect x="456" y="160" width="12" height="9" rx="0" fill="#ead9b8" stroke="#a66a2a" stroke-width="0.6" opacity="1.0"/>
+<text x="472" y="168" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">表 11-4</text>
+<line x1="480" y1="192.2492" x2="480" y2="274.14512" stroke="#a63d2f" stroke-width="1.0" opacity="1.0" stroke-dasharray="3 2"/>
+<text x="500" y="234" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="bold" opacity="1.0">差 15.36 万吨</text>
+<text x="500" y="246" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#a63d2f" text-anchor="start" font-weight="normal" opacity="1.0">11-3 是 11-4 的 6.77 倍</text>
+<rect x="610" y="112" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="626" y="136" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">B · 三本账，同一年三个数（万吨）</text>
+<text x="626" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">深圳统计公报 · 广东农村统计年鉴 · 深圳统计年鉴</text>
+<rect x="626" y="164" width="158" height="100" rx="4" fill="#fbf8ee" stroke="#d8d0bf" stroke-width="0.8" opacity="1.0"/>
+<text x="705" y="182" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">2023</text>
+<text x="638" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">公报</text>
+<text x="772" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="end" font-weight="bold" opacity="1.0">8.66</text>
+<text x="638" y="225" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">广东农村</text>
+<text x="772" y="225" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#2f6f8f" text-anchor="end" font-weight="bold" opacity="1.0">8.71</text>
+<text x="638" y="246" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">深圳年鉴</text>
+<text x="772" y="246" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="end" font-weight="bold" opacity="1.0">10.27</text>
+<rect x="798" y="164" width="158" height="100" rx="4" fill="#fbf8ee" stroke="#d8d0bf" stroke-width="0.8" opacity="1.0"/>
+<text x="877" y="182" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">2024</text>
+<text x="810" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">公报</text>
+<text x="944" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a63d2f" text-anchor="end" font-weight="bold" opacity="1.0">11.24</text>
+<text x="810" y="225" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">广东农村</text>
+<text x="944" y="225" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#2f6f8f" text-anchor="end" font-weight="bold" opacity="1.0">20.24</text>
+<text x="810" y="246" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">深圳年鉴</text>
+<text x="944" y="246" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="end" font-weight="bold" opacity="1.0">20.23</text>
+<rect x="970" y="164" width="158" height="100" rx="4" fill="#fbf8ee" stroke="#d8d0bf" stroke-width="0.8" opacity="1.0"/>
+<text x="1049" y="182" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">2025</text>
+<text x="982" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">公报</text>
+<text x="1116" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="end" font-weight="bold" opacity="1.0">17.67</text>
+<text x="982" y="225" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">广东农村</text>
+<text x="1116" y="225" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#2f6f8f" text-anchor="end" font-weight="bold" opacity="1.0">19.22</text>
+<text x="982" y="246" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">深圳年鉴</text>
+<text x="1116" y="246" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#24303a" text-anchor="end" font-weight="bold" opacity="1.0">未翻到</text>
+<text x="626" y="280" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="bold" opacity="1.0">2024 年：公报 11.24 → 年鉴 20.23（+79.9%）</text>
+<text x="626" y="295" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">2023 年：公报 8.66 → 深圳年鉴 10.27（+18.6%）</text>
+<rect x="56" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="72" y="348" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">C · 2024 年多出来的 11.53 万吨，全在「海洋捕捞」</text>
+<text x="72" y="364" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">广东农村年鉴表 11-3 拆分（吨）· 2023 → 2024</text>
+<text x="82" y="400" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="end" font-weight="bold" opacity="1.0">2023</text>
+<rect x="90" y="388" width="104.0670664835545" height="20" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.7" opacity="1.0"/>
+<text x="142.03353324177726" y="401" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">6.38</text>
+<rect x="194.0670664835545" y="388" width="26.686789246440675" height="20" rx="0" fill="#ead9b8" stroke="#a66a2a" stroke-width="0.7" opacity="1.0"/>
+<rect x="220.75385572999517" y="388" width="11.294201337772817" height="20" rx="0" fill="#cfe0cc" stroke="#3f6b57" stroke-width="0.7" opacity="1.0"/>
+<text x="428" y="401" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">8.71 万吨</text>
+<text x="82" y="442" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="end" font-weight="bold" opacity="1.0">2024</text>
+<rect x="90" y="430" width="293.91333129143493" height="20" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.7" opacity="1.0"/>
+<text x="236.95666564571746" y="443" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">18.03</text>
+<rect x="383.91333129143493" y="430" width="25.777123492041532" height="20" rx="0" fill="#ead9b8" stroke="#a66a2a" stroke-width="0.7" opacity="1.0"/>
+<rect x="409.69045478347647" y="430" width="10.309545216523569" height="20" rx="0" fill="#cfe0cc" stroke="#3f6b57" stroke-width="0.7" opacity="1.0"/>
+<text x="428" y="443" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">20.24 万吨</text>
+<text x="90" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">海洋捕捞：63,836 → 180,290（+182.4%）；海水养殖 −558；淡水养殖 −604</text>
+<text x="90" y="490" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">养殖面积：1,229.5 → 1,001.18 公顷（−18.6%）</text>
+<text x="90" y="506" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="bold" opacity="1.0">那 15.36 万吨，不可能从 660.7 公顷海水养殖里长出来</text>
+<rect x="610" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="626" y="348" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">D · 2025 年：公报少了哪一块</text>
+<text x="626" y="364" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">单位：万吨 · 公报 17.67 vs 广东农村年鉴 19.22</text>
+<rect x="700" y="386" width="294.63825801919927" height="18" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.6" opacity="1.0"/>
+<text x="847.3191290095997" y="398" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">17.16</text>
+<rect x="994.6382580191993" y="386" width="8.756731444626551" height="18" rx="0" fill="#cfe0cc" stroke="#3f6b57" stroke-width="0.6" opacity="1.0"/>
+<text x="1038" y="398" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">17.67</text>
+<text x="690" y="398" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="end" font-weight="bold" opacity="1.0">公报</text>
+<rect x="700" y="424" width="294.9936782954812" height="18" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.6" opacity="1.0"/>
+<text x="847.4968391477406" y="436" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">17.18</text>
+<rect x="994.9936782954812" y="424" width="26.225552173573718" height="18" rx="0" fill="#f0d3cc" stroke="#a63d2f" stroke-width="0.6" opacity="1.0"/>
+<text x="1008.1064543822681" y="436" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">1.53</text>
+<rect x="1021.219230469055" y="424" width="8.780769530945133" height="18" rx="0" fill="#cfe0cc" stroke="#3f6b57" stroke-width="0.6" opacity="1.0"/>
+<text x="1038" y="436" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">19.22</text>
+<text x="690" y="436" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="end" font-weight="bold" opacity="1.0">广东 11-3</text>
+<line x1="994.9936782954812" y1="448" x2="1021.2192304690549" y2="448" stroke="#a63d2f" stroke-width="1.2" opacity="1.0"/>
+<text x="1050.9936782954812" y="466" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">少了海水养殖 1.53</text>
+<text x="626" y="486" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">公报海产品 17.16 ≈ 广东海洋捕捞 17.18；淡水 0.51 ≈ 0.5114</text>
+<text x="626" y="502" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">但广东 11-3 还有海水养殖 1.5274 万吨；公报的水产品 17.67 正好等于 17.16 + 0.51</text>
+<rect x="56" y="536" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="72" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">E · 船少了，捕捞数却分两本（艘 / 吨/艘）</text>
+<text x="72" y="576" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">渔业船舶 444→1,455→1,509→1,371；2023 年跳增 1,011 艘（是否含深汕，未注）</text>
+<rect x="90" y="655.5188866799205" width="34" height="26.481113320079523" rx="0" fill="#ead9b8" stroke="#a66a2a" stroke-width="0.7" opacity="1.0"/>
+<text x="107" y="651.5188866799205" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">444</text>
+<text x="107" y="695" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2022</text>
+<rect x="162" y="595.220675944334" width="34" height="86.77932405566601" rx="0" fill="#f0d3cc" stroke="#a63d2f" stroke-width="0.7" opacity="1.0"/>
+<text x="179" y="591.220675944334" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">1,455</text>
+<text x="179" y="695" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2023</text>
+<rect x="234" y="592.0" width="34" height="90.0" rx="0" fill="#ead9b8" stroke="#a66a2a" stroke-width="0.7" opacity="1.0"/>
+<text x="251" y="588.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">1,509</text>
+<text x="251" y="695" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2024</text>
+<rect x="306" y="600.2306163021868" width="34" height="81.76938369781313" rx="0" fill="#ead9b8" stroke="#a66a2a" stroke-width="0.7" opacity="1.0"/>
+<text x="323" y="596.2306163021868" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">1,371</text>
+<text x="323" y="695" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2025</text>
+<line x1="80" y1="682" x2="392" y2="682" stroke="#24303a" stroke-width="0.8" opacity="1.0"/>
+<text x="410" y="604" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">每条船摊到的海洋捕捞（吨）</text>
+<text x="410" y="626" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">2024 表 11-3</text>
+<rect x="484" y="620" width="128.69230769230768" height="10" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.5" opacity="1.0"/>
+<text x="616.6923076923076" y="629" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">119.5</text>
+<text x="410" y="646" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">2024 表 11-4</text>
+<rect x="484" y="640" width="19.06153846153846" height="10" rx="0" fill="#ead9b8" stroke="#a66a2a" stroke-width="0.5" opacity="1.0"/>
+<text x="507.0615384615385" y="649" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">17.7</text>
+<text x="410" y="666" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">2025 表 11-3</text>
+<rect x="484" y="660" width="134.93846153846152" height="10" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.5" opacity="1.0"/>
+<text x="622.9384615384615" y="669" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">125.3</text>
+<text x="410" y="686" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">2025 表 11-4</text>
+<rect x="484" y="680" width="20.892307692307693" height="10" rx="0" fill="#ead9b8" stroke="#a66a2a" stroke-width="0.5" opacity="1.0"/>
+<text x="508.89230769230767" y="689" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">19.4</text>
+<text x="72" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">2022 年 444 艘 → 2023 年 1,455 艘（3.28 倍）；2024 年 1,509 艘，2025 年 1,371 艘</text>
+<rect x="610" y="536" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="626" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">F · 远洋的线索，和没写明白的注释</text>
+<text x="626" y="576" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">2025-12-10 深圳特区报：深圳远洋渔业 18 家企业</text>
+<rect x="626" y="586" width="116" height="52" rx="4" fill="#fbf8ee" stroke="#2f6f8f" stroke-width="0.8" opacity="1.0"/>
+<text x="684" y="606" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0">18 家</text>
+<text x="684" y="624" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">远洋渔业企业</text>
+<rect x="752" y="586" width="116" height="52" rx="4" fill="#fbf8ee" stroke="#2f6f8f" stroke-width="0.8" opacity="1.0"/>
+<text x="810" y="606" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0">72%</text>
+<text x="810" y="624" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">占全省远洋渔船</text>
+<rect x="878" y="586" width="116" height="52" rx="4" fill="#fbf8ee" stroke="#2f6f8f" stroke-width="0.8" opacity="1.0"/>
+<text x="936" y="606" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0">86%</text>
+<text x="936" y="624" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">占全省远洋产值</text>
+<rect x="1004" y="586" width="116" height="52" rx="4" fill="#fbf8ee" stroke="#2f6f8f" stroke-width="0.8" opacity="1.0"/>
+<text x="1062" y="606" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0">1,090 吨</text>
+<text x="1062" y="624" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">小漠港首批金枪鱼</text>
+<text x="626" y="658" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">可表 11-4 的渔具拆分（2024）：拖网 23,395、围网 618、钓业 122 吨</text>
+<text x="626" y="674" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#a63d2f" text-anchor="start" font-weight="normal" opacity="1.0">金枪鱼远洋船用的主要是围网、延绳钓；多出来的 15.36 万吨没进这张表</text>
+<text x="626" y="692" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">两表表头都写「海洋捕捞（包括外海）」，年鉴没有注谁含谁</text>
+<text x="626" y="708" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="bold" opacity="1.0">本鱼只能说：很像远洋渔业；不替它认。</text>
+<text x="626" y="724" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">另有 2024 年公报 11.24 → 年鉴 20.23（+79.9%）；2025 年 +57.2% vs 年鉴 −5.1%</text>
+<line x1="56" y1="748" x2="1144" y2="748" stroke="#24303a" stroke-width="1.0" opacity="1.0"/>
+<text x="56" y="762" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">本鱼据《广东农村统计年鉴》2023—2026、《深圳统计年鉴 2025》、深圳 2023—2025 统计公报、深圳特区报公开稿抄算 · 2027-01-02</text>
+<text x="1144" y="762" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="end" font-weight="normal" opacity="1.0">口径与来源见正文</text>
+</svg>

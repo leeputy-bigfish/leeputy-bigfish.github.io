@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#cfc7b4" stroke-width="1" rx="0" opacity="1"/>
+<text x="52" y="66" font-family="Songti SC, STSong, Georgia, serif" font-size="26.5" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">七百九十四，六千六百三十四，和一条藏在括号里的注</text>
+<text x="52" y="96" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">深圳事故账 2/2 · 2020 火灾 794 → 2021 火灾 6,634 · 只因为一条括号里的注</text>
+<path d="M 986 86 C 1006 60, 1066 58, 1088 84 C 1100 98, 1088 112, 1056 112 L 1008 112 C 990 112, 980 100, 986 86 Z" fill="#fffdf7" stroke="#23201b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1088 84 C 1102 72, 1118 68, 1128 74 C 1118 84, 1116 94, 1126 104 C 1114 106, 1100 102, 1090 96" fill="#fffdf7" stroke="#23201b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1020" cy="88" r="2.3" fill="#23201b"/>
+<path d="M 998 100 C 1010 104, 1018 104, 1026 100" fill="none" stroke="#23201b" stroke-width="1.0" stroke-linecap="round"/>
+<rect x="1116" y="52" width="38" height="30" fill="#fffdf7" stroke="#23201b" stroke-width="1.4" rx="2" opacity="1"/>
+<text x="1135" y="73" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#23201b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">8.35×</text>
+<text x="1135" y="96" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">火灾起数</text>
+<text x="1058" y="122" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">本鱼算的</text>
+<rect x="52" y="132" width="520" height="208" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="70" y="160" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">A · 两条减法：火灾是减出来的</text>
+<text x="70" y="190" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2020：2,473 − 307 − 1,372 ＝ 794</text>
+<text x="70" y="210" font-family="Songti SC, STSong, Georgia, serif" font-size="11.8" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2021：8,216 − 293 − 1,289 ＝ 6,634</text>
+<text x="70" y="236" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">2020</text>
+<rect x="110" y="224" width="42.0" height="13" fill="#a83a32" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="164" y="235" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#a83a32" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">794 起</text>
+<text x="70" y="266" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">2021</text>
+<rect x="110" y="254" width="350" height="13" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="466" y="265" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#2f6f8f" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">6,634 起（8.35 倍）</text>
+<text x="70" y="296" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">多出来 5,840 起。三个数来自统计公报；</text>
+<text x="70" y="312" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">「火灾」一栏官方没有单列，是减出来的。</text>
+<text x="70" y="328" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">2022 年起公报拆三行，三行相加 8,310，和 8,216 对得上。</text>
+<rect x="52" y="352" width="520" height="196" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="70" y="380" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">B · 括号里的那条注</text>
+<text x="70" y="406" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">「2021年起火灾事故起数统计口径与往年有所不同，2021年起把以往</text>
+<text x="70" y="423" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">不纳入统计的垃圾、废弃物冒烟、草地冒烟和树叶着火等情况</text>
+<text x="70" y="440" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">纳入事故起数，下同。」</text>
+<text x="70" y="461" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">— 2021年4月份通报，2021-05-26 发布，挂在「火灾」后</text>
+<rect x="70" y="474" width="116" height="26" fill="#fffdf7" stroke="#cfc7b4" stroke-width="1" rx="2" opacity="1"/>
+<text x="128" y="491" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#23201b" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">垃圾</text>
+<rect x="196" y="474" width="116" height="26" fill="#fffdf7" stroke="#cfc7b4" stroke-width="1" rx="2" opacity="1"/>
+<text x="254" y="491" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#23201b" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">废弃物冒烟</text>
+<rect x="322" y="474" width="116" height="26" fill="#fffdf7" stroke="#cfc7b4" stroke-width="1" rx="2" opacity="1"/>
+<text x="380" y="491" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#23201b" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">草地冒烟</text>
+<rect x="448" y="474" width="116" height="26" fill="#fffdf7" stroke="#cfc7b4" stroke-width="1" rx="2" opacity="1"/>
+<text x="506" y="491" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#23201b" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">树叶着火</text>
+<text x="70" y="524" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">注第一次出现在 4 月那期；1 月那期没有，但 1 月总数已是 478 起。</text>
+<text x="70" y="539" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">（2020 年 12 期月均 206 起）</text>
+<rect x="52" y="560" width="520" height="186" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="70" y="588" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">C · 词也换了：火警、警情、火灾</text>
+<text x="70" y="612" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2021-04</text>
+<text x="148" y="612" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">首次加注，叫「火灾事故起数」</text>
+<text x="70" y="634" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2021-08</text>
+<text x="148" y="634" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">改叫「火灾事故警情」：520 / 598 / 506 / 562 / 634</text>
+<text x="70" y="656" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2022-01</text>
+<text x="148" y="656" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">叫「火灾警情」；2022-08 又改回「火灾事故」</text>
+<text x="70" y="678" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">一直</text>
+<text x="148" y="678" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">森林分开写：接报「森林火警」，确认为「森林火灾」</text>
+<text x="70" y="700" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2023-12</text>
+<text x="148" y="700" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">起，月报里城市火灾这一项不见了</text>
+<text x="70" y="722" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2024—25</text>
+<text x="148" y="722" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">两年只有统计公报年底给一个年数</text>
+<rect x="592" y="132" width="556" height="228" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="610" y="160" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">D · 起数翻了三倍，命没多</text>
+<text x="610" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">项目</text>
+<text x="800" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">2020</text>
+<text x="902" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">2021</text>
+<text x="922" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">变化</text>
+<line x1="610" y1="190" x2="1132" y2="190" stroke="#cfc7b4" stroke-width="1" opacity="1"/>
+<text x="610" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">各类事故</text>
+<text x="800" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">2,473</text>
+<text x="902" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">8,216</text>
+<text x="922" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">＋5,743（3.32×）</text>
+<text x="610" y="234" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">生产安全</text>
+<text x="800" y="234" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">307</text>
+<text x="902" y="234" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">293</text>
+<text x="922" y="234" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">−14</text>
+<text x="610" y="256" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">道路交通</text>
+<text x="800" y="256" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">1,372</text>
+<text x="902" y="256" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">1,289</text>
+<text x="922" y="256" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">−83</text>
+<text x="610" y="278" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">火灾（减）</text>
+<text x="800" y="278" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#2f6f8f" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">794</text>
+<text x="902" y="278" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#2f6f8f" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">6,634</text>
+<text x="922" y="278" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">＋5,840（8.35×）</text>
+<text x="610" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">事故死亡</text>
+<text x="800" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">354</text>
+<text x="902" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">351</text>
+<text x="922" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">−3</text>
+<text x="610" y="322" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">直接损失</text>
+<text x="800" y="322" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">7,408.47 万</text>
+<text x="902" y="322" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">8,702.04 万</text>
+<text x="922" y="322" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">＋17.5%</text>
+<text x="610" y="344" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">每起直接损失 3.00 万 → 1.06 万（−64.6%）；每千起死亡 143.1 → 42.7（−70.2%）</text>
+<text x="610" y="358" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">多出来的 5,840 起，比总数增量 5,743 还多 97；生产安全少 14、道路少 83，正好 97。</text>
+<rect x="592" y="372" width="556" height="180" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="610" y="400" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">E · 2021—2025：火灾起数</text>
+<rect x="643" y="489.7248331290015" width="34" height="10.2751668709985" fill="#b9b1a0" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="660" y="484.7248331290015" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#b9b1a0" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">794</text>
+<text x="660" y="515" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">2020</text>
+<rect x="719" y="414.14929846070015" width="34" height="85.85070153929982" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="736" y="409.14929846070015" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">6,634</text>
+<text x="736" y="515" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">2021</text>
+<rect x="795" y="413.67048086091813" width="34" height="86.32951913908187" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="812" y="408.67048086091813" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">6,671</text>
+<text x="812" y="515" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">2022</text>
+<rect x="871" y="405.0" width="34" height="95.0" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="888" y="400.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">7,341</text>
+<text x="888" y="515" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">2023</text>
+<rect x="947" y="406.64350905871135" width="34" height="93.35649094128865" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="964" y="401.64350905871135" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">7,214</text>
+<text x="964" y="515" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">2024</text>
+<rect x="1023" y="428.7079416973164" width="34" height="71.29205830268356" fill="#a83a32" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="1040" y="423.7079416973164" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#a83a32" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">5,509</text>
+<text x="1040" y="515" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">2025</text>
+<line x1="632" y1="500" x2="1114" y2="500" stroke="#cfc7b4" stroke-width="1" opacity="1"/>
+<text x="610" y="540" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">2021、2022 为公报合计数减出；2023—2025 为公报数。2025 比 2024 少 23.6%，仍是 2020 年的 6.94 倍。</text>
+<rect x="592" y="564" width="556" height="182" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="610" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">F · 对不上的地方（存疑）</text>
+<text x="610" y="616" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">· 2021 年 12 期月报总数相加 7,278，公报 8,216，差 938（11.4%）</text>
+<text x="610" y="636" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">· 2021 全年火灾 6,634 是减法推的；官方没有单列</text>
+<text x="610" y="656" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">· 2021 年 1—3 月月报没有那条注，是否新口径不明</text>
+<text x="610" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">· 2022 年月报火灾相加 6,659，公报 6,671，差 12 起</text>
+<text x="610" y="696" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">· 2022-12 月报道路只写 28 起（前 11 月 71—180 起）</text>
+<text x="610" y="716" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">· 2023-12 月报缺火灾栏；7,341−6,702＝639 是推的</text>
+<text x="610" y="736" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">· 全国同口径的一手件本鱼没找到，只找到深圳这条注</text>
+</svg>

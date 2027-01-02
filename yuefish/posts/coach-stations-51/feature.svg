@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#cfc7b4" stroke-width="1" rx="0" opacity="1"/>
+<text x="52" y="66" font-family="Songti SC, STSong, Georgia, serif" font-size="28.5" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="1" opacity="1">五十一家汽车站，十个名字，和一句说好十一月回来</text>
+<text x="52" y="96" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">深圳汽车客运站 2014—2026 · 2014-05-30：47 个名字 / 12,567 班/日 · 2026-12-17：10 个站（2 个改造中）+ 10 个招呼站</text>
+<line x1="938" y1="128" x2="1148" y2="128" stroke="#7c7364" stroke-width="1.4" opacity="1"/>
+<line x1="962" y1="128" x2="962" y2="60" stroke="#23201b" stroke-width="1.5" opacity="1"/>
+<rect x="931" y="44" width="62" height="34" fill="#fffdf7" stroke="#23201b" stroke-width="1.5" rx="2" opacity="1"/>
+<text x="962" y="60" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#23201b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">51→10</text>
+<text x="962" y="72" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">巴士站</text>
+<rect x="1008" y="64" width="126" height="52" fill="#fffdf7" stroke="#23201b" stroke-width="1.6" rx="6" opacity="1"/>
+<rect x="1016" y="72" width="44" height="20" fill="#f6f2e6" stroke="#23201b" stroke-width="1.0" rx="1" opacity="1"/>
+<rect x="1068" y="72" width="44" height="20" fill="#f6f2e6" stroke="#23201b" stroke-width="1.0" rx="1" opacity="1"/>
+<rect x="1022" y="58" width="62" height="12" fill="#f6f2e6" stroke="#23201b" stroke-width="1.2" rx="2" opacity="1"/>
+<text x="1053" y="67.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#23201b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">51 → 10</text>
+<text x="1128" y="67" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">长途</text>
+<circle cx="1028" cy="119" r="8" fill="#fffdf7" stroke="#23201b" stroke-width="1.5" opacity="1"/>
+<circle cx="1028" cy="119" r="2.5" fill="#23201b" stroke="#23201b" stroke-width="0.5" opacity="1"/>
+<circle cx="1112" cy="119" r="8" fill="#fffdf7" stroke="#23201b" stroke-width="1.5" opacity="1"/>
+<circle cx="1112" cy="119" r="2.5" fill="#23201b" stroke="#23201b" stroke-width="0.5" opacity="1"/>
+<line x1="1000" y1="128" x2="1142" y2="128" stroke="#23201b" stroke-width="1.2" opacity="1"/>
+<text x="1108" y="104" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">本鱼</text>
+<rect x="52" y="122" width="520" height="218" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="70" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">A · 2014-05-30：47 个名字，一天 12,567 班</text>
+<text x="70" y="202" font-family="Songti SC, STSong, Georgia, serif" font-size="38" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">47</text>
+<text x="70" y="222" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">个站名</text>
+<text x="170" y="202" font-family="Songti SC, STSong, Georgia, serif" font-size="31" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">12,567</text>
+<text x="170" y="222" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">班/日（47 站合计）</text>
+<text x="360" y="202" font-family="Songti SC, STSong, Georgia, serif" font-size="31" fill="#c99a2e" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">637</text>
+<text x="360" y="222" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">个发车位 · 19.7 班/位</text>
+<text x="70" y="254" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">一级</text>
+<rect x="128" y="246" width="57.6" height="11" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="193.6" y="254.5" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">8</text>
+<text x="70" y="273" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">二级</text>
+<rect x="128" y="265" width="57.6" height="11" fill="#6d8f6a" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="193.6" y="273.5" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">8</text>
+<text x="70" y="292" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">三级</text>
+<rect x="128" y="284" width="187.20000000000002" height="11" fill="#c99a2e" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="323.20000000000005" y="292.5" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">26</text>
+<text x="70" y="311" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">四级</text>
+<rect x="128" y="303" width="28.8" height="11" fill="#7c7364" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="164.8" y="311.5" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">4</text>
+<text x="70" y="330" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">简易</text>
+<rect x="128" y="322" width="7.2" height="11" fill="#a83a32" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="143.2" y="330.5" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">1</text>
+<text x="350" y="262" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">47 行 × 级别分布</text>
+<text x="350" y="280" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">前 10 名占 7,176 班（57.1%）</text>
+<text x="350" y="298" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">前 5 名占 4,178 班（33.2%）</text>
+<text x="350" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#a83a32" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">最大日发班次列数值异常，未用</text>
+<rect x="52" y="352" width="520" height="196" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="70" y="380" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">B · 2026-12-17：10 个客运站 + 10 个招呼站</text>
+<text x="70" y="402" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">福田</text>
+<text x="102" y="402" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">福田（一级A·改造中）</text>
+<text x="70" y="420" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">罗湖</text>
+<text x="102" y="420" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">罗湖（一级B）</text>
+<text x="70" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">宝安</text>
+<text x="102" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#6d8f6a" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">宝安（一级B）</text>
+<text x="70" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">宝安</text>
+<text x="102" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">沙井中心（二级A）</text>
+<text x="70" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">龙岗</text>
+<text x="102" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">龙岗长途（二级A）</text>
+<text x="320" y="402" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">罗湖</text>
+<text x="352" y="402" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">深圳汽车站（二级B）</text>
+<text x="320" y="420" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">宝安</text>
+<text x="352" y="420" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">深圳机场（三级）</text>
+<text x="320" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">龙华</text>
+<text x="352" y="438" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">深圳北（三级）</text>
+<text x="320" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">坪山</text>
+<text x="352" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">坑梓（三级）</text>
+<text x="320" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">福田</text>
+<text x="352" y="474" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">皇岗（便捷·改造中）</text>
+<text x="70" y="506" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">10 个招呼站：福田1 · 罗湖2 · 宝安2 · 龙岗3 · 光明1 · 深汕1</text>
+<text x="70" y="526" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">南山 / 盐田 / 大鹏：0 站 + 0 招呼站（2014 年三区都有站）</text>
+<text x="70" y="542" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">红=降级或改造 · 绿=升级</text>
+<rect x="52" y="560" width="520" height="186" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="70" y="588" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">C · 47 个名字，10 个还在</text>
+<rect x="70.0" y="602" width="14" height="14" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.8" rx="0" opacity="1"/>
+<rect x="88.5" y="602" width="14" height="14" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.8" rx="0" opacity="1"/>
+<rect x="107.0" y="602" width="14" height="14" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.8" rx="0" opacity="1"/>
+<rect x="125.5" y="602" width="14" height="14" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.8" rx="0" opacity="1"/>
+<rect x="144.0" y="602" width="14" height="14" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.8" rx="0" opacity="1"/>
+<rect x="162.5" y="602" width="14" height="14" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.8" rx="0" opacity="1"/>
+<rect x="181.0" y="602" width="14" height="14" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.8" rx="0" opacity="1"/>
+<rect x="199.5" y="602" width="14" height="14" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.8" rx="0" opacity="1"/>
+<rect x="218.0" y="602" width="14" height="14" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.8" rx="0" opacity="1"/>
+<rect x="236.5" y="602" width="14" height="14" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0.8" rx="0" opacity="1"/>
+<rect x="255.0" y="602" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="273.5" y="602" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="292.0" y="602" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="310.5" y="602" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="329.0" y="602" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="347.5" y="602" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="366.0" y="602" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="384.5" y="602" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="403.0" y="602" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="421.5" y="602" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="440.0" y="602" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="458.5" y="602" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="477.0" y="602" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="495.5" y="602" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="70.0" y="622" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="88.5" y="622" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="107.0" y="622" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="125.5" y="622" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="144.0" y="622" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="162.5" y="622" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="181.0" y="622" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="199.5" y="622" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="218.0" y="622" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="236.5" y="622" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="255.0" y="622" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="273.5" y="622" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="292.0" y="622" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="310.5" y="622" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="329.0" y="622" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="347.5" y="622" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="366.0" y="622" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="384.5" y="622" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="403.0" y="622" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="421.5" y="622" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="440.0" y="622" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="458.5" y="622" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="477.0" y="622" width="14" height="14" fill="#f6f2e6" stroke="#a83a32" stroke-width="0.9" rx="0" opacity="1"/>
+<text x="70" y="650" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">10 个还在：2014 年 4,984 班（39.7%）</text>
+<text x="70" y="670" font-family="Songti SC, STSong, Georgia, serif" font-size="11.2" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">37 个消失：2014 年 7,583 班（60.3%）</text>
+<rect x="70" y="686" width="470" height="14" fill="#e5dcc8" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="70" y="686" width="186.40200000000002" height="14" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="256.40200000000004" y="686" width="283.598" height="14" fill="#a83a32" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="70" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">39.7%（10 个在表里）</text>
+<text x="540" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#a83a32" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">60.3%（37 个消失）</text>
+<text x="70" y="738" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">51 → 10：少 41 家（−80.4%） · 47 → 10：少 37 家（−78.7%）</text>
+<rect x="592" y="122" width="556" height="238" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="610" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">D · 同一批站，站级对不上（2014 → 2026）</text>
+<text x="610" y="174" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7c7364" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">站</text>
+<text x="770" y="174" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7c7364" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2014（级 / 班）</text>
+<text x="920" y="174" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7c7364" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2026-12-17</text>
+<text x="610" y="194" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">罗湖</text>
+<text x="770" y="194" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">一级 1,226</text>
+<text x="920" y="194" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">一级B</text>
+<text x="610" y="210" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">福田</text>
+<text x="770" y="210" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">一级 739</text>
+<text x="920" y="210" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">一级A（改造）</text>
+<text x="610" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">深圳汽车站</text>
+<text x="770" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">一级 650</text>
+<text x="920" y="226" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">二级B</text>
+<text x="610" y="242" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">龙岗长途</text>
+<text x="770" y="242" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">一级 581</text>
+<text x="920" y="242" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">二级A</text>
+<text x="610" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">宝安</text>
+<text x="770" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">二级 650</text>
+<text x="920" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#6d8f6a" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">一级B</text>
+<text x="610" y="274" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">沙井中心</text>
+<text x="770" y="274" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">二级 750</text>
+<text x="920" y="274" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">二级A</text>
+<text x="610" y="290" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">机场</text>
+<text x="770" y="290" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">二级 175</text>
+<text x="920" y="290" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">三级</text>
+<text x="610" y="306" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">深圳北</text>
+<text x="770" y="306" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">三级 58</text>
+<text x="920" y="306" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">三级</text>
+<text x="610" y="322" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">坑梓</text>
+<text x="770" y="322" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">三级 55</text>
+<text x="920" y="322" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">三级</text>
+<text x="610" y="338" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">皇岗</text>
+<text x="770" y="338" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">简易 100</text>
+<text x="920" y="338" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">便捷（改造）</text>
+<text x="610" y="356" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">红=降级 · 绿=升级 · 皇岗「简易」改叫「便捷站」</text>
+<rect x="592" y="372" width="556" height="180" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="610" y="400" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">E · 站没了以后：西乡老客运站 → 汇景研发大厦</text>
+<rect x="612" y="448" width="96" height="66" fill="#f6f2e6" stroke="#23201b" stroke-width="1.3" rx="0" opacity="1"/>
+<path d="M 602 448 L 660 426 L 718 448" fill="#fffdf7" stroke="#23201b" stroke-width="1.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="624" y="460" width="28" height="20" fill="#fffdf7" stroke="#23201b" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="660" y="460" width="28" height="20" fill="#fffdf7" stroke="#23201b" stroke-width="0.9" rx="0" opacity="1"/>
+<rect x="642" y="488" width="24" height="26" fill="#fffdf7" stroke="#23201b" stroke-width="0.9" rx="0" opacity="1"/>
+<text x="660" y="422" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">旧站</text>
+<text x="660" y="532" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">西乡老客运站</text>
+<line x1="730" y1="480" x2="768" y2="480" stroke="#7c7364" stroke-width="1.2" opacity="1"/>
+<path d="M 760 474 L 768 480 L 760 486" fill="none" stroke="#7c7364" stroke-width="1.2" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="790" y="422" width="58" height="98" fill="#fffdf7" stroke="#23201b" stroke-width="1.4" rx="0" opacity="1"/>
+<line x1="796" y1="436" x2="842" y2="436" stroke="#d8d0bd" stroke-width="0.8" opacity="1"/>
+<line x1="796" y1="450" x2="842" y2="450" stroke="#d8d0bd" stroke-width="0.8" opacity="1"/>
+<line x1="796" y1="464" x2="842" y2="464" stroke="#d8d0bd" stroke-width="0.8" opacity="1"/>
+<line x1="796" y1="478" x2="842" y2="478" stroke="#d8d0bd" stroke-width="0.8" opacity="1"/>
+<line x1="796" y1="492" x2="842" y2="492" stroke="#d8d0bd" stroke-width="0.8" opacity="1"/>
+<line x1="796" y1="506" x2="842" y2="506" stroke="#d8d0bd" stroke-width="0.8" opacity="1"/>
+<line x1="804" y1="428" x2="804" y2="514" stroke="#d8d0bd" stroke-width="0.6" opacity="1"/>
+<line x1="818" y1="428" x2="818" y2="514" stroke="#d8d0bd" stroke-width="0.6" opacity="1"/>
+<line x1="832" y1="428" x2="832" y2="514" stroke="#d8d0bd" stroke-width="0.6" opacity="1"/>
+<rect x="782" y="504" width="76" height="16" fill="#f6f2e6" stroke="#23201b" stroke-width="1.1" rx="0" opacity="1"/>
+<text x="819" y="516" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">5F 裙房</text>
+<text x="819" y="414" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#23201b" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">30F 塔楼</text>
+<text x="819" y="538" font-family="Songti SC, STSong, Georgia, serif" font-size="9.3" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">汇景研发大厦</text>
+<text x="895" y="430" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">用地 8,195.74 ㎡</text>
+<text x="895" y="450" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">总建筑 71,748.42 ㎡</text>
+<text x="895" y="484" font-family="Songti SC, STSong, Georgia, serif" font-size="23" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">8.75 倍</text>
+<text x="1000" y="484" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">（总建筑 ÷ 用地）</text>
+<text x="895" y="510" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">研发 47,076 ㎡ · 商业 2,000 ㎡</text>
+<text x="895" y="530" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">车位 340 个 · 近 3 年攻坚</text>
+<rect x="592" y="564" width="556" height="182" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="610" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">F · 公路客运量（2020—2024）</text>
+<rect x="624" y="647.916120576671" width="44" height="72.08387942332897" fill="#e5dcc8" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="624" y="693.2372214941022" width="44" height="26.76277850589777" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="624" y="647.916120576671" width="44" height="72.08387942332897" fill="none" stroke="#23201b" stroke-width="0.6" rx="0" opacity="1"/>
+<text x="646" y="641.916120576671" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#23201b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">37.1%</text>
+<text x="646" y="734" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">2020</text>
+<rect x="700" y="649.8925294888597" width="44" height="70.10747051114024" fill="#e5dcc8" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="700" y="696.7182175622543" width="44" height="23.28178243774574" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="700" y="649.8925294888597" width="44" height="70.10747051114024" fill="none" stroke="#23201b" stroke-width="0.6" rx="0" opacity="1"/>
+<text x="722" y="643.8925294888597" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#23201b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">33.2%</text>
+<text x="722" y="734" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">2021</text>
+<rect x="776" y="665.048492791612" width="44" height="54.951507208387945" fill="#e5dcc8" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="776" y="696.8073394495412" width="44" height="23.192660550458715" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="776" y="665.048492791612" width="44" height="54.951507208387945" fill="none" stroke="#23201b" stroke-width="0.6" rx="0" opacity="1"/>
+<text x="798" y="659.048492791612" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#23201b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">42.2%</text>
+<text x="798" y="734" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">2022</text>
+<rect x="852" y="611.8007863695937" width="44" height="108.19921363040629" fill="#e5dcc8" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="852" y="692.4875491480996" width="44" height="27.512450851900393" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="852" y="611.8007863695937" width="44" height="108.19921363040629" fill="none" stroke="#23201b" stroke-width="0.6" rx="0" opacity="1"/>
+<text x="874" y="605.8007863695937" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#a83a32" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">25.4%</text>
+<text x="874" y="734" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">2023</text>
+<rect x="928" y="600.0" width="44" height="120.0" fill="#e5dcc8" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="928" y="691.1507208387942" width="44" height="28.849279161205768" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="928" y="600.0" width="44" height="120.0" fill="none" stroke="#23201b" stroke-width="0.6" rx="0" opacity="1"/>
+<text x="950" y="594.0" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#a83a32" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">24.0%</text>
+<text x="950" y="734" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">2024</text>
+<line x1="610" y1="720" x2="980" y2="720" stroke="#23201b" stroke-width="1.0" opacity="1"/>
+<text x="610" y="604" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">万人</text>
+<rect x="906" y="580" width="10" height="10" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="920" y="589" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">公路</text>
+<text x="1000" y="620" font-family="Songti SC, STSong, Georgia, serif" font-size="24" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">24.04%</text>
+<text x="1000" y="638" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">2024 公路占全市</text>
+<text x="1000" y="660" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">5,503 / 22,890 万人</text>
+<text x="1000" y="682" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">铁路 46.64%</text>
+<text x="1000" y="700" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">民航 27.48%</text>
+<text x="1000" y="718" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">水运 1.83%</text>
+<text x="1000" y="738" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">2023 起口径调整</text>
+<text x="52" y="764" font-family="Songti SC, STSong, Georgia, serif" font-size="9.1" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">存疑：2014 峰值 51 vs 表 47（差 4）；龙岗总站 2025 还说「唯一一级」，2026 表里没了；福田 2025-11 未归。</text>
+</svg>

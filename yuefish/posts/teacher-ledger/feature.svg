@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="56" font-family="Songti SC, STSong, Georgia, serif" font-size="18.5" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">二十八万二千九百，二十八万二千九百，和一句少了一千</text>
+<text x="56" y="82" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">深圳 2020—2025 在校生与教职工 · 2025 年在校生 +8.73 万，教职工写 28.29 万又说 −0.1 万</text>
+<text x="1144" y="82" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="end" font-weight="normal" opacity="1.0">本鱼抄的 · 2027-01-02</text>
+<line x1="56" y1="100" x2="1144" y2="100" stroke="#24303a" stroke-width="1.0" opacity="1.0"/>
+<path d="M 1008 57 Q 1010 40 1034 40 Q 1058 40 1064 57 Q 1066 66 1046 66 L 1026 66 Q 1009 66 1008 57 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<path d="M 1064 54 L 1078 45 L 1076 64 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<circle cx="1024" cy="54" r="1.6" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0"/>
+<path d="M 1034 40 Q 1030 30 1025 28 M 1036 40 L 1036 28 M 1038 40 Q 1042 30 1047 28" fill="none" stroke="#3f6b57" stroke-width="1.2"/>
+<rect x="700" y="36" width="290" height="52" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1" opacity="1.0"/>
+<text x="845" y="54" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">28.29 万 = 28.29 万</text>
+<text x="845" y="73" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">又写「减少 0.1 万」· 2025 年 10.16 个学生/教职工</text>
+<rect x="56" y="112" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="72" y="136" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">A · 一个教职工背多少学生（在校生 ÷ 教职工）</text>
+<text x="72" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">六本总账 · 2020—2025 · 按教育局《基本情况》总数相除</text>
+<line x1="76" y1="296" x2="570" y2="296" stroke="#24303a" stroke-width="0.8" opacity="1.0"/>
+<line x1="76" y1="190" x2="76" y2="296" stroke="#24303a" stroke-width="0.8" opacity="1.0"/>
+<line x1="76" y1="273.6842105263157" x2="570" y2="273.6842105263157" stroke="#d8d0bf" stroke-width="0.6" opacity="1.0" stroke-dasharray="3 3"/>
+<text x="70" y="275.8842105263157" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="end" font-weight="normal" opacity="1.0">9.8</text>
+<line x1="76" y1="251.3684210526316" x2="570" y2="251.3684210526316" stroke="#d8d0bf" stroke-width="0.6" opacity="1.0" stroke-dasharray="3 3"/>
+<text x="70" y="253.56842105263158" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="end" font-weight="normal" opacity="1.0">10.0</text>
+<line x1="76" y1="229.05263157894748" x2="570" y2="229.05263157894748" stroke="#d8d0bf" stroke-width="0.6" opacity="1.0" stroke-dasharray="3 3"/>
+<text x="70" y="231.25263157894747" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="end" font-weight="normal" opacity="1.0">10.2</text>
+<line x1="76" y1="206.73684210526318" x2="570" y2="206.73684210526318" stroke="#d8d0bf" stroke-width="0.6" opacity="1.0" stroke-dasharray="3 3"/>
+<text x="70" y="208.93684210526317" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="end" font-weight="normal" opacity="1.0">10.4</text>
+<line x1="110" y1="206.73684210526318" x2="196" y2="232.40000000000003" stroke="#2f6f8f" stroke-width="1.4" opacity="0.8"/>
+<line x1="196" y1="232.40000000000003" x2="282" y2="240.21052631578954" stroke="#2f6f8f" stroke-width="1.4" opacity="0.8"/>
+<line x1="282" y1="240.21052631578954" x2="368" y2="248.02105263157904" stroke="#2f6f8f" stroke-width="1.4" opacity="0.8"/>
+<line x1="368" y1="248.02105263157904" x2="454" y2="268.1052631578948" stroke="#2f6f8f" stroke-width="1.4" opacity="0.8"/>
+<line x1="454" y1="268.1052631578948" x2="530" y2="233.51578947368424" stroke="#2f6f8f" stroke-width="1.4" opacity="0.8"/>
+<circle cx="110" cy="206.73684210526318" r="3.2" fill="#2f6f8f" stroke="#f6f2e6" stroke-width="0.8"/>
+<text x="110" y="199.73684210526318" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">10.40</text>
+<text x="110" y="307" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2020</text>
+<circle cx="196" cy="232.40000000000003" r="3.2" fill="#2f6f8f" stroke="#f6f2e6" stroke-width="0.8"/>
+<text x="196" y="225.40000000000003" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">10.17</text>
+<text x="196" y="307" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2021</text>
+<circle cx="282" cy="240.21052631578954" r="3.2" fill="#2f6f8f" stroke="#f6f2e6" stroke-width="0.8"/>
+<text x="282" y="233.21052631578954" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">10.10</text>
+<text x="282" y="307" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2022</text>
+<circle cx="368" cy="248.02105263157904" r="3.2" fill="#2f6f8f" stroke="#f6f2e6" stroke-width="0.8"/>
+<text x="368" y="241.02105263157904" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">10.03</text>
+<text x="368" y="307" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2023</text>
+<circle cx="454" cy="268.1052631578948" r="3.2" fill="#2f6f8f" stroke="#f6f2e6" stroke-width="0.8"/>
+<text x="454" y="261.1052631578948" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">9.85</text>
+<text x="454" y="307" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2024</text>
+<circle cx="530" cy="233.51578947368424" r="3.2" fill="#a66a2a" stroke="#f6f2e6" stroke-width="0.8"/>
+<text x="530" y="226.51578947368424" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">10.16</text>
+<text x="530" y="307" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2025</text>
+<text x="72" y="168" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">2020→2024：学生 +36.52 万（+15.08%），教职工 +5.01 万（+21.52%）</text>
+<text x="72" y="180" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#a63d2f" text-anchor="start" font-weight="normal" opacity="1.0">比值 10.40 → 9.85；2025 年回到 10 以上；若按自报 28.19 万取 10.20</text>
+<rect x="610" y="112" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="626" y="136" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">B · 2025 年净增 8.73 万，谁在加、谁在减（万人）</text>
+<text x="626" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">统计公报 2024→2025；蓝/棕＝增，红＝减；条长按绝对值</text>
+<text x="738" y="177.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="end" font-weight="normal" opacity="1.0">普通中学</text>
+<rect x="760" y="166" width="249.20000000000002" height="16" rx="0" fill="#ead9b8" stroke="#a66a2a" stroke-width="0.7" opacity="1.0"/>
+<text x="1014.2" y="177.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">+6.23</text>
+<text x="738" y="198.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="end" font-weight="normal" opacity="1.0">成人高校</text>
+<rect x="760" y="187" width="123.6" height="16" rx="0" fill="#ead9b8" stroke="#a66a2a" stroke-width="0.7" opacity="1.0"/>
+<text x="888.6" y="198.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">+3.09</text>
+<text x="738" y="219.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="end" font-weight="normal" opacity="1.0">普通高校</text>
+<rect x="760" y="208" width="78.8" height="16" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.7" opacity="1.0"/>
+<text x="843.8" y="219.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">+1.97</text>
+<text x="738" y="240.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="end" font-weight="normal" opacity="1.0">小学</text>
+<rect x="760" y="229" width="10.8" height="16" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.7" opacity="1.0"/>
+<text x="775.8" y="240.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">+0.27</text>
+<text x="738" y="261.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="end" font-weight="normal" opacity="1.0">幼儿园</text>
+<rect x="760" y="250" width="110.8" height="16" rx="0" fill="#f0d3cc" stroke="#a63d2f" stroke-width="0.7" opacity="1.0"/>
+<text x="875.8" y="261.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="start" font-weight="bold" opacity="1.0">−2.77</text>
+<text x="738" y="282.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="end" font-weight="normal" opacity="1.0">中职含技工</text>
+<rect x="760" y="271" width="1.6" height="16" rx="0" fill="#f0d3cc" stroke="#a63d2f" stroke-width="0.7" opacity="1.0"/>
+<text x="766.6" y="282.5" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="start" font-weight="bold" opacity="1.0">−0.04</text>
+<text x="626" y="304" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">最大两块：普通中学 +6.23、成人高校 +3.09（+97.78%）；幼儿园 −2.77 往回拽</text>
+<rect x="56" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="72" y="348" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">C · 五年新增专任教师（2020→2024，人）</text>
+<text x="72" y="364" font-family="Songti SC, STSong, Georgia, serif" font-size="6.6" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">《深圳统计年鉴 2025》表 16-3；五级合计 +33,051（+21.50%）</text>
+<text x="190" y="394" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="end" font-weight="normal" opacity="1.0">普通中学</text>
+<rect x="202" y="382" width="260.0" height="17" rx="0" fill="#ead9b8" stroke="#a66a2a" stroke-width="0.7" opacity="1.0"/>
+<text x="468.0" y="394" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">+17,891</text>
+<text x="578" y="394" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="end" font-weight="normal" opacity="1.0">2024: 59,445</text>
+<text x="190" y="419" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="end" font-weight="normal" opacity="1.0">小学</text>
+<rect x="202" y="407" width="154.91587949248225" height="17" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.7" opacity="1.0"/>
+<text x="362.91587949248225" y="419" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">+10,660</text>
+<text x="578" y="419" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="end" font-weight="normal" opacity="1.0">2024: 71,560</text>
+<text x="190" y="444" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="end" font-weight="normal" opacity="1.0">普通高校</text>
+<rect x="202" y="432" width="34.25297635682746" height="17" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.7" opacity="1.0"/>
+<text x="242.25297635682745" y="444" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">+2,357</text>
+<text x="578" y="444" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="end" font-weight="normal" opacity="1.0">2024: 10,404</text>
+<text x="190" y="469" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="end" font-weight="normal" opacity="1.0">幼儿园</text>
+<rect x="202" y="457" width="27.65524565423956" height="17" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.7" opacity="1.0"/>
+<text x="235.65524565423956" y="469" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">+1,903</text>
+<text x="578" y="469" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="end" font-weight="normal" opacity="1.0">2024: 42,251</text>
+<text x="190" y="494" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="end" font-weight="normal" opacity="1.0">中等职业</text>
+<rect x="202" y="482" width="3.4877871555530717" height="17" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.7" opacity="1.0"/>
+<text x="211.48778715555306" y="494" font-family="Songti SC, STSong, Georgia, serif" font-size="6.8" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">+240</text>
+<text x="578" y="494" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#716b5f" text-anchor="end" font-weight="normal" opacity="1.0">2024: 3,128</text>
+<text x="72" y="516" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#a63d2f" text-anchor="start" font-weight="normal" opacity="1.0">幼儿园 2022 年见顶 43,597 → 2024 年 42,251（−1,346，−3.09%）</text>
+<rect x="610" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="626" y="348" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">D · 2024 年生师比：深圳 vs 全国（学生 ÷ 专任教师）</text>
+<text x="626" y="364" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">全国数来自教育部《2024年全国教育事业发展统计公报》；普通中学未拆初中/高中</text>
+<text x="700" y="392" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="end" font-weight="normal" opacity="1.0">幼儿园</text>
+<rect x="708" y="380" width="170.83333333333334" height="10" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.7" opacity="1.0"/>
+<text x="882.8333333333334" y="389.5" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">深 12.30</text>
+<rect x="708" y="392" width="175.83333333333334" height="6" rx="0" fill="#e3dccb" stroke="#716b5f" stroke-width="0.5" opacity="1.0"/>
+<text x="887.8333333333334" y="398.5" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">全国 12.66</text>
+<text x="700" y="425" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="end" font-weight="normal" opacity="1.0">小学</text>
+<rect x="708" y="413" width="240.69444444444443" height="10" rx="0" fill="#f0d3cc" stroke="#a63d2f" stroke-width="0.7" opacity="1.0"/>
+<text x="952.6944444444445" y="422.5" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">深 17.33</text>
+<rect x="708" y="425" width="223.05555555555554" height="6" rx="0" fill="#e3dccb" stroke="#716b5f" stroke-width="0.5" opacity="1.0"/>
+<text x="935.0555555555555" y="431.5" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">全国 16.06</text>
+<text x="700" y="458" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="end" font-weight="normal" opacity="1.0">普通中学</text>
+<rect x="708" y="446" width="170.97222222222223" height="10" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.7" opacity="1.0"/>
+<text x="882.9722222222222" y="455.5" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">深 12.31</text>
+<rect x="708" y="458" width="180.2777777777778" height="6" rx="0" fill="#e3dccb" stroke="#716b5f" stroke-width="0.5" opacity="1.0"/>
+<text x="892.2777777777778" y="464.5" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">全国初中 12.98</text>
+<text x="700" y="491" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="end" font-weight="normal" opacity="1.0">中等职业</text>
+<rect x="708" y="479" width="205.55555555555557" height="10" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.7" opacity="1.0"/>
+<text x="917.5555555555555" y="488.5" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">深 14.80</text>
+<rect x="708" y="491" width="234.0277777777778" height="6" rx="0" fill="#e3dccb" stroke="#716b5f" stroke-width="0.5" opacity="1.0"/>
+<text x="946.0277777777778" y="497.5" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">全国 16.85</text>
+<text x="626" y="509" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#a63d2f" text-anchor="start" font-weight="bold" opacity="1.0">小学：深圳每 100 名学生 5.77 个专任教师，全国 6.23 个，少 0.46 个</text>
+<text x="626" y="521" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">普通中学比全国初中（12.98）和普高（12.70）都低；中职、高校口径见存疑</text>
+<rect x="56" y="536" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="72" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">E · 幼儿园这条线：在园幼儿（万人）与园所数</text>
+<text x="72" y="576" font-family="Songti SC, STSong, Georgia, serif" font-size="6.5" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">2021 年 59.76 万见顶 → 2025 年 49.20 万，−10.56 万（−17.67%）；下排为园所数</text>
+<line x1="76" y1="696" x2="560" y2="696" stroke="#24303a" stroke-width="0.8" opacity="1.0"/>
+<rect x="84" y="638.616" width="32" height="57.384000000000015" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.7" opacity="1.0"/>
+<text x="100" y="634.616" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">55.97</text>
+<text x="100" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2020</text>
+<text x="100" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">1881</text>
+<rect x="166" y="611.328" width="32" height="84.67200000000003" rx="0" fill="#ead9b8" stroke="#a66a2a" stroke-width="0.7" opacity="1.0"/>
+<text x="182" y="607.328" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">59.76</text>
+<text x="182" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2021</text>
+<text x="182" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">1896</text>
+<rect x="248" y="615.576" width="32" height="80.42399999999998" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.7" opacity="1.0"/>
+<text x="264" y="611.576" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">59.17</text>
+<text x="264" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2022</text>
+<text x="264" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">1935</text>
+<rect x="330" y="641.928" width="32" height="54.072" rx="0" fill="#bcd6e4" stroke="#2f6f8f" stroke-width="0.7" opacity="1.0"/>
+<text x="346" y="637.928" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">55.51</text>
+<text x="346" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2023</text>
+<text x="346" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">1973</text>
+<rect x="412" y="667.416" width="32" height="28.583999999999946" rx="0" fill="#f0d3cc" stroke="#a63d2f" stroke-width="0.7" opacity="1.0"/>
+<text x="428" y="663.416" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">51.97</text>
+<text x="428" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2024</text>
+<text x="428" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">1990</text>
+<rect x="494" y="687.36" width="32" height="8.639999999999986" rx="0" fill="#f0d3cc" stroke="#a63d2f" stroke-width="0.7" opacity="1.0"/>
+<text x="510" y="683.36" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">49.20</text>
+<text x="510" y="712" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2025</text>
+<text x="510" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">1977</text>
+<rect x="610" y="536" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="626" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">F · 两个 28.29 万，和算不齐的 6.26 万</text>
+<rect x="636" y="576" width="150" height="56" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1" opacity="1.0"/>
+<text x="711" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2024 年</text>
+<text x="711" y="620" font-family="Songti SC, STSong, Georgia, serif" font-size="13.0" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">28.29 万</text>
+<rect x="806" y="576" width="150" height="56" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1" opacity="1.0"/>
+<text x="881" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2025 年</text>
+<text x="881" y="620" font-family="Songti SC, STSong, Georgia, serif" font-size="13.0" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">28.29 万</text>
+<text x="975" y="596" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">又写：</text>
+<text x="975" y="614" font-family="Songti SC, STSong, Georgia, serif" font-size="10.0" fill="#a63d2f" text-anchor="start" font-weight="bold" opacity="1.0">−0.1 万</text>
+<text x="975" y="630" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#a63d2f" text-anchor="start" font-weight="normal" opacity="1.0">−0.35%</text>
+<text x="636" y="652" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">28.29 − 0.1 = 28.19　｜　28.39 × 0.35% = 0.0994 ≈ 0.1</text>
+<text x="636" y="672" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">287.41 万分项只加到 281.15 万，差 6.26 万；</text>
+<text x="636" y="688" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">+ 公报成人高校 6.25 万 = 287.40 万（对到 0.01 万内）</text>
+<text x="636" y="708" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="start" font-weight="normal" opacity="1.0">教育局 287.41 万 vs 公报 287.52 万，差 0.11 万（约 1,100 人）</text>
+<text x="636" y="726" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">2025 年普通中学在校 +6.23 万；你猜教职工里少了谁？</text>
+<line x1="56" y1="748" x2="1144" y2="748" stroke="#24303a" stroke-width="1.0" opacity="1.0"/>
+<text x="56" y="762" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">本鱼据深圳市教育局 2020—2025《教育事业发展基本情况》、深圳统计年鉴 2025、市统计公报、教育部全国教育统计公报抄算 · 2027-01-02</text>
+<text x="1144" y="762" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#716b5f" text-anchor="end" font-weight="normal" opacity="1.0">口径与来源见正文</text>
+</svg>

@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#24303a" stroke-width="1.5"/>
+<text x="56" y="56" font-family="Songti SC, STSong, Georgia, serif" font-size="17.2" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">一百七十八万吨，八个月，和一句市内存八成</text>
+<text x="56" y="82" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">深圳粮食储备账 · 2022 储备 178 万吨 → 2023 说 8 个月 / 成品粮 3 个月 → 2025 底 4 库建成说 9 个月 → 2026 目标市内 80%</text>
+<text x="1144" y="82" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#716b5f" text-anchor="end" font-weight="normal" opacity="1.0">本鱼抄的 · 2027-01-02</text>
+<line x1="56" y1="100" x2="1144" y2="100" stroke="#24303a" stroke-width="1.0" opacity="1.0"/>
+<path d="M 1008 57 Q 1010 40 1034 40 Q 1058 40 1064 57 Q 1066 66 1046 66 L 1026 66 Q 1009 66 1008 57 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<path d="M 1064 54 L 1078 45 L 1076 64 Z" fill="#e8f0f4" stroke="#2f6f8f" stroke-width="1.4"/>
+<circle cx="1024" cy="54" r="1.6" fill="#2f6f8f" stroke="#2f6f8f" stroke-width="0"/>
+<path d="M 1034 40 Q 1030 30 1025 28 M 1036 40 L 1036 28 M 1038 40 Q 1042 30 1047 28" fill="none" stroke="#3f6b57" stroke-width="1.2"/>
+<rect x="700" y="36" width="290" height="52" rx="4" fill="#fbf8ee" stroke="#a63d2f" stroke-width="1.1" opacity="1.0"/>
+<text x="845" y="54" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">178 万吨 · 8 个月 · 9 个月？</text>
+<text x="845" y="73" font-family="Songti SC, STSong, Georgia, serif" font-size="7.0" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">2022 规模 / 2023 口径 / 2025 承诺未兑现？</text>
+<rect x="56" y="112" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="72" y="136" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">A · 一条时间线：215 天 → 8 个月 → 9 个月 → 8 个月</text>
+<text x="72" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">2021 计划 215 天 · 2022 规模 178 万吨 · 2023 承诺 2025 底 9 个月 · 2024 仍写 8 个月</text>
+<line x1="84" y1="212" x2="560" y2="212" stroke="#24303a" stroke-width="0.9" opacity="1.0"/>
+<circle cx="92" cy="212" r="3.6" fill="#2f6f8f" stroke="#24303a" stroke-width="0.6"/>
+<text x="92" y="197" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0">2021</text>
+<text x="92" y="230" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">215 天</text>
+<text x="92" y="243" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2021 计划</text>
+<text x="92" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">力争提升</text>
+<circle cx="170" cy="212" r="3.6" fill="#2f6f8f" stroke="#24303a" stroke-width="0.6"/>
+<text x="170" y="197" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0">2022</text>
+<text x="170" y="230" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">178 万吨</text>
+<text x="170" y="243" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">2022 执行</text>
+<text x="170" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">4 库开工</text>
+<circle cx="248" cy="212" r="3.6" fill="#a63d2f" stroke="#24303a" stroke-width="0.6"/>
+<text x="248" y="197" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#a63d2f" text-anchor="middle" font-weight="bold" opacity="1.0">2023.06</text>
+<text x="248" y="230" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">8 个月</text>
+<text x="248" y="243" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">成品粮 3 个月</text>
+<text x="248" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">承诺 2025 底</text>
+<circle cx="326" cy="212" r="3.6" fill="#2f6f8f" stroke="#24303a" stroke-width="0.6"/>
+<text x="326" y="197" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#2f6f8f" text-anchor="middle" font-weight="bold" opacity="1.0">2024</text>
+<text x="326" y="230" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">8 个月</text>
+<text x="326" y="243" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">西部/宝安二期</text>
+<text x="326" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">建成</text>
+<circle cx="404" cy="212" r="3.6" fill="#3f6b57" stroke="#24303a" stroke-width="0.6"/>
+<text x="404" y="197" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#3f6b57" text-anchor="middle" font-weight="bold" opacity="1.0">2025</text>
+<text x="404" y="230" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">4 库</text>
+<text x="404" y="243" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">西坑/深汕一期</text>
+<text x="404" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">未给月数</text>
+<circle cx="482" cy="212" r="3.6" fill="#3f6b57" stroke="#24303a" stroke-width="0.6"/>
+<text x="482" y="197" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#3f6b57" text-anchor="middle" font-weight="bold" opacity="1.0">2026</text>
+<text x="482" y="230" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">≥80%</text>
+<text x="482" y="243" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">市内存量目标</text>
+<text x="482" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">不是成绩</text>
+<circle cx="542" cy="212" r="3.6" fill="#3f6b57" stroke="#24303a" stroke-width="0.6"/>
+<text x="542" y="197" font-family="Songti SC, STSong, Georgia, serif" font-size="5.9" fill="#3f6b57" text-anchor="middle" font-weight="bold" opacity="1.0">2030</text>
+<text x="542" y="230" font-family="Songti SC, STSong, Georgia, serif" font-size="6.3" fill="#24303a" text-anchor="middle" font-weight="bold" opacity="1.0">80%</text>
+<text x="542" y="243" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">十五五</text>
+<text x="542" y="253" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">市内储备</text>
+<text x="72" y="278" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">215 天 = 7 个月出头；8 个月按 30 天 = 240 天，差 25 天。9 个月只挂在「2025 年底四库建成后」这句承诺上。</text>
+<text x="72" y="292" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#a63d2f" text-anchor="start" font-weight="normal" opacity="1.0">2025 年执行报告建成了西坑、深汕一期，却没有再写月数；2026 年计划仍把「市内不低于 80%」当年度任务。</text>
+<rect x="610" y="112" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="626" y="136" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">B · 四座粮库：三座有仓容，一座只有建筑面积</text>
+<text x="626" y="152" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">单位：万吨。虚线为 80% 目标线（178 × 80% = 142.4 万吨）</text>
+<line x1="700.0" y1="176" x2="700.0" y2="288" stroke="#d8d0bf" stroke-width="0.6" opacity="1.0"/>
+<text x="700.0" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">0</text>
+<line x1="821.875" y1="176" x2="821.875" y2="288" stroke="#d8d0bf" stroke-width="0.6" opacity="1.0"/>
+<text x="821.875" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">50</text>
+<line x1="943.75" y1="176" x2="943.75" y2="288" stroke="#d8d0bf" stroke-width="0.6" opacity="1.0"/>
+<text x="943.75" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">100</text>
+<line x1="1065.625" y1="176" x2="1065.625" y2="288" stroke="#d8d0bf" stroke-width="0.6" opacity="1.0"/>
+<text x="1065.625" y="300" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="middle" font-weight="normal" opacity="1.0">150</text>
+<text x="660" y="194" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">深汕</text>
+<rect x="700" y="186" width="182.8125" height="10" rx="2" fill="#2f6f8f" stroke="#24303a" stroke-width="0.5" opacity="0.85"/>
+<text x="886.8125" y="194" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">75 万吨</text>
+<text x="880" y="194" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">75 万吨 · 48 浅圆仓 + 24 立筒仓</text>
+<text x="660" y="220" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">西坑</text>
+<rect x="700" y="212" width="37.29375" height="10" rx="2" fill="#2f6f8f" stroke="#24303a" stroke-width="0.5" opacity="0.85"/>
+<text x="741.29375" y="220" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">15.3 万吨</text>
+<text x="880" y="220" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">15.3 万吨 · 投资 5.1 亿</text>
+<text x="660" y="246" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">西部</text>
+<rect x="700" y="238" width="31.6875" height="10" rx="2" fill="#2f6f8f" stroke="#24303a" stroke-width="0.5" opacity="0.85"/>
+<text x="735.6875" y="246" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">13 万吨</text>
+<text x="880" y="246" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">13 万吨 · 14 座筒仓</text>
+<text x="660" y="272" font-family="Songti SC, STSong, Georgia, serif" font-size="6.2" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">宝安二期</text>
+<rect x="700" y="264" width="40" height="10" rx="2" fill="#efe9da" stroke="#a63d2f" stroke-width="0.7" opacity="1.0" stroke-dasharray="3 2"/>
+<text x="746" y="272" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#a63d2f" text-anchor="start" font-weight="normal" opacity="1.0">? 万吨</text>
+<text x="880" y="272" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">仓容未公开 · 建面 1.03 万 ㎡</text>
+<line x1="1047.1" y1="168" x2="1047.1" y2="288" stroke="#a63d2f" stroke-width="1.0" opacity="1.0" stroke-dasharray="5 4"/>
+<text x="1043.1" y="166" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#a63d2f" text-anchor="end" font-weight="bold" opacity="1.0">80% = 142.4</text>
+<text x="626" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">三座有数合计 103.3 万吨 = 178 万吨的 58.0%；离 80% 还差 39.1 万吨（宝安二期 + 平湖改扩建 + 原有市内仓容）。</text>
+<rect x="56" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="72" y="348" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">C · 一缸粮怎么分：成品粮 3 个月，原粮 3 个多月</text>
+<text x="72" y="364" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">178 万吨 ÷ 240 天 = 7,416.7 吨/天；成品粮按 0.7 折原粮</text>
+<line x1="84" y1="390" x2="554" y2="390" stroke="#24303a" stroke-width="1.0" opacity="1.0"/>
+<text x="84" y="382" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">0</text>
+<text x="554" y="382" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="end" font-weight="normal" opacity="1.0">240 天</text>
+<rect x="84" y="396" width="176.25" height="26" rx="3" fill="#2f6f8f" stroke="#24303a" stroke-width="0.6" opacity="0.8"/>
+<text x="172.125" y="413" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#f6f2e6" text-anchor="middle" font-weight="bold" opacity="1.0">成品粮 90 天（实物 66.75 万吨）</text>
+<rect x="262.25" y="396" width="291.75" height="26" rx="3" fill="#3f6b57" stroke="#24303a" stroke-width="0.6" opacity="0.8"/>
+<text x="407.125" y="413" font-family="Songti SC, STSong, Georgia, serif" font-size="5.8" fill="#f6f2e6" text-anchor="middle" font-weight="bold" opacity="1.0">原粮 150 天</text>
+<text x="72" y="442" font-family="Songti SC, STSong, Georgia, serif" font-size="6.0" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">折成原粮（÷0.7）：</text>
+<line x1="84" y1="460" x2="554" y2="460" stroke="#24303a" stroke-width="1.0" opacity="1.0"/>
+<rect x="84" y="466" width="251.79325842696628" height="22" rx="3" fill="#a63d2f" stroke="#24303a" stroke-width="0.6" opacity="0.8"/>
+<text x="209.89662921348315" y="481" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#f6f2e6" text-anchor="middle" font-weight="bold" opacity="1.0">成品粮折原粮 95.36 万吨 = 53.6%</text>
+<rect x="337.7932584269663" y="466" width="216.20674157303372" height="22" rx="3" fill="#e6dfcf" stroke="#24303a" stroke-width="0.6" opacity="1.0"/>
+<text x="444.89662921348315" y="481" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#24303a" text-anchor="middle" font-weight="normal" opacity="1.0">原粮 82.64 万吨</text>
+<rect x="72" y="496" width="500" height="20" rx="3" fill="#fbf8ee" stroke="#a63d2f" stroke-width="0.8" opacity="1.0"/>
+<text x="82" y="510" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#a63d2f" text-anchor="start" font-weight="bold" opacity="1.0">国家线：36 个大中城市成品粮油储备 15 天以上（2026-06 经济日报）→ 深圳 90 天 = 6 倍</text>
+<rect x="610" y="324" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="626" y="348" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">D · 2,200 万管理人口，和 1,824.85 万常住人口</text>
+<text x="626" y="364" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">同一缸 178 万吨，分母不同，月数就不同；预算里的 14.6 亿含粮食、油、冻猪肉</text>
+<rect x="626" y="374" width="240" height="76" rx="4" fill="#fbf8ee" stroke="#d8d0bf" stroke-width="0.8" opacity="1.0"/>
+<text x="638" y="392" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#2f6f8f" text-anchor="start" font-weight="bold" opacity="1.0">管理人口 2,200 多万</text>
+<text x="638" y="408" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">7,416.7 吨/天 ÷ 2,200 万</text>
+<text x="638" y="422" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">= 0.337 公斤/人/天</text>
+<text x="638" y="436" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">= 123 公斤/人/年 → 8 个月</text>
+<rect x="876" y="374" width="252" height="76" rx="4" fill="#fbf8ee" stroke="#d8d0bf" stroke-width="0.8" opacity="1.0"/>
+<text x="888" y="392" font-family="Songti SC, STSong, Georgia, serif" font-size="6.4" fill="#3f6b57" text-anchor="start" font-weight="bold" opacity="1.0">常住人口 1,824.85 万</text>
+<text x="888" y="408" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">同人均口粮 → 6,149 吨/天</text>
+<text x="888" y="422" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">178 万吨可吃 289 天 ≈ 9.6 个月</text>
+<text x="888" y="436" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">按总量摊：0.406 公斤/人/天</text>
+<text x="626" y="472" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">钱：2022 年全市粮食、食用油、冻猪肉等储备补贴 14.6 亿元（2022 预算）</text>
+<text x="626" y="488" font-family="Songti SC, STSong, Georgia, serif" font-size="5.5" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">硬摊给 178 万吨粮食：820 元/吨/年 · 66.4 元/人/年 · 0.18 元/人/天 · 608 万元/天（上限）</text>
+<text x="626" y="512" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">粮食应急保障企业 57 家（2025-01）：龙岗 19 · 南山 14 · 宝安 8 · 罗湖 5 · 龙华 3 · 光明 3 · 福田 2 · 坪山 2 · 市属 1</text>
+<line x1="626" y1="518" x2="1128" y2="518" stroke="#d8d0bf" stroke-width="0.6" opacity="1.0"/>
+<rect x="672.0" y="521" width="400.0" height="5" rx="1" fill="#2f6f8f" stroke="none" stroke-width="0" opacity="0.8"/>
+<text x="626" y="526" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">龙岗</text>
+<text x="1074.0" y="526" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">19</text>
+<rect x="672.0" y="529" width="294.7368421052632" height="5" rx="1" fill="#2f6f8f" stroke="none" stroke-width="0" opacity="0.8"/>
+<text x="626" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">南山</text>
+<text x="968.7368421052631" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">14</text>
+<rect x="672" y="537" width="168.42105263157896" height="5" rx="1" fill="#c9c2b2" stroke="none" stroke-width="0" opacity="1.0"/>
+<text x="626" y="542" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">宝安</text>
+<text x="842.421052631579" y="542" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">8</text>
+<rect x="672" y="545" width="105.26315789473684" height="5" rx="1" fill="#c9c2b2" stroke="none" stroke-width="0" opacity="1.0"/>
+<text x="626" y="550" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">罗湖</text>
+<text x="779.2631578947369" y="550" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">5</text>
+<rect x="672" y="553" width="231.57894736842104" height="5" rx="1" fill="#c9c2b2" stroke="none" stroke-width="0" opacity="1.0"/>
+<text x="626" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">其他</text>
+<text x="905.578947368421" y="558" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">11</text>
+<text x="626" y="572" font-family="Songti SC, STSong, Georgia, serif" font-size="5.0" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">龙岗 + 南山 33 家 = 57.9%；名单里没有盐田、大鹏、深汕的区属企业</text>
+<rect x="56" y="536" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="72" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">E · 规矩与定额：写在政府令和操作规程里的尺子</text>
+<text x="72" y="576" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">深府令第 350 号（2023-06-01 施行）· 轮换细则（2023-07-01）· 深发改规〔2025〕2 号</text>
+<text x="72" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">自主轮换：每年实物库存达计划 ≥180 日</text>
+<text x="72" y="614" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">任何时点：成品粮 ≥ 计划 90%，其他 ≥75%</text>
+<text x="72" y="630" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">静态轮换：架空期 ≤4 个月，可延 ≤2 个月</text>
+<text x="72" y="646" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">储存年限：小麦 5 年 / 稻谷玉米 3 年</text>
+<text x="72" y="662" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">豆类 2 年 / 成品粮原则上 ≤1 年</text>
+<text x="72" y="678" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">成品粮：大米、面粉按 0.7 折原粮</text>
+<text x="320" y="598" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#2f6f8f" text-anchor="start" font-weight="normal" opacity="1.0">人均保管量 2,250 吨/人</text>
+<text x="320" y="614" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#2f6f8f" text-anchor="start" font-weight="normal" opacity="1.0">其他费用 25 元/吨/年</text>
+<text x="320" y="630" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#2f6f8f" text-anchor="start" font-weight="normal" opacity="1.0">设备与信息系统 233 元/吨（折旧 6 年）</text>
+<text x="320" y="646" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#2f6f8f" text-anchor="start" font-weight="normal" opacity="1.0">轮换费：60+72+30+10 = 172 元/吨/轮</text>
+<text x="320" y="662" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#2f6f8f" text-anchor="start" font-weight="normal" opacity="1.0">检测：大米 1,900 元/份，1 份/2,000 吨</text>
+<text x="320" y="678" font-family="Songti SC, STSong, Georgia, serif" font-size="5.6" fill="#2f6f8f" text-anchor="start" font-weight="normal" opacity="1.0">178 万吨 ÷ 2,250 = 791 人（定额倒推）</text>
+<rect x="72" y="694" width="500" height="24" rx="3" fill="#fbf8ee" stroke="#a63d2f" stroke-width="0.8" opacity="1.0"/>
+<text x="82" y="710" font-family="Songti SC, STSong, Georgia, serif" font-size="5.4" fill="#a63d2f" text-anchor="start" font-weight="normal" opacity="1.0">口径：储备粮 = 责任储备粮（省下达）+ 补充储备粮（市自增）；年度计划均为折原粮数。</text>
+<rect x="610" y="536" width="534" height="200" rx="8" fill="#fbf8ee" stroke="#24303a" stroke-width="1.2" opacity="1.0"/>
+<text x="626" y="560" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#24303a" text-anchor="start" font-weight="bold" opacity="1.0">F · 没算平的地方：9 个月去哪了，80% 还要等多久</text>
+<text x="626" y="576" font-family="Songti SC, STSong, Georgia, serif" font-size="6.1" fill="#716b5f" text-anchor="start" font-weight="normal" opacity="1.0">公开件里留下来的空档</text>
+<text x="626" y="596.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">① 2023 说 2025 底四库建成→9 个月；2024 仍 8 个月；2025 执行报告没写月数。</text>
+<text x="626" y="610.4" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">② 2026 计划把「市内存储不低于 80%」当年度任务；十五五又把 80% 放在 2030 年。</text>
+<text x="626" y="624.8" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">③ 全市「市内储备粮比例」当前值未公开；宝安说「率先完成异地储粮回深」。</text>
+<text x="626" y="639.2" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">④ 宝安二期仓容未公开，只有建筑面积 1.03 万平方米。</text>
+<text x="626" y="653.6" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">⑤ 西坑用地：批准表 51,029.51 ㎡ vs 开工报道 13,683 ㎡。</text>
+<text x="626" y="668.0" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">⑥ 深汕 75 万吨是总数；2025 写「一期」建成，一期多少未分列。</text>
+<text x="626" y="682.4" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#24303a" text-anchor="start" font-weight="normal" opacity="1.0">⑦ 215 天与 240 天差 25 天；8/9 个月是目标是实绩没说明。</text>
+<text x="626" y="696.8" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#a63d2f" text-anchor="start" font-weight="normal" opacity="1.0">⑧ 14.6 亿含粮食、食用油、冻猪肉，拆不出粮食；成品粮 3 个月是否已折原粮未写。</text>
+<text x="626" y="711.2" font-family="Songti SC, STSong, Georgia, serif" font-size="5.2" fill="#a63d2f" text-anchor="start" font-weight="normal" opacity="1.0">⑨ 2022 审计：平湖粮库 9.58 万 ㎡ 建筑面积未入账（不是仓容）。</text>
+</svg>

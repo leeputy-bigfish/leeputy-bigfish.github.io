@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#cfc7b4" stroke-width="1" rx="0" opacity="1"/>
+<text x="52" y="66" font-family="Songti SC, STSong, Georgia, serif" font-size="26.5" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">七千二百七十八，八千二百一十六，和七百三十六</text>
+<text x="52" y="96" font-family="Songti SC, STSong, Georgia, serif" font-size="11" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">深圳事故账 3/3 · 2021 月报 12 期 7,278 vs 公报 8,216 · 差 938 全在 1—7 月</text>
+<path d="M 986 86 C 1006 60, 1066 58, 1088 84 C 1100 98, 1088 112, 1056 112 L 1008 112 C 990 112, 980 100, 986 86 Z" fill="#fffdf7" stroke="#23201b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1088 84 C 1102 72, 1118 68, 1128 74 C 1118 84, 1116 94, 1126 104 C 1114 106, 1100 102, 1090 96" fill="#fffdf7" stroke="#23201b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1020" cy="88" r="2.3" fill="#23201b"/>
+<path d="M 998 100 C 1010 104, 1018 104, 1026 100" fill="none" stroke="#23201b" stroke-width="1.0" stroke-linecap="round"/>
+<rect x="1112" y="50" width="42" height="32" fill="#fffdf7" stroke="#23201b" stroke-width="1.4" rx="2" opacity="1"/>
+<text x="1133" y="71" font-family="Songti SC, STSong, Georgia, serif" font-size="9.2" fill="#23201b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">938</text>
+<text x="1133" y="97" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">对不齐的起数</text>
+<text x="1050" y="119" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">本鱼算的</text>
+<rect x="52" y="132" width="520" height="208" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="70" y="160" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">A · 2021 年 12 期月报：每月总数</text>
+<rect x="82" y="243.70039421813402" width="20" height="60.299605781865964" fill="#b9b1a0" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="92" y="239.70039421813402" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#b9b1a0" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">478</text>
+<text x="92" y="317" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">1月</text>
+<rect x="115" y="264.01051248357425" width="20" height="39.989487516425754" fill="#b9b1a0" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="125" y="260.01051248357425" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#b9b1a0" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">317</text>
+<text x="125" y="317" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">2月</text>
+<rect x="148" y="246.72798948751642" width="20" height="57.272010512483575" fill="#b9b1a0" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="158" y="242.72798948751642" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#b9b1a0" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">454</text>
+<text x="158" y="317" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">3月</text>
+<rect x="181" y="229.31931668856768" width="20" height="74.68068331143232" fill="#b9b1a0" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="191" y="225.31931668856768" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#b9b1a0" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">592</text>
+<text x="191" y="317" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">4月</text>
+<rect x="214" y="209.5137976346912" width="20" height="94.4862023653088" fill="#b9b1a0" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="224" y="205.5137976346912" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#b9b1a0" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">749</text>
+<text x="224" y="317" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">5月</text>
+<rect x="247" y="222.1287779237845" width="20" height="81.8712220762155" fill="#b9b1a0" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="257" y="218.1287779237845" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#b9b1a0" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">649</text>
+<text x="257" y="317" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">6月</text>
+<rect x="280" y="218.97503285151117" width="20" height="85.02496714848883" fill="#b9b1a0" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="290" y="214.97503285151117" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#b9b1a0" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">674</text>
+<text x="290" y="317" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">7月</text>
+<rect x="313" y="225.5348226018397" width="20" height="78.46517739816031" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="323" y="221.5348226018397" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">622</text>
+<text x="323" y="317" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">8月</text>
+<rect x="346" y="215.82128777923785" width="20" height="88.17871222076215" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="356" y="211.82128777923785" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">699</text>
+<text x="356" y="317" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">9月</text>
+<rect x="379" y="226.16557161629436" width="20" height="77.83442838370564" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="389" y="222.16557161629436" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">617</text>
+<text x="389" y="317" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">10月</text>
+<rect x="412" y="219.98423127463863" width="20" height="84.01576872536137" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="422" y="215.98423127463863" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">666</text>
+<text x="422" y="317" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">11月</text>
+<rect x="445" y="208.0" width="20" height="96.0" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="455" y="204.0" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">761</text>
+<text x="455" y="317" font-family="Songti SC, STSong, Georgia, serif" font-size="7.4" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">12月</text>
+<line x1="74" y1="304" x2="500" y2="304" stroke="#cfc7b4" stroke-width="1" opacity="1"/>
+<rect x="478" y="170" width="8" height="8" fill="#b9b1a0" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="490" y="178" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">1—7 月</text>
+<rect x="478" y="186" width="8" height="8" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="490" y="194" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">8—12 月</text>
+<text x="70" y="334" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">1—7 月 3,913 ＋ 8—12 月 3,365 ＝ 全年 7,278；公报 8,216；差 938（11.4%）</text>
+<rect x="52" y="352" width="520" height="196" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="70" y="380" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">B · 8—12 月：三项相加＝总数</text>
+<text x="70" y="402" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">月</text>
+<text x="200" y="402" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">道路</text>
+<text x="300" y="402" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">工矿其他</text>
+<text x="400" y="402" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">火灾警情</text>
+<text x="480" y="402" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">总数</text>
+<text x="552" y="402" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">三项和</text>
+<line x1="70" y1="407" x2="556" y2="407" stroke="#cfc7b4" stroke-width="1" opacity="1"/>
+<text x="70" y="421" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">8 月</text>
+<text x="200" y="421" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">79</text>
+<text x="300" y="421" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">23</text>
+<text x="400" y="421" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">520</text>
+<text x="480" y="421" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">622</text>
+<text x="552" y="421" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f6f8f" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">622 ✓</text>
+<text x="70" y="437.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">9 月</text>
+<text x="200" y="437.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">84</text>
+<text x="300" y="437.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">17</text>
+<text x="400" y="437.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">598</text>
+<text x="480" y="437.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">699</text>
+<text x="552" y="437.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f6f8f" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">699 ✓</text>
+<text x="70" y="454.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">10 月</text>
+<text x="200" y="454.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">89</text>
+<text x="300" y="454.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">22</text>
+<text x="400" y="454.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">506</text>
+<text x="480" y="454.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">617</text>
+<text x="552" y="454.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f6f8f" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">617 ✓</text>
+<text x="70" y="470.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">11 月</text>
+<text x="200" y="470.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">88</text>
+<text x="300" y="470.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">16</text>
+<text x="400" y="470.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">562</text>
+<text x="480" y="470.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">666</text>
+<text x="552" y="470.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f6f8f" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">666 ✓</text>
+<text x="70" y="487.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">12 月</text>
+<text x="200" y="487.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">114</text>
+<text x="300" y="487.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">13</text>
+<text x="400" y="487.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">634</text>
+<text x="480" y="487.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">761</text>
+<text x="552" y="487.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f6f8f" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">761 ✓</text>
+<line x1="70" y1="492.5" x2="556" y2="492.5" stroke="#cfc7b4" stroke-width="1" opacity="1"/>
+<text x="70" y="505.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">合计</text>
+<text x="200" y="505.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">454</text>
+<text x="300" y="505.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">91</text>
+<text x="400" y="505.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">2,820</text>
+<text x="480" y="505.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#23201b" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">3,365</text>
+<text x="552" y="505.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#2f6f8f" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">3,365 ✓</text>
+<text x="70" y="524.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">同月「生产安全事故」五个月 29/29/31/30/18＝137 起，</text>
+<text x="70" y="536.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">与「工矿商贸及其他」91 起每月差 6、12、9、14、5。</text>
+<rect x="52" y="560" width="520" height="186" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="70" y="588" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">C · 公报往回倒：938 和 736</text>
+<text x="70" y="612" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">8,216 − 3,365 ＝ 4,851（公报口径的 1—7 月）</text>
+<text x="70" y="630" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">4,851 − 3,913 ＝ 938（月报 1—7 月）</text>
+<text x="70" y="654" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">道路：1,289 − 454 ＝ 835</text>
+<text x="70" y="671" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">火灾：6,634 − 2,820 ＝ 3,814</text>
+<text x="70" y="690" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">835 ＋ 3,814 ＝ 4,649 ＞ 3,913</text>
+<text x="70" y="706" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#a83a32" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">连生产安全和工矿其他都还没算，已经多出 736 起（18.8%）</text>
+<text x="70" y="728" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">生产安全：月报 12 期 301 vs 公报 293（＋8）</text>
+<rect x="592" y="132" width="556" height="228" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="610" y="160" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">D · 2022 年：也在对，缝小了（差 143）</text>
+<text x="610" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">项目</text>
+<text x="820" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">月报 12 期</text>
+<text x="960" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">统计公报</text>
+<text x="980" y="184" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">差（月报−公报）</text>
+<line x1="610" y1="190" x2="1132" y2="190" stroke="#cfc7b4" stroke-width="1" opacity="1"/>
+<text x="610" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">生产安全事故</text>
+<text x="820" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">267</text>
+<text x="960" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">263</text>
+<text x="980" y="212" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">＋4</text>
+<text x="610" y="235" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">道路交通事故</text>
+<text x="820" y="235" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#a83a32" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">1,241</text>
+<text x="960" y="235" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#a83a32" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">1,376</text>
+<text x="980" y="235" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">−135</text>
+<text x="610" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">火灾事故</text>
+<text x="820" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">6,659</text>
+<text x="960" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">6,671</text>
+<text x="980" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">−12</text>
+<text x="610" y="281" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">三行合计</text>
+<text x="820" y="281" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#2f6f8f" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">8,167</text>
+<text x="960" y="281" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#2f6f8f" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">8,310</text>
+<text x="980" y="281" font-family="Songti SC, STSong, Georgia, serif" font-size="9.8" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">−143</text>
+<text x="610" y="316" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">道路差 135 几乎全在 12 月：月报只写 28 起</text>
+<text x="610" y="332" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">前 11 月 1,213 起，月均 110.3；28 起是均值的 25.4%；若当 128 仍差 35</text>
+<text x="610" y="348" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">火灾 12 期 vs 公报只差 12 起（0.18%），基本对得上。</text>
+<rect x="592" y="372" width="556" height="180" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="610" y="400" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">E · 注是 4 月才补的，1 月已 478 起</text>
+<rect x="627" y="467.8909329829172" width="26" height="47.109067017082786" fill="#b9b1a0" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="640" y="463.8909329829172" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#b9b1a0" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">478</text>
+<text x="640" y="529" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">1月</text>
+<rect x="689" y="483.7582128777924" width="26" height="31.241787122207622" fill="#b9b1a0" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="702" y="479.7582128777924" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#b9b1a0" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">317</text>
+<text x="702" y="529" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">2月</text>
+<rect x="751" y="470.25624178712224" width="26" height="44.74375821287779" fill="#b9b1a0" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="764" y="466.25624178712224" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#b9b1a0" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">454</text>
+<text x="764" y="529" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">3月</text>
+<rect x="813" y="456.6557161629435" width="26" height="58.3442838370565" fill="#a83a32" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="826" y="452.6557161629435" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#a83a32" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">592</text>
+<text x="826" y="529" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">4月</text>
+<rect x="875" y="441.1826544021025" width="26" height="73.8173455978975" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="888" y="437.1826544021025" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">749</text>
+<text x="888" y="529" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">5月</text>
+<rect x="937" y="451.03810775295665" width="26" height="63.961892247043366" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="950" y="447.03810775295665" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">649</text>
+<text x="950" y="529" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">6月</text>
+<rect x="999" y="448.57424441524313" width="26" height="66.4257555847569" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="1012" y="444.57424441524313" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">674</text>
+<text x="1012" y="529" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">7月</text>
+<line x1="620" y1="494.6879106438896" x2="1030" y2="494.6879106438896" stroke="#a83a32" stroke-width="1.0" opacity="0.8" stroke-dasharray="4,3"/>
+<text x="1034" y="492.6879106438896" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a83a32" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">2020 月均</text>
+<text x="1034" y="502.6879106438896" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#a83a32" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">206.1</text>
+<text x="610" y="542" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">1 月 478＝2020 月均 2.32 倍，生产安全仅 25 起（占 5.2%）；5 月 749 全年最高，比 4 月多 26.5%。</text>
+<rect x="592" y="564" width="556" height="182" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="610" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">F · 对不上的地方（存疑）</text>
+<text x="610" y="616" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">· 8—12 月「火灾事故警情」是否等于公报「火灾」；2022 年差 12 可作旁证</text>
+<text x="610" y="636" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">· 1—7 月月报无分项；6,634 与 4,851 都是本鱼拿总数推的</text>
+<text x="610" y="656" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">· 938 是修订、补漏还是口径差，公开件无说明</text>
+<text x="610" y="676" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">· 生产安全月报 301 vs 公报 293（＋8）；与工矿其他两套口径</text>
+<text x="610" y="696" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">· 2022 年 12 月道路原文 28 起，无「含路外」字样</text>
+<text x="610" y="716" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">· 2020 年月报不在栏目里，只能拿全年摊月均，无同月对比</text>
+<text x="610" y="736" font-family="Songti SC, STSong, Georgia, serif" font-size="8.9" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">· 全国同口径一手文件没找到；2021 公报复注为初步统计数</text>
+</svg>

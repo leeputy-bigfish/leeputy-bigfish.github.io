@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" fill="#f6f2e6" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="24" y="24" width="1152" height="752" fill="none" stroke="#cfc7b4" stroke-width="1" rx="0" opacity="1"/>
+<text x="52" y="66" font-family="Songti SC, STSong, Georgia, serif" font-size="28.5" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="1" opacity="1">一百七十一起事故，一百三十六个人</text>
+<text x="52" y="96" font-family="Songti SC, STSong, Georgia, serif" font-size="11.4" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">深圳事故账 2010—2025 · 2025：生产安全 171 起/死 136 · 道路 1,349 起/死 147 · 火灾 5,509 起/死 3</text>
+<path d="M 986 86 C 1006 60, 1066 58, 1088 84 C 1100 98, 1088 112, 1056 112 L 1008 112 C 990 112, 980 100, 986 86 Z" fill="#fffdf7" stroke="#23201b" stroke-width="1.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1088 84 C 1102 72, 1118 68, 1128 74 C 1118 84, 1116 94, 1126 104 C 1114 106, 1100 102, 1090 96" fill="#fffdf7" stroke="#23201b" stroke-width="1.4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1020" cy="88" r="2.3" fill="#23201b" stroke="#23201b" stroke-width="0.5" opacity="1"/>
+<path d="M 998 100 C 1010 104, 1018 104, 1026 100" fill="none" stroke="#23201b" stroke-width="1.0" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1118" y="52" width="34" height="30" fill="#fffdf7" stroke="#23201b" stroke-width="1.4" rx="2" opacity="1"/>
+<text x="1135" y="73" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#23201b" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">136</text>
+<text x="1135" y="96" font-family="Songti SC, STSong, Georgia, serif" font-size="8.5" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">人</text>
+<text x="1058" y="119" font-family="Songti SC, STSong, Georgia, serif" font-size="9.5" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">本鱼</text>
+<rect x="52" y="122" width="520" height="218" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="70" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="13.5" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">A · 2025：三本账，三个门槛</text>
+<text x="70" y="186" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">生产安全事故</text>
+<text x="70" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">起数 171 · 死亡 136 · 受伤 67</text>
+<rect x="70" y="212" width="5.587220911236159" height="5" fill="#a83a32" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="390" y="188" font-family="Songti SC, STSong, Georgia, serif" font-size="16.0" fill="#a83a32" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">795.30</text>
+<text x="396" y="188" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1"> 死/千起</text>
+<rect x="240" y="208" width="150.0" height="6" fill="#a83a32" stroke="none" stroke-width="1" rx="0" opacity="0.75"/>
+<text x="240" y="204" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">每千起死亡</text>
+<text x="70" y="238" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">道路交通事故</text>
+<text x="70" y="256" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">起数 1,349 · 死亡 147 · 受伤 1,597</text>
+<rect x="70" y="264" width="44.076964966418586" height="5" fill="#c99a2e" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="390" y="240" font-family="Songti SC, STSong, Georgia, serif" font-size="16.0" fill="#c99a2e" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">109.00</text>
+<text x="396" y="240" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1"> 死/千起</text>
+<rect x="240" y="260" width="20.55827989437948" height="6" fill="#c99a2e" stroke="none" stroke-width="1" rx="0" opacity="0.75"/>
+<text x="240" y="256" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">每千起死亡</text>
+<text x="70" y="290" font-family="Songti SC, STSong, Georgia, serif" font-size="11.6" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">火灾事故</text>
+<text x="70" y="308" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">起数 5,509 · 死亡 3 · 受伤 45</text>
+<rect x="70" y="316" width="180.0" height="5" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="390" y="292" font-family="Songti SC, STSong, Georgia, serif" font-size="16.0" fill="#2f6f8f" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">0.54</text>
+<text x="396" y="292" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1"> 死/千起</text>
+<rect x="240" y="312" width="1.0" height="6" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="0.75"/>
+<text x="240" y="308" font-family="Songti SC, STSong, Georgia, serif" font-size="7.8" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">每千起死亡</text>
+<text x="240" y="334" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">起数条：按 5,509 起满格；死亡条：按 795 人满格</text>
+<rect x="52" y="352" width="520" height="196" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="70" y="380" font-family="Songti SC, STSong, Georgia, serif" font-size="13.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">B · 生产安全事故：起数与死亡 2020—2025</text>
+<rect x="84" y="440.0625" width="20" height="95.9375" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="108" y="453.5" width="20" height="82.5" fill="#a83a32" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="106" y="436.0625" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">307</text>
+<text x="128" y="449.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a83a32" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">264</text>
+<text x="106" y="549" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">20</text>
+<rect x="162" y="444.4375" width="20" height="91.5625" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="186" y="461.0" width="20" height="75.0" fill="#a83a32" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="184" y="440.4375" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">293</text>
+<text x="206" y="457.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a83a32" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">240</text>
+<text x="184" y="549" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">21</text>
+<rect x="240" y="453.8125" width="20" height="82.1875" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="264" y="470.6875" width="20" height="65.3125" fill="#a83a32" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="262" y="449.8125" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">263</text>
+<text x="284" y="466.6875" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a83a32" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">209</text>
+<text x="262" y="549" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">22</text>
+<rect x="318" y="468.5" width="20" height="67.5" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="342" y="480.6875" width="20" height="55.3125" fill="#a83a32" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="340" y="464.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">216</text>
+<text x="362" y="476.6875" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a83a32" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">177</text>
+<text x="340" y="549" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">23</text>
+<rect x="396" y="484.75" width="20" height="51.24999999999999" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="420" y="491.0" width="20" height="45.0" fill="#a83a32" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="418" y="480.75" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">164</text>
+<text x="440" y="487.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a83a32" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">144</text>
+<text x="418" y="549" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">24</text>
+<rect x="474" y="482.5625" width="20" height="53.43750000000001" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<rect x="498" y="493.5" width="20" height="42.5" fill="#a83a32" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="496" y="478.5625" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">171</text>
+<text x="518" y="489.5" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#a83a32" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">136</text>
+<text x="496" y="549" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">25</text>
+<line x1="70" y1="536" x2="548" y2="536" stroke="#d8d0bd" stroke-width="1" opacity="1"/>
+<text x="70" y="400" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">蓝=起数 · 红=死亡 · 2018：362 起 · 2019：383 起</text>
+<text x="70" y="416" font-family="Songti SC, STSong, Georgia, serif" font-size="8.4" fill="#6d8f6a" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2020→2025：起数 −44.3% · 死亡 −48.5%；2016 起统计改革</text>
+<rect x="52" y="560" width="520" height="186" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="70" y="588" font-family="Songti SC, STSong, Georgia, serif" font-size="13.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">C · 2021 年合计数跳了 3.32 倍</text>
+<text x="70" y="616" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">各类安全生产事故（起）</text>
+<rect x="70" y="626" width="60" height="16" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="74" y="638" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#fffdf7" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2,473</text>
+<rect x="70" y="650" width="199.3368378487667" height="16" fill="#a83a32" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="274.33683784876666" y="662" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">8,216</text>
+<text x="339.33683784876666" y="662" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">+232.2%</text>
+<text x="70" y="696" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">死亡：354 → 351（−0.8%）</text>
+<text x="300" y="696" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">直接经济损失：7,408.47 → 8,702.04 万元（+17.5%）</text>
+<text x="70" y="720" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#c99a2e" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">本鱼的减法：2,473−307−1,372 = 794</text>
+<text x="70" y="738" font-family="Songti SC, STSong, Georgia, serif" font-size="8.8" fill="#c99a2e" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">8,216−293−1,289 = 6,634（8.36 倍）· 倒推，存疑</text>
+<rect x="592" y="122" width="556" height="238" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="610" y="150" font-family="Songti SC, STSong, Georgia, serif" font-size="13.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">D · 2022 拆三行：合计与三行相加对不上</text>
+<text x="610" y="176" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7c7364" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2021 年「各类」合计</text>
+<text x="610" y="200" font-family="Songti SC, STSong, Georgia, serif" font-size="14.0" fill="#23201b" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">8,216 起 · 死亡 351</text>
+<text x="830" y="176" font-family="Songti SC, STSong, Georgia, serif" font-size="10.2" fill="#7c7364" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2022 年三行相加（本鱼加）</text>
+<text x="830" y="200" font-family="Songti SC, STSong, Georgia, serif" font-size="14.0" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">8,310 起 · 死亡 411</text>
+<text x="610" y="224" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">起数 +1.1%（多 94 起）</text>
+<text x="830" y="224" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">死亡 +17.1%（多 60 人）</text>
+<line x1="610" y1="236" x2="1136" y2="236" stroke="#d8d0bd" stroke-width="1" opacity="1"/>
+<text x="610" y="258" font-family="Songti SC, STSong, Georgia, serif" font-size="9.4" fill="#7c7364" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2022 三行：</text>
+<text x="610" y="278" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">生产 263/209/108</text>
+<text x="730" y="278" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">道路 1,376/197/1,443</text>
+<text x="890" y="278" font-family="Songti SC, STSong, Georgia, serif" font-size="9.6" fill="#23201b" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">火灾 6,671/5/20</text>
+<text x="610" y="302" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">（起/死/伤）</text>
+<rect x="610" y="314" width="520" height="30" fill="#f3e7e3" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="620" y="334" font-family="Songti SC, STSong, Georgia, serif" font-size="9.0" fill="#a83a32" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">2023-03-24 报道却说 2022 年三类事故总数及伤亡人数「全面下降」</text>
+<text x="610" y="350" font-family="Songti SC, STSong, Georgia, serif" font-size="8.6" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">公报没解释两套数怎么对；见存疑 1、6</text>
+<rect x="592" y="372" width="556" height="180" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="610" y="400" font-family="Songti SC, STSong, Georgia, serif" font-size="13.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">E · 亿元 GDP 生产安全事故死亡率 2015—2025</text>
+<rect x="616" y="442.4470588235294" width="24" height="79.55294117647058" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="628" y="438.4470588235294" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">0.0322</text>
+<text x="628" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">15</text>
+<rect x="663" y="472.5882352941176" width="24" height="49.411764705882355" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="675" y="468.5882352941176" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">0.020</text>
+<text x="675" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">16</text>
+<rect x="710" y="488.15294117647056" width="24" height="33.84705882352941" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="722" y="484.15294117647056" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">0.014</text>
+<text x="722" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">17</text>
+<rect x="757" y="491.11764705882354" width="24" height="30.882352941176467" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="769" y="487.11764705882354" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">0.013</text>
+<text x="769" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">18</text>
+<rect x="804" y="494.08235294117645" width="24" height="27.917647058823523" fill="#2f6f8f" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="816" y="490.08235294117645" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">0.011</text>
+<text x="816" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">19</text>
+<rect x="851" y="498.5294117647059" width="24" height="23.470588235294112" fill="#6d8f6a" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="863" y="494.5294117647059" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#6d8f6a" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">0.009</text>
+<text x="863" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">20</text>
+<rect x="898" y="502.7294117647059" width="24" height="19.270588235294113" fill="#6d8f6a" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="910" y="498.7294117647059" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#6d8f6a" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">0.008</text>
+<text x="910" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">21</text>
+<rect x="945" y="505.94117647058823" width="24" height="16.058823529411764" fill="#6d8f6a" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="957" y="501.94117647058823" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#6d8f6a" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">0.006</text>
+<text x="957" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">22</text>
+<rect x="992" y="509.4" width="24" height="12.6" fill="#6d8f6a" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="1004" y="505.4" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#6d8f6a" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">0.005</text>
+<text x="1004" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">23</text>
+<rect x="1039" y="512.364705882353" width="24" height="9.635294117647057" fill="#6d8f6a" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="1051" y="508.36470588235295" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#6d8f6a" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">0.004</text>
+<text x="1051" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">24</text>
+<rect x="1086" y="513.3529411764706" width="24" height="8.647058823529411" fill="#6d8f6a" stroke="none" stroke-width="1" rx="0" opacity="1"/>
+<text x="1098" y="509.3529411764706" font-family="Songti SC, STSong, Georgia, serif" font-size="6.9" fill="#6d8f6a" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">0.0035</text>
+<text x="1098" y="534" font-family="Songti SC, STSong, Georgia, serif" font-size="7.6" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">25</text>
+<line x1="608" y1="522" x2="1140" y2="522" stroke="#d8d0bd" stroke-width="1" opacity="1"/>
+<text x="610" y="546" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">蓝=公报原值 · 绿=本鱼用死亡数÷GDP 算</text>
+<text x="940" y="412" font-family="Songti SC, STSong, Georgia, serif" font-size="11.0" fill="#6d8f6a" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">十年 −89.1%</text>
+<rect x="592" y="564" width="556" height="182" fill="#fffdf7" stroke="#d8d0bd" stroke-width="1" rx="0" opacity="1"/>
+<text x="610" y="592" font-family="Songti SC, STSong, Georgia, serif" font-size="13.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">F · 道路交通万车死亡率 2010—2025</text>
+<line x1="626" y1="700" x2="1126" y2="700" stroke="#d8d0bd" stroke-width="1" opacity="1"/>
+<line x1="626" y1="620" x2="626" y2="700" stroke="#d8d0bd" stroke-width="1" opacity="1"/>
+<line x1="626" y1="680.0" x2="1126" y2="680.0" stroke="#d8d0bd" stroke-width="0.6" opacity="1" stroke-dasharray="3 4"/>
+<text x="622" y="683.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#7c7364" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">1</text>
+<line x1="626" y1="660.0" x2="1126" y2="660.0" stroke="#d8d0bd" stroke-width="0.6" opacity="1" stroke-dasharray="3 4"/>
+<text x="622" y="663.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#7c7364" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">2</text>
+<line x1="626" y1="640.0" x2="1126" y2="640.0" stroke="#d8d0bd" stroke-width="0.6" opacity="1" stroke-dasharray="3 4"/>
+<text x="622" y="643.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#7c7364" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">3</text>
+<line x1="626" y1="620.0" x2="1126" y2="620.0" stroke="#d8d0bd" stroke-width="0.6" opacity="1" stroke-dasharray="3 4"/>
+<text x="622" y="623.0" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#7c7364" text-anchor="end" font-weight="normal" letter-spacing="0" opacity="1">4</text>
+<circle cx="626.0" cy="628.0" r="3.6" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1.8" opacity="1"/>
+<line x1="626.0" y1="628.0" x2="659.3333333333334" y2="646.0" stroke="#7c7364" stroke-width="1.0" opacity="0.6"/>
+<circle cx="659.3333333333334" cy="646.0" r="3.6" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1.8" opacity="1"/>
+<line x1="659.3333333333334" y1="646.0" x2="692.6666666666666" y2="654.6" stroke="#7c7364" stroke-width="1.0" opacity="0.6"/>
+<circle cx="692.6666666666666" cy="654.6" r="3.6" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1.8" opacity="1"/>
+<line x1="692.6666666666666" y1="654.6" x2="726.0" y2="661.4" stroke="#7c7364" stroke-width="1.0" opacity="0.6"/>
+<circle cx="726.0" cy="661.4" r="3.6" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1.8" opacity="1"/>
+<line x1="726.0" y1="661.4" x2="759.3333333333334" y2="668.04" stroke="#7c7364" stroke-width="1.0" opacity="0.6"/>
+<circle cx="759.3333333333334" cy="668.04" r="3.6" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1.8" opacity="1"/>
+<line x1="759.3333333333334" y1="668.04" x2="959.3333333333333" y2="687.6" stroke="#7c7364" stroke-width="1.0" opacity="0.6"/>
+<circle cx="959.3333333333333" cy="687.6" r="3.6" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1.8" opacity="1"/>
+<line x1="959.3333333333333" y1="687.6" x2="992.6666666666666" y2="688.8" stroke="#7c7364" stroke-width="1.0" opacity="0.6"/>
+<circle cx="992.6666666666666" cy="688.8" r="3.6" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1.8" opacity="1"/>
+<line x1="992.6666666666666" y1="688.8" x2="1026.0" y2="689.8" stroke="#7c7364" stroke-width="1.0" opacity="0.6"/>
+<circle cx="1026.0" cy="689.8" r="3.6" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1.8" opacity="1"/>
+<line x1="1026.0" y1="689.8" x2="1059.3333333333335" y2="690.4" stroke="#7c7364" stroke-width="1.0" opacity="0.6"/>
+<circle cx="1059.3333333333335" cy="690.4" r="3.6" fill="#fffdf7" stroke="#2f6f8f" stroke-width="1.8" opacity="1"/>
+<line x1="1059.3333333333335" y1="690.4" x2="1092.6666666666667" y2="693.06" stroke="#7c7364" stroke-width="1.0" opacity="0.6"/>
+<circle cx="1092.6666666666667" cy="693.06" r="3.6" fill="#fffdf7" stroke="#6d8f6a" stroke-width="1.8" opacity="1"/>
+<line x1="1092.6666666666667" y1="693.06" x2="1126.0" y2="693.6" stroke="#7c7364" stroke-width="1.0" opacity="0.6"/>
+<circle cx="1126.0" cy="693.6" r="3.6" fill="#fffdf7" stroke="#6d8f6a" stroke-width="1.8" opacity="1"/>
+<text x="632.0" y="631.0" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#2f6f8f" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">3.60</text>
+<text x="1059.3333333333335" y="682.4" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#2f6f8f" text-anchor="middle" font-weight="bold" letter-spacing="0" opacity="1">0.48</text>
+<text x="1096.6666666666667" y="686.06" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#6d8f6a" text-anchor="start" font-weight="bold" letter-spacing="0" opacity="1">0.347*</text>
+<text x="1116.0" y="708.6" font-family="Songti SC, STSong, Georgia, serif" font-size="8.2" fill="#6d8f6a" text-anchor="end" font-weight="bold" letter-spacing="0" opacity="1">0.320*</text>
+<text x="626.0" y="714" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">10</text>
+<text x="759.3333333333334" y="714" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">14</text>
+<text x="792.6666666666666" y="714" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">15</text>
+<text x="926.0" y="714" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">19</text>
+<text x="959.3333333333333" y="714" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">20</text>
+<text x="1059.3333333333335" y="714" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">23</text>
+<text x="1126.0" y="714" font-family="Songti SC, STSong, Georgia, serif" font-size="7.2" fill="#7c7364" text-anchor="middle" font-weight="normal" letter-spacing="0" opacity="1">25</text>
+<text x="610" y="606" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">蓝=公报 · 绿*=本鱼用死亡数÷民用汽车保有量</text>
+<text x="610" y="730" font-family="Songti SC, STSong, Georgia, serif" font-size="8.0" fill="#7c7364" text-anchor="start" font-weight="normal" letter-spacing="0" opacity="1">2015—2019 公报未列万车死亡率；2022 公报 0.51，本鱼算 0.50（分母口径不明）</text>
+</svg>
